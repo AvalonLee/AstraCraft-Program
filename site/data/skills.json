@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "261116m",
-  "generated_at": "2026-11-16T01:30:53Z",
-  "count": 134,
+  "dataset_version": "261203b",
+  "generated_at": "2026-12-03T05:15:59Z",
+  "count": 137,
   "modes": [
     {
       "value": "install",
@@ -883,6 +883,59 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/lightpanda/ENTRY.md"
     },
     {
+      "id": "openbot",
+      "name_zh": "OpenBot 本地优先多 Agent 桌面工作台",
+      "name_en": "OpenBot — Local-first Multi-Agent Desktop Workspace",
+      "summary_zh": "本地优先的多 Agent 桌面工作台：每个 Agent 独立工作区与持久会话，经 ACP 接管 Codex、Claude Code、Grok、OpenCode、Gemini、Cursor、Kimi 等 CLI；带 FIFO 队列、Agent 间消息、共享频道、内嵌浏览器与 Computer Use，另有 Linux 服务器、Docker 与 Nix 部署形态。",
+      "summary_en": "Local-first desktop workspace for AI teammates: per-agent workspaces and sessions across Codex, Claude Code, Grok and more via ACP, with queues, agent-to-agent messaging and self-hosted server mode.",
+      "category_dir": "agent-infra",
+      "category_name": "Agent 基础设施",
+      "mode": "deploy",
+      "mode_label": "部署运行",
+      "tags": [
+        "ai-agent",
+        "multi-agent",
+        "codex",
+        "claude-code",
+        "self-hosted",
+        "docker"
+      ],
+      "languages": [
+        "typescript",
+        "shell"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "license_bucket": "commercial",
+      "homepage": "https://openbot.run/",
+      "repo": "https://github.com/nightly-labs/openbot",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "openmausbot",
+        "pilotdeck",
+        "orca"
+      ],
+      "aliases": [
+        "OpenBot",
+        "openbot-run",
+        "nightly-labs-openbot"
+      ],
+      "risk_notes": "PolyForm Noncommercial 1.0.0：仅允许非商业用途，商用须另行取得授权，不属于 OSI 开源许可。Agent 默认以 danger-full-access + approvalPolicy: never 运行：首次启动同意后即可读写文件、执行命令、联网并控制内嵌浏览器，不再逐操作确认——只交给它可信任务并保留备份。本地优先不等于离线：内容会发给你选的模型供应商；可选账号（邮箱验证码，Cloudflare Workers + D1）、iPhone App、浏览器端与付费托管服务器属官方云服务，生产构建带自托管 OpenPanel 产品分析。Linux 在 Ubuntu 23.10+ / Debian 13 需先安装 AppArmor profile，且不要用 --no-sandbox 启动；Windows 新版安装包有签名、旧版本未签名。项目 2026-08 创建、v0.82 每日发版，界面与功能迭代快。",
+      "added_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 1) 桌面端安装包（macOS 13+ Apple silicon/Intel、Windows 10+ x64、Linux x64/arm64 AppImage）\n#    下载：https://github.com/nightly-labs/openbot/releases/latest\n#    macOS 拖入 Applications；Windows 运行 OpenBot-*-x64.exe；\n#    Linux：chmod +x OpenBot-*.AppImage && ./OpenBot-*.AppImage（无需 libfuse2）\n\n# 2) Linux 常驻服务器（Ubuntu 24.04 / 26.04 + systemd；脚本先审阅再执行）\ncurl -fsSL https://raw.githubusercontent.com/nightly-labs/openbot/main/scripts/install-server.sh | sudo bash\nsudo openbot login        # 邮箱验证码登录；之后可从桌面 / iPhone / openbot.run/app 接入\n\n# 3) Docker（linux/amd64 与 linux/arm64）\ncurl -fsSLO https://raw.githubusercontent.com/nightly-labs/openbot/main/docker/seccomp.json\ndocker run -d --name openbot --restart unless-stopped \\\n  --security-opt seccomp=seccomp.json --security-opt no-new-privileges:true \\\n  --shm-size 1g --stop-timeout 60 -v openbot-data:/data \\\n  ghcr.io/nightly-labs/openbot:latest\ndocker exec -it openbot openbot login\n\n# 4) Nix（可选；需允许 unfree）\nnix profile install github:nightly-labs/openbot",
+      "detail_url": "skills/openbot.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/openbot/ENTRY.md"
+    },
+    {
       "id": "openmausbot",
       "name_zh": "OpenMausBot 多 Bot 桌面 Agent 工作台",
       "name_en": "OpenMausBot",
@@ -989,6 +1042,60 @@
       "quickstart": "# 1. uv 环境（macOS / Linux）\ncd /path/to/OpenOPC\nuv python install 3.12\nuv venv --python 3.12\nsource .venv/bin/activate\n\n# 2. 安装 OpenOPC\nuv pip install -e .\n\n# 3. 可选：浏览器工具\nuv run python -m playwright install chromium\n\n# 4. 初始化本地配置、记忆、技能、项目与工作区\nuv run opc init\n\n# 5. 编辑 .opc/config/llm_config.yaml 填入 API Key\n\n# 6. 启动 Office UI（默认 http://localhost:8765）\nuv run opc ui",
       "detail_url": "skills/openopc.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/openopc/ENTRY.md"
+    },
+    {
+      "id": "orca",
+      "name_zh": "Orca 多 Bot Agent 编排 IDE",
+      "name_en": "Orca — Bots inside your agent IDE",
+      "summary_zh": "在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。",
+      "summary_en": "Agent IDE for bot fleets on your own subscriptions: any CLI agent, parallel worktrees, coordinator/worker orchestration, Slack/Linear/GitHub bots shipping PRs, mobile apps, SSH, self-hosted runtime.",
+      "category_dir": "agent-infra",
+      "category_name": "Agent 基础设施",
+      "mode": "deploy",
+      "mode_label": "部署运行",
+      "tags": [
+        "ai-agent",
+        "multi-agent",
+        "codex",
+        "claude-code",
+        "git-worktree",
+        "cli"
+      ],
+      "languages": [
+        "typescript",
+        "swift"
+      ],
+      "doc_languages": [
+        "en",
+        "zh"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://orca.dev",
+      "repo": "https://github.com/stablyai/orca",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "openbot",
+        "pilotdeck",
+        "openmausbot"
+      ],
+      "aliases": [
+        "Orca",
+        "stably-orca",
+        "orca-ide"
+      ],
+      "risk_notes": "MIT 许可，本体免费开源。不自带模型额度：Bot 与 Agent 消耗你自己的 Claude Code、Codex、Grok 等订阅或 API 额度，费用与条款按各供应商计。Orca Bots 可接入 Slack / Linear / GitHub 并自动改代码、提 PR——按最小权限授权仓库与频道，先读 Bot security 文档。远程模式（SSH、Remote Orca Server、按 workspace 的云 VM）都跑在你自己的机器或云账号上，官方不卖托管 VPS，云资源按你的供应商计费。桌面与移动端默认收集匿名使用数据，可退出（见 Privacy & Telemetry 文档）。2026-03 创建、每日发版（v1.4.287），支持列表与界面变化快；Windows 构建由 SignPath 赞助签名。",
+      "added_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 桌面端（macOS / Windows / Linux）：官网下载\n#   https://orca.dev/download\n\n# Homebrew（macOS；必须用全名，裸 `orca` 是无关的 Plotly cask）\nbrew install --cask stablyai/orca/orca\n\n# Arch Linux（AUR）\nyay -S stably-orca-bin\n\n# 手机端：App Store / Google Play 安装 Orca，与桌面端配对\n\n# 桌面端装好后：Settings → General → Orca CLI 注册 CLI；\n# Agent 侧可安装官方技能：\nnpx skills add https://github.com/stablyai/orca --skill orca-cli\n\n# 远端常驻：在自有机器上运行 orca serve（Remote Orca Server）",
+      "detail_url": "skills/orca.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/orca/ENTRY.md"
     },
     {
       "id": "pilotdeck",
@@ -3018,6 +3125,60 @@
       "quickstart": "# 克隆上游仓库到本地\ngit clone https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography.git\ncd fantasy-life-force-portrait-photography\n\n# 将仓库目录放入你的 Codex skills 目录后，即可在对话中触发，例如：\n# 使用 Fantasy 生命感人像摄影 Skill，把这张普通生活照升级成更有生命感的人像。",
       "detail_url": "skills/fantasy-life-force-portrait-photography.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/fantasy-life-force-portrait-photography/ENTRY.md"
+    },
+    {
+      "id": "gamefactory-3a",
+      "name_zh": "3AGameFactory 3A 游戏生成技能与资产框架",
+      "name_en": "3AGameFactory (GameFactory-3A)",
+      "summary_zh": "把一句游戏需求变成可玩切片：Coding Agent 先做章节规划与白盒，再调用管线生成图片、3D 物体与场景、动作、音频、CG 视频、玩法与 UI，落地 UE5、Blender、Unity、Godot 4、three.js 工程；模型可走云 API（Tripo / Meshy / Seedance 等）或本地权重（TRELLIS 2 等，需 GPU）。",
+      "summary_en": "Game-generation skills and assets: a coding agent plans, then pipelines generate images, 3D, motion, audio, CG video, gameplay and UI for UE5, Blender, Unity, Godot 4 and three.js.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "skill-pack",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "image-generation",
+        "3d-generation",
+        "game-design",
+        "blender"
+      ],
+      "languages": [
+        "python",
+        "shell",
+        "markdown"
+      ],
+      "doc_languages": [
+        "zh",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "license_bucket": "open",
+      "homepage": "https://github.com/OpenDCAI/GameFactory-3A",
+      "repo": "https://github.com/OpenDCAI/GameFactory-3A",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [],
+      "aliases": [
+        "gamefactory-3a",
+        "GameFactory-3A",
+        "3AGameFactory",
+        "GameFactory"
+      ],
+      "risk_notes": "框架本身不含托管服务：需要可用的 Coding Agent（Codex / Claude Code / Gemini CLI 等）与模型额度；本地权重路线要 NVIDIA GPU、conda 与 CUDA 12.4（TRELLIS.2 安装脚本编译 Flash-Attention 等扩展），环境脚本以 bash 为主，Windows 仅部分引擎工具提供 .cmd；云 API 路线需自备 Tripo / Meshy / 火山方舟（Seedance / Seedream / SeedAudio）/ MiniMax 等 Key，按量计费且生成内容发给第三方；目标引擎（UE5 / Unity / Godot / Blender / three.js）需自行安装并完成插件 / 导入器配置；仓库创建于 2026-07、无 release / tag，README 预告重大改版与简化，目录结构可能变动；Apache-2.0 仅覆盖本仓库，第三方引擎、模型权重（如 Woosh 为 CC-BY-NC）与资产各有许可，生成内容的版权与商用合规自负；演示视频为上游录制，混合 Meshy / Hunyuan3D / Mixamo / 引擎资产库生产，未独立复现，效果依赖模型与预算。",
+      "added_at": "2026-11-17",
+      "updated_at": "2026-11-17",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 1) 克隆框架（技能、管线、模型封装与引擎适配器同仓）\ngit clone https://github.com/OpenDCAI/GameFactory-3A.git\ncd GameFactory-3A\n\n# 2) 按需安装资产环境——示例 A：本地 3D 物体 TRELLIS.2（需 GPU，自带 torch 2.6.0+cu124 与扩展编译）\nbash scripts/asset_env_setup/3d_object/trellis2_install.sh\n\n#    示例 B：云 API 路线（配好 MESHY_API_KEY / TRIPO_API_KEY 后）\nbash scripts/asset_env_setup/3d_object/cloud_api_install.sh\n\n#    图片 / 动作 / 音频 / CG 视频各有对应安装脚本，见 scripts/asset_env_setup/README.md\n\n# 3) 在仓库根目录打开 Coding Agent\ncodex   # 或 claude / gemini",
+      "detail_url": "skills/gamefactory-3a.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/gamefactory-3a/ENTRY.md"
     },
     {
       "id": "gsap",

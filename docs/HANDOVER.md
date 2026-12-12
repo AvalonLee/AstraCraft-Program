@@ -1,0 +1,83 @@
+# 交接快照（2026-10-29 初版 / 2026-12-12 更新）
+
+给下一位维护者的项目速览：现状、日常操作、发布链路、定期任务、未了项。细节文档见文末「文档地图」。
+
+## 1. 项目现状一句话
+
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **137 个条目**，数据版本 `261203b`。
+
+## 2. 仓库结构速览
+
+| 路径 | 是什么 |
+|---|---|
+| `entries/<分类>/<id>/ENTRY.md` | 条目数据（frontmatter + 四节正文），唯一手工维护的数据源 |
+| `INDEX.md` | 生成物（人读索引，七视图），**要提交** |
+| `site/data/skills.json` | 生成物（机器契约），**要提交**；离线兜底也靠它 |
+| `site/skills/*.html`、`site/index.html`、`site/assets/` | 预览站；详情页由部署时生成，**不提交**（已进 .gitignore）；`index.html`/`assets` 是手写静态文件 |
+| `scripts/` | validate / gen_index / gen_site / verify_upstreams / recommender 等 |
+| `verification/` | `upstream-snapshot.json`（核验快照）、`manual-review.json`（人工复核清单） |
+| `docs/` | CONTRIBUTING、catalog-format、writing-skill-md、CHANGELOG |
+
+## 3. 日常操作（本地三件套 + 门禁四件套）
+
+```bash
+# 本地校验 + 重建
+python scripts/validate.py
+python scripts/gen_index.py
+python scripts/gen_site.py
+
+# 本地预览站点
+python -m http.server -d site   # 浏览器开 http://localhost:8000
+
+# 门禁四件套（提交前必跑，CI 跑同样的）
+python scripts/validate.py && python scripts/gen_index.py --check \
+  && python scripts/gen_site.py --check && python -m pytest tests/ -q
+```
+
+新增条目流程见 [CONTRIBUTING.md](CONTRIBUTING.md)，踩过的坑：`summary_en` 有长度上限、tags 建议从 `scripts/schema/tag_vocabulary.json` 主标签表里挑（上限 8 个）、frontmatter `id` 必须等于目录名。
+
+## 4. 发布链路（背下来再操作）
+
+1. **特性分支 PR → `dev`**（dev 受保护，直推被拒）。
+2. **发布 = PR `dev` → `main`**；合并后 `deploy.yml` 自动跑 gen_site 并 force_orphan 强推 `gh-pages`。**没有手动同步 pages 这一步**——等 workflow success，再抽验 gh-pages 上的 `data/skills.json` 即可。
+3. **main 的合并提交必须回流 dev**：每次发完版检查 `git merge-base --is-ancestor origin/main origin/dev`，不是就补一个「main 基 + 惰性改动」的 PR 回 dev（见下条）。
+4. **零路径差异的 PR 会永久卡死**：index-check 系列必需检查按路径触发，纯历史归位类 PR 不触发就一直停在 expected。对策：在 `.github/workflows/index-check.yml` 加一行注释作为触发锚点（PR #61 是现成例子）。
+5. 并行的收录/刷新 PR 会在 `data-version.json` / `docs/CHANGELOG.md` / `README.md`（entries 徽标）三处冲突，后合并方负责把版本号与条目计数归位。
+
+## 5. 定期任务：上游指标刷新（约每月一次）
+
+- **取数**：`gh api repos/<owner>/<repo>` 逐仓取 stars / pushed_at / archived / license，全量落盘再应用。每周一 `upstream-refresh.yml` 也会自动跑 `verify_upstreams.py --refresh` 并把快照上传为 artifact，可直接下载对比。**本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries`——脚本读的是 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 137 条 × 3 请求必然卡死在限流重试（2026-10-29 踩过）。
+- **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；**正文不用动**——正文星数已于 2026-10-28 全部退役，详情页「上游状态」行由快照自动渲染。
+- **许可证判读**：一切以上游 **LICENSE 文件原文**为准（README 徽章可能过时）；GitHub API 返回 `NOASSERTION` = 有 LICENSE 但机器读不出（去人工复核清单登记），`UNKNOWN` 才是真没有。
+- **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。
+- **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（YYMMDD+字母，同日多次刷新递增字母）。
+
+## 6. 最近发生了什么（2026-10 → 2026-12）
+
+- **11 月持续增量收录 + 发版**（PR #81–#97，115 → 134 条）：四条目批次（`261104a`/115）、BoardUI + HeroUI / beUI / Libraries.dev / Bencho 批次（`261106b`/120）、BISHENG（`261106c`/121）、README 嵌套冲突修复与徽章更正（`261106c`/121，PR #93/#94）、13 条目大批次（`261116m`/134，PR #96/#97，含 CreatorHub / Sherlock / MonkeyCode / Design Studio / PilotDeck / Public APIs / Claude Code Game Studios / Lightpanda / FreeToken / sc-datav / NovelToGame / 江山时序 / OpenMausBot）。发版后 `main` 已回流 `dev`（PR #98）。
+- **上游归档核验政策调整**（2026-11-03）：`deepseek-pp`、`openscreen` 上游归档导致 `upstream-refresh` 夜检连续失败；`scripts/upstream_verify.py` 改为「条目已处观察档时归档只记 needs-review、不阻断夜检」，非观察档仍判 `blocked`，并附回归测试。
+- **12 月批次收录**（`261117a` → `261203a` → `261203b`，135 → 137 条）：`design-creative/gamefactory-3a`（Apache-2.0）、`agent-infra/openbot`（PolyForm Noncommercial 1.0.0）、`agent-infra/orca`（MIT）。三者均为「装进 Agent / 接入 Agent」型条目，`openbot` 因 NC 协议、`orca` 因自动改码提 PR 权限，risk_notes 已逐条注明。
+- **目录重新界定**（PR #56/#57）：从「Agent Skill 索引」扩为「AI 开源项目索引」，`kind→mode` 四值（install > deploy > connect > read 判定），SKILL.md 改名 ENTRY.md，分类减到 8 个。
+- **预览站体验 + 维护优化**（PR #59/#60）：详情页表格真渲染、上手命令快捷区+复制、核验状态标记、筛选/搜索进 URL、精选推荐；星数单一来源（快照渲染）、详情页停止入库、CI 触发路径补齐、Python 统一 3.13。
+- **回流归位**（PR #61）：main 合并提交已回流 dev，链路可快进。
+- **三个新条目收录 + 发布**（2026-10-29，PR #62/#63/#64 → 发版 PR #65）：GitNexus（dev-engineering，261029a）、Answer me with HTML（design-creative，261029b）、OpenCodeReview（dev-engineering，261029c）；三个 PR 并行冲突由后合并方按约定归位（97→98→99 条），dependabot setup-python @v5→@v7（PR #51）同批合入；发版后 main 已回流 dev（PR #66）。
+- **六条目批次收录 + 核验快照刷新 + 发布**（2026-10-29，PR #67/#68 → 发版 PR #69 → 回流 PR #70）：house-plan-designer、wedraft、slate、beeftv、ruoyi-vue-pro、plane 六条新收录（261029d，105 条）；`verify_upstreams.py --refresh` 全量刷新后九个新条目全部 verified（261029e，verified 总数 97）；beeftv（自定义 Source Available，NOASSERTION）与 gitnexus（PolyForm 不可机器识别）按规范登记人工复核清单；零差异回流按锚点注释模式处理。
+
+## 7. 未了项（接手先看这里）
+
+| 事项 | 状态 | 下一步 |
+|---|---|---|
+| PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
+| gh-pages / 线上站 | 待本次 `261203b` 发版后核对（本文件更新前为 `261116m` / 134 条） | 发版 PR 合并后等 `deploy.yml` success，抽验线上 `data/skills.json` 条目数为 137 |
+| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-12 核对：`origin/main` 是 `dev` 祖先，本地 main 已快进到 `951af73`） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+
+当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
+
+## 8. 文档地图
+
+- [README.md](../README.md)：项目门面、收录边界、贡献三步
+- [CONTRIBUTING.md](CONTRIBUTING.md)：完整贡献流程 + PR 拒收原因表
+- [catalog-format.md](catalog-format.md)：ENTRY.md frontmatter 必填字段与 mode 判定
+- [writing-skill-md.md](writing-skill-md.md)：正文写作指南
+- [CHANGELOG.md](CHANGELOG.md)：所有条目增减与结构变更（变更前先读「结构」节能省很多考古）
+- `.github/workflows/`：index-check（PR 门禁）、deploy（发站）、upstream-refresh（每周快照）、link-check（死链）

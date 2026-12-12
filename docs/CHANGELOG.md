@@ -12,6 +12,15 @@
 
 ---
 
+## 2026-12
+
+### 新增
+
+- **OpenBot 多 Agent 桌面工作台（2026-12-03）**：收录 `agent-infra/openbot`（PolyForm Noncommercial 1.0.0）。★13.8k、fork 1.3k 的本地优先多 Agent 桌面工作台：每个 Agent 独立工作区与持久会话，经 ACP 统一接管 Codex / Claude Code / Grok / OpenCode / Gemini（Antigravity CLI）/ Cursor / Cline / Kimi / Devin / GitHub Copilot / Mistral Vibe / Hermes 等 CLI，也支持自定义 OpenAI 兼容端点与 ACP Agent；FIFO 消息队列（暂停 / 恢复 / 崩溃安全持久化）、Agent 间消息与文件传输、带任务归属的共享频道、内嵌浏览器与可选 Computer Use（cua-driver）；按 Agent 监控上下文并在长会话前自动压缩；Agent 可把流程沉淀为本地 Skill 库，Marketplace 浏览团队技能，支持从 Grok Bot 导入；桌面安装包覆盖 macOS 13+ / Windows 10+ / Linux AppImage，另有 Ubuntu 常驻服务器（systemd）、Docker 镜像与 Nix 包，团队服务器可从 iPhone / 浏览器端（openbot.run/app）接入。注意 PolyForm Noncommercial 1.0.0 仅限非商业用途，商用须获授权；Agent 默认 `danger-full-access` + `approvalPolicy: never`，首次同意后不再逐操作确认，只跑可信任务；本地优先不等于离线，内容会发给所选模型供应商，账号 / 托管服务器 / 产品分析属官方云组件；Ubuntu 23.10+ / Debian 13 需 AppArmor profile；2026-08 创建、v0.82 每日发版。评级：常规。目录总数由 135 增至 **136**（数据版本 261203a）。
+- **Orca 多 Bot Agent 编排 IDE（2026-12-03）**：收录 `agent-infra/orca`（MIT）。★152k、fork 9.8k 的开源 Agent IDE：在自己订阅上跑一队 Bot，支持任意 CLI Agent（官方列 30+ 种，Claude Code / Codex / Grok / Cursor / Copilot / OpenCode / Kimi 等），worktree 并行隔离，协调 Agent 拆分任务并启动 worker 汇总；Orca Bots 可从 Slack / Linear / GitHub 领活并交付已测试 PR，带计划任务与触发器，人格 / 记忆是可编辑的 `SOUL.md` / `MEMORY.md`；Diff 逐行批注回传 Agent，从 diff 起草提交与 PR；运行位置覆盖本地 / SSH / 自建 Remote Orca Server（`orca serve`）/ 云 VM，iOS / Android 手机端配对；Orca CLI 随桌面端安装并配官方 `orca-cli` 技能，另有插件市场。安装走官网下载、Homebrew（`brew install --cask stablyai/orca/orca`）或 AUR（`stably-orca-bin`）。注意不含模型额度，费用按你的订阅 / Key 计；Bot 接入 Slack / Linear / GitHub 会自动改代码提 PR，需最小权限授权；远程与云 VM 跑在自有账号上（官方不卖托管 VPS）；默认收集匿名使用数据可退出；2026-03 创建、每日发版（v1.4.287）。评级：常规。目录总数由 136 增至 **137**（数据版本 261203b）。
+
+---
+
 ## 2026-11
 
 ### 发布
@@ -52,6 +61,7 @@
 - **sc-datav 3D 地图可视化大屏（2026-11-16）**：收录 `design-creative/sc-datav`（Apache-2.0）。★2.6k、fork 504 的 3D 数据大屏模板：Three.js + React 19 + ECharts + D3-geo + GSAP，内置四川省地理轮廓与 demo0–demo3 四套页面，带动画飞线、侧边扫光、柱状 / 折线图联动、Leva 实时调参与 autofit 自适应；Vite（Rolldown）构建，Node 18+ / pnpm 8+，`pnpm install && pnpm dev` 即跑，构建产物可直接静态托管；配套 sat-hunter 生成轮廓贴图。注意只内置四川省，换省市需替换 GeoJSON / 轮廓 / 贴图；上游最后推送 2026-03（未归档、约 8 个月无更新）；图表为演示数据；3D + 多 ECharts 对低端设备有压力；地图数据可能另需审图与商用授权；hash 路由改 history 需同步 Vite base。评级：常规。目录总数由 131 增至 **132**（数据版本 261116k）。
 - **NovelToGame 小说改编游戏技能集（2026-11-16）**：收录 `design-creative/novel-to-game`（MIT）。★1.1k、fork 150 的 5 技能合集（novel-game-analyze / game-design / game-build / game-qa / novel-to-game）：整本小说阅读并产出带章节引用的 `SOURCE_BIBLE`（事实分 immutable / adaptable / open / conflicted）、候选游戏方向与一击否决理由、概念 / 世界观 / 美术 / 玩法设计文档，按本机实际工具链（Three.js、Hunyuan3D、Blender、Canvas/WebGL、Godot/Unity）适配构建，最后做首次玩家盲测并留下覆盖 launch / render / input / coreLoop / outcome / restart 的 `qa/verification.json`；互动小说与互动影游为一等路线，语音可选；自带《西游记·三借芭蕉扇》与《金瓶梅·欲海账簿》（18+）两个可玩示例。安装：`npx skills add zenstory-ai/novel-to-game -g -y -a claude-code -s '*'`（Codex / Kimi Code 同理），调用 `/novel-to-game`，支持 quick 档。注意依赖自有 Agent 与模型额度、长流程耗 token；`-g` 全局安装；只能改编自有 / 授权小说，生成素材与配音授权自负；QA 只覆盖测过的环境。评级：常规。目录总数由 132 增至 **133**（数据版本 261116l）。
 - **江山时序 中国历史交互地图（2026-11-16）**：收录 `research-intel/jiangshan-map`（GPL-3.0）。★6.3k、fork 704 的交互式中国历史地图集：战国（前 403 年）至当代，18 个历史时期、198 幅疆域快照，时间轴拖拽 + 多政权同屏 + 「Ghost Boundary」差异；点城市看 2,400 年政区沿革与在地事件，点人物看编号足迹与多人同途相逢，支持诗词 / 战役路线、地图猜城、`?year=&place=&person=` 深链与 `&embed=1` iframe 嵌入；另有零依赖 stdio MCP server（inspect_place / inspect_person / search_atlas）、Agent Skill、CLI 截图与 GeoJSON 导出。纯静态无构建：`python3 -m http.server 8000` 或 `docker compose up -d --build`（:8008）。注意疆域为近似示意、非权威边界；CHGIS 派生的郡 / 州 / 府图层禁止再分发，`--with-prefectures` 仅限本地学术非商用；GPL-3.0 修改分发需开源；古籍公版但现代译文可能另有版权；MCP / 截图读本地仓库且依赖本机 Chrome；静态站无鉴权。评级：常规。目录总数由 133 增至 **134**（数据版本 261116m）。
+- **3AGameFactory 3A 游戏生成技能与资产框架（2026-11-17）**：收录 `design-creative/gamefactory-3a`（Apache-2.0）。★1.3k、fork 143 的 3A 游戏生成 Skill 与资产框架：Coding Agent 读 `agent_skills/setting_overview.md` 后先做章节规划与可玩白盒，再调用四层资产链路（`models/` → `operators/` → `pipeline/` → `agent_skills/`）生成图片与 T-pose、3D 物体与场景、动作、音频、CG 视频、玩法与 UI，落地 UE5 / Blender / Unity / Godot 4 / three.js 五引擎；模型可走云 API（Tripo / Meshy / Seedream / Seedance / SeedAudio / MiniMax）或本地权重（TRELLIS 2 / Qwen Image Edit / WorldMirror / Puppeteer + MoMask 等，需 GPU）；自带无 GPU 的 CPU 冒烟契约与「白盒 → QA → 实玩录像」验收流程。注意框架不含托管服务，需自备 Agent、模型额度与目标引擎；本地权重路线要 NVIDIA GPU + conda + CUDA 12.4，环境脚本以 bash 为主；云 API 按量计费、内容发给第三方；仓库创建于 2026-07、无 release / tag，README 预告重大改版；Apache-2.0 仅覆盖本仓库，第三方权重（如 Woosh 为 CC-BY-NC）与素材许可各异；演示为上游录制、未独立复现。评级：常规。目录总数由 134 增至 **135**（数据版本 261117a）。
 
 ---
 

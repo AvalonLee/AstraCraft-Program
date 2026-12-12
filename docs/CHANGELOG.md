@@ -14,6 +14,10 @@
 
 ## 2026-12
 
+### 发布
+
+- **发布（2026-12-12）**：3 个新条目（gamefactory-3a / OpenBot / Orca）经 PR #102 合入 `dev`、PR #103 发往 `main`；线上站点由 `deploy.yml` 自动发布，数据版本 `261203b`，共 137 条。同批发版附带 `docs/HANDOVER.md` 入库（交接快照由 105 条 / `261029e` 更新到 137 条 / `261203b`）。
+
 ### 新增
 
 - **OpenBot 多 Agent 桌面工作台（2026-12-03）**：收录 `agent-infra/openbot`（PolyForm Noncommercial 1.0.0）。★13.8k、fork 1.3k 的本地优先多 Agent 桌面工作台：每个 Agent 独立工作区与持久会话，经 ACP 统一接管 Codex / Claude Code / Grok / OpenCode / Gemini（Antigravity CLI）/ Cursor / Cline / Kimi / Devin / GitHub Copilot / Mistral Vibe / Hermes 等 CLI，也支持自定义 OpenAI 兼容端点与 ACP Agent；FIFO 消息队列（暂停 / 恢复 / 崩溃安全持久化）、Agent 间消息与文件传输、带任务归属的共享频道、内嵌浏览器与可选 Computer Use（cua-driver）；按 Agent 监控上下文并在长会话前自动压缩；Agent 可把流程沉淀为本地 Skill 库，Marketplace 浏览团队技能，支持从 Grok Bot 导入；桌面安装包覆盖 macOS 13+ / Windows 10+ / Linux AppImage，另有 Ubuntu 常驻服务器（systemd）、Docker 镜像与 Nix 包，团队服务器可从 iPhone / 浏览器端（openbot.run/app）接入。注意 PolyForm Noncommercial 1.0.0 仅限非商业用途，商用须获授权；Agent 默认 `danger-full-access` + `approvalPolicy: never`，首次同意后不再逐操作确认，只跑可信任务；本地优先不等于离线，内容会发给所选模型供应商，账号 / 托管服务器 / 产品分析属官方云组件；Ubuntu 23.10+ / Debian 13 需 AppArmor profile；2026-08 创建、v0.82 每日发版。评级：常规。目录总数由 135 增至 **136**（数据版本 261203a）。

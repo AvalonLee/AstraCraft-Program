@@ -20,7 +20,7 @@ metrics:
   checked_at: "2026-12-13"
   archived: false
 aliases: [creatorhub, CreatorHub]
-related: [mediacrawler, sherlock]
+related: [sherlock, crawl4ai]
 risk_notes: "协议是自定义「源码公开（Source-Available）非商业许可」，不是 OSI 开源：个人学习 / 研究 / 非商业日常内容管理可免费下载、运行、本地修改；企业、机构、工作室、MCN、代运营等商业场景或内部生产环境使用不收授权费，但须先联系作者取得书面确认（GitHub Issue、邮件或 README 公示微信），确认范围仅限内部自用、不可转让转授权。明确禁止：出售 / 付费分发 / 打包倒卖、去版权换皮套壳后分发、封装为商业 SaaS 或付费代管接口、冒用作者名义宣传。平台口径需与资产核对：README 徽章写「Windows x64 | macOS | Linux」，但 v0.12.0 的 Release 资产仍只有 Windows x64 安装包与增量包，macOS / Linux 实际只能源码运行（Python 3.10+ 与桌面环境）。平台能力依赖浏览器自动化与真实登录态，风控或页面改版会导致采集 / 发布失效，账号风险自担；视频号读取他人内容与下载需先在设置里连接本机已登录的桌面微信；TikTok 仅支持单视频发布、不支持图文与直播；AdsPower 指纹浏览器托管需自备第三方账号（按其条款计费）；飞书 / 钉钉 / Bark / Telegram / Webhook 推送需各自凭据；本地 MCP Server 为只读，发布等写入动作仍需在面板内操作；使用时须遵守各平台条款与所在地法律，尊重内容版权与个人隐私。"
 added_at: "2026-11-16"
 updated_at: "2026-12-13"

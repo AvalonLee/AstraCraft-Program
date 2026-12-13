@@ -3,7 +3,7 @@ record_type: entry-record
 id: kaneo
 name_zh: Kaneo 开源极简项目管理平台
 name_en: Kaneo
-summary_zh: "极简开放式项目管理平台：看板、Issue、项目与标签一体管理，支持自托管，每个实例内置 HTTP MCP 端点并发布官方 @kaneo/mcp，Claude、Cursor 等 MCP 客户端可直接在对话中创建与推进任务。"
+summary_zh: "极简开放式项目管理平台：看板、甘特图、Issue、项目与标签一体管理，集成 GitHub，支持自托管，每个实例内置 HTTP MCP 端点并发布官方 @kaneo/mcp，Claude、Cursor 等 MCP 客户端可直接在对话中创建与推进任务。"
 summary_en: "Minimal open-source self-hosted project management with built-in MCP: Claude, Cursor and other clients manage issues, projects and labels via the official @kaneo/mcp."
 category: agent-infra
 mode: deploy
@@ -15,14 +15,14 @@ homepage: https://kaneo.app/
 repo: https://github.com/usekaneo/kaneo
 tier: standard
 metrics:
-  stars: 9634
-  pushed_at: "2026-10-27T20:41:12Z"
-  checked_at: "2026-10-28"
+  stars: 10044
+  pushed_at: "2026-12-12T16:56:25Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [codex-taskboard]
 risk_notes: MIT 许可可商用；自托管数据自持，依赖 PostgreSQL 16；部署前需配置 POSTGRES_PASSWORD、AUTH_SECRET 与 KANEO_CLIENT_URL，KANEO_API_URL 默认由 KANEO_CLIENT_URL 推导；MCP stdio 通过 npx 拉取 @kaneo/mcp，客户端需 Node.js 与 npm 网络。
 added_at: "2026-09-08"
-updated_at: "2026-09-08"
+updated_at: "2026-12-13"
 ---
 
 # Kaneo 开源极简项目管理平台

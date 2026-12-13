@@ -15,15 +15,15 @@ homepage: https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photog
 repo: https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography
 tier: standard
 metrics:
-  stars: 450
-  pushed_at: "2026-09-24T18:54:20Z"
-  checked_at: "2026-10-28"
+  stars: 491
+  pushed_at: "2026-11-20T14:34:39Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [生命感人像, 人像摄影]
 risk_notes: 上游仓库未包含 LICENSE 文件（GitHub 识别为 null），许可证 UNKNOWN，商用/再分发前请确认授权范围；含示例图（assets/），涉及人像美化需注意肖像权与油腻审美边界。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Fantasy 生命感人像摄影 Skill

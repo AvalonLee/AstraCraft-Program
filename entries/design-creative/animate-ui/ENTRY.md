@@ -16,15 +16,15 @@ repo: https://github.com/imskyleen/animate-ui
 docs_url: https://animate-ui.com/docs
 tier: standard
 metrics:
-  stars: 4861
-  pushed_at: "2026-11-02T20:24:15Z"
-  checked_at: "2026-11-03"
+  stars: 5354
+  pushed_at: "2026-12-11T13:14:57Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["Animate UI", "animate-ui"]
 related: [shadcn-ui]
 risk_notes: "协议为 MIT + Commons Clause：可用于任何应用/网站/产品（含商用），但不得单独或打包出售、再分发组件本体；复制进项目后自行维护升级，上游更新不自动同步；CLI codemod 会原地改写组件文件，建议先提交工作区或用 --dry-run 预览。"
 added_at: "2026-11-03"
-updated_at: "2026-11-03"
+updated_at: "2026-12-13"
 ---
 
 # Animate UI 动效组件库

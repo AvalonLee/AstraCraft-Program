@@ -15,15 +15,15 @@ homepage: https://codexpp.cc/
 repo: https://github.com/BigPizzaV3/CodexPlusPlus
 tier: standard
 metrics:
-  stars: 32661
-  pushed_at: "2026-10-27T20:50:56Z"
-  checked_at: "2026-10-28"
+  stars: 33661
+  pushed_at: "2026-12-13T13:13:26Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [cc-switch]
 aliases: [CodexPlusPlus, Codex++]
 risk_notes: AGPL-3.0-only 要求修改分发或网络服务时开放源码；通过 CDP 注入依赖官方桌面应用页面结构，官方更新后部分功能可能需适配；修改供应商配置和本地会话数据前应保留备份；macOS 安装包未签名时需手动解除 Gatekeeper 隔离。
 added_at: "2026-09-06"
-updated_at: "2026-09-06"
+updated_at: "2026-12-13"
 ---
 
 # Codex++ Codex 桌面增强器

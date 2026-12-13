@@ -15,15 +15,15 @@ homepage: https://libraries.dev
 repo: https://github.com/Jakubantalik/Libraries.dev
 tier: standard
 metrics:
-  stars: 4612
-  pushed_at: "2026-11-05T16:05:24Z"
-  checked_at: "2026-11-06"
+  stars: 5458
+  pushed_at: "2026-12-11T09:33:14Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["Libraries.dev", "libraries-dev"]
 related: [shadcn-ui, animate-ui, beui]
 risk_notes: "双层许可：代码 MIT，站点下载的 .mfxl 模型文件另按 LICENSE-MODEL（免费仅限开发/原型/非商业，商用发布需订阅），Studio 导出与 Pro 预设按订阅授权；Pro 技能、MCP 与调参后端 api.libraries.dev 在私有仓库、不可自托管，强依赖订阅 token；单人维护（675 次提交全为作者）、已关闭 Issue 为 0、13 个 PR 挂空，协作通道基本不开放；「按等待时长选效果」是作者主观约定而非客观基准；img-fx / metal-fx 走 WebGL，有体积与性能成本；README 部分文档链接已失效。"
 added_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-13"
 ---
 
 # Libraries.dev AI 界面效果库

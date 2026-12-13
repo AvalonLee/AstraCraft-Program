@@ -15,14 +15,14 @@ homepage: https://openbot.run/
 repo: https://github.com/nightly-labs/openbot
 tier: standard
 metrics:
-  stars: 13802
-  pushed_at: "2026-12-03T05:08:23Z"
-  checked_at: "2026-12-03"
+  stars: 16615
+  pushed_at: "2026-12-13T14:15:34Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [openmausbot, pilotdeck, orca]
 aliases: [OpenBot, openbot-run, nightly-labs-openbot]
 added_at: "2026-12-03"
-updated_at: "2026-12-03"
+updated_at: "2026-12-13"
 risk_notes: "PolyForm Noncommercial 1.0.0：仅允许非商业用途，商用须另行取得授权，不属于 OSI 开源许可。Agent 默认以 danger-full-access + approvalPolicy: never 运行：首次启动同意后即可读写文件、执行命令、联网并控制内嵌浏览器，不再逐操作确认——只交给它可信任务并保留备份。本地优先不等于离线：内容会发给你选的模型供应商；可选账号（邮箱验证码，Cloudflare Workers + D1）、iPhone App、浏览器端与付费托管服务器属官方云服务，生产构建带自托管 OpenPanel 产品分析。Linux 在 Ubuntu 23.10+ / Debian 13 需先安装 AppArmor profile，且不要用 --no-sandbox 启动；Windows 新版安装包有签名、旧版本未签名。项目 2026-08 创建、v0.82 每日发版，界面与功能迭代快。"
 ---
 

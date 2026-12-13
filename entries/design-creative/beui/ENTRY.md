@@ -15,15 +15,15 @@ homepage: https://beui.dev
 repo: https://github.com/starc007/ui-components
 tier: standard
 metrics:
-  stars: 1927
-  pushed_at: "2026-11-06T02:52:28Z"
-  checked_at: "2026-11-06"
+  stars: 2151
+  pushed_at: "2026-12-12T17:21:58Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["beUI", "ui-components"]
 related: [shadcn-ui, animate-ui, boardui]
 risk_notes: "仓库名（ui-components）与产品名（beUI）不一致，检索与引用时以 beui.dev 为准；无 npm 包可锁版本，升级依赖 registry URL 的公开契约；运行前提为 React 19 + Tailwind v4 + motion 12，停在旧版本的项目有摩擦；含 casino 类博彩组件（Crash / Mines / Plinko），上线前自行确认合规；beUI Pro 与部分 Agent 技能在付费墙后；单人主导（作者 695 次提交），bus factor 低，测试以可访问性为主、动效质量靠人工浏览器验证。"
 added_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-13"
 ---
 
 # beUI 动效组件库

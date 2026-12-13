@@ -15,15 +15,15 @@ homepage: https://wedraft.xiaoha.org
 repo: https://github.com/pafa/WeDraft
 tier: standard
 metrics:
-  stars: 37
+  stars: 50
   pushed_at: "2026-09-28T12:59:39Z"
-  checked_at: "2026-10-29"
+  checked_at: "2026-12-13"
   archived: false
 related: [writing, ai-agent]
 aliases: ["小哈公众号排版", "WeDraft"]
 risk_notes: "公开网页版为测试版，源码当前准备 0.2.0，实际部署以官网 release.json 为准；安装器当前支持 macOS / Linux，其他本地 stdio MCP 客户端见上游接入指南；工具只负责排版，不操作微信、不自动发布，发布前仍需人工检查。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # WeDraft 公众号排版技能

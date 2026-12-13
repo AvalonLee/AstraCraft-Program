@@ -13,16 +13,16 @@ doc_languages: [en]
 license: UNKNOWN
 homepage: https://www.remotion.dev/docs/ai/skills
 repo: https://github.com/remotion-dev/skills
-tier: core
+tier: standard
 metrics:
-  stars: 5790
-  pushed_at: "2026-10-26T11:37:35Z"
-  checked_at: "2026-10-28"
+  stars: 9249
+  pushed_at: "2026-12-07T10:56:44Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [Remotion Skills, Remotion Agent Skills]
-risk_notes: skills 仓库未附 LICENSE 文件且 package.json 未声明协议（UNKNOWN），商用前需确认；依赖 Remotion 生态——Remotion 框架本体采用 Remotion License（个人与小团队免费，达规模的公司需购买公司许可），商用渲染前需自查；渲染消耗本地或云端算力；技能内容为英文。
+risk_notes: 评级由 core 下调为 standard：核心评级要求「协议清晰可商用（非 UNKNOWN）」，而 skills 仓库未附 LICENSE、package.json 未声明协议（2026-12-13 复核仍为 UNKNOWN）。商用前需确认；依赖 Remotion 生态——Remotion 框架本体采用 Remotion License（个人与小团队免费，达规模的公司需购买公司许可），商用渲染前需自查；渲染消耗本地或云端算力；技能内容为英文。
 added_at: "2026-08-29"
-updated_at: "2026-08-29"
+updated_at: "2026-12-13"
 ---
 
 # Remotion 官方 Agent Skills

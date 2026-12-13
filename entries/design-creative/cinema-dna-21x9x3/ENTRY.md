@@ -16,15 +16,15 @@ repo: https://github.com/dacnay816y62-hub/cinema-dna-21x9x3
 tier: standard
 featured: true
 metrics:
-  stars: 1519
-  pushed_at: "2026-09-19T15:05:33Z"
-  checked_at: "2026-10-28"
+  stars: 1707
+  pushed_at: "2026-12-02T07:34:13Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [电影感三联图, 电影画面生成]
 risk_notes: 上游仓库未包含 LICENSE 文件（GitHub 识别为 null），许可证 UNKNOWN，商用/再分发前请确认授权范围；示例图库为原创视觉示例，复制现成 IP 需注意。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Cinema DNA 21:9×3 电影画面生成 Skill

@@ -16,15 +16,15 @@ repo: https://github.com/heroui-inc/heroui
 docs_url: https://heroui.com/docs
 tier: standard
 metrics:
-  stars: 31130
-  pushed_at: "2026-11-04T04:35:08Z"
-  checked_at: "2026-11-06"
+  stars: 31424
+  pushed_at: "2026-12-13T13:19:26Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["NextUI", "HeroUI"]
 related: [shadcn-ui, boardui]
 risk_notes: "硬约束 React 19+ 与 Tailwind CSS v4，Tailwind v3 / React 18 项目须先整体升级；v2 到 v3 破坏性变更大（移除 HeroUIProvider、部分 hooks 改名或废弃、集合项改用 id+textValue、Autocomplete 并入 ComboBox），官方明确 v2/v3 不可共存；npm 上残留 alpha/rc 标签易误装，应显式锁 ^3.2；旧资料仍以 NextUI 命名易踩错版本；CLI、MCP 与 heroui-native 分属独立仓库与包，版本不联动。"
 added_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-13"
 ---
 
 # HeroUI React 组件库

@@ -15,14 +15,14 @@ homepage: https://deanchen.me/jiangshan-map/
 repo: https://github.com/DeanChensj/jiangshan-map
 tier: standard
 metrics:
-  stars: 6292
-  pushed_at: "2026-11-16T01:20:08Z"
-  checked_at: "2026-11-16"
+  stars: 10503
+  pushed_at: "2026-12-13T09:36:53Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [jiangshan-map, 江山时序, Jiangshan Atlas]
 risk_notes: "历史疆域为教学 / 可视化用途的近似示意，不是权威边界数据，也不代表现代政治边界；研究引用前核对原始出处。代码 GPL-3.0，修改后分发需按协议开源。GeoJSON 导出默认不含 CHGIS 派生的郡 / 州 / 府图层，因为 CHGIS 条款禁止再分发；--with-prefectures 仅限本地学术非商用，导出结果不得公开。地图几何、历史事件与坐标可能有个别错误，古籍原文属公版但现代译文 / 整理文本可能有版权。MCP server 与 Agent Skill 读取本地仓库、截图依赖本机 Chrome / Chromium，不是托管 API；静态站无鉴权，部署即公开全部数据。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # 江山时序 中国历史交互地图

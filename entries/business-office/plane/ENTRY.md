@@ -16,15 +16,15 @@ repo: https://github.com/makeplane/plane
 docs_url: https://developers.plane.so/
 tier: standard
 metrics:
-  stars: 61640
-  pushed_at: "2026-10-28T21:48:56Z"
-  checked_at: "2026-10-29"
+  stars: 64189
+  pushed_at: "2026-12-13T08:06:41Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [office, self-hosted]
 aliases: ["Plane Labs", "makeplane"]
 risk_notes: "AGPL-3.0：对 Plane 做修改后以网络服务对外提供，需按协议开源修改版本；品牌与商标使用受上游政策约束；自托管版默认面向可信网络设计，暴露公网前先做访问控制与加固。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # Plane 开源项目管理平台

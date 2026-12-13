@@ -15,14 +15,14 @@ homepage: https://www.flashml.ai/
 repo: https://github.com/FlashML-org/FreeToken
 tier: standard
 metrics:
-  stars: 17225
-  pushed_at: "2026-11-16T00:08:01Z"
-  checked_at: "2026-11-16"
+  stars: 17981
+  pushed_at: "2026-12-12T08:29:54Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [freetoken, FreeToken]
 risk_notes: "硬件门槛硬：CLI 仅 Linux x86_64，需 NVIDIA RTX 30/40/50 与驱动 r580+（CUDA 13），首次运行 JIT 编译 CUDA 内核还要 nvcc；Windows 只有桌面应用，macOS 不支持，AMD ROCm 仍 WIP；模型权重动辄数十到数百 GB，需要相应显存 / 内存 / 磁盘，所谓 290B+ 跑在游戏 PC 上依赖 offload 与 PCIe 带宽，速度与「交互级」为主张、未独立复现；引擎 Apache-2.0 但各模型权重另有许可与使用政策；服务默认绑 127.0.0.1:1919 且未见内置鉴权，勿直接暴露公网；ft launch 会改写编码 Agent 的供应商配置并可能安装其 CLI，先加 --dry-run 预览；项目 2026-07 创建、迭代快，nightly 轮子滚动发布需锁 URL。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # FreeToken 边缘 MoE 推理引擎

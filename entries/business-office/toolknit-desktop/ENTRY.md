@@ -10,20 +10,20 @@ mode: deploy
 tags: [office, mcp, cli, pdf, pptx, document-generation, ai-agent]
 languages: [javascript, rust]
 doc_languages: [zh, en]
-license: PolyForm-Noncommercial-1.0.0
+license: MIT
 homepage: https://toolknit.com
 repo: https://github.com/ZihangDong/toolknit-desktop
 tier: standard
 metrics:
-  stars: 1919
-  pushed_at: "2026-10-25T20:04:20Z"
-  checked_at: "2026-10-28"
+  stars: 2890
+  pushed_at: "2026-12-12T09:56:02Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [officecli, anthropics-office-skills]
 aliases: [toolknit]
-risk_notes: "2026-10-14 起上游改为 PolyForm Noncommercial 1.0.0，仅限非商业用途（原 Apache-2.0 不再适用）；PDF 转 Word 子项目另有源码可见许可（LICENSES/ToolKnit-PDF-Word-Source-View-1.0.md）；README 明确不授予 ToolKnit 名称、Logo、视觉标识、域名、托管网页服务与账号的使用权（另见 NOTICE），toolknit.com 网页端不在本仓开源范围内。桌面端仅支持 Windows 10 1803（17134）+/Windows 11，依赖 Microsoft Edge WebView2 Runtime（安装包内置引导程序，首次安装仍需联网），无 macOS/Linux 桌面版；安装包须只从本仓 Releases 下载并核对随附 .sha256，实际签名状态以对应 Release 说明为准。项目 2026-07-30 创建、当前 3.0.0，历史约两个月。CLI 契约文档中图像转换与压缩、图标生成、AI 润色与翻译仍标注 Planned，CLI 覆盖面小于桌面端。AI 功能会把符合说明的数据发往你所配置的模型服务，需 DEEPSEEK_API_KEY 或 TOOLKNIT_AI_API_KEY；官方明确「本地优先」不表示程序完全不联网。"
+risk_notes: "协议已在 V3.3（2026-11-14）放开为 MIT（见仓库 NOTICE 与 LICENSE）：作者自有源码——含 PDF 转 Word 引擎及其 CLI / MCP 适配层——商用、非商用、修改、再分发与托管使用均可，保留版权与许可声明即可，不再需要引擎单独授权（此前 2026-10-14 曾改为 PolyForm Noncommercial 1.0.0，该限制已不适用）。商标仍受限：不授予 ToolKnit 名称、Logo、视觉标识、域名、托管网页服务与账号的使用权（另见 NOTICE）；toolknit.com 网页端不在本仓开源范围内。桌面端仅支持 Windows 10 1803（17134）+/Windows 11，依赖 Microsoft Edge WebView2 Runtime（安装包内置引导程序，首次安装仍需联网），无 macOS/Linux 桌面版；安装包须只从本仓 Releases 下载并核对随附 .sha256，实际签名状态以对应 Release 说明为准。当前 3.x，项目 2026-07-30 创建。CLI 契约文档中图像转换与压缩、图标生成、AI 润色与翻译仍标注 Planned，CLI 覆盖面小于桌面端。AI 功能会把符合说明的数据发往你所配置的模型服务，需 DEEPSEEK_API_KEY 或 TOOLKNIT_AI_API_KEY；官方明确「本地优先」不表示程序完全不联网。"
 added_at: "2026-09-24"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # ToolKnit Desktop 本地文件工作台（桌面 / CLI / MCP）

@@ -15,15 +15,15 @@ homepage: https://github.com/chuspeeism/dashi-ppt-skill
 repo: https://github.com/chuspeeism/dashi-ppt-skill
 tier: standard
 metrics:
-  stars: 10097
-  pushed_at: "2026-09-12T14:13:08Z"
-  checked_at: "2026-10-28"
+  stars: 11813
+  pushed_at: "2026-11-06T08:26:30Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [dashi-ppt, 大师ppt, 大师PPT, dashippt]
 risk_notes: 许可证 AGPL-3.0（强 Copyleft）：本仓库仅索引不转载源码，但如果你修改 dashi-ppt-skill 并再分发、或以网络服务形式（含 SaaS）提供，须按 AGPL-3.0 开源你的修改。导出 PPTX / PDF 需本机装有 Chrome / Chromium / Edge。支持 Claude Code、Codex、豆包、Marvis、Workbuddy、Dumate、Qclaw 等多平台。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Dashi PPT Skill 大师 PPT

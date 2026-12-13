@@ -15,15 +15,15 @@ homepage: https://github.com/Vincentwei1021/video-shotcraft
 repo: https://github.com/Vincentwei1021/video-shotcraft
 tier: standard
 metrics:
-  stars: 14101
-  pushed_at: "2026-10-17T17:50:53Z"
-  checked_at: "2026-10-28"
+  stars: 26808
+  pushed_at: "2026-12-13T08:14:39Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [shotcraft, remotion-video, product-video]
 risk_notes: Apache-2.0 可商用；需 Node ≥ 22 与 Remotion（个人/小团队免费，公司需付费许可证）；渲染依赖 Chrome/Chromium headless shell；音频素材来自 Mixkit 等免费商用源；镜头配方卡源自对 ClickUp/Perplexity/Slack/Notion 等官方产品影片的动效语言学习与从零实现，不含原片素材。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Video Shotcraft 产品视频动态设计技能

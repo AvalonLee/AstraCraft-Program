@@ -16,15 +16,15 @@ repo: https://github.com/alchaincyf/huashu-design
 tier: core
 featured: true
 metrics:
-  stars: 27731
-  pushed_at: "2026-10-23T15:32:08Z"
-  checked_at: "2026-10-28"
+  stars: 32196
+  pushed_at: "2026-12-10T21:48:38Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [huashu-skills]
 aliases: [Huashu Design, 花叔设计]
 risk_notes: MIT 可商用（2026-05-14 起，此前商用授权条款已作废）；视频/PDF/PPTX 导出依赖本地 Node + Playwright/ffmpeg 工具链；云能力（豆包 TTS 配音、AI 看片评审）隔离在 scripts/cloud/，需自备 key 并 --yes 显式确认；不支持图层级可编辑 PPTX 回灌 Figma、3D/物理/粒子级复杂动画；空白品牌从零设计质量有限，建议提供品牌资产。
 added_at: "2026-08-29"
-updated_at: "2026-08-29"
+updated_at: "2026-12-13"
 ---
 
 # 花叔设计 HTML 原生设计系统

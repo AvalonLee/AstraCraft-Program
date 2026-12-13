@@ -15,15 +15,15 @@ homepage: https://cchaha.ai
 repo: https://github.com/NanmiCoder/cc-haha
 tier: standard
 metrics:
-  stars: 15198
-  pushed_at: "2026-10-27T13:47:29Z"
-  checked_at: "2026-10-28"
+  stars: 15824
+  pushed_at: "2026-12-12T11:43:29Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [cc-switch, codexplusplus]
 aliases: [cc-haha, Claude Code Haha]
 risk_notes: "许可证为自定义的 cc-haha Community Source License 1.0（源可用，非 OSI，LICENSE 明文写明不是 MIT/Apache）：个人使用免费，第三方商业或企业内使用需向作者取得授权；桌面端发布包可能存在签名/公证差异，安装时需按系统提示确认来源；模型 API Key、会话与本地配置存于本机；Computer Use、权限模式与工作流可执行真实系统操作，应在受控环境逐步授权；调试 CLI 需要 Bun 运行时。"
 added_at: "2026-09-11"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # Claude Code Haha 桌面工作台

@@ -15,15 +15,15 @@ homepage: https://doc.iocoder.cn/
 repo: https://github.com/YunaiV/ruoyi-vue-pro
 tier: standard
 metrics:
-  stars: 40106
-  pushed_at: "2026-10-29T02:08:54Z"
-  checked_at: "2026-10-29"
+  stars: 40972
+  pushed_at: "2026-12-13T09:48:10Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [framework, software-engineering]
 aliases: ["yudao", "芋道", "RuoYi-Vue-Pro"]
 risk_notes: "完整版模块庞大（商城、ERP、工作流等全量内置），上手建议按官方《迁移文档》裁剪到精简版 yudao-boot-mini；JDK8 / 17-21 / 25 对应 master / master-jdk17 / master-jdk25 三条分支，选型前先对齐团队技术栈；信创与国产数据库支持依赖官方持续适配，关键项目升级前先看兼容性说明。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # 芋道 ruoyi-vue-pro 快速开发平台

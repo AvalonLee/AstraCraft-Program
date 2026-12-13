@@ -15,14 +15,14 @@ homepage: https://github.com/Hommy-master/capcut-mate
 repo: https://github.com/Hommy-master/capcut-mate
 tier: standard
 metrics:
-  stars: 2043
-  pushed_at: "2026-10-25T00:38:53Z"
-  checked_at: "2026-10-28"
+  stars: 2289
+  pushed_at: "2026-12-13T04:19:27Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [jianying-assistant, capcut-mate-api, 剪映小助手]
 risk_notes: "生成的是剪映草稿文件（非成片），最终导出仍需剪映客户端或云渲染；草稿写入剪映的 draft_content 目录路径因版本和平台而异；Docker 部署默认端口 30000；剪映版本升级可能导致草稿格式不兼容。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # CapCut Mate 剪映自动化

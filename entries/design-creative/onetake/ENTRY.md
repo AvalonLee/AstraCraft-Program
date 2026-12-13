@@ -15,15 +15,15 @@ homepage: https://github.com/feitangyuan/onetake
 repo: https://github.com/feitangyuan/onetake
 tier: standard
 metrics:
-  stars: 3376
-  pushed_at: "2026-10-21"
-  checked_at: "2026-10-28"
+  stars: 5175
+  pushed_at: "2026-12-03T13:36:00Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [video-talkcraft, video-shotcraft]
 aliases: [one-take, one-take-video]
 risk_notes: PolyForm Noncommercial 1.0.0 仅限非商业用途（区别于同类 video-shotcraft 的 Apache-2.0，商用交付前须先看协议）；依赖较重：Python 3（playwright、numpy、scipy、Pillow、matplotlib）+ ffmpeg + Node.js，环境由 agent 按需配置；4K60 渲染耗时明显；上游 2026-09-26 创建，尚属新项目。
 added_at: "2026-10-28"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # Onetake 一镜到底连贯动效视频技能

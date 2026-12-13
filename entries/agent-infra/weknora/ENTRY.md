@@ -15,15 +15,15 @@ homepage: https://weknora.weixin.qq.com
 repo: https://github.com/Tencent/WeKnora
 tier: standard
 metrics:
-  stars: 35661
-  pushed_at: "2026-10-27T06:30:27Z"
-  checked_at: "2026-10-28"
+  stars: 39418
+  pushed_at: "2026-12-13T13:59:30Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [weknora, tencent-weknora]
 risk_notes: "整体采用 MIT License，但仓库 LICENSE 中另列 Apache-2.0 等第三方组件条款，商用需按上游 LICENSE 全文与第三方许可复核；部署需 Docker，实际 RAG/Agent 效果依赖所配置 LLM、嵌入与向量库服务；生产环境建议置于内网并配置访问控制。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # WeKnora 开源 LLM 知识平台

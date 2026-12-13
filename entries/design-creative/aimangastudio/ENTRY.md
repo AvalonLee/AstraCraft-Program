@@ -17,7 +17,7 @@ tier: watch
 aliases: [AIMangaStudio]
 risk_notes: 早期项目，仅少量提交且长期未更新，无正式 release，功能以雏形为主；依赖 Google GenAI（@google/genai）服务，生成需相应 API 凭据与用量。
 added_at: "2026-08-27"
-updated_at: "2026-08-27"
+updated_at: "2026-12-13"
 ---
 
 # AIMangaStudio

@@ -15,15 +15,15 @@ homepage: https://github.com/microsoft/skill-recorder
 repo: https://github.com/microsoft/skill-recorder
 tier: standard
 metrics:
-  stars: 5366
-  pushed_at: "2026-10-24T18:47:51Z"
-  checked_at: "2026-10-28"
+  stars: 6016
+  pushed_at: "2026-11-25T11:44:37Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [skill-recorder, microsoft-skill-recorder]
 risk_notes: "MIT 可商用；分析阶段会把屏幕截图、窗口/URL/剪贴板预览与叙述文本发送到 GitHub Copilot 云端处理，录制前必须避免密码、令牌、API Key 等敏感信息；需要 GitHub Copilot 访问权限；macOS 与 Windows 11 为主，Linux 仅支持 Ubuntu。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # Skill Recorder 屏幕工作录制转技能

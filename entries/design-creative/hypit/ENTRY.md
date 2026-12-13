@@ -15,7 +15,7 @@ homepage: https://hypit.ai
 repo: https://github.com/hypit-ai/hypit
 tier: standard
 metrics:
-  stars: 33194
+  stars: 33195
   pushed_at: "2026-12-13T03:19:37Z"
   checked_at: "2026-12-13"
   archived: false

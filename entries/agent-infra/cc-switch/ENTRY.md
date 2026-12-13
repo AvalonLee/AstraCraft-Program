@@ -15,15 +15,15 @@ homepage: https://ccswitch.io
 repo: https://github.com/farion1231/cc-switch
 tier: core
 metrics:
-  stars: 149386
-  pushed_at: "2026-10-27T16:28:11Z"
-  checked_at: "2026-10-28"
+  stars: 160886
+  pushed_at: "2026-12-13T13:53:39Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [codexplusplus]
 aliases: [CCSwitch, cc-switch]
 risk_notes: MIT 许可可商用；切换供应商后大多数 CLI 工具需重启终端（Claude Code 除外）；API Key 保存在本机 SQLite，切换操作会写入各工具的配置文件，建议定期备份 ~/.cc-switch 目录；首次启动可导入现有配置作为默认供应商，系统始终保留一个活跃配置以防工具不可用。
 added_at: "2026-09-06"
-updated_at: "2026-09-06"
+updated_at: "2026-12-13"
 ---
 
 # CC Switch 多 Agent 供应商切换器

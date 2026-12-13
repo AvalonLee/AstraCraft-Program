@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import tempfile
@@ -217,6 +218,13 @@ def _request_json(url: str) -> dict:
                 continue
             raise
         except OSError as error:
+            last_error = error
+            if attempt < 4:
+                time.sleep(2 * attempt)
+        except (http.client.HTTPException, json.JSONDecodeError) as error:
+            # 大 README / 大仓库下常见 IncompleteRead、连接被截断、响应体不完整。
+            # 这类异常不是 OSError，若不单独重试会被上层当作「上游不可达」写成占位快照
+            # （2026-12-13 全量刷新时 11 条被误判为 E_UPSTREAM_UNREACHABLE 即此因）。
             last_error = error
             if attempt < 4:
                 time.sleep(2 * attempt)

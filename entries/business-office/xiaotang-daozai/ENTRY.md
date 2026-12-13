@@ -16,14 +16,14 @@ repo: https://github.com/Renly1994/xiaotang-daozai
 docs_url: https://github.com/Renly1994/xiaotang-daozai/blob/main/docs/USAGE.md
 tier: standard
 metrics:
-  stars: 138
-  pushed_at: "2026-11-03T13:33:38Z"
-  checked_at: "2026-11-04"
+  stars: 2599
+  pushed_at: "2026-12-13T00:51:21Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["岛仔", "Daozai", "xiaotang-daozai"]
 risk_notes: "当前程序未做商业代码签名，Windows 可能提示未知发布者，安装前用 Release 附带的 SHA256SUMS.txt 核对校验值；邮箱/日历/AI 额度需提供授权码或本机登录凭据，密码存 Windows 凭据管理器，勿上传到 Issue；Windows 11 已实测，Win10、不同显卡与多显示器组合兼容性待更多反馈；钉钉/企业微信日历接入尚未完成真实账号验收；仅提供 Windows 10/11 x64 成品包。"
 added_at: "2026-11-04"
-updated_at: "2026-11-04"
+updated_at: "2026-12-13"
 ---
 
 # 岛仔 Daozai 桌面信息岛

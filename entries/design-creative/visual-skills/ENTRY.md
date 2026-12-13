@@ -15,15 +15,15 @@ homepage: https://github.com/smixs/visual-skills
 repo: https://github.com/smixs/visual-skills
 tier: standard
 metrics:
-  stars: 590
-  pushed_at: "2026-09-16T13:21:46Z"
-  checked_at: "2026-10-28"
+  stars: 902
+  pushed_at: "2026-12-11T03:12:10Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [seedance-20, awesome-gpt-image-2]
 aliases: [visual-skills-smixs, ai-film-director]
 risk_notes: "CC BY 4.0 可商用，但需保留作者署名；技能只生成提示词，不生成成片，实际生成依赖 Seedance / Kling / Veo / Nano Banana / GPT Image 等模型渠道；部分模型语法和参考文档为英文，使用前需按供应商最新文档核对。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # Visual Skills AI 影像导演技能集

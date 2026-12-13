@@ -15,15 +15,15 @@ homepage: https://github.com/lixiaoxiao9888-create/manju-laoli-skill
 repo: https://github.com/lixiaoxiao9888-create/manju-laoli-skill
 tier: watch
 metrics:
-  stars: 1722
-  pushed_at: "2026-10-21T02:06:32Z"
-  checked_at: "2026-10-28"
+  stars: 3842
+  pushed_at: "2026-12-09T10:16:06Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [shuohao-skills, huashu-skills]
 aliases: [漫剧老李, Short-Drama Director Suite, short-drama-director]
 risk_notes: MIT 可商用；项目自述为测试版，由开源内容二次修改整合而成，尚无社区实测背书（star 数极低）；渲染依赖 Seedance 2.0/即梦/可灵等外部视频模型，消耗额度；内置平台合规转译词典但不构成内容合规保证，发布前仍需人工过审；安装目标以 OpenClaw 为主，其他 Agent 需手动复制目录。
 added_at: "2026-08-30"
-updated_at: "2026-09-15"
+updated_at: "2026-12-13"
 ---
 
 # 漫剧老李 AIGC 全流程 Skill

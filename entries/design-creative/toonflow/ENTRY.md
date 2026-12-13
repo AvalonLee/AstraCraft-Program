@@ -15,14 +15,14 @@ homepage: https://toonflow.net
 repo: https://github.com/HBAI-Ltd/Toonflow-app
 tier: standard
 metrics:
-  stars: 19666
-  pushed_at: "2026-10-27T10:29:17Z"
-  checked_at: "2026-10-28"
+  stars: 24356
+  pushed_at: "2026-12-12T08:26:37Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [toonflow-app, toon-flow]
 risk_notes: "MIT 可商用；核心能力依赖外部模型服务（LLM、视频/图像生成，如 Sora、豆包、Nano Banana Pro），需自行配置 API 与费用；Docker 部署默认账号 admin/admin123，首次登录后应尽快改密。"
 added_at: "2026-08-26"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # Toonflow 一站式 AI 短剧创作工具

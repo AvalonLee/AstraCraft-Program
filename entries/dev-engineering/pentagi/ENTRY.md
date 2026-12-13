@@ -16,15 +16,15 @@ repo: https://github.com/vxcontrol/pentagi
 docs_url: https://pentagi.com/downloads/
 tier: standard
 metrics:
-  stars: 32692
-  pushed_at: "2026-10-22T23:26:13Z"
-  checked_at: "2026-10-29"
+  stars: 36137
+  pushed_at: "2026-12-08T04:02:16Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [crawl4ai]
 aliases: ["PentAGI Enterprise", "VXControl"]
 risk_notes: "攻击性安全工具，上游明示仅限授权测试（for authorized testing only）；Agent 在沙箱 Docker 中执行真实探测与利用动作，务必在网络与资源上与生产环境隔离；交互式 installer 需要 Docker socket 权限（root 等价），生产建议 rootless Docker；LLM 与搜索 API 调用费用自理；PentAGI Enterprise（Agent 档案 / 插件 / MCP / 客户级报告）为另售商业版。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # PentAGI 自主渗透测试 Agent 系统

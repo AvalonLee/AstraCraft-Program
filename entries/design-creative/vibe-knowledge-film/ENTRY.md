@@ -15,7 +15,7 @@ homepage: https://github.com/HeyChengC/vibe-knowledge-film
 repo: https://github.com/HeyChengC/vibe-knowledge-film
 tier: standard
 metrics:
-  stars: 1966
+  stars: 1968
   pushed_at: "2026-12-02T16:08:13Z"
   checked_at: "2026-12-13"
   archived: false

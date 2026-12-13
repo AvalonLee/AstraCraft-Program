@@ -3,7 +3,7 @@ record_type: entry-record
 id: mediacrawler
 name_zh: "MediaCrawler 自媒体爬虫"
 name_en: "MediaCrawler"
-summary_zh: "多平台自媒体数据采集工具：小红书 / 抖音 / 快手 / B 站 / 微博 / 贴吧 / 知乎的关键词搜索、帖子详情、二级评论、创作者主页全支持；基于 Playwright 浏览器自动化保留登录态（无需 JS 逆向），CDP 模式复用已有 Chrome 降低风控风险；支持 IP 代理池、登录态缓存、评论词云图。"
+summary_zh: "【已永久停止维护，全部历史代码已删除，不可再安装使用】原为多平台自媒体数据采集工具：小红书 / 抖音 / 快手 / B 站 / 微博 / 贴吧 / 知乎的关键词搜索、帖子详情、二级评论与创作者主页采集，基于 Playwright 保留登录态、CDP 模式复用已有 Chrome 降低风控。现仅存导航与史料价值。"
 summary_en: "Multi-platform social media crawler: keyword search, post detail, nested comments, and creator pages across Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Tieba, and Zhihu via Playwright automation."
 category: research-intel
 mode: connect
@@ -13,16 +13,16 @@ doc_languages: [zh, en, es]
 license: LicenseRef-NC-Learning
 homepage: https://github.com/NanmiCoder/MediaCrawler
 repo: https://github.com/NanmiCoder/MediaCrawler
-tier: standard
+tier: watch
 metrics:
-  stars: 68759
-  pushed_at: "2026-10-27T00:36:40Z"
-  checked_at: "2026-10-28"
-  archived: false
+  stars: 72012
+  pushed_at: "2026-12-08T10:03:09Z"
+  checked_at: "2026-12-13"
+  archived: true
 aliases: [MediaCrawler, media-crawler]
-risk_notes: "NON-COMMERCIAL LEARNING LICENSE 1.1：仅限学习研究，禁止商用和大规模爬取；使用前需阅读上游免责声明和中国爬虫违法案例库；CDP 模式连接已有 Chrome 可复用登录态降低风控风险，但平台风控策略持续变化；MediaCrawlerPro 为付费闭源版本，本条目只覆盖开源版。"
+risk_notes: "**上游已永久停止维护并删除全部历史代码（2026-12-13 核验：仓库已归档，README 仅剩「该项目已永久停止维护，所有历史代码已彻底删除」）**——本项目不可再安装使用，本条目仅存导航与史料价值，新项目请勿据此上手指南操作（原 clone / 安装指令必然失败）。许可证为 NON-COMMERCIAL LEARNING LICENSE 1.1：仅限学习研究，禁止商用和大规模爬取；上游免责声明与中国爬虫违法案例库仍具参考意义，同类替代请先评估合规。MediaCrawlerPro 为付费闭源版本，本条目只覆盖原开源版。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # MediaCrawler 自媒体爬虫

@@ -15,15 +15,15 @@ homepage: https://emilkowal.ski/skill
 repo: https://github.com/emilkowalski/skills
 tier: standard
 metrics:
-  stars: 50721
-  pushed_at: "2026-10-11T13:58:36Z"
-  checked_at: "2026-10-28"
+  stars: 65091
+  pushed_at: "2026-12-13T12:40:03Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [emil-skills]
 risk_notes: MIT 许可可商用；技能以英文编写，通过 skills.sh CLI（npx skills@latest add）安装到支持的 Agent；内容为作者个人经验沉淀，动画建议偏 Web/React 与 React Native（animate-expo），非通用设计规范。
 added_at: "2026-09-08"
-updated_at: "2026-09-08"
+updated_at: "2026-12-13"
 ---
 
 # Emil Kowalski 设计与动效技能集

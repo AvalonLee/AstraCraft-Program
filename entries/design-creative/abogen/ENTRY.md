@@ -15,14 +15,14 @@ homepage: https://github.com/denizsafak/abogen
 repo: https://github.com/denizsafak/abogen
 tier: standard
 metrics:
-  stars: 6167
-  pushed_at: "2026-10-25T21:50:32Z"
-  checked_at: "2026-10-28"
+  stars: 6335
+  pushed_at: "2026-12-12T02:24:49Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [abogen-tts]
 risk_notes: "依赖 espeak-ng（phonemization）和 PyTorch；NVIDIA GPU 加速需安装 CUDA 化 PyTorch（按显卡驱动选 cu126/cu128/cu130），无 GPU 时 CPU 推理较慢；AMD GPU 在 Windows 上不支持 ROCm，需 Linux；本地推理无 API 费用。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # Abogen 有声书生成器

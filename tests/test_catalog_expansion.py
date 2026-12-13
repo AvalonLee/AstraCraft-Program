@@ -75,8 +75,11 @@ def test_expanded_entries_match_selected_upstream_snapshot() -> None:
         if entry.meta["repo"].lower() not in by_repo:
             continue  # 台架快照之外的人工新增条目，不作快照对账
         upstream = by_repo[entry.meta["repo"].lower()]
-        if upstream["status"] == "blocked":
-            assert entry.tier == "watch"  # 归档条目保留，但只能处于观察期
+        if upstream["status"] == "blocked" or upstream["max_tier"] == "blocked":
+            # 归档 / 阻断的上游只允许留在观察期。注意 2026-11-03 起「已处观察档的条目被上游归档」
+            # 记 needs-review 而不再判 blocked，于是 status 与 max_tier 可能不同步（后者仍为 blocked），
+            # 判定必须同时看两者，否则 TIER_RANK 会取到 'blocked' 而 KeyError。
+            assert entry.tier == "watch"
             continue
         if upstream["license"] not in {"", "UNKNOWN", "NOASSERTION"}:
             assert licenses_agree(entry.meta["license"], upstream["license"])

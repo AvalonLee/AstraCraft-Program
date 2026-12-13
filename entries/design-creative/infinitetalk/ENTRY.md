@@ -16,15 +16,15 @@ repo: https://github.com/MeiGen-AI/InfiniteTalk
 docs_url: https://arxiv.org/abs/2508.14033
 tier: standard
 metrics:
-  stars: 8189
+  stars: 8549
   pushed_at: "2026-05-22T02:35:51Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: [seedance]
 aliases: [InfiniteTalk, MeiGen InfiniteTalk]
 risk_notes: "推理需要 NVIDIA GPU（显存依赖模型规格，低显存模式可用但速度更慢）；社区已集成 Wan2GP（低显存优化）与 ComfyUI（kijai WanVideoWrapper）；项目已发布后续版本 LongCat-Video-Avatar（2026-05），InfiniteTalk 本体更新频率放缓，长期维护以 LongCat 系列为主；生成人物视频需注意肖像权与深度伪造合规。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # InfiniteTalk 无限长口播视频生成

@@ -16,15 +16,15 @@ repo: https://github.com/QingYunA/answer-me-with-html
 docs_url: https://github.com/QingYunA/answer-me-with-html/blob/main/docs/reference.md
 tier: standard
 metrics:
-  stars: 4604
-  pushed_at: "2026-10-28T03:11:44Z"
-  checked_at: "2026-10-29"
+  stars: 6951
+  pushed_at: "2026-12-09T19:54:28Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [ai-agent, claude-code]
 aliases: ["Answer me with HTML", "answer-me-with-html"]
 risk_notes: "上游 2026-10-02 创建、迭代很快，安装方式与行为可能随版本变化；生成的页面落盘在 ~/.answer-me-with-html/pages/，内容含提问与相关代码片段，注意隐私；token 与耗时节省为上游小样本自测基准（Claude Sonnet 5.5），随模型与问题而异。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # Answer me with HTML 网页讲解技能

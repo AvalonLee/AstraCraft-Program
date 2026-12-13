@@ -15,15 +15,15 @@ homepage: https://github.com/Vincentwei1021/video-talkcraft
 repo: https://github.com/Vincentwei1021/video-talkcraft
 tier: standard
 metrics:
-  stars: 1816
-  pushed_at: "2026-10-12T05:29:10Z"
-  checked_at: "2026-10-28"
+  stars: 2825
+  pushed_at: "2026-12-10T13:00:22Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [video-shotcraft, remotion-skills]
 aliases: [口播视频动效工作室, talkcraft]
 risk_notes: PolyForm Noncommercial 1.0.0 仅限非商业用途（产出的视频归创作者所有，但工具链本身不可商用）；字级时间戳管线首次使用需下载 767MB 的 FireRedASR2-CTC 模型（可改 whisper 后端免手动下载）；依赖 Node 18+、Python 3.10+、ffmpeg 与 Remotion 渲染工具链，环境由 agent 按需配置。
 added_at: "2026-08-30"
-updated_at: "2026-08-30"
+updated_at: "2026-12-13"
 ---
 
 # 口播视频动效工作室

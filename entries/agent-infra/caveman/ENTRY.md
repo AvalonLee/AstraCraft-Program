@@ -15,15 +15,15 @@ homepage: https://docs.caveman.so/docs/quickstart
 repo: https://github.com/JuliusBrussee/caveman
 tier: standard
 metrics:
-  stars: 115605
-  pushed_at: "2026-10-27T21:39:46Z"
-  checked_at: "2026-10-28"
+  stars: 126496
+  pushed_at: "2026-12-08T21:35:11Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [caveman-ai]
 risk_notes: 整仓 Apache-2.0（2026-10 上游改为整仓开源，旧版本与第三方组件声明见 LICENSING.md）；"Caveman" 名称与石头 logo 为上游商标；skill 只省输出，每轮固定多花约 1-1.5k input token，本就简洁的任务可能亏损；CLI 默认匿名遥测（caveman telemetry off 或 DO_NOT_TRACK=1 关闭）；所有压缩本地可恢复。
 added_at: "2026-09-09"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # Caveman Agent 省 Token 工具集

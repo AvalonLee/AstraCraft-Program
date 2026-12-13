@@ -15,15 +15,15 @@ homepage: https://director.tree456.com/
 repo: https://github.com/shuyu-labs/BigBanana-AI-Director
 tier: standard
 metrics:
-  stars: 2383
-  pushed_at: "2026-10-06T09:52:08Z"
-  checked_at: "2026-10-28"
+  stars: 2514
+  pushed_at: "2026-12-13T05:25:56Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: ["BigBanana AI Director", "AI 漫剧工场"]
 risk_notes: "上游 LICENSE 文件为自定义的 BigBanana Community License 1.0（源可用、非 OSI；README 徽章写的是 CC BY-NC-SA 4.0），仅限非商业用途；后续版本只通过官方 Docker 镜像发布，商业源码需授权；部署后需配置 AntSK API Key，并使用外部 LLM、图像与视频模型，费用自担。"
 added_at: "2026-09-10"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # BigBanana AI 漫剧导演工场

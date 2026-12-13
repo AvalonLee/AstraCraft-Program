@@ -10,21 +10,21 @@ mode: deploy
 tags: [novel-writing, ai-agent, multi-agent, writing-workbench, claude-code, openclaw]
 languages: [python, typescript]
 doc_languages: [zh, en]
-license: MIT
+license: AGPL-3.0
 homepage: https://zenstory.ai/
 repo: https://github.com/zenstory-ai/zenstory
 tier: standard
 featured: true
 metrics:
-  stars: 78
-  pushed_at: "2026-10-27T09:59:22Z"
-  checked_at: "2026-10-28"
+  stars: 124
+  pushed_at: "2026-12-11T18:54:22Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [小说写作工作台, 故事创作]
-risk_notes: MIT 可商用；需自备 DeepSeek API Key，依赖 Docker（或本地 dev）运行；含订阅/配额/积分等商业化运营模块，自部署时按需关闭。
+risk_notes: "协议以上游 LICENSE 原文为准，现为 AGPL-3.0（此前条目按 MIT 标注与上游不符，已更正）：修改后通过网络对外提供服务，须按 AGPL 提供对应源码；自身部署写作自用不受影响，商业闭源分发给第三方前先评估。需自备 DeepSeek API Key，依赖 Docker（或本地 dev）运行；含订阅/配额/积分等商业化运营模块，自部署时按需关闭。"
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # ZenStory AI 小说写作工作台

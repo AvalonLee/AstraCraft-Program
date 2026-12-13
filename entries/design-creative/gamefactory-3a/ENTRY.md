@@ -15,13 +15,13 @@ homepage: https://github.com/OpenDCAI/GameFactory-3A
 repo: https://github.com/OpenDCAI/GameFactory-3A
 tier: standard
 metrics:
-  stars: 1306
-  pushed_at: "2026-11-15T03:41:47Z"
-  checked_at: "2026-11-17"
+  stars: 1867
+  pushed_at: "2026-12-12T15:55:42Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [gamefactory-3a, GameFactory-3A, 3AGameFactory, GameFactory]
 added_at: "2026-11-17"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 risk_notes: "框架本身不含托管服务：需要可用的 Coding Agent（Codex / Claude Code / Gemini CLI 等）与模型额度；本地权重路线要 NVIDIA GPU、conda 与 CUDA 12.4（TRELLIS.2 安装脚本编译 Flash-Attention 等扩展），环境脚本以 bash 为主，Windows 仅部分引擎工具提供 .cmd；云 API 路线需自备 Tripo / Meshy / 火山方舟（Seedance / Seedream / SeedAudio）/ MiniMax 等 Key，按量计费且生成内容发给第三方；目标引擎（UE5 / Unity / Godot / Blender / three.js）需自行安装并完成插件 / 导入器配置；仓库创建于 2026-07、无 release / tag，README 预告重大改版与简化，目录结构可能变动；Apache-2.0 仅覆盖本仓库，第三方引擎、模型权重（如 Woosh 为 CC-BY-NC）与资产各有许可，生成内容的版权与商用合规自负；演示视频为上游录制，混合 Meshy / Hunyuan3D / Mixamo / 引擎资产库生产，未独立复现，效果依赖模型与预算。"
 ---
 

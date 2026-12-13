@@ -15,15 +15,15 @@ homepage: https://github.com/Agentchengfeng/chengfeng-videocut-skills
 repo: https://github.com/Agentchengfeng/chengfeng-videocut-skills
 tier: watch
 metrics:
-  stars: 3143
+  stars: 3317
   pushed_at: "2026-10-10T11:04:24Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: [manju-laoli-skill, video-shotcraft]
 aliases: []
 risk_notes: "观察期，原因有三。其一，3.0k star 集中在本安装入口仓，软件本体 Agentchengfeng/chengfeng-videocut 仅 11 star。其二，README 自述当前为 Plugin 0.10.10 / bootstrap 0.5.2 配套 Runtime v0.4.11 CLI-only 预发行，明确「本轮不推进 stable」，且「无 Bun 自动准备」仅覆盖 macOS arm64 固定官方资产，其他平台、常驻服务与业务流程不在验证结论内。其三，安装前提是 Node.js 18+、Git 与已登录且支持 codex plugin 子命令的 Codex CLI，非通用 Agent 可用。独立「小黑」包要求 Runtime >=0.5.9，0.4.10 与 0.4.11 均不满足其合同，仅装本 Plugin 不能宣称接通。Apache-2.0，仓库保留 LICENSE / NOTICE / CITATION.cff。"
 added_at: "2026-09-19"
-updated_at: "2026-09-19"
+updated_at: "2026-12-13"
 ---
 
 # 成峰视频剪辑 Codex 插件包

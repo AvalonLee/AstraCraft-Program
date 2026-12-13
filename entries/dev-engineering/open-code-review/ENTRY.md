@@ -16,15 +16,15 @@ repo: https://github.com/alibaba/open-code-review
 docs_url: https://open-codereview.ai/docs
 tier: standard
 metrics:
-  stars: 48873
-  pushed_at: "2026-10-29T04:18:23Z"
-  checked_at: "2026-10-29"
+  stars: 59340
+  pushed_at: "2026-12-12T05:25:26Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [ai-agent, cli]
 aliases: ["OpenCodeReview", "Open Code Review", "open-code-review", "ocr"]
 risk_notes: "评审召回率低于通用 Agent（官方有意以精度换低噪音），不宜作为唯一质量防线；diff 与相关文件内容会发送到所配置的 LLM 服务商（delegation 模式则交给宿主编码 Agent 执行），涉密仓库先做合规评估；token 与精度对比数据来自官方 AACR-Bench 自测基准。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # OpenCodeReview AI 代码审查 CLI

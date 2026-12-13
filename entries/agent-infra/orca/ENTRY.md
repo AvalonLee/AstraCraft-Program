@@ -15,14 +15,14 @@ homepage: https://orca.dev
 repo: https://github.com/stablyai/orca
 tier: standard
 metrics:
-  stars: 152303
-  pushed_at: "2026-12-03T05:08:13Z"
-  checked_at: "2026-12-03"
+  stars: 178967
+  pushed_at: "2026-12-13T14:18:12Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [openbot, pilotdeck, openmausbot]
 aliases: [Orca, stably-orca, orca-ide]
 added_at: "2026-12-03"
-updated_at: "2026-12-03"
+updated_at: "2026-12-13"
 risk_notes: "MIT 许可，本体免费开源。不自带模型额度：Bot 与 Agent 消耗你自己的 Claude Code、Codex、Grok 等订阅或 API 额度，费用与条款按各供应商计。Orca Bots 可接入 Slack / Linear / GitHub 并自动改代码、提 PR——按最小权限授权仓库与频道，先读 Bot security 文档。远程模式（SSH、Remote Orca Server、按 workspace 的云 VM）都跑在你自己的机器或云账号上，官方不卖托管 VPS，云资源按你的供应商计费。桌面与移动端默认收集匿名使用数据，可退出（见 Privacy & Telemetry 文档）。2026-03 创建、每日发版（v1.4.287），支持列表与界面变化快；Windows 构建由 SignPath 赞助签名。"
 ---
 

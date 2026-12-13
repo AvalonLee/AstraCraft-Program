@@ -15,14 +15,14 @@ homepage: https://zenstory.ai/zh/novel-to-game
 repo: https://github.com/zenstory-ai/novel-to-game
 tier: standard
 metrics:
-  stars: 1094
-  pushed_at: "2026-11-15T05:09:55Z"
-  checked_at: "2026-11-16"
+  stars: 1388
+  pushed_at: "2026-11-27T17:23:59Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [novel-to-game, NovelToGame]
 risk_notes: "只提供技能与流程，运行依赖你自己的编码 Agent（Claude Code / Codex / Kimi Code）与模型额度，没有托管服务；npx skills add -g 会全局写入各 Agent 的技能目录（去掉 -g 才是项目内），执行前清楚装了什么；改编对象必须是自有或已获授权的小说，示例《金瓶梅》路线含 18+ 内容，示例游戏与生成素材的版权、形象与配音授权由使用者负责；整书分析、构建与盲测 QA 会消耗大量 token 与时间，QA 只覆盖实际测过的环境，未测环境列为限制；语音为可选项，启用后会把相关文本交给所选 TTS 服务并可能产生费用。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # NovelToGame 小说改编游戏技能集

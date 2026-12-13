@@ -15,15 +15,15 @@ homepage: https://github.com/alchaincyf/huashu-skills
 repo: https://github.com/alchaincyf/huashu-skills
 tier: standard
 metrics:
-  stars: 2053
-  pushed_at: "2026-10-26T05:46:06Z"
-  checked_at: "2026-10-28"
+  stars: 2427
+  pushed_at: "2026-12-08T03:57:24Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [huashu-design, shuohao-skills]
 aliases: [花叔技能, 花叔 Skills 总目录, huashu]
 risk_notes: 仓库未提供 LICENSE 文件，协议不明，商用前需与作者确认；内置 22 个 skill 需克隆后复制子目录安装；huashu-design 有独立仓库完整版与内置轻量版同名冲突，两者不能装进同一目录；部分 skill 依赖豆包/Codex 环境内置 image_gen 或外部 AI 服务，费用与可用性随平台变化。
 added_at: "2026-08-29"
-updated_at: "2026-08-29"
+updated_at: "2026-12-13"
 ---
 
 # 花叔开源 Skills 总目录

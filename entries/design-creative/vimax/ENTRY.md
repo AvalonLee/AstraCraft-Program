@@ -15,14 +15,14 @@ homepage: https://github.com/HKUDS/ViMax
 repo: https://github.com/HKUDS/ViMax
 tier: standard
 metrics:
-  stars: 12782
-  pushed_at: "2026-09-30T14:35:08Z"
-  checked_at: "2026-10-28"
+  stars: 13436
+  pushed_at: "2026-12-13T07:19:12Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [vimax, hku-vimax]
 risk_notes: "MIT 可商用；需 Python 3.12 + uv，Web UI 需 Node.js 18+；实际出片依赖所配置的 LLM/图像/视频生成供应商 API（如 OpenRouter、Google Gemini/Veo、Seedance 2.0），密钥与费用由使用者自行承担。"
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # ViMax 智能体视频生成框架

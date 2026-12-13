@@ -16,7 +16,7 @@ repo: https://github.com/ArcReel/ArcReel
 docs_url: https://docs.arc-reel.com/
 tier: watch
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # ArcReel AI 视频生产工作台

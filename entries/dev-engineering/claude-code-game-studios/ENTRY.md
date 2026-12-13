@@ -15,14 +15,14 @@ homepage: https://github.com/Donchitos/Claude-Code-Game-Studios
 repo: https://github.com/Donchitos/Claude-Code-Game-Studios
 tier: standard
 metrics:
-  stars: 39571
+  stars: 43094
   pushed_at: "2026-11-09T23:33:14Z"
-  checked_at: "2026-11-16"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [claude-code-game-studios, Claude Code Game Studios, game-studios]
 risk_notes: "只支持 Claude Code——需要可用的 Claude Code 与模型额度，不是独立游戏引擎；Python 3 必装（每个技能 / hook 都读 project.yaml，缺失时设置会静默回落到默认值），Bash 必装（Windows 用 Git Bash，否则 hooks 自跳过、会话提示检查关闭），/prototype 的自动验收需本机 Chrome / Edge / Chromium；必须在仓库根目录启动 Claude Code，子目录启动会跳过 hooks、deny 规则与 ask-first 权限；模板带 hooks / deny 规则 / statusline 等 Agent 行为改造，使用前读 CLAUDE.md 与 .claude/settings.json；每个项目克隆一份，升级需按 UPGRADING.md 手动合并；上游自述引擎路线（Godot / Unity / Unreal）已实现但尚未像浏览器路线那样经过对照测试。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # Claude Code Game Studios 游戏工坊模板

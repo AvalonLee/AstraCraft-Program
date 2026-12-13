@@ -15,15 +15,15 @@ homepage: https://www.boardui.com
 repo: https://github.com/BoardUI/boardui
 tier: standard
 metrics:
-  stars: 1028
-  pushed_at: "2026-10-02T21:59:10Z"
-  checked_at: "2026-11-06"
+  stars: 1554
+  pushed_at: "2026-11-26T04:32:56Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["BoardUI"]
 related: [shadcn-ui, animate-ui]
 risk_notes: "仓库由 BoardUI 源自动生成、明确不接受 PR，组件更新只能靠 CLI 重装；本仓库为免费层 69 项，付费组件不在此；自带聊天首页对任何拿到 URL 的人开放，模型 Key 虽只在服务端读取，仍须给 Key 设花费上限；MCP 与 Agent 技能会向项目写入组件源码文件，安装前确认工作区状态。"
 added_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-13"
 ---
 
 # BoardUI 智能体界面设计系统

@@ -16,15 +16,15 @@ repo: https://github.com/alexgaoth/awesome-reverse-engineered
 docs_url: https://alexgaoth.github.io/awesome-reverse-engineered/
 tier: standard
 metrics:
-  stars: 1152
-  pushed_at: "2026-11-02T16:12:04Z"
-  checked_at: "2026-11-03"
+  stars: 1854
+  pushed_at: "2026-12-12T22:28:38Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["awesome-reverse-engineered", "逆向工程索引"]
 related: [rea, reverse-skill]
 risk_notes: "收录的是索引而非工具本体，其中大量条目为非官方 API 客户端、固件或协议实现，可能违反目标服务条款或随上游变更失效，使用前自行评估合规与安全；数据每晚自动刷新，个别条目可能已失维护；项目与所列工具的官方厂商均无关联。"
 added_at: "2026-11-03"
-updated_at: "2026-11-03"
+updated_at: "2026-12-13"
 ---
 
 # awesome-reverse-engineered 逆向工程开源工具索引

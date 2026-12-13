@@ -15,14 +15,14 @@ homepage: https://pilotdeck.openbmb.cn
 repo: https://github.com/OpenBMB/PilotDeck
 tier: standard
 metrics:
-  stars: 4997
-  pushed_at: "2026-11-13T08:45:54Z"
-  checked_at: "2026-11-16"
+  stars: 5068
+  pushed_at: "2026-12-12T15:53:07Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [pilotdeck, PilotDeck]
 risk_notes: "AGPL-3.0：修改后对外提供网络服务须开源修改版本；Node 运行时硬要求 22.13+ 且低于 23（依赖内置 node:sqlite），升级 Node 前先确认；一键安装脚本是官方 raw.githubusercontent 上的 curl | bash / irm | iex，执行前先审阅；必须配置模型供应商与 API Key（或本地 Ollama），费用与数据边界由所选供应商决定；常驻后台执行会持续消耗 token，需设预算并盯用量；性能与降本数据为上游自报基准，未独立复现；项目迭代快（2026-05 开源、2026-10 发 2.0），升级前看变更说明。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # PilotDeck 任务型 Agent 生产力平台

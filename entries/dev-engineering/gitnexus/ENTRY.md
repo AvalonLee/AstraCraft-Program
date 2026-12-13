@@ -16,15 +16,15 @@ repo: https://github.com/abhigyanpatwari/GitNexus
 docs_url: https://github.com/abhigyanpatwari/GitNexus/tree/main/docs
 tier: standard
 metrics:
-  stars: 48099
-  pushed_at: "2026-10-29T01:20:03Z"
-  checked_at: "2026-10-29"
+  stars: 49159
+  pushed_at: "2026-12-13T13:58:54Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [mcp, ai-agent]
 aliases: [GitNexus, gitnexus]
 risk_notes: "PolyForm Noncommercial 1.0.0 仅限非商业用途，商用需另行取得授权。analyze 默认会改写仓库内的 AGENTS.md / CLAUDE.md 并注册 Claude Code hooks，接入他人仓库前先确认这些集成文件的影响（--index-only 可只建索引）。图谱查询结果依赖语言支持与索引新鲜度，存在覆盖与歧义限制，重要重构决策仍需人工核对。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # GitNexus 代码知识图谱

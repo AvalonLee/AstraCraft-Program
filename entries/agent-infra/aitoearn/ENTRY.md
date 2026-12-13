@@ -15,15 +15,15 @@ homepage: https://aitoearn.ai/
 repo: https://github.com/yikart/AiToEarn
 tier: standard
 metrics:
-  stars: 26974
-  pushed_at: "2026-10-20T10:49:01Z"
-  checked_at: "2026-10-28"
+  stars: 29280
+  pushed_at: "2026-12-11T10:10:54Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [money-printer-turbo, staffdeck]
 aliases: [AiToEarn, aitoearn-ai]
 risk_notes: "MIT 许可，但平台会操作真实社媒账号并调用第三方模型/平台接口；使用前需确认各平台服务条款与账号策略，配置最小权限 API Key，并注意模型调用与内容分发费用。中国版与国际版 Key 和 API 环境必须匹配，否则会返回 401。自动化互动和批量发布应控制频率，避免触发平台风控。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # AiToEarn AI 内容营销智能体

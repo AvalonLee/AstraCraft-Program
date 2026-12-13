@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "261213a",
-  "generated_at": "2026-12-13T13:10:41Z",
-  "count": 138,
+  "dataset_version": "261213e",
+  "generated_at": "2026-12-13T13:17:38Z",
+  "count": 142,
   "modes": [
     {
       "value": "install",
@@ -3478,6 +3478,59 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/house-plan-designer/ENTRY.md"
     },
     {
+      "id": "huashu-art-motion",
+      "name_zh": "花叔 Art in Motion 艺术动画 Skill",
+      "name_en": "huashu-art-motion — Art in Motion",
+      "summary_zh": "花叔开源的「用代码让画动起来」技能：36 种艺术风格、9 种解说动画语法、8 类参数化片段，把名画、壁画、像素场景做成会动的影片，附旁白影片的参考工程与全风格样片下载。",
+      "summary_en": "Huashu's art-in-motion skill: 36 art styles, 9 explainer animation grammars and 8 parameterized clip types that animate paintings and pixel worlds in code, with reference narrated films.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "motion-design",
+        "explainer",
+        "agent-skills",
+        "video-production",
+        "image-generation"
+      ],
+      "languages": [
+        "javascript"
+      ],
+      "doc_languages": [
+        "en",
+        "zh"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://www.huasheng.ai/skills/huashu-art-motion/",
+      "repo": "https://github.com/alchaincyf/huashu-art-motion",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "huashu-design",
+        "huashu-skills",
+        "vibe-knowledge-film"
+      ],
+      "aliases": [
+        "huashu-art-motion",
+        "Art in Motion",
+        "艺术动画",
+        "花叔动画"
+      ],
+      "risk_notes": "MIT。技能正文与多数参考文档是中文：README 提供英 / 印尼 / 日文导读，但装进 Agent 的技能本体不做翻译，非中文 Agent 需先说明语言偏好。出片仍要编码 Agent + 无头浏览器 + ffmpeg，具体依赖与命令以技能内文档为准，本仓库不复述。示例片中的名画取自 The Met Open Access 的 CC0 原件，逐帧重绘由代码生成；若替换为自有或第三方素材，版权与商用授权需自行确认。9 号语法「presenter-led finance explainers」只给语法卡与代码快照，需自带人物素材才能跑通。2026-10-06 创建、2026-12-11 更新至 v1.3.2，发版活跃（6 个 release）。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 官方推荐：一行装进 Agent 技能目录\nnpx skills add alchaincyf/huashu-art-motion\n\n# 或手动：克隆到 Claude Code / Codex 的技能目录\ngit clone https://github.com/alchaincyf/huashu-art-motion.git ~/.claude/skills/huashu-art-motion",
+      "detail_url": "skills/huashu-art-motion.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/huashu-art-motion/ENTRY.md"
+    },
+    {
       "id": "huashu-design",
       "name_zh": "花叔设计 HTML 原生设计系统",
       "name_en": "Huashu Design — HTML-Native Design Skill",
@@ -3623,6 +3676,57 @@
       "quickstart": "npx skills add heygen-com/hyperframes",
       "detail_url": "skills/hyperframes.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/hyperframes/ENTRY.md"
+    },
+    {
+      "id": "hypit",
+      "name_zh": "Hypit 病毒视频克隆引擎",
+      "name_en": "Hypit — Clone Any Viral Video with AI Agents",
+      "summary_zh": "给 AI Agent 一套做视频的语言与系统：丢进一条爆款视频，Agent 把画面、字幕、B-roll 与特效整体复刻成可复用工作流（以词为锚而非时间码），一条命令产出上百变体；不接生成模型也能用代码渲字幕、动效与画面。",
+      "summary_en": "A video language and system for AI agents: drop in a viral video, the agent clones the whole workflow word-anchored instead of timecoded, shipping 100 variants in one command.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "video-production",
+        "short-video",
+        "agent-skills",
+        "cli",
+        "motion-design"
+      ],
+      "languages": [
+        "typescript"
+      ],
+      "doc_languages": [
+        "en",
+        "zh"
+      ],
+      "license": "LicenseRef-Hypit-Modified-Apache-2.0",
+      "license_bucket": "commercial",
+      "homepage": "https://hypit.ai",
+      "repo": "https://github.com/hypit-ai/hypit",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "vibe-knowledge-film",
+        "pixelle-video"
+      ],
+      "aliases": [
+        "hypit",
+        "Hypit",
+        "SVML"
+      ],
+      "risk_notes": "协议为「Apache-2.0 + 附加条件」的自定义许可（GitHub 识别为 NOASSERTION）：自有组织内部使用（含为你的客户做商业项目）与单租户自托管部署均免费，但①把功能以多租户 SaaS / 托管服务形式提供给第三方、②带商业收益地再分发（无论独立还是嵌入产品打包），都须获 Hypit.AI 书面授权；分叉修改后发布须沿用同一许可且不得用于商业收益。不得移除 CLI、运行报告与产物清单里的名称 / LOGO / 版权信息（不向终端用户暴露这些界面的用法不受限）。用 Hypit 产出的视频、音频、图像与清单归使用者所有，许可不对其附加条件；但经第三方模型生成的素材另受该服务商条款约束。需 Node 22.15+ 与 pnpm 10.33；CLI 未发布到 npm registry，仅 GitHub Release 提供 hypit-hypit-*.tgz，首次使用由 Agent 检查并准备可执行文件。生成模型是可选项：纯代码渲字幕与动效可零生成费用；一旦接 Seedance / GPT Image 等服务即按各自计费（官方示例片总成本约 1.15 美元）。2026-07-29 创建、2026-12-13 仍在推送，当前 v0.3.8、pre-1.0，语言与接口会变。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 装技能（推荐，全局）\nnpx skills add hypit-ai/hypit -g\n\n# 首次使用时 Agent 会检查 Hypit 可执行文件并协助准备；\n# 如需手动获取，从 GitHub Release 取 tgz（未发布到 npm registry）：\n#   https://github.com/hypit-ai/hypit/releases\n\n# 源码构建（可选）：Node 22.15+ / pnpm 10.33\ngit clone https://github.com/hypit-ai/hypit.git\ncd hypit && pnpm install",
+      "detail_url": "skills/hypit.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/hypit/ENTRY.md"
     },
     {
       "id": "infinitetalk",
@@ -4742,6 +4846,109 @@
       "quickstart": "git clone https://github.com/HBAI-Ltd/Toonflow-app.git\ncd Toonflow-app\n\n# 本地构建并启动\nyarn docker:local\n# 或手动构建\ndocker build -t toonflow .\ndocker run -d -p 10588:10588 -v /path/to/data:/app/data toonflow",
       "detail_url": "skills/toonflow.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/toonflow/ENTRY.md"
+    },
+    {
+      "id": "vibe-knowledge",
+      "name_zh": "Vibe 知识大赏知识短片管线（44 套风格）",
+      "name_en": "vibe-knowledge — Knowledge Short-Film Pipeline",
+      "summary_zh": "把「一个知识点」做成有旁白、每句有出处的精品知识短片的 Claude Code 技能：选题 → 查证 facts.md → 写旁白 → 配音 → three.js 逐帧成片 → 1080p60 质检 → 发布包，内置 44 套风格、6 种母版与基础 / 增强两档制作。",
+      "summary_en": "A Claude Code skill turning one knowledge point into a source-cited narrated short film: fact sheet, script, voice-over, three.js render, 1080p60 QC and publish pack, 44 styles.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "short-video",
+        "explainer",
+        "tts",
+        "agent-skills",
+        "storyboard"
+      ],
+      "languages": [
+        "javascript",
+        "python"
+      ],
+      "doc_languages": [
+        "zh",
+        "en"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://github.com/andyhuo520/vibe-knowledge",
+      "repo": "https://github.com/andyhuo520/vibe-knowledge",
+      "tier": "watch",
+      "tier_label": "观察",
+      "featured": false,
+      "related": [
+        "vibe-knowledge-film",
+        "huashu-art-motion"
+      ],
+      "aliases": [
+        "vibe-knowledge",
+        "Vibe 知识大赏",
+        "知识大赏"
+      ],
+      "risk_notes": "MIT。必须同时装两个技能目录（vibe-knowledge 本体 + ai-teardown 渲染引擎），只装一个跑不起来。渲染环境需自建 venv（numpy / scipy / pillow / playwright 与 chromium-headless-shell）并设 CINE_PY 指向它，另需 ffmpeg；OCR 质检走 macOS 自带 Vision、依赖 swiftc，跨平台能力上游未声明，Windows / Linux 需自行评估。配音用小米 MiMo，密钥只放 MIMO_API_KEY 环境变量或 ~/.config/ai-teardown/mimo.env，不要写进项目文件；默认音色是仓库自带的 AI 合成声（非真人），克隆音色仅限本人或已获授权的声音。增强档依赖第三方 Renoise MCP（约 8 积分 / 段，付费服务），基础档为 0 积分代码生成。内置 BGM 是强制项：混音时会按片长自动裁剪补齐，别的整段配乐会被停用。2026-10-28 创建后同日最后推送，此后无更新，维护状态待观察。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "git clone https://github.com/andyhuo520/vibe-knowledge.git\ncp -R vibe-knowledge/skills/vibe-knowledge vibe-knowledge/skills/ai-teardown ~/.claude/skills/\n\n# 渲染用 Python 环境（ai-teardown 的 cine 引擎）\npython3 -m venv ~/.venvs/cine && ~/.venvs/cine/bin/pip install numpy scipy pillow playwright\n~/.venvs/cine/bin/python -m playwright install chromium-headless-shell\nexport CINE_PY=~/.venvs/cine/bin/python\n\n# 另需 ffmpeg；配音密钥\nexport MIMO_API_KEY=<你的小米 MiMo Key>",
+      "detail_url": "skills/vibe-knowledge.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/vibe-knowledge/ENTRY.md"
+    },
+    {
+      "id": "vibe-knowledge-film",
+      "name_zh": "Vibe 知识大赏短片 Skill（夜曲 / 寓言双画风）",
+      "name_en": "vibe-knowledge-film — Knowledge Short-Film Skill",
+      "summary_zh": "把抖音式「Vibe 知识大赏」短片用代码逐帧画出来的 Agent 技能：拆解两条爆款画风（夜曲 C 深色空间连续缩放 / 寓言 B 三层视差插画舞台），给选题或文案即排分镜，先出 30 秒样片再出全片，Canvas + 无头浏览器逐帧截帧 + FFmpeg 合成，音效按画面事件自动配。",
+      "summary_en": "An agent skill that renders Douyin-style knowledge short films frame by frame in code: two viral art directions, a 30-second sample before the full cut, Canvas + headless Chrome + FFmpeg.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "short-video",
+        "explainer",
+        "motion-design",
+        "agent-skills",
+        "video-production"
+      ],
+      "languages": [
+        "javascript",
+        "python"
+      ],
+      "doc_languages": [
+        "zh"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://github.com/HeyChengC/vibe-knowledge-film",
+      "repo": "https://github.com/HeyChengC/vibe-knowledge-film",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "vibe-knowledge",
+        "huashu-art-motion"
+      ],
+      "aliases": [
+        "vibe-knowledge-film",
+        "夜曲",
+        "寓言"
+      ],
+      "risk_notes": "MIT，但 LICENSE 末尾明确「参考片内容不在上述许可之内」——用于复刻的参考视频版权不随 MIT 授予，二次分发成片时自行确认素材来源。本地依赖较重：需已安装 Google Chrome 与 ffmpeg，另需 Python 依赖与 playwright 浏览器；字体为 SIL OFL，仓库不附带，首次必须联网跑 get_fonts.py 下载才能出字。只内置两条画风（C 夜曲 / B 寓言），选题按模板套，超出这两类的题材会明显吃力。工程目录必须建在用户自己的项目目录，不要建在 skill 目录内。2026-10-06 创建、2026-12-02 最后推送，脚本与引擎仍在演进。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 克隆进 Agent 的技能目录，文件夹名必须保持 vibe-knowledge-film\ngit clone https://github.com/HeyChengC/vibe-knowledge-film.git ~/.claude/skills/vibe-knowledge-film\ncd ~/.claude/skills/vibe-knowledge-film\n\npip install -r requirements.txt\npython -m playwright install     # 无头浏览器\npython engine/get_fonts.py       # 字体不入库，必须联网拉一次\n\n# 前置：本机已装 Google Chrome 与 ffmpeg",
+      "detail_url": "skills/vibe-knowledge-film.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/vibe-knowledge-film/ENTRY.md"
     },
     {
       "id": "video-shotcraft",

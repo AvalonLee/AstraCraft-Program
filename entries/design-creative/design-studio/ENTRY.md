@@ -15,14 +15,14 @@ homepage: https://itspatmorgan.com/design-studio
 repo: https://github.com/itspatmorgan/design-studio
 tier: watch
 metrics:
-  stars: 168
-  pushed_at: "2026-11-13T21:07:11Z"
-  checked_at: "2026-11-16"
+  stars: 221
+  pushed_at: "2026-12-05T11:36:14Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [design-studio, Design Studio]
-risk_notes: "早期 beta（2026-10 创建，v0.2.0）：目录结构、模块与安装流程仍可能变化，升级需手动跟随 release；自身不提供编码 Agent，需自备 Codex / Claude Code / Cursor 等能读写文件夹并执行命令的 harness 与账号；安装依赖 Git + mise（Node 24 / pnpm 12），接受 mise 信任前先审阅 mise.toml；发布的是静态浏览站，无内置登录，私密访问取决于托管平台；纯前端原型环境，数据与服务行为为模拟，接生产服务需额外开发。"
+risk_notes: "早期 beta（2026-10 创建，当前 v0.6.1）：目录结构、模块与安装流程仍可能变化，升级需手动跟随 release（已发 10 个版本）；自身不提供编码 Agent，需自备 Codex / Claude Code / Cursor 等能读写文件夹并执行命令的 harness 与账号；安装依赖 Git + mise（Node 24 / pnpm 12），接受 mise 信任前先审阅 mise.toml；官方安装流程固定到具体 release 版本，升级需显式切换而不是拉 main；发布的是静态浏览站，无内置登录，私密访问取决于托管平台；纯前端原型环境，数据与服务行为为模拟，接生产服务需额外开发。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # Design Studio 本地原型沙盒
@@ -37,11 +37,11 @@ Design Studio 是一个开源的本地原型沙盒，面向「自己动手做原
 
 ## 怎么部署运行
 
-前置：Git 与 [mise](https://mise.jdx.dev/getting-started.html)（由 mise 按仓库声明安装 Node 24 / pnpm 12）。官方安装流程固定到 release `v0.2.0`，并保留未来升级所需的历史与 `upstream` remote。
+前置：Git 与 [mise](https://mise.jdx.dev/getting-started.html)（由 mise 按仓库声明安装 Node 24 / pnpm 12）。官方安装流程固定到 release `v0.6.1`（2026-12-05），并保留未来升级所需的历史与 `upstream` remote。
 
 ```bash
 # 在存放项目的目录执行；文件夹名可改，已存在时不要覆盖
-git clone --filter=blob:none --branch v0.2.0 https://github.com/itspatmorgan/design-studio.git design-studio
+git clone --filter=blob:none --branch v0.6.1 https://github.com/itspatmorgan/design-studio.git design-studio
 cd design-studio
 git remote rename origin upstream
 git switch -c main
@@ -65,7 +65,7 @@ mise exec -- pnpm dev
 
 ## 注意事项
 
-- **早期 beta**：项目 2026-10 创建，当前 v0.2.0（2026-11-13），模块、目录与工作流可能调整；先归观察期，升级前先看 CHANGELOG 并让 Agent 预览变更。
+- **早期 beta**：项目 2026-10 创建，当前 v0.6.1（2026-12-05，已发 10 个版本），模块、目录与工作流仍可能调整；先归观察期，升级前先看 CHANGELOG 并让 Agent 预览变更。
 - **Agent 需自备**：Studio 不附带编码 Agent，也不提供模型额度；Codex / Claude Code / Cursor 的账号或订阅自行准备。
 - **工具链信任**：安装依赖 `mise`，接受项目工具配置前先审阅 `mise.toml`；依赖安装使用 `--frozen-lockfile`，不要随意改锁文件。
 - **发布不等于私密**：生成的是静态浏览站，Studio 没有内置登录；私密访问只能用托管平台自身的访问控制。

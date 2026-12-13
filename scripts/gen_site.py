@@ -348,6 +348,8 @@ LICENSE_BUCKETS = {
     "LicenseRef-cc-haha-Community-Source-1.0": "commercial",
     "LicenseRef-GSAP-Standard-No-Charge": "commercial",
     "LicenseRef-Hypit-Modified-Apache-2.0": "commercial",
+    "LicenseRef-CreatorHub-Source-Available-NC": "commercial",
+    "LicenseRef-FishBone-Non-Commercial-1.0": "commercial",
     "LicenseRef-MIT-Commons-Clause": "commercial",
     "LicenseRef-NC-Learning": "commercial",
     "PolyForm-Noncommercial-1.0.0": "commercial",

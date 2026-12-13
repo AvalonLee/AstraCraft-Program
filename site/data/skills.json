@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "261213e",
-  "generated_at": "2026-12-13T13:17:38Z",
-  "count": 142,
+  "dataset_version": "261213h",
+  "generated_at": "2026-12-13T13:46:42Z",
+  "count": 143,
   "modes": [
     {
       "value": "install",
@@ -1549,6 +1549,55 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/dootask/ENTRY.md"
     },
     {
+      "id": "fishbone",
+      "name_zh": "FishBone 个人开发者多项目管理工作台",
+      "name_en": "FishBone — Multi-Project Workbench for Solo Developers",
+      "summary_zh": "给个人开发者用的多项目管理工作台（Electron + React + SQLite）：项目、灵感、需求、BUG、版本迭代与 Obsidian 知识库收进同一个桌面窗口，并通过本地 MCP 端点把项目数据开放给 Claude Code / Codex / Cursor 等 Agent，数据不经过任何服务端。",
+      "summary_en": "A desktop multi-project workbench for solo developers: projects, ideas, requirements, bugs, releases and an Obsidian vault in one window, with a local MCP endpoint for coding agents.",
+      "category_dir": "business-office",
+      "category_name": "商业与办公",
+      "mode": "deploy",
+      "mode_label": "部署运行",
+      "tags": [
+        "office",
+        "project-management",
+        "mcp",
+        "ai-agent"
+      ],
+      "languages": [
+        "typescript"
+      ],
+      "doc_languages": [
+        "zh"
+      ],
+      "license": "LicenseRef-FishBone-Non-Commercial-1.0",
+      "license_bucket": "commercial",
+      "homepage": "https://github.com/taokoplay/FishBone",
+      "repo": "https://github.com/taokoplay/FishBone",
+      "tier": "watch",
+      "tier_label": "观察",
+      "featured": false,
+      "related": [
+        "codex-taskboard",
+        "plane"
+      ],
+      "aliases": [
+        "FishBone",
+        "fishbone",
+        "鱼骨头"
+      ],
+      "risk_notes": "非商业许可（FishBone Non-Commercial License v1.0，源码可见但非 OSI 开源）：个人学习 / 研究 / 教学与非商业项目可免费使用、修改与分发，须完整保留协议与版权声明；在公司团队日常经营、生产交付、收费产品或服务、SaaS / 托管 / 外包交付、商业衍生产品中使用，均须事先取得作者书面授权（83125654@qq.com），协议不授予商标与专利许可（FishBone 名称与标识不在授权范围）。平台完整性未对齐：macOS 安装包未签名，首次打开需右键或 xattr -dr com.apple.quarantine；Linux AppImage 上游标注「已配置目标，未在本仓库验证」。MCP 侧需注意权限收紧：端点只监听 127.0.0.1 且要 Bearer 令牌，「允许写入」默认关闭，收录提议先走右上角确认浮窗（默认 5 秒倒计时自动确认，可调或关闭），删除类操作移入 Vault 的 .trash，知识库权限可按文件 / 文件夹加禁止读写锁；双击开启自动确认前先确认信任来源。项目 2026-11-27 创建、★24，社区极小、属早期项目，接口与目录结构仍会变。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verification_status": "unverified",
+      "health_score": null,
+      "stars": null,
+      "checked_at": null,
+      "quickstart": "# 从 Releases 取对应安装包（自带 Electron 运行时与 SQLite，无需 Node / 数据库）\n#   https://github.com/taokoplay/FishBone/releases/latest\n#   macOS  : FishBone-<版本>-arm64.dmg / FishBone-<版本>.dmg（Intel）\n#   Windows: FishBone-<版本>-x64-setup.exe（NSIS）/ -x64-portable.exe / -win.zip\n#   Linux  : FishBone-<版本>.AppImage（上游标注未验证）\n\n# macOS 安装包未签名，首次打开：\nxattr -dr com.apple.quarantine /Applications/FishBone.app",
+      "detail_url": "skills/fishbone.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/fishbone/ENTRY.md"
+    },
+    {
       "id": "monkeycode",
       "name_zh": "百智办公 MonkeyAI 团队 AI 工作台",
       "name_en": "MonkeyCode / MonkeyAI",
@@ -3025,14 +3074,14 @@
         "design-studio",
         "Design Studio"
       ],
-      "risk_notes": "早期 beta（2026-10 创建，v0.2.0）：目录结构、模块与安装流程仍可能变化，升级需手动跟随 release；自身不提供编码 Agent，需自备 Codex / Claude Code / Cursor 等能读写文件夹并执行命令的 harness 与账号；安装依赖 Git + mise（Node 24 / pnpm 12），接受 mise 信任前先审阅 mise.toml；发布的是静态浏览站，无内置登录，私密访问取决于托管平台；纯前端原型环境，数据与服务行为为模拟，接生产服务需额外开发。",
+      "risk_notes": "早期 beta（2026-10 创建，当前 v0.6.1）：目录结构、模块与安装流程仍可能变化，升级需手动跟随 release（已发 10 个版本）；自身不提供编码 Agent，需自备 Codex / Claude Code / Cursor 等能读写文件夹并执行命令的 harness 与账号；安装依赖 Git + mise（Node 24 / pnpm 12），接受 mise 信任前先审阅 mise.toml；官方安装流程固定到具体 release 版本，升级需显式切换而不是拉 main；发布的是静态浏览站，无内置登录，私密访问取决于托管平台；纯前端原型环境，数据与服务行为为模拟，接生产服务需额外开发。",
       "added_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-13",
       "verification_status": "unverified",
       "health_score": null,
       "stars": null,
       "checked_at": null,
-      "quickstart": "# 在存放项目的目录执行；文件夹名可改，已存在时不要覆盖\ngit clone --filter=blob:none --branch v0.2.0 https://github.com/itspatmorgan/design-studio.git design-studio\ncd design-studio\ngit remote rename origin upstream\ngit switch -c main\n\n# 安装工具链、依赖并启动预览\nmise install          # 接受信任前先审阅 mise.toml\nmise exec -- pnpm install --frozen-lockfile\nmise exec -- pnpm dev",
+      "quickstart": "# 在存放项目的目录执行；文件夹名可改，已存在时不要覆盖\ngit clone --filter=blob:none --branch v0.6.1 https://github.com/itspatmorgan/design-studio.git design-studio\ncd design-studio\ngit remote rename origin upstream\ngit switch -c main\n\n# 安装工具链、依赖并启动预览\nmise install          # 接受信任前先审阅 mise.toml\nmise exec -- pnpm install --frozen-lockfile\nmise exec -- pnpm dev",
       "detail_url": "skills/design-studio.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/design-studio/ENTRY.md"
     },
@@ -6161,10 +6210,10 @@
     },
     {
       "id": "creatorhub",
-      "name_zh": "CreatorHub 多平台内容管理工作台",
-      "name_en": "CreatorHub",
-      "summary_zh": "本地运行的多平台内容管理工作台：一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok 的账号登录、作品与评论监控、采集下载、发布与私信管理；Python + FastAPI + SQLite + 浏览器自动化，数据与登录态全部留在本机，提供 Windows 安装包与源码启动两种方式。",
-      "summary_en": "Local workbench for Douyin, Xiaohongshu, Kuaishou, WeChat Channels and TikTok: account login, content/comment monitoring, collection, downloads, publishing and DM management, all data local.",
+      "name_zh": "CreatorHub 11 平台 AI 创作与矩阵运营工作台",
+      "name_en": "CreatorHub — Local-First Multi-Platform AI Creation & Matrix Workbench",
+      "summary_zh": "本地优先的 11 平台 AI 创作与矩阵运营工作台：覆盖抖音 / 小红书 / RedNote / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X / Facebook / YouTube，打通推荐流采集、增长预警、三层文案提取与 AI 拆解、节点式生图生视频无限画布、跨平台错峰矩阵群发，内置流式 AI 助手与只读 MCP Server，数据全留本机。",
+      "summary_en": "Local-first workbench for 11 platforms (Douyin, Xiaohongshu, RedNote, Kuaishou, Bilibili, TikTok, Instagram, X, YouTube): collection, growth alerts, AI breakdown, node-based canvas, read-only MCP.",
       "category_dir": "research-intel",
       "category_name": "研究与信息获取",
       "mode": "deploy",
@@ -6172,7 +6221,8 @@
       "tags": [
         "social-media",
         "web-crawler",
-        "self-hosted",
+        "mcp",
+        "ai-agent",
         "short-video"
       ],
       "languages": [
@@ -6182,26 +6232,29 @@
       "doc_languages": [
         "zh"
       ],
-      "license": "UNKNOWN",
-      "license_bucket": "unknown",
+      "license": "LicenseRef-CreatorHub-Source-Available-NC",
+      "license_bucket": "commercial",
       "homepage": "https://3441293738.github.io/creatorhub/",
       "repo": "https://github.com/3441293738/creatorhub",
-      "tier": "watch",
-      "tier_label": "观察",
+      "tier": "standard",
+      "tier_label": "常规",
       "featured": false,
-      "related": [],
+      "related": [
+        "mediacrawler",
+        "sherlock"
+      ],
       "aliases": [
         "creatorhub",
         "CreatorHub"
       ],
-      "risk_notes": "仓库未附 LICENSE 文件（UNKNOWN，默认保留所有权利），商用或二次分发前先与作者确认；各平台能力依赖浏览器自动化与登录态，平台风控或接口变动可能导致采集 / 发布失效，账号风险自担；视频号仅限本账号内容，TikTok 仅支持单视频发布、不支持图文与直播；正式安装包只覆盖 Windows 10/11 x64，Releases 中的 macOS 包被上游标注 UNTESTED，macOS / Linux 建议源码运行。",
+      "risk_notes": "协议是自定义「源码公开（Source-Available）非商业许可」，不是 OSI 开源：个人学习 / 研究 / 非商业日常内容管理可免费下载、运行、本地修改；企业、机构、工作室、MCN、代运营等商业场景或内部生产环境使用不收授权费，但须先联系作者取得书面确认（GitHub Issue、邮件或 README 公示微信），确认范围仅限内部自用、不可转让转授权。明确禁止：出售 / 付费分发 / 打包倒卖、去版权换皮套壳后分发、封装为商业 SaaS 或付费代管接口、冒用作者名义宣传。平台口径需与资产核对：README 徽章写「Windows x64 | macOS | Linux」，但 v0.12.0 的 Release 资产仍只有 Windows x64 安装包与增量包，macOS / Linux 实际只能源码运行（Python 3.10+ 与桌面环境）。平台能力依赖浏览器自动化与真实登录态，风控或页面改版会导致采集 / 发布失效，账号风险自担；视频号读取他人内容与下载需先在设置里连接本机已登录的桌面微信；TikTok 仅支持单视频发布、不支持图文与直播；AdsPower 指纹浏览器托管需自备第三方账号（按其条款计费）；飞书 / 钉钉 / Bark / Telegram / Webhook 推送需各自凭据；本地 MCP Server 为只读，发布等写入动作仍需在面板内操作；使用时须遵守各平台条款与所在地法律，尊重内容版权与个人隐私。",
       "added_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-13",
       "verification_status": "unverified",
       "health_score": null,
       "stars": null,
       "checked_at": null,
-      "quickstart": "# 方式一：Windows 10/11 x64 安装包（推荐）\n# 1) 从 Releases 下载 CreatorHub-Setup-<版本>-windows-x64.exe\n#    https://github.com/3441293738/creatorhub/releases/latest\n# 2) 双击安装，通过桌面快捷方式启动，点「启动本地服务」，等待浏览器组件就绪\n\n# 方式二：源码运行（macOS / Linux / 开发者）\ngit clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\n\n# macOS / Linux\nchmod +x start.sh && ./start.sh\n\n# Windows（PowerShell / cmd）\n.\\start.cmd",
+      "quickstart": "# 方式一：Windows 10/11 x64 安装包（推荐，无需装 Python）\n#   从 https://github.com/3441293738/creatorhub/releases/latest\n#   下载 CreatorHub-Setup-<版本>-windows-x64.exe，双击安装后用快捷方式启动\n#   增量更新：CreatorHub-Delta-<旧版本>-to-<新版本>-windows-x64.zip\n\n# 方式二：源码运行（macOS / Linux / 开发者，需 Python 3.10+ 与桌面环境）\ngit clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\n\n# macOS / Linux\nchmod +x start.sh && ./start.sh\n\n# Windows（PowerShell / cmd）\n.\\start.cmd",
       "detail_url": "skills/creatorhub.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/creatorhub/ENTRY.md"
     },

@@ -16,6 +16,7 @@
 
 ### 发布
 
+- **发布（2026-12-13）**：本日累计批次（新增 6 条 `sculta` / `vibe-knowledge-film` / `huashu-art-motion` / `vibe-knowledge` / `hypit` / `fishbone`，`creatorhub` 与 `design-studio` 重写更新，143 条全量上游核验刷新，`mediacrawler` 下架，`agent-skills-spec` 并入 `anthropics-office-skills`）经 PR #105–#109 合入 `dev`、PR #110 发往 `main`；线上站点由 `deploy.yml` 自动发布，数据版本 `261213j`，共 141 条。
 - **发布（2026-12-12）**：3 个新条目（gamefactory-3a / OpenBot / Orca）经 PR #102 合入 `dev`、PR #103 发往 `main`；线上站点由 `deploy.yml` 自动发布，数据版本 `261203b`，共 137 条。同批发版附带 `docs/HANDOVER.md` 入库（交接快照由 105 条 / `261029e` 更新到 137 条 / `261203b`）。
 
 ### 更新

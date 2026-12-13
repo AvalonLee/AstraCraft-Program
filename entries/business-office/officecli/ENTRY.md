@@ -16,14 +16,14 @@ repo: https://github.com/iOfficeAI/OfficeCLI
 docs_url: https://github.com/iOfficeAI/OfficeCLI/wiki
 tier: core
 metrics:
-  stars: 32589
-  pushed_at: "2026-10-27T10:32:44Z"
-  checked_at: "2026-10-28"
+  stars: 34017
+  pushed_at: "2026-12-08T08:29:42Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [office-cli, officecli-cli]
 risk_notes: "单二进制内嵌 .NET 运行时，无需额外安装；后台自动检查更新（可关），config 存于 ~/.officecli/config.json；resident 模式延迟磁盘写入，其他程序读取前需 officecli save 或 OFFICECLI_RESIDENT_FLUSH=each；源码构建需 .NET 10 SDK，但运行时不需要。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # OfficeCLI AI Office 套件

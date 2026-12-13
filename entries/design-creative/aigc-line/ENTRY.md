@@ -17,7 +17,7 @@ tier: standard
 aliases: [AIGC Canvas, AIGC CANVAS]
 risk_notes: Electron 桌面应用；连接本地 ComfyUI 与云端 AI 服务（Google、火山方舟、Qwen 等），部分密钥使用系统安全存储、方舟 Key 明文保存在本机设置，AI 生成会消耗配额或产生费用。
 added_at: "2026-08-27"
-updated_at: "2026-08-27"
+updated_at: "2026-12-13"
 ---
 
 # AIGC CANVAS 短剧生产工作台

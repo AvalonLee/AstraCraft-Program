@@ -16,14 +16,14 @@ repo: https://github.com/morluto/rea
 docs_url: https://rea.tools/guides/
 tier: standard
 metrics:
-  stars: 404489
-  pushed_at: "2026-10-29T08:26:51Z"
-  checked_at: "2026-10-29"
+  stars: 498026
+  pushed_at: "2026-12-13T14:19:20Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["rea-agents", "Reverse Engineer Anything", "rea.tools"]
 risk_notes: "逆向属双重用途能力：官方定位仅限合法研究、教育、互操作、软件保存与分析自有或已授权的目标，破解、盗版与未授权分析不在授权范围；参照他人应用重建「类似功能」时注意著作权与许可协议边界。原生分析依赖的 Ghidra / IDA / Hopper / JEB 等商业工具须自行合法取得授权；运行时分析以当前用户权限执行目标进程，敏感目标建议放沙箱。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # REA Agent 逆向工程工具链

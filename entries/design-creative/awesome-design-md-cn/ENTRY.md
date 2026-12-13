@@ -16,15 +16,15 @@ repo: https://github.com/fchangjun/awesome-design-md-cn
 tier: standard
 featured: true
 metrics:
-  stars: 147
+  stars: 153
   pushed_at: "2026-07-07T07:47:56Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [awesome-design-md-cn, design-md-cn]
 risk_notes: 上游 cn 仓库未包含 LICENSE 文件（GitHub license 字段为 null）。它基于 MIT 许可的 VoltAgent/awesome-design-md 做中文本地化整理，但本仓库未显式声明许可证；商用或再分发前请确认授权范围。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # 中文 DESIGN.md 设计资源集

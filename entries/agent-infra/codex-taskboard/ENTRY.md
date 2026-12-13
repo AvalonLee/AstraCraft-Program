@@ -15,15 +15,15 @@ homepage: https://github.com/chuspeeism/dashi-taskboard
 repo: https://github.com/chuspeeism/dashi-taskboard
 tier: standard
 metrics:
-  stars: 3404
-  pushed_at: "2026-10-21T06:35:21Z"
-  checked_at: "2026-10-28"
+  stars: 3598
+  pushed_at: "2026-12-03T09:43:31Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [dashi-taskboard, codex-task-board]
 risk_notes: Apache-2.0 宽松可商用；本地运行需 Node.js 22.5+（npm install / build / start 起本地服务 127.0.0.1:47823）；若构建 macOS/Windows 桌面版需 Rust 1.88+ 与 Xcode/VS Build Tools（Tauri）。随附 Codex Skill 通过软链到 ~/.agents/skills/ 安装。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Codex Taskboard 本地任务看板

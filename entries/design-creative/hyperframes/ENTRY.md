@@ -16,14 +16,14 @@ repo: https://github.com/heygen-com/hyperframes
 docs_url: https://hyperframes.heygen.com/introduction
 tier: core
 metrics:
-  stars: 73956
-  pushed_at: "2026-10-28T00:44:01Z"
-  checked_at: "2026-10-28"
+  stars: 101406
+  pushed_at: "2026-12-13T14:18:41Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [hyperframes, HeyGen HyperFrames]
 risk_notes: "HTML → 确定性渲染（非实时）需要 Node >= 22；20 个 skill 的完整安装体积较大（agents 建议 npx hyperframes skills update 装 core set）；skills.sh registry 可能滞后 main 数小时，新 skill 用 npx hyperframes skills update 获取最新版。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # HyperFrames HTML 视频渲染

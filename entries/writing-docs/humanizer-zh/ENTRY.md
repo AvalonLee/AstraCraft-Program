@@ -15,14 +15,14 @@ homepage: https://github.com/op7418/Humanizer-zh
 repo: https://github.com/op7418/Humanizer-zh
 tier: standard
 metrics:
-  stars: 21228
+  stars: 24890
   pushed_at: "2026-09-23T02:24:28Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [humanizer, AI 去痕, writing-dehumanizer]
 risk_notes: "基于 blader/humanizer 英文原版的中文汉化 + 中文语境适配；24 种模式主要来自维基百科 Signs of AI writing 指南，中文特有 AI 痕迹（如「格局」「织锦」等抽象名词）已补充但覆盖面仍在扩展；不是为欺骗 AI 检测器设计。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # Humanizer-zh AI 写作去痕

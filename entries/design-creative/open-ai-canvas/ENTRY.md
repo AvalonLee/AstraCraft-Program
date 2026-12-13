@@ -17,7 +17,7 @@ tier: standard
 aliases: [影策, Open AI Canvas]
 risk_notes: 默认适合个人、本地或可信环境部署，未经安全配置不应作为公网多人服务；涉及模型渠道、API Key 与多供应商配额，AI 生成产生费用；项目仍在快速迭代，数据结构和外部接口可能调整。
 added_at: "2026-08-27"
-updated_at: "2026-08-27"
+updated_at: "2026-12-13"
 ---
 
 # 影策 Open AI Canvas 影视创作工作台

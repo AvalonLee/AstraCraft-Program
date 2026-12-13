@@ -15,15 +15,15 @@ homepage: https://github.com/browser-use/video-use
 repo: https://github.com/browser-use/video-use
 tier: standard
 metrics:
-  stars: 29967
+  stars: 32304
   pushed_at: "2026-10-08T22:17:01Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: [hyperframes, remotion-skills, video-shotcraft]
 aliases: []
 risk_notes: "必需依赖 ffmpeg；转录层每次调用 ElevenLabs Scribe（需 ELEVENLABS_API_KEY，按量计费），这是它 word 级切点精度的来源。yt-dlp 为可选（下载在线素材）。README 的手动安装命令用 brew 装依赖，Windows 需自备 ffmpeg 并手动配 .env。所有产物写在 <videos_dir>/edit/ 下，技能目录保持干净。与 browser-use 同源，MIT 可商用。"
 added_at: "2026-09-19"
-updated_at: "2026-09-19"
+updated_at: "2026-12-13"
 ---
 
 # video-use 用编码 Agent 剪视频

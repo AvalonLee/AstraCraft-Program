@@ -13,16 +13,16 @@ doc_languages: [en]
 license: UNKNOWN
 homepage: https://agentskills.io/specification
 repo: https://github.com/anthropics/skills
-tier: standard
+tier: watch
 metrics:
-  stars: 184254
-  pushed_at: "2026-10-09T18:45:52Z"
-  checked_at: "2026-10-28"
+  stars: 207638
+  pushed_at: "2026-12-04T17:29:03Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [Agent Skills Specification, agentskills]
-risk_notes: 规范是活的标准，本仓库刻意不冻结副本，始终指向官方最新版；规范页与 GitHub 仓库均未标注许可证（2026-10-28 核验），引用前请自行确认授权。
+risk_notes: 规范是活的标准，本仓库刻意不冻结副本，始终指向官方最新版；规范页与 GitHub 仓库均未标注许可证（2026-12-13 复核仍为 UNKNOWN），按「协议未声明默认观察」规范归 watch，引用前请自行确认授权。另注：本条目与 business-office/anthropics-office-skills 指向同一上游仓库（anthropics/skills），二者按「文档技能」与「格式规范」两个消费面分别收录，若后续合并请以维护者裁定为准。
 added_at: "2026-08-10"
-updated_at: "2026-10-28"
+updated_at: "2026-12-13"
 ---
 
 # Agent Skills 规范

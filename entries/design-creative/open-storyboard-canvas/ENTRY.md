@@ -17,7 +17,7 @@ tier: standard
 aliases: [Open Storyboard Canvas, 开源画布]
 risk_notes: 使用付费 AI 供应商或本地 Dreamina CLI，生成时提示词与参考素材会发送给所选供应商并可能产生费用；macOS 安装包未签名公证；基于 Storyboard-Copilot 二次开发，新增代码按 MIT 发布。
 added_at: "2026-08-27"
-updated_at: "2026-08-27"
+updated_at: "2026-12-13"
 ---
 
 # Open Storyboard Canvas 开源画布

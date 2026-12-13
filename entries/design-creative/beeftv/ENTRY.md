@@ -15,15 +15,15 @@ homepage: https://beeftv.app/
 repo: https://github.com/glanderness/BeefTV
 tier: standard
 metrics:
-  stars: 1935
-  pushed_at: "2026-10-29T05:43:34Z"
-  checked_at: "2026-10-29"
+  stars: 2910
+  pushed_at: "2026-12-13T14:19:43Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [canvas, video-production]
 aliases: ["BeefTV", "beeftv"]
 risk_notes: "自定义「BeefTV Source Available License 1.0」（GitHub 识别为 NOASSERTION，以 LICENSE 原文为准）：个人、学习、研究与组织内部使用（含对客户交付创作成果）免费，对外提供托管 / API 形式的 External Service 需另行取得商务授权；历史 MIT 材料保留 MIT（Part B）。桌面版需从 Releases 下载安装，生成类功能需自备模型 API Key。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # BeefTV AI 原生视频创作工作台

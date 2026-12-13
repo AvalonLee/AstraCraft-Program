@@ -15,15 +15,15 @@ homepage: https://github.com/coracoo/Slate
 repo: https://github.com/coracoo/Slate
 tier: standard
 metrics:
-  stars: 51
+  stars: 53
   pushed_at: "2026-10-07T07:42:26Z"
-  checked_at: "2026-10-29"
+  checked_at: "2026-12-13"
   archived: false
 related: [short-drama, video-production]
 aliases: ["场记", "Slate"]
 risk_notes: "目前主要支持 Windows 本机部署，macOS / Linux 与无桌面服务器的完整链路未验证；Python 必须用 uv 固定 3.12 并安装锁文件（勿用系统 Python 建 venv），前端需 Node 构建并装 FFmpeg；服务监听 0.0.0.0:8775，管理接口面向可信网络，不要直接映射公网；首次启动不启用任何 AI 厂商，需在环境检查中手动配置。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # Slate（场记）短片制作与拉片工作台

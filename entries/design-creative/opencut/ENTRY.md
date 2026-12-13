@@ -15,15 +15,15 @@ homepage: https://opencut.app
 repo: https://github.com/OpenCut-app/OpenCut
 tier: standard
 metrics:
-  stars: 96521
+  stars: 100383
   pushed_at: "2026-09-24T09:24:44Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: [capcut-mate, hyperframes]
 aliases: [opencut-app]
 risk_notes: "主仓库处于重写期：README 明确「架构设计阶段尚未准备好接收外部贡献」，重写版尚未成品。今天可用的产品是 opencut.app 上运行的 classic 版，其源码仓 opencut-app/opencut-classic 已于 2026-05-17 归档（251 star）。本地跑主仓库需要先安装 proto 与 moon 工具链，不是开箱即用的成品。MIT 可商用。"
 added_at: "2026-09-19"
-updated_at: "2026-09-19"
+updated_at: "2026-12-13"
 ---
 
 # OpenCut 开源视频剪辑器（CapCut 替代）

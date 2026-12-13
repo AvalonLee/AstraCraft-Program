@@ -15,14 +15,14 @@ homepage: https://github.com/hongqun/we-article
 repo: https://github.com/hongqun/we-article
 tier: watch
 metrics:
-  stars: 16
-  pushed_at: "2026-10-15T01:47:09Z"
-  checked_at: "2026-10-29"
+  stars: 21
+  pushed_at: "2026-11-03T09:54:45Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["We-Article 公众号写作"]
 risk_notes: "仓库未附 LICENSE，默认保留所有权利——自用参考风险低，二次分发或商用前需与作者确认授权（评级观察期即源于此）；AI 能力需自备 DeepSeek API Key，推送草稿箱与文章统计需公众号 API 权限；部署须设置 APP_PASSWORD 与随机 SESSION_SECRET，勿直接暴露公网。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # We-Article 公众号文章生成工作台

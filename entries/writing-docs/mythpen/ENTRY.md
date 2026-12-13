@@ -16,14 +16,14 @@ repo: https://github.com/niyongsheng/mythpen
 docs_url: https://mythpen.looplooptech.com/
 tier: standard
 metrics:
-  stars: 74
-  pushed_at: "2026-10-28T01:26:30Z"
-  checked_at: "2026-10-29"
+  stars: 119
+  pushed_at: "2026-12-11T00:20:39Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [Mythpen]
 risk_notes: "GPL-3.0 强 copyleft：自用无碍，修改后分发需按协议开源；AI 能力需自备 OpenAI / Claude 兼容 API Key，「AI 导书」会上传书籍文本至所配服务商；源码桌面构建需 Rust 工具链（README 前置仅列 Node / pnpm）；项目尚处 v0.0.x 早期，迭代快，注意备份 ~/.mythpen/ 书稿数据。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # Mythpen AI 小说写作台

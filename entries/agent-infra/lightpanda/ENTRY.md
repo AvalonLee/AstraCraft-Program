@@ -15,14 +15,14 @@ homepage: https://lightpanda.io
 repo: https://github.com/lightpanda-io/browser
 tier: standard
 metrics:
-  stars: 42098
-  pushed_at: "2026-11-16T01:12:21Z"
-  checked_at: "2026-11-16"
+  stars: 43162
+  pushed_at: "2026-12-13T13:48:55Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [lightpanda, Lightpanda]
 risk_notes: "AGPL-3.0：修改后对外提供网络服务须开源修改版本；不是 Chromium 等价物，Web 平台特性是子集，复杂站点 / JS 可能渲染或交互失败，替换前先用目标站点回归；稳定版 1.0.4 已发布，但 README 快速开始仍指向 nightly，接口可能变化；无原生 Windows 二进制，只能 WSL2；Linux 二进制链接 glibc（musl / Alpine 不可用，arm64 需 glibc 2.38+）；默认开启匿名遥测（LIGHTPANDA_DISABLE_TELEMETRY=true 关闭）；默认不遵守 robots.txt，需显式 --obey-robots；CDP 示例绑定 127.0.0.1，勿直接暴露公网；Agent 模式会把页面内容发送给所选模型供应商；内存 / 速度数据为上游自报基准。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # Lightpanda 轻量无头浏览器

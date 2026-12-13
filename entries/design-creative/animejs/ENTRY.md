@@ -16,15 +16,15 @@ repo: https://github.com/juliangarnier/anime
 docs_url: https://animejs.com/documentation
 tier: core
 metrics:
-  stars: 73953
-  pushed_at: "2026-08-21T21:29:50Z"
-  checked_at: "2026-10-28"
+  stars: 75697
+  pushed_at: "2026-12-08T16:31:58Z"
+  checked_at: "2026-12-13"
   archived: false
 related: [gsap, remotion-skills]
 aliases: [Anime.js, animejs]
 risk_notes: "MIT 许可，主体免费可商用；V4 采用 ES 模块和函数式 API，与 V3 的默认导入写法差异较大，升级项目需先读迁移指南。Three.js 适配为可选 peer dependency，复杂 DOM/SVG/WebGL 动画仍需关注性能与浏览器兼容。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # Anime.js 动画引擎

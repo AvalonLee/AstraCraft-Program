@@ -16,14 +16,14 @@ repo: https://github.com/shadcn-ui/ui
 docs_url: https://ui.shadcn.com/docs
 tier: standard
 metrics:
-  stars: 127217
-  pushed_at: "2026-11-02T07:02:07Z"
-  checked_at: "2026-11-03"
+  stars: 130524
+  pushed_at: "2026-12-10T16:15:37Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["shadcn", "shadcn/ui"]
 risk_notes: "组件源码复制进项目后由使用者自行维护升级，上游更新不会自动同步；依赖 React 与 Tailwind CSS 技术栈，非 React 项目不适用；未收录测试快照，升级后需自行回归。"
 added_at: "2026-11-03"
-updated_at: "2026-11-03"
+updated_at: "2026-12-13"
 ---
 
 # shadcn/ui 组件库

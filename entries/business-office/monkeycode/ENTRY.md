@@ -16,14 +16,14 @@ repo: https://github.com/chaitin/MonkeyCode
 docs_url: https://work.docs.baizhi.cloud/
 tier: standard
 metrics:
-  stars: 5210
-  pushed_at: "2026-11-15T08:48:15Z"
-  checked_at: "2026-11-16"
+  stars: 5532
+  pushed_at: "2026-12-13T13:19:35Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [MonkeyCode, monkeyai, MonkeyAI, 百智办公]
 risk_notes: "AGPL-3.0：修改后对外提供网络服务须开源修改版本；一键安装脚本是官方域名下的 curl | bash，执行前先审阅或改用源码 Docker Compose；首次启动才创建初始管理员，之后务必移除 .env 中的初始账号密码并修改数据库密码，生产环境用 HTTPS；数据存自有服务器，但使用外部模型 / 工具时相关内容仍会发送到所配置服务；远程执行中转默认开启，需设备本机授权，runtime 卷保存控制面标识与签名私钥，备份时一并保存（down -v 会删除）；云电脑、更丰富内置内容与技术支持属付费版，免费版最多 10 席；云端执行环境上游仍标注待统一人工验收。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # 百智办公 MonkeyAI 团队 AI 工作台

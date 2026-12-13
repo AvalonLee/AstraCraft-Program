@@ -17,7 +17,7 @@ tier: standard
 aliases: [karpathy-guidelines, Karpathy 编码规范]
 risk_notes: 仅注入 Agent 的行为规则，不改动任何代码仓库；默认面向 Claude Code 与 Cursor（含 .cursor/rules），其他 Agent 需手动适配；规则偏向「谨慎优于速度」，简单任务可能略显繁琐；CLAUDE.md 会与项目既有规范叠加，建议合并而非直接覆盖。
 added_at: "2026-08-28"
-updated_at: "2026-08-28"
+updated_at: "2026-12-13"
 ---
 
 # Karpathy 编码指南

@@ -15,8 +15,8 @@ homepage: https://3441293738.github.io/creatorhub/
 repo: https://github.com/3441293738/creatorhub
 tier: standard
 metrics:
-  stars: 5022
-  pushed_at: "2026-12-13T13:41:22Z"
+  stars: 5024
+  pushed_at: "2026-12-13T14:08:32Z"
   checked_at: "2026-12-13"
   archived: false
 aliases: [creatorhub, CreatorHub]

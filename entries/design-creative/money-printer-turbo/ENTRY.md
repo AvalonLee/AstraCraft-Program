@@ -15,15 +15,15 @@ homepage: https://github.com/harry0703/MoneyPrinterTurbo
 repo: https://github.com/harry0703/MoneyPrinterTurbo
 tier: standard
 metrics:
-  stars: 135850
-  pushed_at: "2026-10-27T10:13:32Z"
-  checked_at: "2026-10-28"
+  stars: 149018
+  pushed_at: "2026-12-13T10:08:14Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [moneyprinter]
 risk_notes: "MIT 可商用；生成效果依赖外部服务：脚本需要 LLM API Key（Kimi/OpenAI/Claude/Gemini/DeepSeek 等），素材与出片依赖 Pexels/Pixabay/Coverr 或 WaveSpeed 账号与额度，默认 Edge TTS 免费；自动发布功能依赖 Upload-Post 配置；Whisper 字幕首次需下载约 3GB 模型，GPU 非必需；Windows 路径应避免中文、空格与特殊字符，ffmpeg 自动下载失败时可手动指定 ffmpeg_path。"
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # MoneyPrinterTurbo 一站式 AI 短视频生成工具

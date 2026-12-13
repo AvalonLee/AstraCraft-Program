@@ -15,15 +15,15 @@ homepage: https://github.com/zenstory-ai/oh-story-claudecode
 repo: https://github.com/zenstory-ai/oh-story-claudecode
 tier: standard
 metrics:
-  stars: 8061
-  pushed_at: "2026-10-26T15:38:49Z"
-  checked_at: "2026-10-28"
+  stars: 9381
+  pushed_at: "2026-12-06T05:53:29Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [网文写作, 去AI味]
 risk_notes: GitHub 识别为 MIT，但仓库 README 未显式附 LICENSE 文件，商用前确认；需 Claude Code 环境与 Node/npx；依赖外部大模型 API，封面图生成依赖图像模型。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # OH-Story 网文/小说写作 Skill 包

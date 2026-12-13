@@ -16,15 +16,15 @@ repo: https://github.com/ATH-MaaS/Pixelle-Video
 docs_url: https://ath-maas.github.io/Pixelle-Video/zh
 tier: standard
 metrics:
-  stars: 29463
+  stars: 30885
   pushed_at: "2026-06-14T12:40:58Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: [money-printer-turbo, comfyui-minimax-h3-studio, voxcpm]
 aliases: [pixelle]
 risk_notes: "仓库已从 AIDC-AI 组织迁移到 ATH-MaaS（旧仓库地址自动跳转，但 README 内链接仍大量写 AIDC-AI，其文档域名 aidc-ai.github.io 已 404，可用地址为 ath-maas.github.io）。最近一次推送 2026-06-14，距今约 3 个月。出片链路依赖外部模型与额度：LLM API Key 为必填，图像/视频需三选一（本地 ComfyUI、RunningHub 按量、或直连 DashScope/OpenAI/ARK/Kling 等 API），TTS 默认 Edge-TTS 免费、可换 Index-TTS；另需自备 ffmpeg。Apache-2.0 可商用，注意仓库含 NOTICE 文件。"
 added_at: "2026-09-19"
-updated_at: "2026-09-19"
+updated_at: "2026-12-13"
 ---
 
 # Pixelle-Video AI 全自动短视频引擎

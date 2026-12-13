@@ -15,15 +15,15 @@ homepage: https://github.com/Emily2040/seedance-2.0
 repo: https://github.com/Emily2040/seedance-2.0
 tier: standard
 metrics:
-  stars: 7955
+  stars: 8613
   pushed_at: "2026-10-03T01:39:10Z"
-  checked_at: "2026-10-28"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [seedance-2, seedance-prompt-os]
 risk_notes: "MIT 可商用；安装脚本需 Python 3；实际出片依赖 ByteDance Seedance 2.0 供应商账号与额度；参考标签需原样保留，受保护 IP 应改写为原创内容而非换语言隐藏。"
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Seedance 2.0 Skill OS 视频执导技能包

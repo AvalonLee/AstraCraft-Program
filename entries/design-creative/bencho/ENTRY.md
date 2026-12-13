@@ -3,7 +3,7 @@ record_type: entry-record
 id: bencho
 name_zh: "Bencho 交互动效块与界面音效"
 name_en: "Bencho"
-summary_zh: "46 个可直接拷进项目的 React 交互动效块（悬停、拖拽、滑动、按压、输入、选择六类）配 24 个零素材合成的界面音效，一个单文件播放；无 npm 包，复制目录即用。"
+summary_zh: "四十余个可直接拷进项目的 React 交互动效块（悬停、拖拽、滑动、按压、输入、选择六类）配约 30 个零素材合成的界面音效，一个单文件播放；无 npm 包，复制目录即用（上游计数不一致：仓库描述为 41 块 / 24 音效，README 为 43 块 / 30 音效）。"
 summary_en: "46 interactive React blocks (hover, drag, swipe, press, type, select) plus 24 synthesized UI sounds in one zero-asset file: copy a folder, ship it."
 category: design-creative
 mode: install
@@ -15,15 +15,15 @@ homepage: https://bencho.dev
 repo: https://github.com/cabralorenzo/bencho
 tier: watch
 metrics:
-  stars: 87
-  pushed_at: "2026-11-03T20:28:07Z"
-  checked_at: "2026-11-06"
+  stars: 218
+  pushed_at: "2026-11-26T09:42:13Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["Bencho", "bencho.dev"]
 related: [shadcn-ui, animate-ui]
 risk_notes: "单人维护、创建约三周、无 release 与版本 tag、无 CI 与测试，升级需手动重拷目录；PR 实际不合并（仓库由 bencho.dev 生成，真源在站点），只能靠 Issue 反馈；免费 46 块属完整 MIT，站点上的 Pro 块另按 Bencho Pro 许可，Bencho 名称与 goat 商标、站点照片不在授权范围；beacon / plop 两个音效重建自第三方素材，依赖 framer-motion、lucide-react 等各自协议。"
 added_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-13"
 ---
 
 # Bencho 交互动效块与界面音效

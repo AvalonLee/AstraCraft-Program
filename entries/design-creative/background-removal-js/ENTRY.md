@@ -16,14 +16,14 @@ repo: https://github.com/imgly/background-removal-js
 docs_url: https://www.npmjs.com/package/@imgly/background-removal
 tier: standard
 metrics:
-  stars: 7360
-  pushed_at: "2025-07-18T12:56:39Z"
-  checked_at: "2026-10-29"
+  stars: 7400
+  pushed_at: "2026-12-04T09:16:28Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["imgly/background-removal-js", "@imgly/background-removal", "@imgly/background-removal-node"]
 risk_notes: "AGPL-3.0：闭源商业产品集成需按协议开源或向 IMG.LY 购买商业授权；默认从 IMG.LY 静态 CDN（staticimgly.com）拉取模型与 WASM（约 40–80MB），隐私敏感场景应自托管资产并配置 publicPath；浏览器端推理在低端设备上较慢。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # Background Removal JS 浏览器端抠图库

@@ -15,15 +15,15 @@ homepage: https://www.bisheng.ai
 repo: https://github.com/dataelement/bisheng
 tier: standard
 metrics:
-  stars: 12131
-  pushed_at: "2026-11-06T11:43:59Z"
-  checked_at: "2026-11-06"
+  stars: 12593
+  pushed_at: "2026-12-13T12:05:45Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["BiSheng", "BISHENG", "bisheng"]
 related: [deepseek-ai-deepseek-harness, staffdeck]
 risk_notes: "部署资源门槛高（官方要求 CPU ≥ 8 核、RAM ≥ 32 GB，默认附带 ES / Milvus / Onlyoffice 等第三方组件）；首个注册用户自动成为系统 admin，公网暴露前必须先注册占位并改密；统计看板、SSO/LDAP、高可用部署等属商业版能力，README 明列开源版不含；官方部署与使用文档托管在飞书 wiki，部分页面需登录；高精度文档解析模型虽可免费私有化，但模型文件本身不在本仓库、需另行获取。"
 added_at: "2026-11-06"
-updated_at: "2026-11-06"
+updated_at: "2026-12-13"
 ---
 
 # BISHENG 企业级 Agent 平台

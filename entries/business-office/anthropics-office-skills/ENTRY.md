@@ -13,17 +13,17 @@ doc_languages: [en]
 license: LicenseRef-Anthropic-Source-Available
 homepage: https://github.com/anthropics/skills
 repo: https://github.com/anthropics/skills
-tier: standard
+tier: watch
 metrics:
-  stars: 184254
-  pushed_at: "2026-10-09T18:45:52Z"
-  checked_at: "2026-10-28"
+  stars: 207638
+  pushed_at: "2026-12-04T17:29:03Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [anthropics-office-skills, office-skills]
-risk_notes: 上游 README 明示 docx/pdf/pptx/xlsx 四个技能为 source-available（非开源），限制再分发；本仓库仅提供导航与安装指引。
+risk_notes: 上游 README 明示 docx/pdf/pptx/xlsx 四个技能为 source-available（非开源），限制再分发；仓库整体无 LICENSE 文件（GitHub 识别为 UNKNOWN，2026-12-13 复核），按「协议未声明默认观察」规范归 watch。本仓库仅提供导航与安装指引。
 added_at: "2026-08-10"
-updated_at: "2026-08-13"
+updated_at: "2026-12-13"
 ---
 
 # Anthropic Office 文档技能

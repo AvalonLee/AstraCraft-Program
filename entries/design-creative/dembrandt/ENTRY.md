@@ -15,15 +15,15 @@ homepage: https://dembrandt.com/
 repo: https://github.com/dembrandt/dembrandt
 tier: standard
 metrics:
-  stars: 3867
-  pushed_at: "2026-10-22T12:57:14Z"
-  checked_at: "2026-10-28"
+  stars: 4186
+  pushed_at: "2026-12-13T00:48:26Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: []
 risk_notes: MIT 许可可商用；首次使用必须运行 install-browser 安装 Playwright Chromium，否则报 browser engine not available；通过读取公开页面 DOM 计算样式工作，Canvas/WebGL 站点无法分析，暗色模式需显式 --dark-mode；默认仅终端输出，需 --save-output 才落盘。
 added_at: "2026-09-08"
-updated_at: "2026-09-08"
+updated_at: "2026-12-13"
 ---
 
 # Dembrandt 网站设计系统提取器

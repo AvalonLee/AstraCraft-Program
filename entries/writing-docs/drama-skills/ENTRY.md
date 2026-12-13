@@ -16,15 +16,15 @@ repo: https://github.com/zenstory-ai/drama-skills
 tier: standard
 featured: true
 metrics:
-  stars: 3434
-  pushed_at: "2026-10-20T19:23:14Z"
-  checked_at: "2026-10-28"
+  stars: 5711
+  pushed_at: "2026-12-09T07:38:45Z"
+  checked_at: "2026-12-13"
   archived: false
 related: []
 aliases: [短剧创作, 漫剧]
 risk_notes: MIT 可商用；需 Python 3.9+ 与 Agent 运行环境（Claude Code/Codex）；生产依赖外部 adapter（Seedance/GPT Image 2/MiniMax Music），供应商凭据不进入项目，需用户明确确认后才投产。
 added_at: "2026-08-26"
-updated_at: "2026-08-26"
+updated_at: "2026-12-13"
 ---
 
 # Drama Skills AI 短剧创作技能合集

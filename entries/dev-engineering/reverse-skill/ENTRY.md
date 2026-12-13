@@ -16,14 +16,14 @@ repo: https://github.com/zhaoxuya520/reverse-skill
 docs_url: https://reverse.apivix.com/docs/
 tier: standard
 metrics:
-  stars: 43696
-  pushed_at: "2026-09-22T06:43:21Z"
-  checked_at: "2026-10-29"
+  stars: 46167
+  pushed_at: "2026-11-14T13:59:55Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: ["逆向技能路由包", "Cybersecurity Skills Router"]
 risk_notes: "双用途安全能力：仅限授权目标——工作流强制先经 case-init / scope.md 登记授权范围与网络档位才可对目标动手；工具链自举需本地备有 Java / Node.js / Python 及相应安全工具；路由核心以 PowerShell 为主（Windows 主场，Ubuntu 经 CI 覆盖）；上游 2026-09 起推送放缓。"
 added_at: "2026-10-29"
-updated_at: "2026-10-29"
+updated_at: "2026-12-13"
 ---
 
 # reverse-skill 安全技能路由包

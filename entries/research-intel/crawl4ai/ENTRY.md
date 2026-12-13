@@ -3,7 +3,7 @@ record_type: entry-record
 id: crawl4ai
 name_zh: "Crawl4AI LLM 友好爬虫"
 name_en: "Crawl4AI"
-summary_zh: "GitHub 最多 star 的开源 LLM 友好爬虫：网页 → 干净的 LLM-ready Markdown（Fit Markdown 启发式去噪）；异步浏览器池、深度爬取 + 崩溃恢复 + prefetch 加速；CLI + Docker 部署、爬取零 API Key。"
+summary_zh: "GitHub star 最多的开源 LLM 友好爬虫：网页 → 干净的 LLM-ready Markdown（Fit Markdown 启发式去噪），异步浏览器池、深度爬取 + 崩溃恢复 + prefetch；本仓是 Apache-2.0 的核心爬虫（Crawl4AI Cloud 托管服务即由它驱动），可自托管跑 CLI / Docker，也能改用官方托管 API（每月 1000 免费额度）。"
 summary_en: "The most-starred open-source LLM-friendly web crawler: pages to clean LLM-ready Markdown with fit-markdown filtering, deep crawl with crash recovery, prefetch discovery, and CLI + Docker deployment."
 category: research-intel
 mode: connect
@@ -15,14 +15,14 @@ homepage: https://crawl4ai.com
 repo: https://github.com/unclecode/crawl4ai
 tier: core
 metrics:
-  stars: 86413
-  pushed_at: "2026-10-26T13:15:13Z"
-  checked_at: "2026-10-28"
+  stars: 88935
+  pushed_at: "2026-11-30T11:27:36Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [crawl4ai, Crawl4AI]
-risk_notes: "v0.9.3 为安全修复版（关闭任意文件写入 / SSRF / DoS / XSS 等协调披露公告 + 33 个 bug 修复），建议始终使用最新版；Docker API server 从 v0.9.0 起默认开启认证并绑定 loopback，公网部署需配置 token 和反向代理；LLM 提取功能需配置 API Key（爬取本身零 Key）。"
+risk_notes: "上游已把 Crawl4AI Cloud（托管爬取 / 抽取 / 搜索 API，每月 1000 免费额度）放在 README 首位推广，本仓是驱动该服务的 Apache-2.0 核心爬虫——自托管与用云服务是两条路，云侧按其后端条款与额度计费、数据会经过第三方，自托管则自行承担浏览器与代理成本。v0.9.3 为安全修复版（关闭任意文件写入 / SSRF / DoS / XSS 等协调披露公告 + 33 个 bug 修复），建议始终使用最新版；Docker API server 从 v0.9.0 起默认开启认证并绑定 loopback，公网部署需配置 token 和反向代理；LLM 提取功能需配置 API Key（爬取本身零 Key）。"
 added_at: "2026-09-05"
-updated_at: "2026-09-05"
+updated_at: "2026-12-13"
 ---
 
 # Crawl4AI LLM 友好爬虫

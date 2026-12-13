@@ -15,14 +15,14 @@ homepage: https://www.mausbot.com/
 repo: https://github.com/milind-soni/OpenMausBot
 tier: standard
 metrics:
-  stars: 23430
-  pushed_at: "2026-11-16T01:22:28Z"
-  checked_at: "2026-11-16"
+  stars: 32152
+  pushed_at: "2026-12-13T12:21:26Z"
+  checked_at: "2026-12-13"
   archived: false
 aliases: [openmausbot, OpenMausBot, MausBot, OpenGrokBot]
 risk_notes: "早期版本（2026-08 创建，v0.1.x）：Ubuntu 版为 beta、Wayland 下禁用本机控制，Windows 安装包未签名（SmartScreen 提示未知发布者）；不自带模型，必须已装并登录 claude / codex / grok CLI 或用自带 Key；云电脑（Boat）试用后付费，Composio 与托管语音各有账号与条款，模型用量按你的订阅 / Key 计费；Bot 可控制本机（需显式开启），务必保留审批卡、不给不可信 Bot 开主机权限；打包桌面版用系统钥匙串加密供应商与服务密钥，但 CLI / 服务器模式的 config.json 以明文保存部分密钥（0600），引擎 Key 与 MCP header 也可能落在 config.json；许可证 Apache-2.0，但 enterprise/ 目录为另行授权的 source-available；与 xAI / Meta / OpenAI / Manus 无关联，也无任何代币。"
 added_at: "2026-11-16"
-updated_at: "2026-11-16"
+updated_at: "2026-12-13"
 ---
 
 # OpenMausBot 多 Bot 桌面 Agent 工作台

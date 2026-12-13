@@ -1524,20 +1524,6 @@
       "pushed_at": "2026-12-12T15:42:04Z",
       "stars": 43540
     },
-    "agent-skills-spec": {
-      "repo": "https://github.com/anthropics/skills",
-      "head_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "status": "needs-review",
-      "health_score": 75,
-      "max_tier": "standard",
-      "issues": [
-        "E_LICENSE_UNKNOWN"
-      ],
-      "archived": false,
-      "license": "UNKNOWN",
-      "pushed_at": "2026-12-04T17:29:03Z",
-      "stars": 207638
-    },
     "cangjie-skill": {
       "repo": "https://github.com/kangarooking/cangjie-skill",
       "head_sha": "a28de55ba881b9928956a55048f743f7a9e3b23e",
@@ -1661,21 +1647,6 @@
       "license": "MIT",
       "pushed_at": "2026-12-07T09:22:48Z",
       "stars": 60440
-    },
-    "mediacrawler": {
-      "repo": "https://github.com/nanmicoder/mediacrawler",
-      "head_sha": "f5a0e810fe2d53da6a12c929357883d41baced4c",
-      "status": "needs-review",
-      "health_score": 5,
-      "max_tier": "blocked",
-      "issues": [
-        "E_REPO_ARCHIVED",
-        "E_LICENSE_UNKNOWN"
-      ],
-      "archived": true,
-      "license": "UNKNOWN",
-      "pushed_at": "2026-12-08T10:03:09Z",
-      "stars": 72012
     },
     "microsoft-rd-agent": {
       "repo": "https://github.com/microsoft/rd-agent",

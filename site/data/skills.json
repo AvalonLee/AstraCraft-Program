@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "261213i",
-  "generated_at": "2026-12-13T15:12:45Z",
-  "count": 143,
+  "dataset_version": "261213j",
+  "generated_at": "2026-12-13T15:18:44Z",
+  "count": 141,
   "modes": [
     {
       "value": "install",
@@ -1402,22 +1402,23 @@
     },
     {
       "id": "anthropics-office-skills",
-      "name_zh": "Anthropic Office 文档技能",
-      "name_en": "Anthropic Office Document Skills",
-      "summary_zh": "Anthropic 官方维护的文档处理技能集合——docx 生成编辑、pdf 读写合并、pptx 演示稿、xlsx 表格。生产级实现，但 source-available 非开源，本仓库仅链接不转载。",
-      "summary_en": "Anthropic's official document-processing skills: docx generation/editing, pdf read/merge, pptx slides, xlsx spreadsheets. Source-available, not open source — linked, not vendored.",
+      "name_zh": "Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范）",
+      "name_en": "anthropics/skills — Official Agent Skills & Document Skills",
+      "summary_zh": "Anthropic 官方 Agent Skills 仓库，两个消费面合为一条：document-skills 四件套（docx 生成编辑 / pdf 读写合并 / pptx 演示稿 / xlsx 表格）生产级可安装；同仓与规范页定义了 SKILL.md 结构与按需三级加载的开放技能格式。source-available 非开源，仅链接不转载。",
+      "summary_en": "Anthropic's official Agent Skills repo: installable document skills (docx, pdf, pptx, xlsx) plus the SKILL.md structure and on-demand loading defined by the Agent Skills spec.",
       "category_dir": "business-office",
       "category_name": "商业与办公",
       "mode": "install",
       "mode_label": "装进 Agent",
       "tags": [
-        "document-generation",
         "office",
+        "document-generation",
         "docx",
         "pdf",
         "pptx",
         "xlsx",
-        "claude-code"
+        "agent-skills",
+        "skill-md"
       ],
       "languages": [
         "markdown",
@@ -1433,19 +1434,26 @@
       "tier": "watch",
       "tier_label": "观察",
       "featured": false,
-      "related": [],
+      "related": [
+        "officecli",
+        "toolknit-desktop"
+      ],
       "aliases": [
         "anthropics-office-skills",
-        "office-skills"
+        "office-skills",
+        "Agent Skills 规范",
+        "agent-skills-spec",
+        "Agent Skills Specification",
+        "agentskills"
       ],
-      "risk_notes": "上游 README 明示 docx/pdf/pptx/xlsx 四个技能为 source-available（非开源），限制再分发；仓库整体无 LICENSE 文件（GitHub 识别为 UNKNOWN，2026-12-13 复核），按「协议未声明默认观察」规范归 watch。本仓库仅提供导航与安装指引。",
+      "risk_notes": "两个消费面合并为一条（2026-12-13）：原 business-office/anthropics-office-skills 与 meta-skillcraft/agent-skills-spec 指向同一上游仓库，按「重复收录」规范合并，后者内容并入本条目。协议为 source-available（非开源）：README 明示 docx / pdf / pptx / xlsx 四个技能限制再分发，仅可本地克隆自用，不得转载进公开仓库；仓库整体无根 LICENSE 文件（GitHub 识别为 UNKNOWN，2026-12-13 复核），按「协议未声明默认观察」规范归 watch。同仓其他技能（如 skill-creator、algorithmic-art 等）多为 Apache-2.0，许可与原四件套不同，取用前逐个确认。技能规范本身是活的标准，官方页 https://agentskills.io/specification 始终最新，本仓库刻意不冻结副本；规范页与仓库均未标注许可证，引用前自行确认授权。本仓库不包含该项目的任何源码，仅提供导航与安装指引。",
       "added_at": "2026-08-10",
       "updated_at": "2026-12-13",
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 207638,
       "checked_at": "2026-12-13T15:09:41Z",
-      "quickstart": "# 仅克隆文档技能子目录（稀疏检出，体积小）\ngit clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/office-skills\ncd /tmp/office-skills\ngit sparse-checkout set skills/document-skills\n\n# 然后将所需技能目录复制到你的 agent 的 skills 目录（仅本地使用）\ncp -r skills/document-skills/* ~/.claude/skills/",
+      "quickstart": "# 稀疏检出文档技能子目录（体积小）\ngit clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/office-skills\ncd /tmp/office-skills\ngit sparse-checkout set skills/document-skills\n\n# 复制到你的 agent 技能目录（仅本地使用，勿再分发）\ncp -r skills/document-skills/* ~/.claude/skills/",
       "detail_url": "skills/anthropics-office-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/anthropics-office-skills/ENTRY.md"
     },
@@ -5876,52 +5884,6 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/wshobson-agents/ENTRY.md"
     },
     {
-      "id": "agent-skills-spec",
-      "name_zh": "Agent Skills 规范",
-      "name_en": "Agent Skills Specification",
-      "summary_zh": "Anthropic 发起、社区共建的开放智能体技能格式标准，定义 SKILL.md 结构与按需三级加载机制。作为活的标准，本仓库始终指向官方最新版。",
-      "summary_en": "Open standard for agent skills (by Anthropic, community-driven) defining the SKILL.md structure and on-demand loading. Kept pointing to the live official spec.",
-      "category_dir": "meta-skillcraft",
-      "category_name": "技能工程",
-      "mode": "read",
-      "mode_label": "阅读参考",
-      "tags": [
-        "agent-skills",
-        "skill-md",
-        "spec",
-        "standard",
-        "interoperability"
-      ],
-      "languages": [
-        "markdown"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "UNKNOWN",
-      "license_bucket": "unknown",
-      "homepage": "https://agentskills.io/specification",
-      "repo": "https://github.com/anthropics/skills",
-      "tier": "watch",
-      "tier_label": "观察",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "Agent Skills Specification",
-        "agentskills"
-      ],
-      "risk_notes": "规范是活的标准，本仓库刻意不冻结副本，始终指向官方最新版；规范页与 GitHub 仓库均未标注许可证（2026-12-13 复核仍为 UNKNOWN），按「协议未声明默认观察」规范归 watch，引用前请自行确认授权。另注：本条目与 business-office/anthropics-office-skills 指向同一上游仓库（anthropics/skills），二者按「文档技能」与「格式规范」两个消费面分别收录，若后续合并请以维护者裁定为准。",
-      "added_at": "2026-08-10",
-      "updated_at": "2026-12-13",
-      "verification_status": "needs-review",
-      "health_score": 75,
-      "stars": 207638,
-      "checked_at": "2026-12-13T15:09:41Z",
-      "quickstart": "# 在线阅读（推荐，始终最新）：\n#   https://agentskills.io/specification\n\n# 如需本地离线快照（个人阅读用，勿回传本仓库）：\ngit clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/agent-skills-spec\ncd /tmp/agent-skills-spec\ngit sparse-checkout set spec",
-      "detail_url": "skills/agent-skills-spec.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/meta-skillcraft/agent-skills-spec/ENTRY.md"
-    },
-    {
       "id": "cangjie-skill",
       "name_zh": "Cangjie Skill 内容蒸馏为 Agent Skill",
       "name_en": "Cangjie Skill",
@@ -6240,8 +6202,8 @@
       "tier_label": "常规",
       "featured": false,
       "related": [
-        "mediacrawler",
-        "sherlock"
+        "sherlock",
+        "crawl4ai"
       ],
       "aliases": [
         "creatorhub",
@@ -6395,53 +6357,6 @@
       "quickstart": "git clone --depth 1 https://github.com/K-Dense-AI/scientific-agent-skills.git\ncd scientific-agent-skills",
       "detail_url": "skills/k-dense-ai-scientific-agent-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/k-dense-ai-scientific-agent-skills/ENTRY.md"
-    },
-    {
-      "id": "mediacrawler",
-      "name_zh": "MediaCrawler 自媒体爬虫",
-      "name_en": "MediaCrawler",
-      "summary_zh": "【已永久停止维护，全部历史代码已删除，不可再安装使用】原为多平台自媒体数据采集工具：小红书 / 抖音 / 快手 / B 站 / 微博 / 贴吧 / 知乎的关键词搜索、帖子详情、二级评论与创作者主页采集，基于 Playwright 保留登录态、CDP 模式复用已有 Chrome 降低风控。现仅存导航与史料价值。",
-      "summary_en": "Multi-platform social media crawler: keyword search, post detail, nested comments, and creator pages across Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Tieba, and Zhihu via Playwright automation.",
-      "category_dir": "research-intel",
-      "category_name": "研究与信息获取",
-      "mode": "connect",
-      "mode_label": "接入 Agent",
-      "tags": [
-        "social-media",
-        "web-crawler",
-        "ai-agent"
-      ],
-      "languages": [
-        "python",
-        "javascript"
-      ],
-      "doc_languages": [
-        "zh",
-        "en",
-        "es"
-      ],
-      "license": "LicenseRef-NC-Learning",
-      "license_bucket": "commercial",
-      "homepage": "https://github.com/NanmiCoder/MediaCrawler",
-      "repo": "https://github.com/NanmiCoder/MediaCrawler",
-      "tier": "watch",
-      "tier_label": "观察",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "MediaCrawler",
-        "media-crawler"
-      ],
-      "risk_notes": "**上游已永久停止维护并删除全部历史代码（2026-12-13 核验：仓库已归档，README 仅剩「该项目已永久停止维护，所有历史代码已彻底删除」）**——本项目不可再安装使用，本条目仅存导航与史料价值，新项目请勿据此上手指南操作（原 clone / 安装指令必然失败）。许可证为 NON-COMMERCIAL LEARNING LICENSE 1.1：仅限学习研究，禁止商用和大规模爬取；上游免责声明与中国爬虫违法案例库仍具参考意义，同类替代请先评估合规。MediaCrawlerPro 为付费闭源版本，本条目只覆盖原开源版。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-13",
-      "verification_status": "needs-review",
-      "health_score": 5,
-      "stars": 72012,
-      "checked_at": "2026-12-13T15:09:41Z",
-      "quickstart": "cd MediaCrawler\nuv sync\n\n# 仅 Playwright 标准模式需要\nuv run playwright install",
-      "detail_url": "skills/mediacrawler.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/mediacrawler/ENTRY.md"
     },
     {
       "id": "microsoft-rd-agent",

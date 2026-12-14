@@ -16,6 +16,7 @@
 
 ### 发布
 
+- **发布（2026-12-14）**：评级调整批次经 PR #112 合入 `dev`、PR #113 发往 `main`；线上站点由 `deploy.yml` 自动发布（run 成功，`generated_at 2026-12-14T01:05:40Z`）。数据版本 `261214a`、共 **141** 条，`agent-infra/orca` 升 **主推（core）**，`research-intel/creatorhub` 维持常规（standard）。注：GitHub Pages 对 `data/*.json` 设 `Cache-Control: max-age=600`，发版后最多约 10 分钟仍可能读到旧版，核验请带 cache-buster 参数。
 - **发布（2026-12-13）**：本日累计批次（新增 6 条 `sculta` / `vibe-knowledge-film` / `huashu-art-motion` / `vibe-knowledge` / `hypit` / `fishbone`，`creatorhub` 与 `design-studio` 重写更新，143 条全量上游核验刷新，`mediacrawler` 下架，`agent-skills-spec` 并入 `anthropics-office-skills`）经 PR #105–#109 合入 `dev`、PR #110 发往 `main`；线上站点由 `deploy.yml` 自动发布，数据版本 `261213j`，共 141 条。
 - **发布（2026-12-12）**：3 个新条目（gamefactory-3a / OpenBot / Orca）经 PR #102 合入 `dev`、PR #103 发往 `main`；线上站点由 `deploy.yml` 自动发布，数据版本 `261203b`，共 137 条。同批发版附带 `docs/HANDOVER.md` 入库（交接快照由 105 条 / `261029e` 更新到 137 条 / `261203b`）。
 

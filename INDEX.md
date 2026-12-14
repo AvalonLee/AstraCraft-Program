@@ -46,7 +46,7 @@ AstraCraft Program（天工计划）全部收录条目的交叉检索表。七�
 | ⚠️ | [OpenBot 本地优先多 Agent 桌面工作台](entries/agent-infra/openbot/ENTRY.md) | Agent 基础设施 | 部署运行 | PolyForm-Noncommercial-1.0.0 | 常规 | 本地优先的多 Agent 桌面工作台：每个 Agent 独立工作区与持久会话，经 ACP 接管 Codex、Claude Code、Grok、OpenCode、Gemini、Cursor、Kimi 等 CLI；带 FIFO 队列、Agent 间消息、共享频道、内嵌浏览器与 Computer Use，另有 Linux 服务器、Docker 与 Nix 部署形态。 |
 | ⚠️ | [OpenMausBot 多 Bot 桌面 Agent 工作台](entries/agent-infra/openmausbot/ENTRY.md) | Agent 基础设施 | 部署运行 | Apache-2.0 | 常规 | 开源版 Grok Bot：像聊天软件一样管理一队 AI Agent，每个 Bot 有自己的模型、人格、记忆与一台虚拟机；底层跑你本机已登录的 Claude / Codex / Grok CLI，数据留在 ~/.openmausbot，敏感操作先弹审批卡，可通过 Composio 接 500+ 应用。 |
 | ⚠️ | [AutoSwarm 多 Agent 统一协作平台（原 OpenOPC）](entries/agent-infra/openopc/ENTRY.md) | Agent 基础设施 | 部署运行 | MIT | 常规 | 港大 HKUDS 出品，把碎片化异构 Agent 统一成一支协作团队：按能力挑 Agent、共享上下文与记忆、并行执行、验证并综合结果；可调 Codex / Claude Code / Cursor / Kimi Code 等 13 种引擎，另有 AutoSwarm Desk 桌面端（Windows / macOS）。 |
-| ⚠️ | [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | Agent 基础设施 | 部署运行 | MIT | 常规 | 在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。 |
+| ★ ⚠️ | [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | Agent 基础设施 | 部署运行 | MIT | 主推 | 在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。 |
 | ⚠️ | [PilotDeck 任务型 Agent 生产力平台](entries/agent-infra/pilotdeck/ENTRY.md) | Agent 基础设施 | 部署运行 | AGPL-3.0 | 常规 | OpenBMB 与清华 THUNLP 等联合开源的 Agent 生产力平台：以 WorkSpace 隔离文件、记忆与技能，主打白盒可追溯记忆、按任务难度智能路由降本与后台常驻执行；自带 Web UI / CLI / IM 前端，原生支持 MCP，可本地一键安装或 Docker 自托管。 |
 | ⚠️ | [Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎](entries/agent-infra/sculta/ENTRY.md) | Agent 基础设施 | 接入 Agent | GPL-3.0 | 观察 | 纯 Rust 无头 3D 实体建模引擎（原生约 1.7 MB / WASM 约 0.8 MB），定位为 headless Blender 的轻量替代：声明式 Sculta-Pipe 管道语言配语义选择器，严格水密流形布尔、B-rep STEP 与 GLB / 3MF / STL 导出，零 GPU 四视图 PNG 与矢量工程蓝图，另带 MCP 服务与 CLI。 |
 | ⚠️ | [StaffDeck 企业数字员工平台](entries/agent-infra/staffdeck/ENTRY.md) | Agent 基础设施 | 部署运行 | Apache-2.0 | 常规 | OpenBMB 开源的企业数字员工平台：把业务经验、SOP、决策标准与知识库沉淀为可持续运行的数字员工，支持状态机流程、文档感知检索、MCP/HTTP 工具执行、长期记忆与审计。 |
@@ -364,7 +364,7 @@ AstraCraft Program（天工计划）全部收录条目的交叉检索表。七�
 | ⚠️ | [OpenBot 本地优先多 Agent 桌面工作台](entries/agent-infra/openbot/ENTRY.md) | 部署运行 | PolyForm-Noncommercial-1.0.0 | 本地优先的多 Agent 桌面工作台：每个 Agent 独立工作区与持久会话，经 ACP 接管 Codex、Claude Code、Grok、OpenCode、Gemini、Cursor、Kimi 等 CLI；带 FIFO 队列、Agent 间消息、共享频道、内嵌浏览器与 Computer Use，另有 Linux 服务器、Docker 与 Nix 部署形态。 |
 | ⚠️ | [OpenMausBot 多 Bot 桌面 Agent 工作台](entries/agent-infra/openmausbot/ENTRY.md) | 部署运行 | Apache-2.0 | 开源版 Grok Bot：像聊天软件一样管理一队 AI Agent，每个 Bot 有自己的模型、人格、记忆与一台虚拟机；底层跑你本机已登录的 Claude / Codex / Grok CLI，数据留在 ~/.openmausbot，敏感操作先弹审批卡，可通过 Composio 接 500+ 应用。 |
 | ⚠️ | [AutoSwarm 多 Agent 统一协作平台（原 OpenOPC）](entries/agent-infra/openopc/ENTRY.md) | 部署运行 | MIT | 港大 HKUDS 出品，把碎片化异构 Agent 统一成一支协作团队：按能力挑 Agent、共享上下文与记忆、并行执行、验证并综合结果；可调 Codex / Claude Code / Cursor / Kimi Code 等 13 种引擎，另有 AutoSwarm Desk 桌面端（Windows / macOS）。 |
-| ⚠️ | [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | 部署运行 | MIT | 在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。 |
+| ★ ⚠️ | [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | 部署运行 | MIT | 在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。 |
 | ⚠️ | [PilotDeck 任务型 Agent 生产力平台](entries/agent-infra/pilotdeck/ENTRY.md) | 部署运行 | AGPL-3.0 | OpenBMB 与清华 THUNLP 等联合开源的 Agent 生产力平台：以 WorkSpace 隔离文件、记忆与技能，主打白盒可追溯记忆、按任务难度智能路由降本与后台常驻执行；自带 Web UI / CLI / IM 前端，原生支持 MCP，可本地一键安装或 Docker 自托管。 |
 | ⚠️ | [Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎](entries/agent-infra/sculta/ENTRY.md) | 接入 Agent | GPL-3.0 | 纯 Rust 无头 3D 实体建模引擎（原生约 1.7 MB / WASM 约 0.8 MB），定位为 headless Blender 的轻量替代：声明式 Sculta-Pipe 管道语言配语义选择器，严格水密流形布尔、B-rep STEP 与 GLB / 3MF / STL 导出，零 GPU 四视图 PNG 与矢量工程蓝图，另带 MCP 服务与 CLI。 |
 | ⚠️ | [StaffDeck 企业数字员工平台](entries/agent-infra/staffdeck/ENTRY.md) | 部署运行 | Apache-2.0 | OpenBMB 开源的企业数字员工平台：把业务经验、SOP、决策标准与知识库沉淀为可持续运行的数字员工，支持状态机流程、文档感知检索、MCP/HTTP 工具执行、长期记忆与审计。 |
@@ -684,7 +684,7 @@ star 数不参与收录判断，仅作为排序维度。`—` 表示尚未采集
 | [Vibe 知识大赏知识短片管线（44 套风格）](entries/design-creative/vibe-knowledge/ENTRY.md) | 2026-12-13 | 2026-12-13 |
 | [Vibe 知识大赏短片 Skill（夜曲 / 寓言双画风）](entries/design-creative/vibe-knowledge-film/ENTRY.md) | 2026-12-13 | 2026-12-13 |
 | [OpenBot 本地优先多 Agent 桌面工作台](entries/agent-infra/openbot/ENTRY.md) | 2026-12-03 | 2026-12-13 |
-| [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | 2026-12-03 | 2026-12-13 |
+| [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | 2026-12-03 | 2026-12-14 |
 | [3AGameFactory 3A 游戏生成技能与资产框架](entries/design-creative/gamefactory-3a/ENTRY.md) | 2026-11-17 | 2026-12-13 |
 | [FreeToken 边缘 MoE 推理引擎](entries/agent-infra/freetoken/ENTRY.md) | 2026-11-16 | 2026-12-13 |
 | [Lightpanda 轻量无头浏览器](entries/agent-infra/lightpanda/ENTRY.md) | 2026-11-16 | 2026-12-13 |
@@ -702,4 +702,4 @@ star 数不参与收录判断，仅作为排序维度。`—` 表示尚未采集
 
 ---
 
-由 `scripts/gen_index.py` 生成 · 最后更新 2026-12-13 · 共 141 个条目
+由 `scripts/gen_index.py` 生成 · 最后更新 2026-12-14 · 共 141 个条目

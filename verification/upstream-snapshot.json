@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:13:47Z",
+  "generated_at": "2026-12-17T06:33:52Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -1859,6 +1859,66 @@
       "license": "MIT",
       "pushed_at": "2026-11-30T17:25:54Z",
       "stars": 774
+    },
+    "freehand": {
+      "repo": "https://github.com/microsoft/freehand",
+      "head_sha": "f0e2395f46d07c3b55b51c285fd200db9df9979c",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-12-17T02:05:02Z",
+      "stars": 12675
+    },
+    "headroom": {
+      "repo": "https://github.com/headroomlabs-ai/headroom",
+      "head_sha": "b6d4a3a5cbac75f71444a94b66939898039673ec",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T01:58:58Z",
+      "stars": 82194
+    },
+    "guard-skills": {
+      "repo": "https://github.com/amelnagdy/guard-skills",
+      "head_sha": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-11-24T09:14:20Z",
+      "stars": 1345
+    },
+    "skillspector": {
+      "repo": "https://github.com/nvidia/skillspector",
+      "head_sha": "9b16090a258992b6aa519e7a7ef89cce76d14ff3",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-16T23:55:16Z",
+      "stars": 29907
+    },
+    "learn-from-materials": {
+      "repo": "https://github.com/dmoshehun-prog/learn-from-materials",
+      "head_sha": "f8849746d85c5ebe8556fdb8f388783ac7483c8b",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-10-19T16:34:57Z",
+      "stars": 1646
     }
   }
 }

@@ -128,6 +128,14 @@
       "evidence_sha": "08ad298cc277d43af6caa1df8218fd4d9d86b5bf",
       "reviewed_at": "2026-10-28",
       "evidence": "https://github.com/tencent/weknora/blob/dacb9c2643bdfe7b3f95e0d96e1584513b27f3a2/LICENSE"
+    },
+    "mifblender": {
+      "license": "LicenseRef-MifBlender-Source-Available-1.0",
+      "head_sha": "3c96a6b52fff2f8da6a90965b7cae5c03872654f",
+      "evidence_path": "LICENSE.txt",
+      "evidence_sha": "978960274c0673dbd6384d19d83759519377e73e",
+      "reviewed_at": "2026-12-17",
+      "evidence": "https://github.com/mifsopo1/MifBlender/blob/3c96a6b52fff2f8da6a90965b7cae5c03872654f/LICENSE.txt"
     }
   }
 }

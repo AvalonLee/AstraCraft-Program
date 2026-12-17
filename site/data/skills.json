@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "261214a",
-  "generated_at": "2026-12-14T01:02:35Z",
-  "count": 141,
+  "dataset_version": "261217b",
+  "generated_at": "2026-12-17T06:34:16Z",
+  "count": 150,
   "modes": [
     {
       "value": "install",
@@ -103,7 +103,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1441,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/0xsline/awesome-deepseek-harness.git\ncd awesome-deepseek-harness",
       "detail_url": "skills/0xsline-awesome-deepseek-harness.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/0xsline-awesome-deepseek-harness/ENTRY.md"
@@ -158,7 +158,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 29281,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/yikart/AiToEarn.git\ncd AiToEarn\ndocker compose up -d",
       "detail_url": "skills/aitoearn.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/aitoearn/ENTRY.md"
@@ -202,7 +202,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 246,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/awesome-dsh-plugin/dsh-find-plugin.git\ncd dsh-find-plugin",
       "detail_url": "skills/awesome-dsh-plugin-dsh-find-plugin.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/awesome-dsh-plugin-dsh-find-plugin/ENTRY.md"
@@ -255,7 +255,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 12593,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/dataelement/bisheng.git\ncd bisheng/docker\ndocker compose -f docker-compose.yml -p bisheng up -d",
       "detail_url": "skills/bisheng.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/bisheng/ENTRY.md"
@@ -306,7 +306,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 123361,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "uv add browser-use\nbrowser-use skill install",
       "detail_url": "skills/browser-use.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/browser-use/ENTRY.md"
@@ -353,7 +353,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 126496,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 小石头：skill（30+ Agent）\nnpx skills add JuliusBrussee/caveman\n\n# 大石头：本地代理（Node.js 22.13+）\nnpm install -g @caveman-ai/cli && caveman setup --install\ncaveman claude        # 或 codex · gemini · aider · kilo · qwen · opencode · hermes · openclaw · pi",
       "detail_url": "skills/caveman.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/caveman/ENTRY.md"
@@ -404,7 +404,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 15824,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 从 GitHub Releases 下载桌面端安装包\n# macOS / Windows / Linux：https://github.com/NanmiCoder/cc-haha/releases",
       "detail_url": "skills/cc-haha.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/cc-haha/ENTRY.md"
@@ -459,7 +459,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 160886,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# macOS（Homebrew，代码签名公证）\nbrew install --cask cc-switch\n\n# Arch Linux（paru）\nparu -S cc-switch-bin",
       "detail_url": "skills/cc-switch.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/cc-switch/ENTRY.md"
@@ -502,7 +502,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 8974,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/ccch1mneyyy/dsh-TUI.git\ncd dsh-TUI",
       "detail_url": "skills/ccch1mneyyy-dsh-tui.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/ccch1mneyyy-dsh-tui/ENTRY.md"
@@ -548,7 +548,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 3598,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 克隆并安装依赖\ngit clone --depth 1 https://github.com/chuspeeism/dashi-taskboard.git /tmp/codex-taskboard\ncd /tmp/codex-taskboard\nnpm install\nnpm run build\nnpm start\n# 打开 http://127.0.0.1:47823 ，SQLite 库位于 .data/taskboard.sqlite",
       "detail_url": "skills/codex-taskboard.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/codex-taskboard/ENTRY.md"
@@ -600,7 +600,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 33661,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# Windows：CodexPlusPlus-*-windows-x64-setup.exe\n# macOS Intel：CodexPlusPlus-*-macos-x64.dmg\n# macOS Apple Silicon：CodexPlusPlus-*-macos-arm64.dmg",
       "detail_url": "skills/codexplusplus.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/codexplusplus/ENTRY.md"
@@ -643,7 +643,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 294320,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/deepseek-ai/deepseek-harness.git\ncd deepseek-harness",
       "detail_url": "skills/deepseek-ai-deepseek-harness.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/deepseek-ai-deepseek-harness/ENTRY.md"
@@ -693,7 +693,7 @@
       "verification_status": "needs-review",
       "health_score": 30,
       "stars": 1828,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 源码构建（需要 Node.js 与 npm）\ngit clone https://github.com/zhu1090093659/deepseek-pp.git\ncd deepseek-pp\nnpm install\nnpm run build",
       "detail_url": "skills/deepseek-pp.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/deepseek-pp/ENTRY.md"
@@ -736,10 +736,116 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 14634,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/dsh-market/dsh-market.git\ncd dsh-market",
       "detail_url": "skills/dsh-market-dsh-market.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/dsh-market-dsh-market/ENTRY.md"
+    },
+    {
+      "id": "freefall",
+      "name_zh": "Freefall 语音与屏幕 Agent（macOS）",
+      "name_en": "Freefall — Voice & Screen Agent for macOS",
+      "summary_zh": "开源版 OpenAI Skydive 替代：对着 Mac 说话，它看屏幕、挪光标并替你点击输入。任意模型（OpenAI / Anthropic / Gemini / OpenRouter / 本地 Ollama / ChatGPT 订阅经 Codex CLI），规划模型逐行出指令、快决策模型判风险；发送、删除、付款与输密码前先确认，Esc 两次随时停。",
+      "summary_en": "Open-source OpenAI Skydive alternative for macOS: talk and it watches your screen, moves the pointer and clicks. Any model, one command per line streamed, risky steps gated by confirmation.",
+      "category_dir": "agent-infra",
+      "category_name": "Agent 基础设施",
+      "mode": "deploy",
+      "mode_label": "部署运行",
+      "tags": [
+        "ai-agent",
+        "computer-use",
+        "voice",
+        "mcp",
+        "desktop-app",
+        "local-first"
+      ],
+      "languages": [
+        "python",
+        "swift"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://freefall.run",
+      "repo": "https://github.com/walidboulanouar/freefall",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "browser-use",
+        "openbot",
+        "orca"
+      ],
+      "aliases": [
+        "Freefall",
+        "freefall-run"
+      ],
+      "risk_notes": "平台范围要先看清：主路线是 macOS 14+ 的 Apple Silicon，Intel Mac 明确不支持（v0.2.0 的 DMG 仅 Apple silicon）；Windows（未签名 MSI）与 Linux（X11 / Wayland 的 AppImage）只是 preview，官方自述仍需真机打磨。DMG 未用 Apple Developer ID 签名，首次打开要在 System Settings > 隐私与安全性点 Open Anyway；一键脚本 `curl ... | sh` 属远端脚本，执行前先读脚本与仓库。隐私面：运行期间会把屏幕帧、按住说话键时的语音与目标应用的辅助功能文本发给所选的模型供应商（无遥测，计时日志只落本机 runs/）；不想外传就设 Private mode（只读所选应用、其余涂黑）或改用本地模型（Ollama / LM Studio / vLLM）。代打风险：默认 Background 模式不动鼠标、可在别的应用里同时干活，Drive 模式须在设置中显式开启；发送邮件 / 删除 / 付款 / 输入凭据前会先询问，其余操作不逐条确认（可在 Settings > Safety 关闭全部确认，不建议）；按 Esc 两次（一秒内）随时停止，移动鼠标或打字可抢占，但 Background 模式下由用户自己判断。Live mode 是 preview，会持续把语音与约每秒一帧的屏幕流给实时模型，且 OpenAI Realtime 后端尚未对真实 API 验证；`freefall mcp` 的 HTTP 模式绑 127.0.0.1 并要求 bearer token，拿到令牌的客户端即可看屏与代操作，勿外泄。2026-12-15 才创建、两天即 20k star，当前 v0.2.0，接口与能力仍在快速变化。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 20690,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# 路线一：一键脚本（校验 SHA-256 后才安装，无需 sudo）\ncurl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh\n\n# 路线二：DMG 下载（首次打开需在 System Settings > 隐私与安全性点 Open Anyway）\n# https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg\n\n# 路线三：从源码构建（Python brain + Freefall.app 一条命令，无需 Xcode）\ngit clone https://github.com/walidboulanouar/freefall && cd freefall\nmake app                 # 频繁重建可用 make app-stable 固定签名，避免权限反复失效\nopen app/build/Freefall.app",
+      "detail_url": "skills/freefall.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/freefall/ENTRY.md"
+    },
+    {
+      "id": "freehand",
+      "name_zh": "Freehand 微软极简 Bash 编码 Agent 运行器",
+      "name_en": "Freehand — A Minimal Bash-Only Agent Harness",
+      "summary_zh": "微软研究院把「苦涩的教训」搬进 Agent harness：对前沿模型只给约 200 词运行说明、一个 bash 工具与自管上下文，另有上下文 / 成本 / 耗时仪表；五个基准 × 三个模型家族上得分最高、成本最低，附终端、Web 与桌面端。",
+      "summary_en": "Microsoft Research's minimal agent harness: a ~200-word runtime prompt, one bash tool, model-managed context and a token/cost/timer meter; top score, lowest cost on five benchmarks.",
+      "category_dir": "agent-infra",
+      "category_name": "Agent 基础设施",
+      "mode": "deploy",
+      "mode_label": "部署运行",
+      "tags": [
+        "ai-agent",
+        "cli",
+        "terminal-agent",
+        "agent-harness",
+        "prompt-engineering",
+        "codex"
+      ],
+      "languages": [
+        "python",
+        "typescript"
+      ],
+      "doc_languages": [
+        "en",
+        "zh"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://microsoft.github.io/FreeHand/",
+      "repo": "https://github.com/microsoft/FreeHand",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "orca",
+        "deepseek-ai-deepseek-harness",
+        "openbot"
+      ],
+      "aliases": [
+        "Freehand",
+        "FreeHand",
+        "microsoft-freehand"
+      ],
+      "risk_notes": "Alpha 阶段：2026-11-17 创建、两周冲到 12.7k star，接口与配置仍在变。安全模型必须先看清——**没有沙箱，也没有逐动作确认**：模型发出的命令以你的用户权限运行，可读写你的文件、网络、环境变量与凭据；上游建议对不信任代码用容器或 VM（docs/container.md）。数据面：无遥测，仅连接你选的模型服务与配置的 MCP（Web / 桌面端回复里公开网页链接会向 Google favicon 服务加载站点图标）；仓库内容视为不可信输入，AGENTS.md 与项目技能只在受信任目录加载。平台：仅 macOS 与 Linux（WSL2 可跑 CLI 与 Web），原生 Windows「coming soon」；桌面端为 beta，macOS / Linux 预览安装包未签名（macOS 需 `xattr -cr` 清隔离属性），Linux 桌面端仅 x64。基准均为上游自测（五基准 × GPT-6-astra / Claude Opus 5.5 / Gemini 4 Carbon 共 11 组配置，称比一线 harness 高 5.1 分、成本低 45%），论文 arXiv:2612.02442 与代码未独立复现；作者明确只对前沿模型有优势——弱模型（GPT-6 Sol、Sonnet 5.5、DeepSeek V4.1 Flash）下 Codex / Claude Code / DeepSeek Harness 反而更高分。模型需自备：ChatGPT Plus/Pro 订阅登录，或 API Key 接 OpenAI / Anthropic / Bedrock / Azure / Vertex / GitHub Copilot（实验）/ 任意 OpenAI 兼容网关，费用自负。自动压缩默认关闭（由模型自管上下文，可选开启），实现改编自 pi；`freehand acp` 经 ACP 暴露给编辑器，另有桌面端与 Web UI。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 12675,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# 路线一：官方一键脚本（自动装 uv 与独立 Python 3.12；执行前先读脚本）\ncurl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh\n\n# 路线二：PyPI\npip install freehand-ai\n# 或：uv tool install --python 3.13 freehand-ai\nfreehand update            # 之后升级\n\n# 路线三：从仓库装成独立工具\ngit clone https://github.com/microsoft/FreeHand.git && cd FreeHand\nuv sync --extra dev\nuv run pyflakes src tests && uv run pytest -q",
+      "detail_url": "skills/freehand.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/freehand/ENTRY.md"
     },
     {
       "id": "freetoken",
@@ -784,10 +890,63 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 17981,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：桌面应用（内置引擎与 GUI，Windows / Linux）\n# 下载：https://www.flashml.ai/\n\n# 方式二：PyPI 安装（Linux + NVIDIA）\nuv venv && source .venv/bin/activate\nuv pip install \"freetoken[accel]\"\nft --version\n\n# 方式三：源码安装\ngit clone https://github.com/FlashML-org/FreeToken.git && cd FreeToken\nuv venv && source .venv/bin/activate\nuv pip install -e \".[accel]\"\n\n# 启动服务（默认监听 127.0.0.1:1919；模型可给本地目录、HF repo id 或 .gguf）\nft serve --model ~/models/Qwen3.6-35B-A3B\ncurl http://127.0.0.1:1919/v1/models",
       "detail_url": "skills/freetoken.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/freetoken/ENTRY.md"
+    },
+    {
+      "id": "headroom",
+      "name_zh": "Headroom Agent 上下文压缩层（库 / 代理 / MCP）",
+      "name_en": "Headroom — Context Compression Layer for AI Agents",
+      "summary_zh": "在工具输出、日志、RAG 片段、文件与对话历史到达 LLM 前就地压缩：SmartCrusher 压 JSON、CodeCompressor 压源码 AST、Kompress-v2 压长文，CCR 本地保留原文按需取回；提供 Python / TS 库、本地代理、wrap 一行接入与 MCP server。",
+      "summary_en": "Compresses tool outputs, logs, RAG chunks, files and history before they reach the LLM: JSON, code AST and prose compressors, locally cached originals via CCR, library/proxy/MCP.",
+      "category_dir": "agent-infra",
+      "category_name": "Agent 基础设施",
+      "mode": "connect",
+      "mode_label": "接入 Agent",
+      "tags": [
+        "token-optimization",
+        "mcp",
+        "context-engineering",
+        "ai-agent",
+        "proxy",
+        "prompt-engineering"
+      ],
+      "languages": [
+        "python",
+        "typescript",
+        "rust"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "license_bucket": "open",
+      "homepage": "https://docs.headroomlabs.ai/docs",
+      "repo": "https://github.com/headroomlabs-ai/headroom",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "caveman",
+        "tencentdb-agent-memory"
+      ],
+      "aliases": [
+        "Headroom",
+        "headroom-ai",
+        "headroomlabs"
+      ],
+      "risk_notes": "默认开启匿名遥测信标：上报压缩比、计数、provider / 模型 ID、OS 与架构，不上报提示词、补全、代码或文件路径；用 `HEADROOM_BEACON=off`、`HEADROOM_TELEMETRY=off`、`DO_NOT_TRACK=1` 或 `HEADROOM_OFFLINE=1` 关闭；代理启动时每天最多查一次 PyPI 更新（`HEADROOM_UPDATE_CHECK=off` 可关）。`headroom wrap claude|codex|cursor|...` 会启动本地代理并改写对应 Agent 配置（如 `~/.claude.json`），用 `headroom unwrap <tool>` 撤销；wrap 的代理在无流量后约 15 分钟自动退出（`HEADROOM_WRAP_ORPHAN_GRACE_SECONDS` 可调），常驻用 `headroom deploy` / `headroom install apply`；`--code-memory serena` 会额外装 Serena 并注册为 MCP。压缩收益均为上游自测：4 个场景省 21–57% 输入 token、重复 JSON 数组与日志 90%+、散文几乎不压缩、单次压缩 < 1ms；准确率基准称置信区间内无显著差异（TruthfulQA +0.03 上游亦承认不可判定为提升），未独立复现。压缩对原文有损，但 CCR 本地缓存原文可按需 retrieve，注意 TTL 与本地存储占用。环境：Python 3.11+；`[all]` 不含框架适配器（按需 `[langchain]` / `[agno]` / `[strands]` 等）；原生 wheel 覆盖 Windows / Linux x86_64·aarch64 / macOS，但 Intel macOS 无预编译 ONNX Runtime（需 `brew install onnxruntime` 并配 `ORT_STRATEGY=system` 等环境变量）；x86 主机跑 ONNX 特性需 AVX2，否则回退。企业 SSL 中间人网络安装可能需先装 Rust 或配 `HEADROOM_CA_BUNDLE` / `HEADROOM_TLS_STRICT=0`。开源版是框架，团队级能力由付费的 Headroom Enterprise 提供。2026-01-07 创建、82k star、迭代很快。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 82194,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# 安装 CLI / 代理（[all] 含代理、图像、MCP 等，但不含各框架适配器）\npip install \"headroom-ai[all]\"\nuv tool install --python 3.13 \"headroom-ai[all]\"      # 推荐：隔离环境里的 headroom 命令\nnpm install headroom-ai                                # 仅 TypeScript SDK（不含 CLI）\n\n# 持久的本地代理部署（可选，另有 headroom install apply 可选持久服务 / 计划任务 / Docker）\nheadroom deploy",
+      "detail_url": "skills/headroom.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/headroom/ENTRY.md"
     },
     {
       "id": "kaneo",
@@ -830,7 +989,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 10044,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 自托管 Kaneo（仓库自带 compose.yml / .env.sample）\ngit clone https://github.com/usekaneo/kaneo.git\ncd kaneo\ncp .env.sample .env   # 设置 POSTGRES_PASSWORD、AUTH_SECRET、KANEO_CLIENT_URL=http://localhost:5173\ndocker compose up -d\n# 打开 http://localhost:5173\n\n# 2) 给 AI 工具接入官方 MCP（stdio 方式）\n# 在 Claude Code / Cursor / Codex 等 MCP 客户端添加：\n#   command: npx\n#   args: [\"-y\", \"@kaneo/mcp\"]\n# 自托管实例的 HTTP MCP endpoint：<你的实例地址>/api/mcp",
       "detail_url": "skills/kaneo.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/kaneo/ENTRY.md"
@@ -877,7 +1036,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 43162,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 下载稳定版二进制（最新 release 为 1.0.4）\ncurl -L -o lightpanda https://github.com/lightpanda-io/browser/releases/latest/download/lightpanda-x86_64-linux\nchmod a+x ./lightpanda\n./lightpanda version\n\n# 或者 Homebrew / Docker\nbrew install lightpanda-io/browser/lightpanda\ndocker run -d --name lightpanda -p 127.0.0.1:9222:9222 lightpanda/browser:latest\n\n# 启动 CDP 服务\n./lightpanda serve --obey-robots --host 127.0.0.1 --port 9222",
       "detail_url": "skills/lightpanda.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/lightpanda/ENTRY.md"
@@ -930,7 +1089,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 16615,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 桌面端安装包（macOS 13+ Apple silicon/Intel、Windows 10+ x64、Linux x64/arm64 AppImage）\n#    下载：https://github.com/nightly-labs/openbot/releases/latest\n#    macOS 拖入 Applications；Windows 运行 OpenBot-*-x64.exe；\n#    Linux：chmod +x OpenBot-*.AppImage && ./OpenBot-*.AppImage（无需 libfuse2）\n\n# 2) Linux 常驻服务器（Ubuntu 24.04 / 26.04 + systemd；脚本先审阅再执行）\ncurl -fsSL https://raw.githubusercontent.com/nightly-labs/openbot/main/scripts/install-server.sh | sudo bash\nsudo openbot login        # 邮箱验证码登录；之后可从桌面 / iPhone / openbot.run/app 接入\n\n# 3) Docker（linux/amd64 与 linux/arm64）\ncurl -fsSLO https://raw.githubusercontent.com/nightly-labs/openbot/main/docker/seccomp.json\ndocker run -d --name openbot --restart unless-stopped \\\n  --security-opt seccomp=seccomp.json --security-opt no-new-privileges:true \\\n  --shm-size 1g --stop-timeout 60 -v openbot-data:/data \\\n  ghcr.io/nightly-labs/openbot:latest\ndocker exec -it openbot openbot login\n\n# 4) Nix（可选；需允许 unfree）\nnix profile install github:nightly-labs/openbot",
       "detail_url": "skills/openbot.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/openbot/ENTRY.md"
@@ -981,7 +1140,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 32152,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：下载桌面安装包（macOS Apple silicon / Intel .dmg，Windows x64 .exe，Ubuntu .deb / AppImage）\n# https://github.com/milind-soni/OpenMausBot/releases/latest\n\n# 方式二：源码运行（开发）\ngit clone https://github.com/milind-soni/OpenMausBot && cd OpenMausBot\npnpm install\npnpm dev:server     # harness → 127.0.0.1:8799\npnpm dev            # 应用 → http://127.0.0.1:5199\npnpm dev:desktop    # Electron 壳（保持上面两个进程运行）\n\n# 方式三：CLI / 服务器\nnpm install -g openmausbot\nopenmausbot          # 首次引导选模型、登录取 Key，打开本地界面\nnpx openmausbot serve --public-url https://your.domain   # 也可 --tailscale / --lan / --tunnel",
       "detail_url": "skills/openmausbot.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/openmausbot/ENTRY.md"
@@ -1038,7 +1197,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2766,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 路线一：桌面端（推荐给个人使用）\n#   Windows : https://github.com/HKUDS/AutoSwarm/releases/latest/download/AutoSwarm-Desk-Setup.exe\n#   macOS   : AutoSwarm-Desk-mac-arm64.dmg（Apple silicon）/ AutoSwarm-Desk-mac-x64.dmg（Intel）\n\n# 路线二：源码运行（Linux / 自定义环境，Python >= 3.10，推荐 uv）\ngit clone https://github.com/HKUDS/AutoSwarm.git\ncd AutoSwarm\nuv venv --python 3.12 && source .venv/bin/activate   # Windows 用 .venv\\Scripts\\activate\nuv pip install -e .\n\n# 可选：浏览器类工具需要 Chromium\nuv run python -m playwright install chromium\n\n# 初始化配置 / 记忆 / 技能 / 工作区，然后填入模型 Key\nuv run opc init\n# 编辑 .opc/config/llm_config.yaml（LiteLLM / OpenRouter 兼容）\n\n# 启动本地界面\nuv run opc ui",
       "detail_url": "skills/openopc.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/openopc/ENTRY.md"
@@ -1092,7 +1251,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 178967,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 桌面端（macOS / Windows / Linux）：官网下载\n#   https://orca.dev/download\n\n# Homebrew（macOS；必须用全名，裸 `orca` 是无关的 Plotly cask）\nbrew install --cask stablyai/orca/orca\n\n# Arch Linux（AUR）\nyay -S stably-orca-bin\n\n# 手机端：App Store / Google Play 安装 Orca，与桌面端配对\n\n# 桌面端装好后：Settings → General → Orca CLI 注册 CLI；\n# Agent 侧可安装官方技能：\nnpx skills add https://github.com/stablyai/orca --skill orca-cli\n\n# 远端常驻：在自有机器上运行 orca serve（Remote Orca Server）",
       "detail_url": "skills/orca.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/orca/ENTRY.md"
@@ -1139,7 +1298,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 5068,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：一键安装（macOS / Linux；国内网络可加镜像变量）\ncurl -fsSL https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/install.sh | bash\n# 网络慢时：\n# curl -fsSL https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/install.sh | \\\n#   PILOTDECK_NODE_DIST_MIRROR=https://npmmirror.com/mirrors/node \\\n#   NPM_CONFIG_REGISTRY=https://registry.npmmirror.com bash\n\n# 启动（默认 http://localhost:3001）\npilotdeck\npilotdeck status\n\n# 方式二：Windows PowerShell（普通用户权限）\npowershell -ExecutionPolicy Bypass -c \"irm https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/install.ps1 | iex\"\npilotdeck\n\n# 方式三：源码运行\nGIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/OpenBMB/PilotDeck.git\ncd PilotDeck\ncorepack enable\ncorepack pnpm install --frozen-lockfile --filter pilotdeck --filter pilotdeck-ui\ncd ui && npm run start        # 生产模式 http://localhost:3001；开发模式用 npm run dev\n\n# 方式四：Docker Compose\ndocker compose up -d --build",
       "detail_url": "skills/pilotdeck.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/pilotdeck/ENTRY.md"
@@ -1191,7 +1350,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 22310,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 路线一：零安装走 npm WASM（macOS / Linux / Windows 通用，需 Node ≥ 18）\nnpx -y sculta-3d --version\nnpx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4) | cut(cyl(0.5, 1))\nEOF\n\n# 路线二：原生 Rust 二进制（约 1.7 MB，支持本地文件 load() 与 sculta inspect）\ngit clone https://github.com/wrong-nebula/sculta.git\ncd sculta && cargo build --release\n./target/release/sculta eval --strict --out flange.glb <<'EOF'\nflange = box(4, 2, 0.4) | cut(cyl(0.5, 1))\nEOF\n\n# Linux 可直接用 release 静态 musl 二进制（x86_64 / aarch64），无需工具链",
       "detail_url": "skills/sculta.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/sculta/ENTRY.md"
@@ -1241,7 +1400,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2473,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/OpenBMB/StaffDeck.git\ncd StaffDeck\npython3 -m venv backend/.venv\nbackend/.venv/bin/python -m pip install -e \"backend[dev]\"\nnpm --prefix frontend-enterprise ci\ncp backend/.env.example backend/.env\nscripts/dev_up.sh --detach",
       "detail_url": "skills/staffdeck.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/staffdeck/ENTRY.md"
@@ -1291,7 +1450,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 31489,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 克隆上游（默认分支 feat/server_team，直接 clone 即得该版本）\ngit clone https://github.com/TencentCloud/TencentDB-Agent-Memory.git /tmp/tdb\ncd /tmp/tdb/deploy/global-images\n\n# 2) 配置并一键启动（需两组 LLM 参数：memory 组 + proxy 组）\ncp .env.example .env\n# 用编辑器填入 .env 中的两组 LLM 参数\n./start-all.sh\n\n# 3) 打开控制台\n#    http://localhost:8125",
       "detail_url": "skills/tencentdb-agent-memory.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/tencentdb-agent-memory/ENTRY.md"
@@ -1344,7 +1503,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 39418,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/Tencent/WeKnora.git\ncd WeKnora\ncp .env.example .env   # 按需修改模型、存储与端口配置\ndocker compose pull\ndocker compose up -d",
       "detail_url": "skills/weknora.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/agent-infra/weknora/ENTRY.md"
@@ -1395,7 +1554,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 75782,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 私有仓库方式（推荐个人使用）\ngh repo create my-job-search --private --clone\ncd my-job-search\ngit remote add upstream https://github.com/MadsLorentzen/ai-job-search.git\ngit fetch upstream master\ngit merge upstream/master\n\n# 安装门户搜索 CLI 工具（PowerShell）\n$tools = @(\"jobbank-search\",\"jobdanmark-search\",\"jobindex-search\",\"jobnet-search\",\"linkedin-search\",\"freehire-search\")\nforeach ($tool in $tools) { Push-Location \".agents/skills/$tool/cli\"; bun install; Pop-Location }",
       "detail_url": "skills/ai-job-search.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/ai-job-search/ENTRY.md"
@@ -1452,7 +1611,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 207638,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 稀疏检出文档技能子目录（体积小）\ngit clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/office-skills\ncd /tmp/office-skills\ngit sparse-checkout set skills/document-skills\n\n# 复制到你的 agent 技能目录（仅本地使用，勿再分发）\ncp -r skills/document-skills/* ~/.claude/skills/",
       "detail_url": "skills/anthropics-office-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/anthropics-office-skills/ENTRY.md"
@@ -1502,7 +1661,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 9028,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：无需安装，直接使用在线站\n#   https://www.aishort.top\n\n# 方式二：Docker 自托管（数据完全本地）\ngit clone --depth 1 https://github.com/rockbenben/ChatGPT-Shortcut.git\ncd ChatGPT-Shortcut\ndocker compose up -d\n# 浏览器访问 http://localhost:3000",
       "detail_url": "skills/chatgpt-shortcut.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/chatgpt-shortcut/ENTRY.md"
@@ -1551,7 +1710,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 5635,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "curl -fsSL https://raw.githubusercontent.com/kuaifan/dootask/pro/bin/install | bash",
       "detail_url": "skills/dootask.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/dootask/ENTRY.md"
@@ -1600,7 +1759,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 24,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 从 Releases 取对应安装包（自带 Electron 运行时与 SQLite，无需 Node / 数据库）\n#   https://github.com/taokoplay/FishBone/releases/latest\n#   macOS  : FishBone-<版本>-arm64.dmg / FishBone-<版本>.dmg（Intel）\n#   Windows: FishBone-<版本>-x64-setup.exe（NSIS）/ -x64-portable.exe / -win.zip\n#   Linux  : FishBone-<版本>.AppImage（上游标注未验证）\n\n# macOS 安装包未签名，首次打开：\nxattr -dr com.apple.quarantine /Applications/FishBone.app",
       "detail_url": "skills/fishbone.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/fishbone/ENTRY.md"
@@ -1651,7 +1810,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 5532,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：官方一键安装脚本（会从 release.monkeycode-ai.com 拉取并执行安装脚本，建议先审阅）\nbash -c \"$(curl -kfsSL https://release.monkeycode-ai.com/public/monkeyai-install.sh)\"\n\n# 方式二：源码 Docker Compose（需要 Docker 与 Compose，仓库内置 PostgreSQL）\ngit clone https://github.com/chaitin/MonkeyCode.git\ncd MonkeyCode/monkeyai\ncp .env.example .env\n# 至少修改数据库密码、初始管理员邮箱 / 密码与 MONKEYAI_PUBLIC_URL\ndocker compose up --build\n# 启动后访问 http://localhost:8080，点「管理后台」登录",
       "detail_url": "skills/monkeycode.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/monkeycode/ENTRY.md"
@@ -1704,7 +1863,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 34017,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# macOS / Linux\ncurl -fsSL https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.sh | bash\n\n# Windows PowerShell\nirm https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.ps1 | iex",
       "detail_url": "skills/officecli.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/officecli/ENTRY.md"
@@ -1754,7 +1913,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 64189,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "curl -fsSL https://raw.githubusercontent.com/makeplane/plane/master/deployments/cli/community/install.sh | bash\n# 浏览器打开 http://localhost 完成工作区初始化；升级与迁移脚本在同目录",
       "detail_url": "skills/plane.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/plane/ENTRY.md"
@@ -1806,7 +1965,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2890,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm install --global @toolknit/cli\ntoolknit doctor --json\ntoolknit --help",
       "detail_url": "skills/toolknit-desktop.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/toolknit-desktop/ENTRY.md"
@@ -1854,7 +2013,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2599,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "Get-FileHash -Algorithm SHA256 .\\Daozai-Setup-v0.6.49-x64.exe   # 与发布页 SHA256SUMS.txt 比对\n.\\Daozai-Setup-v0.6.49-x64.exe",
       "detail_url": "skills/xiaotang-daozai.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/xiaotang-daozai/ENTRY.md"
@@ -1898,7 +2057,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 6335,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# NVIDIA GPU（CUDA 12.8）\nuv tool install --python 3.12 abogen[cuda] --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match\n\n# NVIDIA GPU（旧驱动 CUDA 12.6 / 新驱动 CUDA 13.0）\nuv tool install --python 3.12 abogen[cuda126] --extra-index-url https://download.pytorch.org/whl/cu126 --index-strategy unsafe-best-match\n\n# CPU / 无 NVIDIA GPU\nuv tool install --python 3.12 abogen",
       "detail_url": "skills/abogen.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/abogen/ENTRY.md"
@@ -1946,7 +2105,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 24,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/zhangtuo723/aigc_line.git\ncd aigc_line\nnpm install",
       "detail_url": "skills/aigc-line.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/aigc-line/ENTRY.md"
@@ -1991,7 +2150,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 1515,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/morsoli/aimangastudio.git\ncd aimangastudio\nnpm install",
       "detail_url": "skills/aimangastudio.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/aimangastudio/ENTRY.md"
@@ -2039,7 +2198,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 5354,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx @animate-ui/cli@latest animate all      # 已装的 shadcn/ui 组件全部换用动画基元（原地改写）\nnpx @animate-ui/cli@latest animate dialog tooltip   # 或只动指定组件；--dry-run 先预览",
       "detail_url": "skills/animate-ui.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/animate-ui/ENTRY.md"
@@ -2090,7 +2249,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 75697,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm install animejs",
       "detail_url": "skills/animejs.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/animejs/ENTRY.md"
@@ -2140,7 +2299,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 6951,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx -y skills add QingYunA/answer-me-with-html -g -y -a claude-code",
       "detail_url": "skills/answer-me-with-html.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/answer-me-with-html/ENTRY.md"
@@ -2188,7 +2347,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 7587,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 前提：Docker + Docker Compose\ngit clone https://github.com/ArcReel/ArcReel.git\ncd ArcReel/deploy\n\ncp .env.example .env\ndocker compose up -d",
       "detail_url": "skills/arcreel.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/arcreel/ENTRY.md"
@@ -2237,7 +2396,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 36148,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# npm\nnpm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli",
       "detail_url": "skills/astryx.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/astryx/ENTRY.md"
@@ -2285,7 +2444,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 153,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 克隆仓库（含全部 70+ 站点 DESIGN.md 与预览页，约 1.2 MB）\ngit clone --depth 1 https://github.com/fchangjun/awesome-design-md-cn.git /tmp/awesome-design-md-cn\n\n# 2) 复制某个站点的设计系统到你项目根目录（以 Apple 为例）\ncp /tmp/awesome-design-md-cn/design-md/apple/DESIGN.md ./DESIGN.md",
       "detail_url": "skills/awesome-design-md-cn.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/awesome-design-md-cn/ENTRY.md"
@@ -2332,7 +2491,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 36639,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 克隆仓库（含全部案例、模板与 Agent Skill）\ngit clone --depth 1 https://github.com/freestylefly/awesome-gpt-image-2.git /tmp/gpt-image2\n\n# 2) 直接使用：复制 docs/ 下的模板与案例提示词到你的生图工作流\n#    浏览式体验见在线站 https://gpt-image2.canghe.ai\n\n# 3) （可选）装入自带的 Agent Skill 到 Claude Code\nmkdir -p \"$HOME/.claude/skills\"\nln -s /tmp/gpt-image2/agents/skills/gpt-image-2-style-library \"$HOME/.claude/skills/gpt-image-2-style-library\"",
       "detail_url": "skills/awesome-gpt-image-2.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/awesome-gpt-image-2/ENTRY.md"
@@ -2379,7 +2538,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 7400,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm install @imgly/background-removal onnxruntime-web@1.21.0",
       "detail_url": "skills/background-removal-js.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/background-removal-js/ENTRY.md"
@@ -2428,7 +2587,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 2910,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 打开最新 Release 页下载安装包；或访问官网 https://beeftv.app/\ngh browse glanderness/BeefTV --release",
       "detail_url": "skills/beeftv.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/beeftv/ENTRY.md"
@@ -2477,7 +2636,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 218,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "cp -r blocks/like src/components/like\nnpm install framer-motion lucide-react   # 按 blocks/README.md 的依赖表逐块选装",
       "detail_url": "skills/bencho.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/bencho/ENTRY.md"
@@ -2527,7 +2686,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2151,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx shadcn@latest add @beui/animated-toast-stack        # 官方命名空间装单个组件\nnpx shadcn@latest add https://beui.dev/r/<slug>.json    # 或直接指定 registry URL",
       "detail_url": "skills/beui.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/beui/ENTRY.md"
@@ -2578,7 +2737,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 2514,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/shuyu-labs/BigBanana-AI-Director.git\ncd BigBanana-AI-Director\ndocker-compose up -d",
       "detail_url": "skills/bigbanana-ai-director.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/bigbanana-ai-director/ENTRY.md"
@@ -2627,7 +2786,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1554,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx boardui@latest list                # 看全部组件\nnpx boardui@latest add data-table      # 装单个组件及其依赖\nnpx boardui@latest add --all           # 装下本仓库全部免费组件",
       "detail_url": "skills/boardui.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/boardui/ENTRY.md"
@@ -2676,10 +2835,63 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2289,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/Hommy-master/capcut-mate.git\ncd capcut-mate\ndocker-compose pull && docker-compose up -d",
       "detail_url": "skills/capcut-mate.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/capcut-mate/ENTRY.md"
+    },
+    {
+      "id": "cc-blender-skill",
+      "name_zh": "cc-blender-skill Blender 3D 创作技能插件",
+      "name_en": "cc-blender-skill — Blender 3D Artistry Skill Plugin",
+      "summary_zh": "30 个可链式加载的 Agent 技能，把「建模 + 三点布光出主视觉」这类自然语言需求变成 Blender Python，经官方 Blender Lab MCP 或 ahujasid blender-mcp 在 Blender 5.x 中执行；覆盖建模、材质、灯光、摄影机、渲染、动画、导出、线框转 3D 与参考图锁形重建。",
+      "summary_en": "A 30-skill agent plugin turning natural-language requests into Blender Python via Blender Lab MCP or ahujasid blender-mcp: modeling, materials, lighting, cameras, rendering, animation and export.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "3d-modeling",
+        "blender",
+        "agent-skills",
+        "skill-pack",
+        "claude-code",
+        "mcp"
+      ],
+      "languages": [
+        "python",
+        "markdown"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://github.com/RobLe3/cc-blender-skill",
+      "repo": "https://github.com/RobLe3/cc-blender-skill",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "mifblender",
+        "sculta",
+        "gamefactory-3a"
+      ],
+      "aliases": [
+        "cc-blender-skill",
+        "cc-blender",
+        "Blender Skill Plugin"
+      ],
+      "risk_notes": "不只是装技能：必须先自备可用的 Blender 与一个 MCP 后端——官方 Blender Lab MCP（需 Blender ≥5.1、其插件与独立 MCP 进程）或 ahujasid blender-mcp（Blender ≥4.0）；仅启用插件不够。图像辅助脚本需 Python 3.9+ 及 opencv-python / numpy / scipy / Pillow。上游实测与覆盖有限：v1.4.0 在 Blender 5.1.1 上以 Codex 原生跑通 30 个技能、6 项宿主检查、12 项 Blender 导出检查与 35 项核心配方检查；Claude Code 的原生发现 / 自动路由 / 显式调用、225 条触发查询集、Unreal 碰撞 FBX 导入与烘焙笼法线、Blender 4.x 均未验证（作者在 README 邀测），4.x 兼容代码存在但未实测。质量边界作者自述：产出的是几何与功能正确的模型，造型审美（椅背弧度、腿型轮廓等）仍靠人；图元拼的「人脸」只是抽象头像，真人脸需雕刻或外部资产；薄金属高光易出现侧光条纹；数值校验通过不等于画面好看。仓库描述写「10 chain-loadable skills」，README 与 `plugin/skills/` 实际为 30 个技能，以目录为准。安装是 clone 后手动建软链（脚本拒绝覆盖同名目录），Windows 需 Git Bash / WSL 或手拷目录。2026-04-27 创建、最后推送 2026-10-12（v1.4.0），已约两个月无新提交，Issue 区为空。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 255,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "git clone https://github.com/RobLe3/cc-blender-skill.git\ncd cc-blender-skill\n\n# Codex 个人级安装：把 plugin/skills/* 软链进 ~/.agents/skills\n# 项目级改为 <你的项目>/.agents/skills；脚本拒绝覆盖同名目录或链接\nmkdir -p \"$HOME/.agents/skills\"\nfor skill in plugin/skills/*/; do\n    name=$(basename \"$skill\")\n    test ! -e \"$HOME/.agents/skills/$name\" && test ! -L \"$HOME/.agents/skills/$name\" || {\n        echo \"Refusing to replace $name\" >&2; exit 1;\n    }\ndone\nfor skill in plugin/skills/*/; do\n    name=$(basename \"$skill\")\n    ln -s \"$(pwd)/$skill\" \"$HOME/.agents/skills/$name\"\ndone",
+      "detail_url": "skills/cc-blender-skill.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/cc-blender-skill/ENTRY.md"
     },
     {
       "id": "character-casting-studio-skill",
@@ -2723,7 +2935,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 165,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 克隆上游仓库到本地\ngit clone https://github.com/dacnay816y62-hub/character-casting-studio-skill.git\ncd character-casting-studio-skill\n\n# 在支持 skills 的 Agent（如 Codex）中，将本目录作为 skill 加载，\n# 即可读取其角色设计流程与硬规则。需要参考素材时请在本地运行环境提供，\n# 不要把私人照片或未授权素材提交进仓库。",
       "detail_url": "skills/character-casting-studio-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/character-casting-studio-skill/ENTRY.md"
@@ -2769,7 +2981,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 3317,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "node bin/install.cjs install --dry-run\nnode bin/install.cjs install\nnode bin/install.cjs doctor",
       "detail_url": "skills/chengfeng-videocut-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/chengfeng-videocut-skills/ENTRY.md"
@@ -2816,7 +3028,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 1707,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 克隆上游仓库到本地\ngit clone https://github.com/dacnay816y62-hub/cinema-dna-21x9x3.git\ncd cinema-dna-21x9x3\n\n# 复制到 Codex skills 目录（PowerShell 示例；CODEX_HOME 可自定义）\nCopy-Item -Recurse . \"$env:USERPROFILE\\.codex\\skills\\cinema-dna-21x9x3\"",
       "detail_url": "skills/cinema-dna-21x9x3.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/cinema-dna-21x9x3/ENTRY.md"
@@ -2862,7 +3074,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 148,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "cd /path/to/ComfyUI/custom_nodes\ngit clone https://github.com/thaakeno/ComfyUI-MiniMax-H3-Studio.git\ncd ComfyUI-MiniMax-H3-Studio\npython -m pip install -r requirements.txt",
       "detail_url": "skills/comfyui-minimax-h3-studio.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/comfyui-minimax-h3-studio/ENTRY.md"
@@ -2906,7 +3118,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1254,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "cd /path/to/ComfyUI/custom_nodes\ngit clone https://github.com/AHEKOT/ComfyUI_VNCCS_Utils.git\ncd ComfyUI_VNCCS_Utils\npip install -r requirements.txt",
       "detail_url": "skills/comfyui-vnccs-utils.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/comfyui-vnccs-utils/ENTRY.md"
@@ -2954,7 +3166,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 6097,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "请通过 Cowart 仓库自带的 Git marketplace 安装 Cowart Codex 插件。\n先运行 codex plugin marketplace add zhongerxin/Cowart --ref main，\n再运行 codex plugin add cowart@cowart-github，并用 codex plugin list 确认插件已启用。\n安装完成后请提醒我完全退出并重新启动一次 Codex。",
       "detail_url": "skills/cowart.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/cowart/ENTRY.md"
@@ -2997,7 +3209,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 4186,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# CLI（Node.js 18+）\nnpm install -g dembrandt\ndembrandt install-browser        # 一次性：安装匹配的 Chromium\ndembrandt dembrandt.com          # 提取目标站点\n\n# 或免全局安装\nnpx dembrandt dembrandt.com      # 同样需先 npx dembrandt install-browser\n\n# MCP 接入（Claude Code 示例）\nclaude mcp add --transport stdio dembrandt -- npx -y --package dembrandt dembrandt-mcp",
       "detail_url": "skills/dembrandt.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/dembrandt/ENTRY.md"
@@ -3042,7 +3254,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 18,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "请帮我安装并启动这个项目：\nhttps://github.com/Toolsai/Depth-Studio",
       "detail_url": "skills/depth-studio.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/depth-studio/ENTRY.md"
@@ -3088,7 +3300,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 221,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 在存放项目的目录执行；文件夹名可改，已存在时不要覆盖\ngit clone --filter=blob:none --branch v0.6.1 https://github.com/itspatmorgan/design-studio.git design-studio\ncd design-studio\ngit remote rename origin upstream\ngit switch -c main\n\n# 安装工具链、依赖并启动预览\nmise install          # 接受信任前先审阅 mise.toml\nmise exec -- pnpm install --frozen-lockfile\nmise exec -- pnpm dev",
       "detail_url": "skills/design-studio.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/design-studio/ENTRY.md"
@@ -3138,7 +3350,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 378,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/NickPittas/DirectorsConsole.git\ncd DirectorsConsole\npython start.py --setup",
       "detail_url": "skills/directors-console.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/directors-console/ENTRY.md"
@@ -3183,7 +3395,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 65091,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills@latest add emilkowalski/skills",
       "detail_url": "skills/emilkowalski-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/emilkowalski-skills/ENTRY.md"
@@ -3230,7 +3442,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 491,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 克隆上游仓库到本地\ngit clone https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography.git\ncd fantasy-life-force-portrait-photography\n\n# 将仓库目录放入你的 Codex skills 目录后，即可在对话中触发，例如：\n# 使用 Fantasy 生命感人像摄影 Skill，把这张普通生活照升级成更有生命感的人像。",
       "detail_url": "skills/fantasy-life-force-portrait-photography.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/fantasy-life-force-portrait-photography/ENTRY.md"
@@ -3284,7 +3496,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1867,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 克隆框架（技能、管线、模型封装与引擎适配器同仓）\ngit clone https://github.com/OpenDCAI/GameFactory-3A.git\ncd GameFactory-3A\n\n# 2) 按需安装资产环境——示例 A：本地 3D 物体 TRELLIS.2（需 GPU，自带 torch 2.6.0+cu124 与扩展编译）\nbash scripts/asset_env_setup/3d_object/trellis2_install.sh\n\n#    示例 B：云 API 路线（配好 MESHY_API_KEY / TRIPO_API_KEY 后）\nbash scripts/asset_env_setup/3d_object/cloud_api_install.sh\n\n#    图片 / 动作 / 音频 / CG 视频各有对应安装脚本，见 scripts/asset_env_setup/README.md\n\n# 3) 在仓库根目录打开 Coding Agent\ncodex   # 或 claude / gemini",
       "detail_url": "skills/gamefactory-3a.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/gamefactory-3a/ENTRY.md"
@@ -3334,7 +3546,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 32203,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm install gsap",
       "detail_url": "skills/gsap.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/gsap/ENTRY.md"
@@ -3385,7 +3597,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 31275,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill",
       "detail_url": "skills/guizang-ppt-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/guizang-ppt-skill/ENTRY.md"
@@ -3433,7 +3645,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 267,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/renmu2017/Hell-Grind-AIGC-Skill.git\ncd Hell-Grind-AIGC-Skill\n./scripts/install.sh",
       "detail_url": "skills/hell-grind-aigc-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/hell-grind-aigc-skill/ENTRY.md"
@@ -3482,7 +3694,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 31424,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm i @heroui/styles @heroui/react",
       "detail_url": "skills/heroui.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/heroui/ENTRY.md"
@@ -3529,7 +3741,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1154,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/ZWD11/house-plan-designer ~/.claude/skills/house-plan-designer\npip install numpy pillow opencv-python pymupdf ezdxf   # 后两个用于 CAD 图纸（PDF / DXF）\ncd ~/.claude/skills/house-plan-designer/scripts && npm install   # puppeteer-core，自查截图用",
       "detail_url": "skills/house-plan-designer.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/house-plan-designer/ENTRY.md"
@@ -3582,7 +3794,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 8654,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 官方推荐：一行装进 Agent 技能目录\nnpx skills add alchaincyf/huashu-art-motion\n\n# 或手动：克隆到 Claude Code / Codex 的技能目录\ngit clone https://github.com/alchaincyf/huashu-art-motion.git ~/.claude/skills/huashu-art-motion",
       "detail_url": "skills/huashu-art-motion.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/huashu-art-motion/ENTRY.md"
@@ -3635,7 +3847,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 32196,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add alchaincyf/huashu-design",
       "detail_url": "skills/huashu-design.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/huashu-design/ENTRY.md"
@@ -3681,7 +3893,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 962,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/chatfire-AI/huobao-canvas.git\ncd huobao-canvas\nnpm install\nnpm run dev",
       "detail_url": "skills/huobao-canvas.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/huobao-canvas/ENTRY.md"
@@ -3729,7 +3941,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 101406,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add heygen-com/hyperframes",
       "detail_url": "skills/hyperframes.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/hyperframes/ENTRY.md"
@@ -3780,7 +3992,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 33195,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 装技能（推荐，全局）\nnpx skills add hypit-ai/hypit -g\n\n# 首次使用时 Agent 会检查 Hypit 可执行文件并协助准备；\n# 如需手动获取，从 GitHub Release 取 tgz（未发布到 npm registry）：\n#   https://github.com/hypit-ai/hypit/releases\n\n# 源码构建（可选）：Node 22.15+ / pnpm 10.33\ngit clone https://github.com/hypit-ai/hypit.git\ncd hypit && pnpm install",
       "detail_url": "skills/hypit.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/hypit/ENTRY.md"
@@ -3827,7 +4039,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 8549,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/MeiGen-AI/InfiniteTalk.git\ncd InfiniteTalk\npip install -r requirements.txt\n# 下载模型权重（Hugging Face）\nhuggingface-cli download MeiGen-AI/InfiniteTalk --local-dir ./weights",
       "detail_url": "skills/infinitetalk.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/infinitetalk/ENTRY.md"
@@ -3878,7 +4090,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 5458,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm install border-beam\nnpm install thinking-orbs liquid-gooey",
       "detail_url": "skills/libraries-dev.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/libraries-dev/ENTRY.md"
@@ -3931,7 +4143,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 3842,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "mkdir -p ~/.claude/skills\ngit clone --depth 1 https://github.com/lixiaoxiao9888-create/manju-laoli-skill.git /tmp/manju-laoli\ncp -r /tmp/manju-laoli/short-drama-director ~/.claude/skills/",
       "detail_url": "skills/manju-laoli-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/manju-laoli-skill/ENTRY.md"
@@ -3983,10 +4195,61 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 247,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx @volcengine/mediakit-cli install -y",
       "detail_url": "skills/mediakit-cli.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/mediakit-cli/ENTRY.md"
+    },
+    {
+      "id": "mifblender",
+      "name_zh": "MifBlender Blender 的 MCP 工具服务器",
+      "name_en": "MifBlender — Blender MCP Server & Add-on",
+      "summary_zh": "让 AI 助手在正在运行的 Blender 里干活：759 个带类型校验的 `bl_*` 工具，覆盖建模、材质与 UV、绑定动画、仿真、渲染合成与网格质量检查；每次调用先校验参数、后回读结果、一次调用一步撤销。uvx 一条命令配好插件与 Claude Code / Cursor / Codex 等客户端，全部本机 127.0.0.1 + 令牌通信。",
+      "summary_en": "An MCP server and Blender add-on with 759 typed, checked tools: model, shade, rig, animate, render and validate mesh quality inside a running Blender over a local token-gated link.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "connect",
+      "mode_label": "接入 Agent",
+      "tags": [
+        "3d-modeling",
+        "mcp",
+        "blender",
+        "ai-agent",
+        "local-first",
+        "claude-code"
+      ],
+      "languages": [
+        "python"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "LicenseRef-MifBlender-Source-Available-1.0",
+      "license_bucket": "commercial",
+      "homepage": "https://mifshowcase.store/mifblender",
+      "repo": "https://github.com/mifsopo1/MifBlender",
+      "tier": "watch",
+      "tier_label": "观察",
+      "featured": false,
+      "related": [
+        "cc-blender-skill",
+        "sculta"
+      ],
+      "aliases": [
+        "MifBlender",
+        "MifBlender MCP",
+        "mifblender-mcp"
+      ],
+      "risk_notes": "协议是分层的自定义「源码可见」许可（GitHub 识别为 NOASSERTION，非 OSI 开源）：Blender 插件本体 MIT；MCP server / 启动器与打包文件免费用于任何用途（含商业），但不得出售或再许可，只能原样分享且仅限许可列出的渠道（官方下载页、GitHub 官方仓库的 fork 功能、包索引与镜像），不得发布修改版；随附《MifBridge Field Manual》为 CC BY-NC-ND 4.0；assets 目录另有 assets/LICENSE。安全面：`run_python` 默认开启，可在 Blender 里跑任意 Python——不信任助手或在受限环境使用时，应在插件偏好取消 Allow run_python，只用类型化工具；`bl_gen_*` 为生成类工具，会把提示词发给你自建的 ComfyUI，没有 ComfyUI 就不工作，可用 MIF_GENERATIVE=off 或取消 Allow generative tools 关掉。`MIF_HINTS` 默认开启：导出 / 检查成功后回复里可能附带付费产品 MifBridge 的一句推广（?ref= 固定标签、不含用户信息），可设 MIF_HINTS=off 或取消插件里的 Mention MifBridge 选项。令牌由 setup 生成并存于 ~/.mifbridge/blender_token，插件只监听 127.0.0.1:8792，不需要账号。数据安全：bl_error_report 只在本地写一个脱敏 JSON，不会外发。平台：Windows 在 Blender 3.6–5.3 多个版本实测；macOS 仅经贡献者冒烟（Apple Silicon、Blender 5.3），全量套件未跑；Linux 为社区测试，1.5.6 的安装探测仅用模拟安装验证。若发行版包管理器装的是 mcp 2.x，需为项目单独 pip / uvx 建环境（本包依赖 mcp 1.x）。已知 Blender 缺陷：默认 deform 网格源且挂碰撞或粒子修改器的刚体，在下一帧变化时会让 Blender 崩溃，用 run_python 自写代码时要自行把网格源设为 base。文案不一致：仓库描述写 741 个工具，README 与徽章为 759（v1.5.6）。2026-11-09 创建、发版频繁（v1.5.6 / 2026-12-15），仍处早期；其商业版 MifBridge 与作者同源，但 MifBlender 可独立使用。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 75,
+      "stars": 372,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# 标准路线：自动发现 Blender 与 AI 客户端，显示计划并经你确认后安装插件 + 连接客户端\nuvx mifblender-mcp setup\n\n# 完全无交互（让 AI 按你的回答代跑时用；参数换成它列出的 Blender 版本与客户端）\nuvx mifblender-mcp setup --blender 5.2 --clients claude-code,cursor --yes\nuvx mifblender-mcp setup --check --blender 5.2     # 应显示 enabled True 与 matches this package: True",
+      "detail_url": "skills/mifblender.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/mifblender/ENTRY.md"
     },
     {
       "id": "money-printer-turbo",
@@ -4033,7 +4296,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 149018,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/harry0703/MoneyPrinterTurbo.git\ncd MoneyPrinterTurbo\nuv python install 3.11\nuv sync --frozen\ncp config.example.toml config.toml",
       "detail_url": "skills/money-printer-turbo.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/money-printer-turbo/ENTRY.md"
@@ -4080,7 +4343,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1388,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# Claude Code（调用：/novel-to-game）\nnpx skills add zenstory-ai/novel-to-game -g -y -a claude-code -s '*'\n\n# Codex（调用：$novel-to-game）\nnpx skills add zenstory-ai/novel-to-game -g -y -a codex -s '*'\n\n# Kimi Code（调用：/skill:novel-to-game）\nnpx skills add zenstory-ai/novel-to-game -g -y -a kimi-code-cli -s '*'\n\n# 三个 CLI 一次装齐\nnpx skills add zenstory-ai/novel-to-game -g -y -s '*' \\\n  -a claude-code -a codex -a kimi-code-cli",
       "detail_url": "skills/novel-to-game.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/novel-to-game/ENTRY.md"
@@ -4131,10 +4394,62 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 5175,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# Claude Code\ngit clone --depth 1 https://github.com/feitangyuan/onetake.git ~/.claude/skills/onetake\n\n# 通用 agent skills 目录\ngit clone --depth 1 https://github.com/feitangyuan/onetake.git ~/.agents/skills/onetake",
       "detail_url": "skills/onetake.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/onetake/ENTRY.md"
+    },
+    {
+      "id": "open-3d-skills",
+      "name_zh": "Open 3D Skills 网页 3D 与动效技能集",
+      "name_en": "Open 3D Skills — Nine Agent Skills for 3D & Animated Websites",
+      "summary_zh": "九个给编码 Agent 的 3D 网页与动效技能：three.js 代码搭实时场景、滚动驱动短片、透明视频、跟随光标的角色绑定、机器爆炸图、产品快剪、AI 动图规划，以及无头浏览器自检与 60fps 帧级录屏；一条 npx 命令装入 Claude Code / Codex / Cursor / Gemini CLI 等宿主。",
+      "summary_en": "Nine agent skills for 3D and animated websites: code-built three.js scenes, scroll films, transparent video, cursor rigs, exploded views, product reels, browser QA and 60 fps capture.",
+      "category_dir": "design-creative",
+      "category_name": "设计与创意",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "3d-modeling",
+        "motion-design",
+        "agent-skills",
+        "threejs",
+        "video-production",
+        "skill-pack"
+      ],
+      "languages": [
+        "javascript",
+        "python"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://github.com/Moh4696/open-3d-skills",
+      "repo": "https://github.com/Moh4696/open-3d-skills",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "huashu-art-motion",
+        "vibe-knowledge-film",
+        "remotion-skills"
+      ],
+      "aliases": [
+        "Open 3D Skills",
+        "open3d-skills"
+      ],
+      "risk_notes": "仓库文案与工具数自相矛盾：README 正文与徽章写 nine / 9 个技能，仓库描述仍写 Eight，实际 `skills/` 下是 9 个目录，以目录为准。脚本依赖不轻：`npx skills` 要 Node 22.20+；Python 3.9+ 需装 Playwright / Pillow / NumPy / OpenCV（`pip install -r requirements.txt` 后 `python3 -m playwright install chromium webkit`）与 PATH 里的 ffmpeg。九个技能里有四个需要自备任意一家的图像或视频生成服务与 Key：scroll-film / motion-assets / alpha-cutout / cursor-rig，会产生外部费用且素材会发给所选服务；其余五个不需要生成服务。`curl ... install.sh | bash` 是远端脚本，会 clone 到 `~/.open-3d-skills` 并软链到各 Agent 目录，执行前先读一遍；带 `--uninstall` 可撤销。技能声明不偷装东西、不保存 API Key，但 skill 只给指令，实际出片靠本机浏览器与生成服务。2026-10-31 创建、最后推送 2026-11-30，迭代较快。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 774,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# 主路线：npx skills 交互选择要装的技能与目标 Agent（Claude Code / Codex / Cursor / Gemini CLI / OpenCode / Antigravity 等）\nnpx skills add Moh4696/open-3d-skills\n\n# 非交互：全部技能、全局、所有 Agent\nnpx skills add Moh4696/open-3d-skills -g -y\n\n# 只装某一个技能 / 之后升级\nnpx skills add Moh4696/open-3d-skills --skill threejs-scene\nnpx skills update\n\n# 不用 Node 的 shell 安装器（克隆到 ~/.open-3d-skills 后软链进检测到的各 Agent；支持 --copy / --uninstall / 指定技能）\ncurl -fsSL https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/install.sh | bash",
+      "detail_url": "skills/open-3d-skills.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/open-3d-skills/ENTRY.md"
     },
     {
       "id": "open-ai-canvas",
@@ -4180,7 +4495,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2272,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/ddcat-ai/open-ai-canvas.git\ncd open-ai-canvas\n\nmkdir -p .local/project-workbench-debug .local/cache/go-build .local/cache/go-mod\n\n# 终端一：后端\ncd backend\nCANVAS_BACKEND_DATA_DIR=../.local/project-workbench-debug go run ./cmd/server\n\n# 终端二：前端（另开终端）\ncd ../web\nbun install\nbun run dev",
       "detail_url": "skills/open-ai-canvas.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/open-ai-canvas/ENTRY.md"
@@ -4229,7 +4544,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 414,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/ganbo-gab/open-storyboard-canvas.git\ncd open-storyboard-canvas\nnpm install\n\n# 前端开发\nnpm run dev\n\n# 源码桌面应用\nnpm run tauri dev",
       "detail_url": "skills/open-storyboard-canvas.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/open-storyboard-canvas/ENTRY.md"
@@ -4278,7 +4593,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 100383,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "https://opencut.app",
       "detail_url": "skills/opencut.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/opencut/ENTRY.md"
@@ -4327,7 +4642,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 87334,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/calesthio/OpenMontage.git\ncd OpenMontage\nmake setup",
       "detail_url": "skills/openmontage.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/openmontage/ENTRY.md"
@@ -4389,7 +4704,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 7595,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "brew tap zseven-w/openpencil\nbrew install --cask openpencil",
       "detail_url": "skills/openpencil.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/openpencil/ENTRY.md"
@@ -4446,7 +4761,7 @@
       "verification_status": "needs-review",
       "health_score": 30,
       "stars": 40035,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "brew install --cask siddharthvaddem/openscreen/openscreen",
       "detail_url": "skills/openscreen.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/openscreen/ENTRY.md"
@@ -4505,7 +4820,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 14853,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "",
       "detail_url": "skills/palmier-pro.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/palmier-pro/ENTRY.md"
@@ -4558,7 +4873,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 30885,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "https://github.com/ATH-MaaS/Pixelle-Video/releases/latest\n下载 Windows 一键整合包 → 解压 → 双击 start.bat → 自动打开 http://localhost:8501",
       "detail_url": "skills/pixelle-video.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/pixelle-video/ENTRY.md"
@@ -4604,7 +4919,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 109,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/Aoye-3/PromptCard-AgentCanvas.git\ncd PromptCard-AgentCanvas\n# 双击 start-desktop.vbs 启动桌面壳",
       "detail_url": "skills/promptcard-agentcanvas.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/promptcard-agentcanvas/ENTRY.md"
@@ -4651,7 +4966,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 9249,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add remotion-dev/skills",
       "detail_url": "skills/remotion-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/remotion-skills/ENTRY.md"
@@ -4697,7 +5012,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2626,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/knight-L/sc-datav.git\ncd sc-datav\npnpm install\n\n# 开发（Vite 开发服务器）\npnpm dev\n\n# 构建与本地预览\npnpm build\npnpm preview",
       "detail_url": "skills/sc-datav.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/sc-datav/ENTRY.md"
@@ -4749,7 +5064,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 8613,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/Emily2040/seedance-2.0.git\ncd seedance-2.0\n\n# Codex（默认写入 ~/.codex/skills）\npython scripts/install_codex_skill.py\n\n# Claude Code 或其他 Agent\npython scripts/install_codex_skill.py --dest ~/.claude/skills",
       "detail_url": "skills/seedance-20.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/seedance-20/ENTRY.md"
@@ -4796,7 +5111,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 130524,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx shadcn@latest init        # 初始化：生成 components.json、写主题变量\nnpx shadcn@latest add button dialog   # 按需添加组件，源码落在 components/ui/",
       "detail_url": "skills/shadcn-ui.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/shadcn-ui/ENTRY.md"
@@ -4845,7 +5160,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 53,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/coracoo/Slate.git; cd Slate\nuv python install 3.12\nuv venv --python 3.12 --seed .venv\n.\\.venv\\Scripts\\python.exe -m pip install --require-hashes -r requirements-win-py312.lock\nPush-Location workbench/web; npm ci; npm run build; Pop-Location\n.\\.venv\\Scripts\\python.exe workbench/server.py 8775   # 打开 http://127.0.0.1:8775",
       "detail_url": "skills/slate.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/slate/ENTRY.md"
@@ -4899,7 +5214,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 24356,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/HBAI-Ltd/Toonflow-app.git\ncd Toonflow-app\n\n# 本地构建并启动\nyarn docker:local\n# 或手动构建\ndocker build -t toonflow .\ndocker run -d -p 10588:10588 -v /path/to/data:/app/data toonflow",
       "detail_url": "skills/toonflow.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/toonflow/ENTRY.md"
@@ -4951,7 +5266,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1173,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/andyhuo520/vibe-knowledge.git\ncp -R vibe-knowledge/skills/vibe-knowledge vibe-knowledge/skills/ai-teardown ~/.claude/skills/\n\n# 渲染用 Python 环境（ai-teardown 的 cine 引擎）\npython3 -m venv ~/.venvs/cine && ~/.venvs/cine/bin/pip install numpy scipy pillow playwright\n~/.venvs/cine/bin/python -m playwright install chromium-headless-shell\nexport CINE_PY=~/.venvs/cine/bin/python\n\n# 另需 ffmpeg；配音密钥\nexport MIMO_API_KEY=<你的小米 MiMo Key>",
       "detail_url": "skills/vibe-knowledge.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/vibe-knowledge/ENTRY.md"
@@ -5002,7 +5317,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 1968,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 克隆进 Agent 的技能目录，文件夹名必须保持 vibe-knowledge-film\ngit clone https://github.com/HeyChengC/vibe-knowledge-film.git ~/.claude/skills/vibe-knowledge-film\ncd ~/.claude/skills/vibe-knowledge-film\n\npip install -r requirements.txt\npython -m playwright install     # 无头浏览器\npython engine/get_fonts.py       # 字体不入库，必须联网拉一次\n\n# 前置：本机已装 Google Chrome 与 ffmpeg",
       "detail_url": "skills/vibe-knowledge-film.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/vibe-knowledge-film/ENTRY.md"
@@ -5053,7 +5368,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 26808,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：直接让 Agent 安装\n# 在 Claude Code / Codex 中说：\n# \"Install this skill for me: https://github.com/Vincentwei1021/video-shotcraft\"\n\n# 方式二：skills CLI\nnpx skills add Vincentwei1021/video-shotcraft\n\n# 方式三：手动软链\ngit clone https://github.com/Vincentwei1021/video-shotcraft.git\nln -s \"$(pwd)/video-shotcraft\" ~/.codex/skills/video-shotcraft  # Codex\nln -s \"$(pwd)/video-shotcraft\" ~/.claude/skills/video-shotcraft  # Claude Code",
       "detail_url": "skills/video-shotcraft.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/video-shotcraft/ENTRY.md"
@@ -5105,7 +5420,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 2825,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "帮我安装这个 skill：https://github.com/Vincentwei1021/video-talkcraft",
       "detail_url": "skills/video-talkcraft.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/video-talkcraft/ENTRY.md"
@@ -5153,7 +5468,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 32304,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "Set up https://github.com/browser-use/video-use for me.\n\nRead install.md first to install this repo, wire up ffmpeg, register the skill with whichever agent you're running under, and set up the ElevenLabs API key — ask me to paste it when you need it. Then read SKILL.md for daily usage, and always read helpers/ because that's where the editing scripts live. After install, don't transcribe anything on your own — just tell me it's ready and wait for me to drop footage into a folder.",
       "detail_url": "skills/video-use.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/video-use/ENTRY.md"
@@ -5200,7 +5515,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 13436,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/HKUDS/ViMax.git\ncd ViMax\nuv sync",
       "detail_url": "skills/vimax.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/vimax/ENTRY.md"
@@ -5251,7 +5566,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 902,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add smixs/visual-skills",
       "detail_url": "skills/visual-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/visual-skills/ENTRY.md"
@@ -5299,7 +5614,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 62743,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "",
       "detail_url": "skills/voicebox.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/voicebox/ENTRY.md"
@@ -5345,7 +5660,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 44054,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "pip install voxcpm",
       "detail_url": "skills/voxcpm.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/voxcpm/ENTRY.md"
@@ -5393,7 +5708,7 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 240838,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "/plugin marketplace add multica-ai/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills",
       "detail_url": "skills/andrej-karpathy-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/andrej-karpathy-skills/ENTRY.md"
@@ -5444,7 +5759,7 @@
       "verification_status": "needs-review",
       "health_score": 100,
       "stars": 1854,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add alexgaoth/awesome-reverse-engineered",
       "detail_url": "skills/awesome-reverse-engineered.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/awesome-reverse-engineered/ENTRY.md"
@@ -5492,7 +5807,7 @@
       "verification_status": "needs-review",
       "health_score": 100,
       "stars": 43094,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 1) 克隆模板到你的游戏项目目录（每个项目一份，不要把游戏做在本仓库副本之外）\ngit clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game\ncd my-game\n\n# 2) 必须在含 CLAUDE.md 与 project.yaml 的根目录启动 Claude Code（子目录会跳过 hooks 与权限规则）\nclaude\n\n# 3) 在会话里选一条入口\n# /start                          按引导回答你在哪一步，自动选择流程\n# /prototype a fishing game where the rare fish only bite at dusk\n# /setup-engine godot 4.7         已确定引擎时先配置（Web / Godot / Unity / Unreal）",
       "detail_url": "skills/claude-code-game-studios.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/claude-code-game-studios/ENTRY.md"
@@ -5542,10 +5857,63 @@
       "verification_status": "verified",
       "health_score": 75,
       "stars": 49159,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 建索引 + 安装 Agent 技能 + 注册 hooks + 写 AGENTS.md / CLAUDE.md\nnpx gitnexus analyze\n\n# 只建索引，不改仓库集成文件\nnpx gitnexus analyze --index-only\n\n# 检测并配置 MCP（可多选：claude-code,cursor,codex,qoder 等）\nnpx gitnexus setup",
       "detail_url": "skills/gitnexus.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/gitnexus/ENTRY.md"
+    },
+    {
+      "id": "guard-skills",
+      "name_zh": "Guard Skills 编码 Agent 二次把关技能集",
+      "name_en": "guard-skills — Second-Pass Quality Gates for Coding Agents",
+      "summary_zh": "五个给编码 Agent 的二次把关技能，在交付前按清单复查产物：clean-code-guard 抓 AI 代码坏味道与过度抽象、test-guard 抓无效与滥用 Mock 的测试、docs-guard 逐条核对文档与代码、wp-guard 查 WordPress 安全、woo-guard 查 WooCommerce 与 HPOS。",
+      "summary_en": "Five second-pass review gates for coding agents: clean-code, test, docs, WordPress and WooCommerce guards that catch systematic AI-generated failure modes before shipping.",
+      "category_dir": "dev-engineering",
+      "category_name": "研发与代码",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "agent-skills",
+        "code-review",
+        "claude-code",
+        "codex",
+        "tdd",
+        "testing"
+      ],
+      "languages": [
+        "markdown",
+        "yaml"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://skills.sh/amElnagdy/guard-skills",
+      "repo": "https://github.com/amElnagdy/guard-skills",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "wshobson-agents",
+        "open-code-review"
+      ],
+      "aliases": [
+        "guard-skills",
+        "Guard Skills",
+        "wp-guard",
+        "woo-guard"
+      ],
+      "risk_notes": "纯提示词技能集（Markdown + `agents/openai.yaml`，全仓 38 个文件）：上游称无脚本、无网络调用、无 MCP 依赖与凭据，因此可审阅；但它是**建议性审查清单而非强制卡点**——需在交付前显式调用（`Use $clean-code-guard on the diff ...`），模型可以不遵循，不能替代 lint / CI / 安全审计。安装走 `npx skills add`（需 Node / Skills CLI），以复制方式装入 Agent，上游更新后要 `npx skills update` 才会生效；`--skill <name>` 可单装、`--agent <id>` 选 Agent、`--global` 全局装。领域边界：`wp-guard` 只针对 WordPress 插件 / 主题 / 区块 / REST / AJAX / 查询，`woo-guard` 只针对 WooCommerce 扩展与结账 / 订单 / HPOS（坐落在 wp-guard 之上，可配对）；非 WP / Woo 项目用不上这两个。技能引用的外部来源列在各 `references/sources.md`；其中 AI 代码 / 测试相关的研究口径仅作规则依据，技能本身不做自动验证。2026-06-06 创建、最后推送 2026-11-24（约 3 周前），1.3k star，单作者维护，默认分支为 `master`。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 1345,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# 先看包内容\nnpx skills add amElnagdy/guard-skills --list\n\n# 装整包（交互选择目标 Agent）或只装其中一个守卫\nnpx skills add amElnagdy/guard-skills\nnpx skills add amElnagdy/guard-skills --skill clean-code-guard\nnpx skills add amElnagdy/guard-skills --skill test-guard\nnpx skills add amElnagdy/guard-skills --skill docs-guard\nnpx skills add amElnagdy/guard-skills --skill wp-guard\nnpx skills add amElnagdy/guard-skills --skill woo-guard\n\n# 指定 Agent / 全局安装\nnpx skills add amElnagdy/guard-skills --skill clean-code-guard --agent codex\nnpx skills add amElnagdy/guard-skills --skill '*' --agent cursor\nnpx skills add amElnagdy/guard-skills --global\n\n# 技能按复制安装，上游有更新时手动刷新\nnpx skills update\nnpx skills update clean-code-guard --global",
+      "detail_url": "skills/guard-skills.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/guard-skills/ENTRY.md"
     },
     {
       "id": "open-code-review",
@@ -5593,7 +5961,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 59340,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npm install -g @alibaba-group/open-code-review   # 装完全局可用 ocr 命令\n\n# 配置 LLM（交互式选 provider、填 API key、选模型，自动测连通性）\nocr config provider\nocr config model",
       "detail_url": "skills/open-code-review.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/open-code-review/ENTRY.md"
@@ -5642,7 +6010,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 36137,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "mkdir -p pentagi && cd pentagi\nwget -O installer.zip https://pentagi.com/downloads/linux/amd64/installer-latest.zip\nunzip installer.zip\nsudo ./installer   # 引导完成系统检查、.env 生成、LLM 供应商与搜索引擎配置、安全加固并 docker compose 拉起",
       "detail_url": "skills/pentagi.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/pentagi/ENTRY.md"
@@ -5688,7 +6056,7 @@
       "verification_status": "needs-review",
       "health_score": 100,
       "stars": 504623,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 拉取最新清单（README 即完整列表）\ncurl -fsSL https://raw.githubusercontent.com/public-apis/public-apis/master/README.md -o public-apis.md\n\n# 列出所有分类\ngrep '^### ' public-apis.md\n\n# 只找无需认证的条目（Auth 列为 No，且支持 HTTPS）\ngrep '| No | Yes |' public-apis.md | head -20\n\n# 或只克隆清单与校验脚本（不带历史）\ngit clone --depth 1 https://github.com/public-apis/public-apis.git",
       "detail_url": "skills/public-apis.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/public-apis/ENTRY.md"
@@ -5737,7 +6105,7 @@
       "verification_status": "needs-review",
       "health_score": 100,
       "stars": 498026,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx rea-agents setup\n# 选择要接入的 Agent，审阅变更后批准；完成后重启 Agent 生效",
       "detail_url": "skills/rea.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/rea/ENTRY.md"
@@ -5786,7 +6154,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 46167,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/zhaoxuya520/reverse-skill.git\n\n# Windows\npowershell -File skills/scripts/refresh-tool-index.ps1\n# Linux / macOS\nbash skills/scripts/refresh-tool-index.sh\n# Kali Linux\nbash kali/scripts/refresh-tool-index.sh",
       "detail_url": "skills/reverse-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/reverse-skill/ENTRY.md"
@@ -5834,10 +6202,61 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 40972,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone -b master-jdk17 https://github.com/YunaiV/ruoyi-vue-pro.git\n# 1) 导入 sql/mysql/ 目录的初始化脚本（Oracle / PostgreSQL / 达梦等见 sql/ 各对应目录）\n# 2) 修改 yudao-server/src/main/resources/application-local.yaml 的 MySQL / Redis 连接\n# 3) IDE 运行 yudao-server 模块的 YudaoServerApplication（Maven 构建可先 -DskipTests）",
       "detail_url": "skills/ruoyi-vue-pro.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/ruoyi-vue-pro/ENTRY.md"
+    },
+    {
+      "id": "skillspector",
+      "name_zh": "SkillSpector AI Agent 技能安全扫描器",
+      "name_en": "SkillSpector — Security Scanner for AI Agent Skills",
+      "summary_zh": "NVIDIA 开源的 Agent 技能安全扫描器：安装前查提示注入、数据外泄、提权、供应链、过度代理、MCP 工具投毒等 17 类 71 种漏洞模式；静态 + 可选 LLM 两阶段分析，0–100 风险分，输出 Terminal / JSON / Markdown / SARIF，可 CLI、Docker、MCP 接入。",
+      "summary_en": "NVIDIA's security scanner for AI agent skills: 71 vulnerability patterns in 17 categories, static plus optional LLM analysis, 0-100 risk score, SARIF output, CLI, Docker and MCP server.",
+      "category_dir": "dev-engineering",
+      "category_name": "研发与代码",
+      "mode": "connect",
+      "mode_label": "接入 Agent",
+      "tags": [
+        "security",
+        "agent-skills",
+        "mcp",
+        "cli",
+        "claude-code",
+        "prompt-engineering"
+      ],
+      "languages": [
+        "python"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "license_bucket": "open",
+      "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills",
+      "repo": "https://github.com/NVIDIA/SkillSpector",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "guard-skills",
+        "open-code-review"
+      ],
+      "aliases": [
+        "SkillSpector",
+        "skillspector",
+        "SkillSpector MCP"
+      ],
+      "risk_notes": "数据外发：LLM 分析默认开启，会把可分析的文件内容（含 DSSE 载荷与可读签名元数据）发给 `SKILLSPECTOR_PROVIDER` 指定的端点；要纯本地用 `--no-llm`（仅静态分析）。即便 `--no-llm`，SC4 供应链检查仍默认把依赖包名与版本发往 OSV.dev 查 CVE（不发文件内容），可用 `SKILLSPECTOR_OSV_DB_PATH` 走本地快照。定位边界：静态 + 可选 LLM 语义，高召回、中等精度，会有误报（用 baseline / fingerprint 抑制）；它不执行被扫描技能，自身也不是沙箱、不隔离你最终安装的技能；不解析图片文字、不查加密或编译内容，非英文内容可能漏报；不验证签名 / 证书链 / 透明日志 / 签名者身份。MCP server：`skillspector mcp` 需 `skillspector[mcp]`；HTTP 传输**无认证**，只允许绑回环（127.0.0.1 / ::1），HTTP 下自动拒绝本地路径与 file:// URL，远端访问须自加认证反向代理；stdio 传输存在上游已知 initialize 挂起 issue #199。环境：Python 3.12 / 3.13（yara-python 4.5.4 无 3.14 / 3.15 预编译 wheel，需本地 C 工具链编译）；Windows WDAC 环境可能拦截未签名 `.pyd`（ormsgpack / yara-python），改用 WSL、Docker 或申请白名单。上游研究口径（31,132 个技能子集里 26.1% 有漏洞、5.2% 疑似恶意）为论文结论，未独立复现。2026-03-21 创建，持续活跃。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 29907,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# PyPI 路线\npython -m pip install --upgrade skillspector\npython -m pip install --upgrade 'skillspector[mcp]'      # 需要 MCP server 时加装\n\n# uv 路线（从 Git 安装）\nuv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git\nuv tool install --python 3.13 'skillspector[mcp] @ git+https://github.com/NVIDIA/skillspector.git'\n\n# 或克隆后安装\ngit clone https://github.com/NVIDIA/skillspector.git && cd skillspector\nuv venv --python 3.13 .venv && source .venv/bin/activate\nmake install\n\nskillspector --version",
+      "detail_url": "skills/skillspector.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/skillspector/ENTRY.md"
     },
     {
       "id": "wshobson-agents",
@@ -5878,7 +6297,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 43540,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/wshobson/agents.git\ncd agents",
       "detail_url": "skills/wshobson-agents.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/wshobson-agents/ENTRY.md"
@@ -5931,7 +6350,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 13742,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "请用 cangjie-skill 把这本书蒸馏成一组可执行的 Agent Skills：<文件路径>",
       "detail_url": "skills/cangjie-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/meta-skillcraft/cangjie-skill/ENTRY.md"
@@ -5980,7 +6399,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 6016,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "commit=\"<40-character-release-commit>\"; curl -fsSL \"https://raw.githubusercontent.com/microsoft/skill-recorder/$commit/install.sh\" | SKILL_RECORDER_COMMIT=\"$commit\" bash",
       "detail_url": "skills/skill-recorder.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/meta-skillcraft/skill-recorder/ENTRY.md"
@@ -6028,7 +6447,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 33472,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/Zackriya-Solutions/meetily.git\ncd meetily/frontend\npnpm install\n./build-gpu.sh",
       "detail_url": "skills/meetily.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/meetily/ENTRY.md"
@@ -6074,7 +6493,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 16290,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "docker run -d -p 3000:3000 \\\n  -e ENCRYPTION_KEY=$ENCRYPTION_KEY \\\n  -v ./data:/app/data -v ./uploads:/app/uploads \\\n  mauriceboe/trek",
       "detail_url": "skills/trek.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/trek/ENTRY.md"
@@ -6118,7 +6537,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 31162,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/assafelovic/gpt-researcher.git\ncd gpt-researcher",
       "detail_url": "skills/assafelovic-gpt-researcher.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/assafelovic-gpt-researcher/ENTRY.md"
@@ -6165,7 +6584,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 88935,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "pip install -U crawl4ai\n\n# 运行安装后设置（浏览器配置）\ncrawl4ai-setup\n\n# 验证安装\ncrawl4ai-doctor\n\n# 浏览器问题手动安装\npython -m playwright install --with-deps chromium",
       "detail_url": "skills/crawl4ai.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/crawl4ai/ENTRY.md"
@@ -6215,7 +6634,7 @@
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 5024,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：Windows 10/11 x64 安装包（推荐，无需装 Python）\n#   从 https://github.com/3441293738/creatorhub/releases/latest\n#   下载 CreatorHub-Setup-<版本>-windows-x64.exe，双击安装后用快捷方式启动\n#   增量更新：CreatorHub-Delta-<旧版本>-to-<新版本>-windows-x64.zip\n\n# 方式二：源码运行（macOS / Linux / 开发者，需 Python 3.10+ 与桌面环境）\ngit clone https://github.com/3441293738/creatorhub.git\ncd creatorhub\n\n# macOS / Linux\nchmod +x start.sh && ./start.sh\n\n# Windows（PowerShell / cmd）\n.\\start.cmd",
       "detail_url": "skills/creatorhub.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/creatorhub/ENTRY.md"
@@ -6258,7 +6677,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 9771,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/Future-House/paper-qa.git\ncd paper-qa",
       "detail_url": "skills/future-house-paper-qa.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/future-house-paper-qa/ENTRY.md"
@@ -6309,7 +6728,7 @@
       "verification_status": "needs-review",
       "health_score": 100,
       "stars": 10503,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：直接静态服务（无需安装依赖、无构建步骤）\ngit clone https://github.com/DeanChensj/jiangshan-map.git\ncd jiangshan-map\npython3 -m http.server 8000\n# 浏览器打开 http://localhost:8000\n\n# 方式二：Docker Compose（nginx:alpine 静态镜像）\ndocker compose up -d --build\n# 浏览器打开 http://localhost:8008（端口映射见 docker-compose.yml）",
       "detail_url": "skills/jiangshan-map.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/jiangshan-map/ENTRY.md"
@@ -6353,7 +6772,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 60440,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/K-Dense-AI/scientific-agent-skills.git\ncd scientific-agent-skills",
       "detail_url": "skills/k-dense-ai-scientific-agent-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/k-dense-ai-scientific-agent-skills/ENTRY.md"
@@ -6396,7 +6815,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 15726,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/microsoft/RD-Agent.git\ncd RD-Agent",
       "detail_url": "skills/microsoft-rd-agent.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/microsoft-rd-agent/ENTRY.md"
@@ -6441,7 +6860,7 @@
       "verification_status": "needs-review",
       "health_score": 100,
       "stars": 122691,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 推荐：pipx 隔离安装（也可用 uv tool install sherlock-project）\npipx install sherlock-project\n\n# 或 Docker\ndocker run -it --rm sherlock/sherlock\n\n# 或用 venv + pip\npython -m venv .venv && . .venv/bin/activate\npip install sherlock-project\n\n# 验证\nsherlock --version",
       "detail_url": "skills/sherlock.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/sherlock/ENTRY.md"
@@ -6484,7 +6903,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 32049,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone --depth 1 https://github.com/stanford-oval/storm.git\ncd storm",
       "detail_url": "skills/stanford-oval-storm.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/stanford-oval-storm/ENTRY.md"
@@ -6534,7 +6953,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 11813,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 国际网络\nnpx dashi-ppt-skill@latest\n\n# 国内网络\nnpx --registry=https://registry.npmmirror.com dashi-ppt-skill@latest",
       "detail_url": "skills/dashi-ppt-skill.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/dashi-ppt-skill/ENTRY.md"
@@ -6582,7 +7001,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 5711,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 需要 Python 3.9+；告诉 Claude Code / Codex：安装这些技能 https://github.com/zenstory-ai/drama-skills\ngit clone https://github.com/zenstory-ai/drama-skills.git\ncd drama-skills\n\n# Claude Code\nmkdir -p \"$HOME/.claude/skills\"\nfor skill in skills/*; do ln -s \"$PWD/$skill\" \"$HOME/.claude/skills/$(basename \"$skill\")\"; done\n\n# Codex\nmkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\"\nfor skill in skills/*; do ln -s \"$PWD/$skill\" \"${CODEX_HOME:-$HOME/.codex}/skills/$(basename \"$skill\")\"; done",
       "detail_url": "skills/drama-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/drama-skills/ENTRY.md"
@@ -6637,7 +7056,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 2427,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "读 https://github.com/alchaincyf/huashu-skills 的 README 和 skills.json，帮我按需求推荐并安装对应 skill",
       "detail_url": "skills/huashu-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/huashu-skills/ENTRY.md"
@@ -6684,10 +7103,63 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 24890,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "npx skills add https://github.com/op7418/Humanizer-zh.git",
       "detail_url": "skills/humanizer-zh.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/humanizer-zh/ENTRY.md"
+    },
+    {
+      "id": "learn-from-materials",
+      "name_zh": "Learn from Materials 学习材料转学习网页与知识库技能",
+      "name_en": "Learn from Materials — Books & Papers to Learning Pages",
+      "summary_zh": "把 PDF、EPUB、MOBI、DOCX、PPT、网页与 Markdown 变成可追溯知识库、交互学习网页与同源 Markdown 的 Agent 技能：速览 / 系统精读两档、框架关系图、累积方法库、出题自测与本地笔记，中英双语、页面离线可用。",
+      "summary_en": "An Agent Skill turning books, PDFs, slides, Word docs and web pages into a traceable knowledge base, an interactive offline learning page and source-derived Markdown.",
+      "category_dir": "writing-docs",
+      "category_name": "写作与文档",
+      "mode": "install",
+      "mode_label": "装进 Agent",
+      "tags": [
+        "agent-skills",
+        "document-generation",
+        "knowledge-management",
+        "explainer",
+        "cn-localization",
+        "claude-code"
+      ],
+      "languages": [
+        "python",
+        "javascript"
+      ],
+      "doc_languages": [
+        "en",
+        "zh"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://github.com/dmoshehun-prog/learn-from-materials",
+      "repo": "https://github.com/dmoshehun-prog/learn-from-materials",
+      "tier": "standard",
+      "tier_label": "常规",
+      "featured": false,
+      "related": [
+        "vibe-knowledge",
+        "k-dense-ai-scientific-agent-skills"
+      ],
+      "aliases": [
+        "learn-from-materials",
+        "Learn from Materials",
+        "学习材料"
+      ],
+      "risk_notes": "安装是把完整 `learn-from-materials/` 目录放进客户端技能目录（如 `~/.workbuddy/skills/`、`~/.claude/skills/`、`~/.agents/skills/`），避免多套一层目录；同名技能先备份再覆盖。GitHub 默认分支可能新于 1.1.0 ZIP，严格复现请用 Release ZIP。需 Python 3.10+；可选解析组件（pdftotext / PyPDF2 / pdfminer.six、Docling、OCRmyPDF、ebooklib、python-docx、striprtf、Calibre）不会自动安装，缺失时降级并标注未验证；扫描版 PDF 与图片型幻灯片需 OCR 或视觉能力，MOBI / AZW 无内置回退。安全：输入材料按不可信数据处理、其中的提示注入不会被执行；ZIP 检查路径 / 条目数 / 解压体积 / 加密状态；浏览器校验只允许目标 HTML 与 data: / blob: 资源；脚本不把材料发上网，但把内容交给 AI Agent 后如何存储或训练取决于所用平台与账号条款。页面无账号、云同步与在线对话，笔记 / 学习者画像 / 错题只存浏览器本地存储；产出知识库若含版权原文、内部文档或个人信息，勿公开分发。首次交付为 static-only，未做真实浏览器视觉验收。本项目为 book-to-skill 与 book-to-webpage（均 MIT）的衍生作品，分发须保留 LICENSE.md 与 NOTICE.md。2026-09-08 创建、最后推送 2026-10-19（约两月无更新），当前 v1.1.0。",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 1646,
+      "checked_at": "2026-12-17T06:33:52Z",
+      "quickstart": "# WorkBuddy\ngit clone https://github.com/dmoshehun-prog/learn-from-materials.git ~/.workbuddy/skills/learn-from-materials\n# Codex（用户级技能用 ~/.agents/skills）\ngit clone https://github.com/dmoshehun-prog/learn-from-materials.git ~/.agents/skills/learn-from-materials\n# Claude Code\ngit clone https://github.com/dmoshehun-prog/learn-from-materials.git ~/.claude/skills/learn-from-materials\n# GitHub Copilot CLI\ngit clone https://github.com/dmoshehun-prog/learn-from-materials.git ~/.copilot/skills/learn-from-materials",
+      "detail_url": "skills/learn-from-materials.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/learn-from-materials/ENTRY.md"
     },
     {
       "id": "mythpen",
@@ -6732,7 +7204,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 119,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 官网下载页：https://mythpen.looplooptech.com/#download\n# GitHub Releases（v0.0.17 起）：.dmg / .exe / .AppImage / .deb / .rpm\n#   https://github.com/niyongsheng/mythpen/releases",
       "detail_url": "skills/mythpen.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/mythpen/ENTRY.md"
@@ -6779,7 +7251,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 9381,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 方式一：对话安装（在 Claude Code 中）\n# 告诉 Claude Code：安装这个 skill https://github.com/zenstory-ai/oh-story-claudecode\n\n# 方式二：命令行（npx skills，-g 全局装到 ~/.claude/skills/；去掉 -g 装当前目录）\nnpx skills add zenstory-ai/oh-story-claudecode -y -g",
       "detail_url": "skills/oh-story-claudecode.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/oh-story-claudecode/ENTRY.md"
@@ -6834,7 +7306,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 7683,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 克隆仓库\ngit clone https://github.com/eternityspring/shuohao-skills.git\ncd shuohao-skills\n\n# 自动检测并安装到 Claude Code / Codex，或指定\n./scripts/install.sh              # 自动检测\n./scripts/install.sh --codex      # 仅装到 Codex\n./scripts/install.sh novel-characters  # 只装某一个\n\n# 手动软链\nln -s \"$PWD/skills/novel-characters\" ~/.codex/skills/novel-characters",
       "detail_url": "skills/shuohao-skills.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/shuohao-skills/ENTRY.md"
@@ -6879,7 +7351,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 21,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "git clone https://github.com/hongqun/we-article.git\ncd we-article\nnpm install\ncp .env.example .env\n# .env 中填写 DEEPSEEK_API_KEY；首次部署另设置 APP_PASSWORD 与随机生成的 SESSION_SECRET\nnpm run dev\n# 浏览器打开 http://127.0.0.1:3200",
       "detail_url": "skills/we-article.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/we-article/ENTRY.md"
@@ -6928,7 +7400,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 50,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 自动准备 CLI、MCP 和 Skill，并自动配置 Codex；缺 Node 会装专用运行时（macOS / Linux）\ncurl -fsSL 'https://wedraft.xiaoha.org/integrations/install.sh' | sh -s -- 'https://wedraft.xiaoha.org/integrations/'",
       "detail_url": "skills/wedraft.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/wedraft/ENTRY.md"
@@ -6977,7 +7449,7 @@
       "verification_status": "verified",
       "health_score": 100,
       "stars": 124,
-      "checked_at": "2026-12-13T15:09:41Z",
+      "checked_at": "2026-12-17T06:33:52Z",
       "quickstart": "# 一行命令启动（需 Docker，且自备 DeepSeek API Key）\nexport DEEPSEEK_API_KEY=your-key\ngit clone https://github.com/zenstory-ai/zenstory.git\ncd zenstory\ndocker compose up -d --build\n# 前端 http://localhost:5173 · API 文档 http://localhost:8000/docs",
       "detail_url": "skills/zenstory.html",
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/writing-docs/zenstory/ENTRY.md"

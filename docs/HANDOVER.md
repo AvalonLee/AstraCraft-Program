@@ -1,10 +1,10 @@
-# 交接快照（2026-10-29 初版 / 2026-12-12 更新）
+# 交接快照（2026-10-29 初版 / 2026-12-17 更新）
 
 给下一位维护者的项目速览：现状、日常操作、发布链路、定期任务、未了项。细节文档见文末「文档地图」。
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **137 个条目**，数据版本 `261203b`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **150 个条目**，数据版本 `261217b`。
 
 ## 2. 仓库结构速览
 
@@ -46,13 +46,16 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 
 ## 5. 定期任务：上游指标刷新（约每月一次）
 
-- **取数**：`gh api repos/<owner>/<repo>` 逐仓取 stars / pushed_at / archived / license，全量落盘再应用。每周一 `upstream-refresh.yml` 也会自动跑 `verify_upstreams.py --refresh` 并把快照上传为 artifact，可直接下载对比。**本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries`——脚本读的是 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 137 条 × 3 请求必然卡死在限流重试（2026-10-29 踩过）。
+- **取数**：`gh api repos/<owner>/<repo>` 逐仓取 stars / pushed_at / archived / license，全量落盘再应用。每周一 `upstream-refresh.yml` 也会自动跑 `verify_upstreams.py --refresh` 并把快照上传为 artifact，可直接下载对比。**本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries`——脚本读的是 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 150 条 × 3 请求必然卡死在限流重试（2026-10-29 踩过）。
 - **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；**正文不用动**——正文星数已于 2026-10-28 全部退役，详情页「上游状态」行由快照自动渲染。
 - **许可证判读**：一切以上游 **LICENSE 文件原文**为准（README 徽章可能过时）；GitHub API 返回 `NOASSERTION` = 有 LICENSE 但机器读不出（去人工复核清单登记），`UNKNOWN` 才是真没有。
 - **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。
 - **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（YYMMDD+字母，同日多次刷新递增字母）。
 
 ## 6. 最近发生了什么（2026-10 → 2026-12）
+
+- **12 月 17 日两批收录 + 发版（141 → 150 条，`261217b`）**：`261217a` 收录 `agent-infra/freefall`（MIT，macOS 语音 + 屏幕 Agent）、`design-creative/open-3d-skills`（MIT，9 个 3D 网页与动效技能）、`design-creative/cc-blender-skill`（MIT，30 技能 Blender MCP 插件）、`design-creative/mifblender`（自定义源码可见协议，登记 `manual-review.json`，watch）；`261217b` 收录 `agent-infra/freehand`（MIT，微软研究院极简 bash-only harness）、`writing-docs/learn-from-materials`（MIT，学习材料转学习网页技能）、`dev-engineering/skillspector`（Apache-2.0，NVIDIA 技能安全扫描器）、`agent-infra/headroom`（Apache-2.0，上下文压缩层）、`dev-engineering/guard-skills`（MIT，5 个二次把关技能）。9 条上游核验全部 `verified`；`scripts/gen_site.py` 登记 `LicenseRef-MifBlender-Source-Available-1.0` 分桶。PR #115 / #116 → `dev`，PR #117 → `main`，`deploy.yml` 成功（`gh-pages b95cbcf`，`generated_at 2026-12-17T07:20:32Z`），线上 150 条 / `261217b` 已核验；回流 PR #118 归位。
+- **12 月 13–14 日批次（137 → 141 条）**：`261213a`–`261213j` 累计收录 6 条（`sculta` / `vibe-knowledge-film` / `huashu-art-motion` / `vibe-knowledge` / `hypit` / `fishbone`），`creatorhub` 扩为 11 平台并重判自定义非商业协议、`design-studio` 安装指令升 v0.6.1，`mediacrawler` 归档下架、`agent-skills-spec` 并入 `anthropics-office-skills`（142 → 141）；`261214a` 将 `orca` 升主推（core）、`creatorhub` 维持 standard，PR #113 发往 `main` 并由 PR #114 回流。
 
 - **11 月持续增量收录 + 发版**（PR #81–#97，115 → 134 条）：四条目批次（`261104a`/115）、BoardUI + HeroUI / beUI / Libraries.dev / Bencho 批次（`261106b`/120）、BISHENG（`261106c`/121）、README 嵌套冲突修复与徽章更正（`261106c`/121，PR #93/#94）、13 条目大批次（`261116m`/134，PR #96/#97，含 CreatorHub / Sherlock / MonkeyCode / Design Studio / PilotDeck / Public APIs / Claude Code Game Studios / Lightpanda / FreeToken / sc-datav / NovelToGame / 江山时序 / OpenMausBot）。发版后 `main` 已回流 `dev`（PR #98）。
 - **上游归档核验政策调整**（2026-11-03）：`deepseek-pp`、`openscreen` 上游归档导致 `upstream-refresh` 夜检连续失败；`scripts/upstream_verify.py` 改为「条目已处观察档时归档只记 needs-review、不阻断夜检」，非观察档仍判 `blocked`，并附回归测试。
@@ -68,8 +71,8 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | 事项 | 状态 | 下一步 |
 |---|---|---|
 | PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
-| gh-pages / 线上站 | 待本次 `261203b` 发版后核对（本文件更新前为 `261116m` / 134 条） | 发版 PR 合并后等 `deploy.yml` success，抽验线上 `data/skills.json` 条目数为 137 |
-| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-12 核对：`origin/main` 是 `dev` 祖先，本地 main 已快进到 `951af73`） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+| gh-pages / 线上站 | ✅ 已核对（2026-12-17：`gh-pages b95cbcf` / 150 条 / `261217b`；线上 `data/skills.json` 与 9 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
+| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-17 回流 PR #118：`origin/main` 6ad14ea 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
 当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
 

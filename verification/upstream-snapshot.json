@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:33:52Z",
+  "generated_at": "2026-12-17T10:01:45Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -1919,6 +1919,30 @@
       "license": "MIT",
       "pushed_at": "2026-10-19T16:34:57Z",
       "stars": 1646
+    },
+    "openworker": {
+      "repo": "https://github.com/andrewyng/openworker",
+      "head_sha": "5cc16c23c8dd9f196f26d341b825fac956fc9e7a",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-12-17T05:43:48Z",
+      "stars": 23741
+    },
+    "harness-anything": {
+      "repo": "https://github.com/yb2460/harness-anything",
+      "head_sha": "e1924f8499ad6aaa11c579d5492205cfaa89c5d6",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-10-09T17:59:28Z",
+      "stars": 3508
     }
   }
 }

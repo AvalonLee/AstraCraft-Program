@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hypit 病毒视频克隆引擎 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">设计与创意</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Hypit 病毒视频克隆引擎</h1>
+      <p class="hero-subtitle">Hypit — Clone Any Viral Video with AI Agents</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>设计与创意</span><span>常规</span><span class="verify-badge verify-needs-review">待复核</span><span class="lic-badge lic-commercial" title="LicenseRef-Hypit-Modified-Apache-2.0">商用需授权</span><span>装进 Agent</span>
+    </div>
+    <p class="muted detail-meta">给 AI Agent 一套做视频的语言与系统：丢进一条爆款视频，Agent 把画面、字幕、B-roll 与特效整体复刻成可复用工作流（以词为锚而非时间码），一条命令产出上百变体；不接生成模型也能用代码渲字幕、动效与画面。</p>
+    <p class="detail-upstream">上游状态：33.2k stars · 2026-12-17 核验</p>
+    <p class="detail-verify-note">该条目待人工复核（许可证或分类需再确认），使用前先核对上游许可证。</p>
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://hypit.ai" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 装技能（推荐，全局）
+npx skills add hypit-ai/hypit -g
+
+# 首次使用时 Agent 会检查 Hypit 可执行文件并协助准备；
+# 如需手动获取，从 GitHub Release 取 tgz（未发布到 npm registry）：
+#   https://github.com/hypit-ai/hypit/releases
+
+# 源码构建（可选）：Node 22.15+ / pnpm 10.33
+git clone https://github.com/hypit-ai/hypit.git
+cd hypit &amp;&amp; pnpm install</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Hypit 病毒视频克隆引擎</h1>
+<blockquote>一条命令，上百变体：把爆款视频克隆成可复用的工作流。上游：<a href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">hypit-ai/hypit</a> · 许可证：Apache-2.0 + 附加条件 · 官网：<a href="https://hypit.ai" target="_blank" rel="noopener">hypit.ai</a></blockquote>
+<h2>这是什么</h2>
+<p>Hypit 给编码 Agent（Claude Code、Codex 等）一套<strong>做视频的语言与系统</strong>，核心动作是「克隆」：把一条已有视频丢进去，Agent 把它的素材、字幕、B-roll 与特效整体复刻成可反复运行的工作流，再一条命令派生上百个变体。</p>
+<ul><li><strong>以词为锚，不以时间码为锚</strong>：编辑点在文字上而不是秒数上，换文案、换语言、换人物时不用重排时间轴</li><li><strong>自带语言与编译器</strong>：SVML（标记语言）+ DSL + 编译到 FFmpeg 的链路，仓库同时带插件系统与 monorepo</li><li><strong>克隆只是入口</strong>：也可以从模板起步，或直接描述想要的视频让 Agent 从零写工作流</li><li><strong>生成模型可选</strong>：字幕、动效与代码渲染画面可以完全不用生成模型就出片；要更强的画面再接 Seedance / GPT Image 等服务</li><li><strong>并行渲染</strong>：官方示例用 64 个无头 Chromium 进程并发渲一条 20 秒片</li><li><strong>示例覆盖 UGC 与播客</strong>：<code>examples/ranking-football</code>、<code>examples/podcast</code> 均附生成源文件（<code>reference.svml</code>）与运行说明</li></ul>
+<h2>怎么安装</h2>
+<pre><code class="lang-bash"># 装技能（推荐，全局）
+npx skills add hypit-ai/hypit -g
+
+# 首次使用时 Agent 会检查 Hypit 可执行文件并协助准备；
+# 如需手动获取，从 GitHub Release 取 tgz（未发布到 npm registry）：
+#   https://github.com/hypit-ai/hypit/releases
+
+# 源码构建（可选）：Node 22.15+ / pnpm 10.33
+git clone https://github.com/hypit-ai/hypit.git
+cd hypit &amp;&amp; pnpm install</code></pre>
+<p>视频工程可以放在任意目录，不要求与技能目录同级。</p>
+<h2>怎么用</h2>
+<p>1. 装好技能后，把参考视频或「想要的视频」直接描述给 Agent，让它产出 <code>reference.svml</code> 工作流。 2. 先跑一条看效果，再改变量：换旁白、换榜单、换出镜人物，一次生成上百个变体。 3. 需要更强画面时再接生成服务（Seedance / GPT Image 等），并在提示里说明服务名与 API 文档，让 Agent 配置通道。 4. 想零生成费用时，只让工作流编译字幕、动效与代码渲染画面。 5. 参考官方 Quickstart 与 develop 指南，以及 <code>examples/</code> 下的完整案例。</p>
+<h2>注意事项</h2>
+<ul><li><strong>协议不是纯 Apache-2.0</strong>：附加条件限制「多租户 SaaS 化」与「带商业收益的再分发」，两种情况都需书面授权；改名、去 LOGO 也被禁止。商用前务必读全文。</li><li><strong>产出物归你</strong>：视频、音频、图像与清单版权归使用者，许可不附加条件；但第三方模型生成的素材另受其条款约束。</li><li><strong>Node 门槛偏高</strong>：Node 22.15+、pnpm 10.33。</li><li><strong>不在 npm</strong>：CLI 只从 GitHub Release 的 tgz 获取，别按 <code>npm i hypit</code> 找。</li><li><strong>成本可为零也可不低</strong>：不接生成模型零生成费用；接了按服务商计费，官方示例片约 1.15 美元。</li><li><strong>早期阶段</strong>：2026-07-29 创建、v0.3.8、pre-1.0，语言与接口会变，锁定版本使用。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-13 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎</h1>
+      <p class="hero-subtitle">Sculta — Pure-Rust Headless 3D Modeling Engine for AI Agents</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>观察</span><span class="lic-badge lic-copyleft" title="GPL-3.0">部分开源</span><span>接入 Agent</span>
+    </div>
+    <p class="muted detail-meta">纯 Rust 无头 3D 实体建模引擎（原生约 1.7 MB / WASM 约 0.8 MB），定位为 headless Blender 的轻量替代：声明式 Sculta-Pipe 管道语言配语义选择器，严格水密流形布尔、B-rep STEP 与 GLB / 3MF / STL 导出，零 GPU 四视图 PNG 与矢量工程蓝图，另带 MCP 服务与 CLI。</p>
+    <p class="detail-upstream">上游状态：22.3k stars · 2026-12-17 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：零安装走 npm WASM（macOS / Linux / Windows 通用，需 Node ≥ 18）
+npx -y sculta-3d --version
+npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg &lt;&lt;&#x27;EOF&#x27;
+flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))
+EOF
+
+# 路线二：原生 Rust 二进制（约 1.7 MB，支持本地文件 load() 与 sculta inspect）
+git clone https://github.com/wrong-nebula/sculta.git
+cd sculta &amp;&amp; cargo build --release
+./target/release/sculta eval --strict --out flange.glb &lt;&lt;&#x27;EOF&#x27;
+flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))
+EOF
+
+# Linux 可直接用 release 静态 musl 二进制（x86_64 / aarch64），无需工具链</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎</h1>
+<blockquote>用约 1.7 MB 的单二进制替掉 953 MB 的 headless Blender + bpy 脚本。上游：<a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a> · 许可证：GPL-3.0</blockquote>
+<h2>这是什么</h2>
+<p>Sculta 是 wrong-nebula 开源的<strong>无头 3D 实体建模引擎</strong>，用纯 Rust 写核心，明确对标「让 Agent 生成 3D 模型」这一场景下的 headless Blender：不装桌面全家桶、不写脆弱的 <code>bpy</code> 脚本，改用一个紧凑的声明式管道语言 + 严格几何校验 + 内建零 GPU 渲染。</p>
+<ul><li><strong>声明式 <code>Sculta-Pipe</code> 语言</strong>：图元与算子用管道串联（<code>box | bevel | shell | cut</code>），选择器是语义的（<code>vertical</code>、<code>top_rim</code>、<code>top</code>、<code>sides</code>），不用记整数顶点索引</li><li><strong>严格水密几何</strong>：双精度多面体网格内核、BVH 局部化布尔、共面简化、保持环的倒角、Catmull-Clark 细分，另提供 <code>pipe</code> / <code>loft</code> / 螺旋 <code>thread</code> / <code>sweep</code> / <code>text3d</code> / 线性与径向阵列</li><li><strong>几何事实查询与工艺排查</strong>：<code>features(part)</code> 抽平面 / 孔 / 凸台 / 对称性 / 壁厚分位，<code>clearance(a,b)</code> 三维间隙、<code>section(part,z)</code> 二维截面、<code>sculta lint</code> 做确定性的装配接触图（相交 / 接触 / 近隙 / 分离）</li><li><strong>零 GPU 出图</strong>：内建四视图（<code>quad</code>）或单视图 studio PNG（约 20–75 KB / 约 2.8 ms），另有带尺寸标注的 1200×900 矢量 SVG 工程蓝图（<code>sculta draw</code>）</li><li><strong>格式覆盖</strong>：导入 <code>.glb</code> / <code>.obj</code> / <code>.stl</code> 与 QEM 减面；导出 <code>.glb</code>（PBR + LSCM UV）、解析式 B-Rep ISO 10303-21 <code>.step</code> AP214、<code>.3mf</code> / <code>.stl</code> / <code>.obj</code> / <code>.svg</code> / <code>.png</code>，以及导出专用的 <code>.blend</code>（走可选 Blender bridge）</li><li><strong>三种接入面</strong>：<code>sculta</code> CLI、<code>sculta-mcp</code> 四工具 MCP 服务（<code>eval</code> / <code>inspect</code> / <code>tx</code> / <code>export</code>）、<code>sculta-3d</code> npm 包的 WASM 库；另有可选的 <code>sculta-server</code> HTTP worker crate</li></ul>
+<p>项目 2026-12-02 创建，目前 v0.4.6（2026-12-07 发版），已有 6 个 release。</p>
+<h2>怎么接入</h2>
+<pre><code class="lang-bash"># 路线一：零安装走 npm WASM（macOS / Linux / Windows 通用，需 Node ≥ 18）
+npx -y sculta-3d --version
+npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg &lt;&lt;&#x27;EOF&#x27;
+flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))
+EOF
+
+# 路线二：原生 Rust 二进制（约 1.7 MB，支持本地文件 load() 与 sculta inspect）
+git clone https://github.com/wrong-nebula/sculta.git
+cd sculta &amp;&amp; cargo build --release
+./target/release/sculta eval --strict --out flange.glb &lt;&lt;&#x27;EOF&#x27;
+flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))
+EOF
+
+# Linux 可直接用 release 静态 musl 二进制（x86_64 / aarch64），无需工具链</code></pre>
+<p>MCP 客户端配置（Claude Code / Codex / Cursor 等通用 stdio 写法）：</p>
+<pre><code class="lang-json">{
+  &quot;mcpServers&quot;: {
+    &quot;sculta&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;-p&quot;, &quot;sculta-3d&quot;, &quot;sculta-mcp&quot;]
+    }
+  }
+}</code></pre>
+<p>作为库调用（JavaScript / TypeScript，ESM + WASM）：</p>
+<pre><code class="lang-js">import { evalPipe, exportMesh, renderPng } from &quot;sculta-3d&quot;;
+
+const obs = await evalPipe(`flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))`, { strict: true });
+const glb = await exportMesh(`flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))`, &quot;glb&quot;);
+const png = await renderPng(`flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))`, 512);</code></pre>
+<p>也可以把整件事交给编码 Agent：让它拉取并执行上游 runbook <code>https://raw.githubusercontent.com/wrong-nebula/sculta/main/docs/agent-setup.md</code>， 按提示选安装形态（npm WASM / 原生构建）、接入面（MCP / CLI / 两者）与默认单位（<code>mm</code> 或 <code>m</code>）。</p>
+<h2>怎么用</h2>
+<p>1. <strong>先要语言速查</strong>：<code>sculta spec</code> 输出约 485 token 的语言参考，比读整套文档便宜。 2. <strong>建模</strong>：用管道从图元搭件，靠语义选择器定位边面；要复用就存快照（<code>tx</code>），布尔失败可回滚。 3. <strong>自检</strong>：<code>sculta inspect part.stl</code> 看几何事实与不变量，<code>sculta lint --json script.sculta</code> 跑工艺接触图，干净时零 token 输出。 4. <strong>出图</strong>：<code>sculta render --out preview.png</code> 拿四视图，<code>sculta draw --out blueprint.svg</code> 拿带尺寸矢量蓝图。 5. <strong>交付</strong>：按需要 <code>--out model.glb</code> / <code>.step</code> / <code>.3mf</code>；STEP 走解析式 B-Rep，工程侧可直接读面类型。 6. <strong>接 Agent</strong>：MCP 模式下让模型「建模 → 渲染 → 看图 → 改件」闭环，四工具 schema 约 900 token。 7. <strong>跨引擎</strong>：上游给了一组同作者的配套引擎（Hullyeah 碰撞体 / BoneDry 绑定动画 / Jolteon 光照渲染），可用 <code>achieve</code> 目标规划器串成一条产线。</p>
+<h2>注意事项</h2>
+<ul><li><strong>协议是 GPL-3.0</strong>（v0.4.2 起从 Apache 改过来）：修改后分发需开源；网络调用本身不触发 AGPL 式义务，但闭源嵌入前先评估。</li><li><strong>非常新</strong>：2026-12-02 创建、11 天即 22k star、v0.4.6、pre-1.0，接口与格式矩阵仍在快速变动，锁定版本使用。</li><li><strong>性能数据是上游自测</strong>：77–89 倍加速、token 少 3.49 倍、通过率 95.5–100%、内存省 16–36 倍均未独立复现，接入前用自己的一两个零件对照 Blender 跑一遍。</li><li><strong>平台差异</strong>：release 页只提供 Linux x86_64 / aarch64 的静态 musl 二进制与 sandbox zip；macOS / Windows 需自行 <code>cargo build --release</code> 或走 npm WASM。</li><li><strong>改名遗留</strong>：仓库从 Forma 改名为 Sculta，release 资产仍叫 <code>forma-*</code>，README 提到的 <code>sculta-sandbox-linux-x86_64.zip</code> 实际资产名不符——找下载件时按 <code>forma</code> 检索。</li><li><strong>WASM ≠ 原生</strong>：WASM 版不支持本地文件系统 <code>load()</code> 与 <code>sculta inspect</code>，需要读本地网格就上原生构建。</li><li><strong>严格模式会硬失败</strong>：布尔运算若依赖工具位移，strict 模式以 <code>SCULTA_BOOLEAN_APPROXIMATE</code> 退出（exit 3）且不写产物；用 <code>--no-strict</code> 检查结果后回滚该步或恢复干净快照，别为过测试而放宽校验。</li><li><strong><code>.blend</code> 导出需要本机 Blender</strong>：走可选 bridge，纯 Agent 环境下可不装。</li><li><strong>上手脚本会改客户端配置</strong>：上游 <code>docs/agent-setup.md</code> 会指导编辑 <code>~/.claude.json</code> / <code>~/.cursor/mcp.json</code> / <code>~/.codex/config.toml</code>，按其自身规则也要先征得你同意再动手。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-13 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

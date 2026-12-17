@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Orca 多 Bot Agent 编排 IDE · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Orca 多 Bot Agent 编排 IDE</h1>
+      <p class="hero-subtitle">Orca — Bots inside your agent IDE</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>主推</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。</p>
+    <p class="detail-upstream">上游状态：179.0k stars · 2026-12-17 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/stablyai/orca" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://orca.dev" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 桌面端（macOS / Windows / Linux）：官网下载
+#   https://orca.dev/download
+
+# Homebrew（macOS；必须用全名，裸 `orca` 是无关的 Plotly cask）
+brew install --cask stablyai/orca/orca
+
+# Arch Linux（AUR）
+yay -S stably-orca-bin
+
+# 手机端：App Store / Google Play 安装 Orca，与桌面端配对
+
+# 桌面端装好后：Settings → General → Orca CLI 注册 CLI；
+# Agent 侧可安装官方技能：
+npx skills add https://github.com/stablyai/orca --skill orca-cli
+
+# 远端常驻：在自有机器上运行 orca serve（Remote Orca Server）</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Orca 多 Bot Agent 编排 IDE</h1>
+<blockquote>把自己的订阅变成一队 Bot：桌面、手机与远端运行时统一编排。上游：<a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">stablyai/orca</a> · 许可证：MIT · 官网：<a href="https://orca.dev" target="_blank" rel="noopener">orca.dev</a></blockquote>
+<h2>这是什么</h2>
+<p>Orca 是 stablyai 开源的「Agent IDE」：在桌面端跑你自己的 Claude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Kimi 等任意 CLI Agent（凡是能在终端里跑的都能接，官方列出 30+ 种），围绕「一队 Bot」提供工作区、编排与交付能力。</p>
+<ul><li><strong>并行 worktree</strong>：每个任务一个隔离 worktree 与 Agent，多个 Agent 互不干扰地并排工作</li><li><strong>编排</strong>：把大任务交给协调 Agent，它自动拆分、在各自工作区启动 worker Agent，并把结果汇总回来</li><li><strong>Bots</strong>：在 Slack / Linear / GitHub 里 @ 它修 bug、处理 issue，回来收一个已测试的 PR；支持计划任务与触发器（PR 打开、检查失败、webhook），Bot 的人格与记忆是可直接编辑的 <code>SOUL.md</code> / <code>MEMORY.md</code></li><li><strong>评审闭环</strong>：Diff 逐行批注并回传 Agent；从 diff 起草提交信息与 PR；失败的 CI / 评审意见也能发回 Agent 修复</li><li><strong>随处运行</strong>：本地桌面、SSH 主机、自建 Remote Orca Server 或按 workspace 起的云 VM；手机端（iOS / Android）接收「需要你」的通知并直接回复</li><li><strong>Orca CLI 与插件</strong>：CLI 随桌面端安装，worktree、worker、浏览器自动化、定时任务都能脚本化（Agent 可用官方 <code>orca-cli</code> 技能）；另有插件市场（主题 / 编辑器 / 面板）</li></ul>
+<p>项目 2026-03 创建，每日发版，当前 v1.4.287（2026-12-02）。</p>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 桌面端（macOS / Windows / Linux）：官网下载
+#   https://orca.dev/download
+
+# Homebrew（macOS；必须用全名，裸 `orca` 是无关的 Plotly cask）
+brew install --cask stablyai/orca/orca
+
+# Arch Linux（AUR）
+yay -S stably-orca-bin
+
+# 手机端：App Store / Google Play 安装 Orca，与桌面端配对
+
+# 桌面端装好后：Settings → General → Orca CLI 注册 CLI；
+# Agent 侧可安装官方技能：
+npx skills add https://github.com/stablyai/orca --skill orca-cli
+
+# 远端常驻：在自有机器上运行 orca serve（Remote Orca Server）</code></pre>
+<p>首次打开选择项目目录，按「本地 / SSH / Remote Server / 云 VM」选运行位置，再为 worktree 选择 Agent（Claude Code / Codex 等）开始会话。</p>
+<h2>怎么用</h2>
+<p>1. 新建 worktree + Agent，选 CLI 与模型；Usage 面板看各账号限额与重置时间，支持多账号切换。 2. 并行派活：多个 worktree 各跑一个 Agent；或交给协调 Agent 拆分任务、启动 worker 并汇总。 3. 收尾评审：在 Diff 里逐行批注发回 Agent，起草提交与 PR；把失败的 checks / 评审意见回传给 Agent 修复。 4. 接 Slack / Linear / GitHub 建 Bot，配计划与触发器，让它在你离开时持续处理任务。 5. 离开电脑时配对手机端盯进度、回复提问；跨机器把工作区切到 SSH / Remote Server / 云 VM。 6. 脚本与 Agent 自动化：用 <code>orca</code> CLI 创建 worktree、启动 worker、驱动浏览器与定时任务（详见 orca.dev/docs/cli）。</p>
+<h2>注意事项</h2>
+<ul><li><strong>自带订阅</strong>：Orca 不含模型额度，Bot / Agent 花的是你的 Claude Code、Codex、Grok 等订阅或 API Key。</li><li><strong>Bot 权限</strong>：接入 Slack / Linear / GitHub 的 Bot 会自动改代码、提 PR——按最小权限授权，先读 Bot security 文档。</li><li><strong>云资源自担</strong>：SSH、Remote Orca Server、云 VM 都跑在你自己的机器 / 云账号上，官方不卖托管 VPS；资源费按你的供应商计。</li><li><strong>遥测</strong>：桌面与移动端默认收集匿名使用数据，可在设置中退出（见 Privacy &amp; Telemetry）。</li><li><strong>迭代节奏</strong>：2026-03 创建、每日发版（v1.4.287，2026-12-02），支持列表与界面变化快；Windows 构建由 SignPath 赞助签名。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-03 · 更新于 2026-12-14 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

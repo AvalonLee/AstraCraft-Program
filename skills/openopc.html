@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AutoSwarm 多 Agent 统一协作平台（原 OpenOPC） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">AutoSwarm 多 Agent 统一协作平台（原 OpenOPC）</h1>
+      <p class="hero-subtitle">AutoSwarm — Unify All Your Agents</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>常规</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">港大 HKUDS 出品，把碎片化异构 Agent 统一成一支协作团队：按能力挑 Agent、共享上下文与记忆、并行执行、验证并综合结果；可调 Codex / Claude Code / Cursor / Kimi Code 等 13 种引擎，另有 AutoSwarm Desk 桌面端（Windows / macOS）。</p>
+    <p class="detail-upstream">上游状态：2.8k stars · 2026-12-17 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/HKUDS/AutoSwarm" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/HKUDS/AutoSwarm" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：桌面端（推荐给个人使用）
+#   Windows : https://github.com/HKUDS/AutoSwarm/releases/latest/download/AutoSwarm-Desk-Setup.exe
+#   macOS   : AutoSwarm-Desk-mac-arm64.dmg（Apple silicon）/ AutoSwarm-Desk-mac-x64.dmg（Intel）
+
+# 路线二：源码运行（Linux / 自定义环境，Python &gt;= 3.10，推荐 uv）
+git clone https://github.com/HKUDS/AutoSwarm.git
+cd AutoSwarm
+uv venv --python 3.12 &amp;&amp; source .venv/bin/activate   # Windows 用 .venv\Scripts\activate
+uv pip install -e .
+
+# 可选：浏览器类工具需要 Chromium
+uv run python -m playwright install chromium
+
+# 初始化配置 / 记忆 / 技能 / 工作区，然后填入模型 Key
+uv run opc init
+# 编辑 .opc/config/llm_config.yaml（LiteLLM / OpenRouter 兼容）
+
+# 启动本地界面
+uv run opc ui</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>AutoSwarm 多 Agent 统一协作平台（原 OpenOPC）</h1>
+<blockquote>你不需要再多一个 Agent，你需要的是让手上所有 Agent 像一支队伍那样干活。上游：<a href="https://github.com/HKUDS/AutoSwarm" target="_blank" rel="noopener">HKUDS/AutoSwarm</a> · 许可证：MIT · 港大数据智能实验室（HKUDS）出品</blockquote>
+<h2>这是什么</h2>
+<p>AutoSwarm 解决的是一个很具体的摩擦：不同 Agent 各有所长（编码、研究、浏览、办公、写作、Computer Use、社媒），但各自带着自己的上下文、记忆、工具流与数据生态，用户被迫在多个界面之间来回切换、重复喂信息、手工拼结果。</p>
+<p>它做的事是<strong>把碎片化的 Agent 统一成一支协作团队</strong>：给一次任务，它按能力挑选合适的 Agent、在 Agent 之间共享上下文与记忆、串起互补的工具与工作流、打通数据与生态、并行执行、协调各方对齐，最后验证并综合成一个完整答案。</p>
+<ul><li><strong>可调引擎</strong>：Codex、Claude Code、OpenCode、Cursor、GitHub Copilot CLI、Meta Muse Code、CodeBuddy、Hermes、Nanobot、DeepSeek Harness、Grok Build、Kimi Code、WorkSwarm</li><li><strong>AutoSwarm Desk</strong>：桌面端形态，一个私人工作区里统一协调 Agent、共享上下文、审阅审批、跟踪进度（Windows / macOS，Apple silicon 与 Intel 分别打包）</li><li><strong>有论文支撑</strong>：仓库挂了 arXiv 论文与中英文 README，可与论文对照实现</li><li><strong>跨平台</strong>：Windows / macOS / Linux；桌面应用覆盖 Windows 与 macOS，Linux 走源码</li></ul>
+<blockquote>说明：本条目 id 沿用 <code>openopc</code>（仓库原名）以保持既有链接稳定，项目现名 AutoSwarm。</blockquote>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 路线一：桌面端（推荐给个人使用）
+#   Windows : https://github.com/HKUDS/AutoSwarm/releases/latest/download/AutoSwarm-Desk-Setup.exe
+#   macOS   : AutoSwarm-Desk-mac-arm64.dmg（Apple silicon）/ AutoSwarm-Desk-mac-x64.dmg（Intel）
+
+# 路线二：源码运行（Linux / 自定义环境，Python &gt;= 3.10，推荐 uv）
+git clone https://github.com/HKUDS/AutoSwarm.git
+cd AutoSwarm
+uv venv --python 3.12 &amp;&amp; source .venv/bin/activate   # Windows 用 .venv\Scripts\activate
+uv pip install -e .
+
+# 可选：浏览器类工具需要 Chromium
+uv run python -m playwright install chromium
+
+# 初始化配置 / 记忆 / 技能 / 工作区，然后填入模型 Key
+uv run opc init
+# 编辑 .opc/config/llm_config.yaml（LiteLLM / OpenRouter 兼容）
+
+# 启动本地界面
+uv run opc ui</code></pre>
+<p>Windows PowerShell 与开发构建细节见上游 README；CLI 前缀与命令在更名后如有调整，以仓库当前文档为准。</p>
+<h2>怎么用</h2>
+<p>1. <strong>一次性描述任务</strong>，让 AutoSwarm 自己决定挑哪几个 Agent、怎么分工与并行，而不是你手工拆给不同工具。 2. <strong>让上下文流动</strong>：观察它如何把前一个 Agent 的产出与记忆交给下一个，避免重复交代背景。 3. <strong>盯审批与结果</strong>：在桌面端或界面里审阅需要人类确认的步骤，最后接收综合后的答案而不是一堆碎片输出。 4. <strong>接自己的 Agent</strong>：把已登录的 Codex / Claude Code / Cursor / Kimi Code 等纳入可调度清单，按能力标签区分用途。 5. <strong>需要复现研究结论</strong>时对照 arXiv 论文与中英文 README 的机制说明。</p>
+<h2>注意事项</h2>
+<ul><li><strong>已改名转型</strong>：<code>HKUDS/OpenOPC</code> → <code>HKUDS/AutoSwarm</code>，定位从「个人 AI 原生公司」转为「多 Agent 统一协作」。旧的组织自建 / 自运行 / 自成长叙事、Company Mode 与像素办公室 UI 是否仍保留以当前仓库为准。</li><li><strong>许可证 MIT</strong>：可自由使用、修改与分发。</li><li><strong>费用自担</strong>：所有模型调用按 API 计费，多 Agent 并行会显著抬高 token 消耗；各外部 Agent 自身的订阅/额度另算。</li><li><strong>权限各自为政</strong>：外部 Agent 的审批与沙箱独立于 AutoSwarm 的权限体系，需在各自 harness 里单独收紧。</li><li><strong>桌面端平台差异</strong>：Windows / macOS 有安装包，Linux 走源码；首次使用需配置模型 Key 与工作区信任。</li><li><strong>渠道默认拒绝</strong>：接飞书 / Slack / Telegram 等渠道时入站发件人默认全拒，需显式加白名单。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-09-05 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

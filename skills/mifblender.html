@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MifBlender Blender 的 MCP 工具服务器 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">设计与创意</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">MifBlender Blender 的 MCP 工具服务器</h1>
+      <p class="hero-subtitle">MifBlender — Blender MCP Server &amp; Add-on</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>设计与创意</span><span>观察</span><span class="lic-badge lic-commercial" title="LicenseRef-MifBlender-Source-Available-1.0">商用需授权</span><span>接入 Agent</span>
+    </div>
+    <p class="muted detail-meta">让 AI 助手在正在运行的 Blender 里干活：759 个带类型校验的 `bl_*` 工具，覆盖建模、材质与 UV、绑定动画、仿真、渲染合成与网格质量检查；每次调用先校验参数、后回读结果、一次调用一步撤销。uvx 一条命令配好插件与 Claude Code / Cursor / Codex 等客户端，全部本机 127.0.0.1 + 令牌通信。</p>
+    <p class="detail-upstream">上游状态：372 stars · 2026-12-17 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/mifsopo1/MifBlender" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://mifshowcase.store/mifblender" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 标准路线：自动发现 Blender 与 AI 客户端，显示计划并经你确认后安装插件 + 连接客户端
+uvx mifblender-mcp setup
+
+# 完全无交互（让 AI 按你的回答代跑时用；参数换成它列出的 Blender 版本与客户端）
+uvx mifblender-mcp setup --blender 5.2 --clients claude-code,cursor --yes
+uvx mifblender-mcp setup --check --blender 5.2     # 应显示 enabled True 与 matches this package: True</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>MifBlender Blender 的 MCP 工具服务器</h1>
+<blockquote>让你的 AI 助手在运行中的 Blender 里建模、布光、渲染并自己检查结果。上游：<a href="https://github.com/mifsopo1/MifBlender" target="_blank" rel="noopener">mifsopo1/MifBlender</a> · 许可证：源码可见（插件 MIT + server 自定义免费许可）· 官网：<a href="https://mifshowcase.store/mifblender" target="_blank" rel="noopener">mifshowcase.store/mifblender</a></blockquote>
+<h2>这是什么</h2>
+<p>MifBlender 是<strong>给 Blender 用的 MCP 服务器 + Blender 插件</strong>：AI 助手（Claude Code、Claude Desktop、Cursor、Codex、Windsurf、VS Code 等任意 MCP 客户端）通过 759 个带类型的 <code>bl_*</code> 工具，直接操作一个正在运行的 Blender（3.6–5.3）完成建模、材质与 UV、绑定动画、仿真、渲染合成、导入导出与网格质量检查。</p>
+<ul><li><strong>先校验、再执行、后回读</strong>：匿名参数或非法取值在执行前就被拒绝并给出原因；每次调用回读场景状态，没生效会看得出来</li><li><strong>一次调用 = 一步撤销</strong>：Ctrl+Z 或 <code>undo</code> 工具可回退该次调用（写盘的文件不回退）</li><li><strong>能看图</strong>：渲染与视口截图以图片返回；<code>bl_compare_to_reference</code> 把渲染结果与参考图打分比对</li><li><strong>工具包按需加载</strong>：默认 <code>lean</code> 只暴露 <code>find_tools</code>、<code>mif_call</code>、<code>run_python</code>，其余按需查找；<code>MIF_TOOL_PACKS=blender</code> 一次装 759 个，或指定 33 个工具包中的若干</li><li><strong>一条命令配好</strong>：<code>uvx mifblender-mcp setup</code> 自动发现 Blender 安装与 AI 客户端、展示计划、征求确认后安装并启用插件、写入各客户端的 MCP 配置</li><li><strong>全程本机</strong>：插件只监听 <code>127.0.0.1:8792</code>，<code>setup</code> 生成私有令牌写入 <code>~/.mifbridge/blender_token</code>；server 与插件自身不发网络请求，也不需要账号</li></ul>
+<h2>怎么接入</h2>
+<p>前置：已安装 <a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener">uv</a>，并<strong>先完全退出 Blender</strong>（直接 pip 路线则先 <code>pip install mifblender-mcp</code>）。</p>
+<pre><code class="lang-bash"># 标准路线：自动发现 Blender 与 AI 客户端，显示计划并经你确认后安装插件 + 连接客户端
+uvx mifblender-mcp setup
+
+# 完全无交互（让 AI 按你的回答代跑时用；参数换成它列出的 Blender 版本与客户端）
+uvx mifblender-mcp setup --blender 5.2 --clients claude-code,cursor --yes
+uvx mifblender-mcp setup --check --blender 5.2     # 应显示 enabled True 与 matches this package: True</code></pre>
+<p><code>setup</code> 的常用开关：<code>--dry-run</code> 只演练不改动、<code>--check</code> 汇报现状、<code>--upgrade</code> 升级插件与客户端、<code>--uninstall</code> 卸载、<code>--no-addon</code> 只连客户端、<code>--no-clients</code> 只装插件。</p>
+<p>自己接 MCP 客户端（Claude Desktop 的 <code>claude_desktop_config.json</code>、Cursor 的 <code>~/.cursor/mcp.json</code> 等）：</p>
+<pre><code class="lang-json">{
+  &quot;mcpServers&quot;: {
+    &quot;mifblender&quot;: { &quot;command&quot;: &quot;uvx&quot;, &quot;args&quot;: [&quot;mifblender-mcp&quot;] }
+  }
+}</code></pre>
+<p>命令行客户端（Claude Code / 通用 stdio）：</p>
+<pre><code class="lang-bash">claude mcp add --scope user mifblender -- uvx mifblender-mcp
+# 任意其他 MCP 客户端：直接以 stdio 方式运行 uvx mifblender-mcp</code></pre>
+<p>Claude Code 插件市场（额外带一份使用 <code>bl_*</code> 工具的短技能，仍跑同一个 server 并锁定版本；插件不装 Blender 插件，仍需先执行 <code>uvx mifblender-mcp==1.5.6 setup --no-clients</code>）：</p>
+<pre><code class="lang-bash">/plugin marketplace add mifsopo1/MifBlender
+/plugin install mifblender@mifblender</code></pre>
+<p>手动安装插件：从 Releases 下载 <code>MifBlender-&lt;版本&gt;.zip</code>（保持压缩），在 Blender 的 <strong>Edit &gt; Preferences &gt; Add-ons</strong> 右上角菜单 <strong>Install from Disk...</strong> 选 zip 并勾选 MifBlender；按 <code>N</code> 打开侧栏 <strong>MifBridge</strong> 标签应显示 <strong>Listening</strong> 与端口。</p>
+<h2>怎么用</h2>
+<p>1. 配置完成后<strong>彻底退出并重开 AI 客户端</strong>（Windows 还要从托盘退出），打开 Blender。 2. 让助手先调用 <code>bl_status</code> 确认连通，例如：<code>Call bl_status, then add a rounded cube with a brushed metal material and render a preview.</code> 3. 工件检查：<code>bl_compare_to_reference</code> 对比参考图，网格质检 / 导出检查返回是否通过；不通过时看回读字段再修。 4. 需要全量工具时，在 MCP 客户端 <code>env</code> 里设 <code>MIF_TOOL_PACKS=blender</code>（或如 <code>modeling,materials,render</code> 的组合）。 5. 出问题让助手调用 <code>bl_error_report</code>：它在本地（Windows 为 <code>%LOCALAPPDATA%\\MifBridge\\Blender\\</code>）写一份脱敏 JSON 并告知路径，<strong>不自动外发</strong>；你确认后再附到 issue。 6. 常见可调环境变量：<code>MIF_BLENDER_PORT</code>（默认 8792）、<code>MIF_BLENDER_TOKEN</code> / <code>MIF_BLENDER_TOKEN_FILE</code>（令牌）、<code>MIF_BLENDER_TIMEOUT</code>（单次调用秒数，默认 180）、<code>MIF_TOOL_PACKS</code>（默认 lean）、<code>MIF_HINTS</code>（默认 on）、<code>MIF_GENERATIVE</code>（默认 on）。</p>
+<h2>注意事项</h2>
+<ul><li><strong>协议非开源</strong>：插件 MIT，但 MCP server 是「免费使用（含商业）、仅可原样分享、不可售卖或发布修改版」的自定义许可；文档为 CC BY-NC-ND 4.0。闭源再分发或做衍生发布前先读 <code>LICENSE.txt</code> 与 <code>src/mifblender_mcp/mcp-server/LICENSE</code>。</li><li><strong><code>run_python</code> 默认开启</strong>：等于把任意 Python 执行权交给助手；收紧就在插件偏好里取消 <strong>Allow run_python</strong>，只留 759 个带校验的工具。</li><li><strong>生成工具指向你自己的 ComfyUI</strong>：<code>bl_gen_*</code> 不发云端，没有自建 ComfyUI 就无法工作；<code>MIF_GENERATIVE=off</code> 可整体关闭。</li><li><strong>默认带付费产品提示</strong>：成功的导出 / 检查回复可能附带 <code>alsoInMifBridge</code> 推广字段（固定 <code>?ref=</code> 标签，无个人信息）；<code>MIF_HINTS=off</code> 或插件选项可关。</li><li><strong>平台支持不均</strong>：Windows 多版本实测最完整；macOS 只有贡献者冒烟（Apple Silicon + Blender 5.3，完整套件未跑）；Linux 靠社区测试、安装探测仅模拟验证。若系统包管理器装的是 <code>mcp</code> 2.x，请用 pip / uvx 隔离环境（本包要 <code>mcp</code> 1.x）。</li><li><strong>Blender 自身崩溃缺陷</strong>：默认 deform 网格源且挂碰撞或粒子修改器的刚体，下一帧变化会让 Blender 崩溃；MifBlender 自己的工具会规避，但 <code>run_python</code> 代码需自行把网格源设为 <code>base</code>。</li><li><strong>文案落差</strong>：仓库描述写 741 个工具，README 与徽章写 759（v1.5.6）；以当前版本实际工具为准。</li><li><strong>版本很新</strong>：2026-11-09 创建、当前 v1.5.6（2026-12-15），更新频繁；同作者的付费版 MifBridge 是独立产品，MifBlender 可单独使用。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-17 · 更新于 2026-12-17 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

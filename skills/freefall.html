@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Freefall 语音与屏幕 Agent（macOS） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Freefall 语音与屏幕 Agent（macOS）</h1>
+      <p class="hero-subtitle">Freefall — Voice &amp; Screen Agent for macOS</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>常规</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">开源版 OpenAI Skydive 替代：对着 Mac 说话，它看屏幕、挪光标并替你点击输入。任意模型（OpenAI / Anthropic / Gemini / OpenRouter / 本地 Ollama / ChatGPT 订阅经 Codex CLI），规划模型逐行出指令、快决策模型判风险；发送、删除、付款与输密码前先确认，Esc 两次随时停。</p>
+    <p class="detail-upstream">上游状态：20.7k stars · 2026-12-17 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://freefall.run" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：一键脚本（校验 SHA-256 后才安装，无需 sudo）
+curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh
+
+# 路线二：DMG 下载（首次打开需在 System Settings &gt; 隐私与安全性点 Open Anyway）
+# https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg
+
+# 路线三：从源码构建（Python brain + Freefall.app 一条命令，无需 Xcode）
+git clone https://github.com/walidboulanouar/freefall &amp;&amp; cd freefall
+make app                 # 频繁重建可用 make app-stable 固定签名，避免权限反复失效
+open app/build/Freefall.app</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Freefall 语音与屏幕 Agent（macOS）</h1>
+<blockquote>说话，它就动手：开源版 OpenAI Skydive。上游：<a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a> · 许可证：MIT · 官网：<a href="https://freefall.run" target="_blank" rel="noopener">freefall.run</a></blockquote>
+<h2>这是什么</h2>
+<p>Freefall 是 macOS 上的<strong>语音 + 屏幕原生 Agent</strong>（菜单栏应用 + Python brain）：按住说话快捷键说出需求，它持续看你的屏幕，把需求拆成逐行指令并直接替你点击、输入、滚动、拖拽。它与「浏览器 Agent」的区别在于操作的是<strong>整台 Mac 上任意应用</strong>，而模型可由你自选。</p>
+<ul><li><strong>任意模型，一个字符串决定</strong>：<code>vendor:model</code> 选规划模型（OpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studio、vLLM 或任意 OpenAI 兼容服务），也可以免 API Key 直接用已登录的 ChatGPT 订阅（经 Codex CLI）；另有快速决策模型处理「这句话是对我说的吗 / 这步做完了吗 / 这个动作有风险吗」等有界判断（OpenAI Decisions、任意提供商结构化输出、TypeSafe 或离线启发式）</li><li><strong>流式执行</strong>：规划模型一行一个命令（<code>click</code> / <code>type</code> / <code>press</code> / <code>drag</code> / <code>scroll</code> …），每写完一行就过安全闸门并立即执行，不必等整段计划</li><li><strong>四种输入模式</strong>（应用内切换）： | 模式 | 行为 | |---|---| | Dry-run | 只规划并显示会点哪里，不下手 | | Background（默认） | 在目标应用里操作，你的鼠标指针不挪位 | | Drive | 真实接管鼠标键盘，需在设置里显式开启 | | Guide | 只解释、指位置、画标注，从不动手 |</li><li><strong>无模型的即时指令</strong>：<code>scroll down</code>、<code>next tab</code>、<code>zoom in</code>、<code>press cmd+t</code>、<code>click</code>、<code>type hello</code>、<code>open Safari</code>，以及滚屏后的 <code>again</code> / <code>a little more</code>，毫秒级执行且同样过安全闸门</li><li><strong>连续屏幕 + 语音</strong>：ScreenCaptureKit 捕获（只发送发生变化的帧、时间戳、多显示器与 Retina 感知）；麦克风或 WAV 文件输入，<code>--voice-file</code> 可离线跑；<code>--stt whisper-local</code> 把语音转写留在本机 Whisper server（只连字面 127.0.0.1 / ::1）</li><li><strong>说话回复（默认关闭）</strong>：Settings &gt; Voice 打开后，回复边生成边在本机朗读；也支持 OpenAI 语音</li><li><strong>安全与可观测</strong>：每条动作前过安全闸门（规则 + 风险 + 确认）；六段计时（观测 / 传输 / 推理 / 派发 / 应用响应 / 反馈）以 JSONL 落本机 <code>runs/</code>；<code>freefall replay runs/</code> 回放耗时表</li><li><strong>给其他 Agent 用（MCP）</strong>：<code>freefall mcp</code> 暴露 9 个工具（<code>freefall_observe</code> / <code>freefall_run_task</code> / <code>freefall_act</code> / <code>freefall_decide</code> / <code>freefall_point</code> / <code>freefall_stop</code> 等），Claude Code、Codex、Cursor 可借同一安全闸门看屏、派任务、发指令</li><li><strong>Live mode（preview）</strong>：一个实时多模态模型持续听你、看屏、在说话时就用工具行动；<code>gemini-live:&lt;model&gt;</code>（默认）或 <code>openai-realtime:&lt;model&gt;</code></li></ul>
+<h2>怎么部署运行</h2>
+<p>前置：macOS 14 或更高 + Apple Silicon（Intel 不支持）；从源码构建需 <code>xcode-select --install</code> 的命令行工具与 Python 3.11+（或 <a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener">uv</a>）。</p>
+<pre><code class="lang-bash"># 路线一：一键脚本（校验 SHA-256 后才安装，无需 sudo）
+curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh
+
+# 路线二：DMG 下载（首次打开需在 System Settings &gt; 隐私与安全性点 Open Anyway）
+# https://github.com/walidboulanouar/freefall/releases/latest/download/Freefall-macOS.dmg
+
+# 路线三：从源码构建（Python brain + Freefall.app 一条命令，无需 Xcode）
+git clone https://github.com/walidboulanouar/freefall &amp;&amp; cd freefall
+make app                 # 频繁重建可用 make app-stable 固定签名，避免权限反复失效
+open app/build/Freefall.app</code></pre>
+<p>只要命令行、不要桌面应用：</p>
+<pre><code class="lang-bash">make brain-only                               # 只建 .venv 里的 brain
+make demo                                     # 无 Key 的脚本化演示
+make doctor                                   # 用大白话列出缺什么、怎么修
+
+# 免 Key 试一下命令行（fake:demo 离线脚本模型）
+freefall run --provider fake:demo --decider local --text hi
+
+# 真实模型：规划 + 决策
+export OPENROUTER_API_KEY=...
+freefall run --dry-run --text &quot;search for Jev in the browser&quot; \
+  --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna
+freefall run --live     --text &quot;search for Jev in the browser&quot; \
+  --provider openrouter:anthropic/claude-haiku-5.5 --decider openai:gpt-6-luna</code></pre>
+<p>接入其他 Agent（MCP / stdio）；必须由你自己先配好 provider 的 Key 环境变量：</p>
+<pre><code class="lang-bash">claude mcp add freefall -- freefall mcp
+# HTTP 模式（本机 127.0.0.1:8766，必须带 Bearer token）
+export FREEFALL_MCP_TOKEN=$(openssl rand -hex 32)
+freefall mcp --http 127.0.0.1:8766</code></pre>
+<h2>怎么用</h2>
+<p>1. <strong>首次启动</strong>：onboarding 依次申请四项权限——屏幕录制、辅助功能、麦克风、（必要时）输入监控；可以先用 <strong>Demo</strong> 模型（无 Key、不联网）走一遍 dry run；也可以 <code>freefall run --provider fake:demo --decider local --text hi</code>。 2. <strong>自检</strong>：<code>freefall doctor</code> 报告权限、能看到的 Key（只看名称不看值）、当前模型与「哪些模型能应答」；<code>freefall doctor --ping</code> 会向各提供商发一次短请求（可能产生费用，只测单个模型加 <code>--ping-spec gemini:&lt;模型&gt;</code>）。 3. <strong>说话 / 打字</strong>：按住 ⌃Space（多键盘布局的 Mac 默认 ⌃⇧Space）说需求，松手即开始；或在菜单栏弹窗里输入。Esc 两次（一秒内）立即停止并释放按键。 4. <strong>确认模型</strong>：先用 <code>--dry-run</code> 或 Dry-run 模式确认计划落点，再开 <code>--live</code> 或 Drive 模式；命令行的 <code>--live</code> 启动前会要求一次确认，且必须能监听到 Esc 才肯启动。 5. <strong>本地语音</strong>：<code>freefall run --voice-file hola.wav --stt whisper-local --stt-language es</code>；等价于应用内 Settings &gt; Voice &gt; "Voice stays on this Mac"（要求本机先跑 whisper.cpp 的 whisper-server，模型不随包附带）。 6. <strong>给应用写规则</strong>：<code>freefall notes add Mail "Sign emails with 'Best, Sam'"</code>，仅当该应用处于前台时随请求发送，且不能关闭确认；上限 10 个应用 × 5 条，存于 <code>~/.freefall/app-notes.json</code>。 7. <strong>回放与量化</strong>：<code>freefall replay runs/</code> 看六段耗时；<code>freefall bench</code> 测采集与提供商延迟；<code>freefall bench live</code> 对比 Live 与规划循环。</p>
+<h2>注意事项</h2>
+<ul><li><strong>macOS-only 主路线</strong>：macOS 14+、Apple Silicon。Intel Mac 明确不支持；Windows / Linux 只是 preview（Windows MSI 未签名、Linux AppImage）。</li><li><strong>未用开发者 ID 签名</strong>：首次打开被 Gatekeeper 拦截；升级/重建后屏幕录制等权限可能静默失效，需 <code>make app-stable</code> 固定本地签名并重授权限。</li><li><strong>它真的会动手</strong>：默认 Background 模式只对目标应用生效但不会等你逐条点击；发送、删除、支付与凭据输入会先问，其余不逐条确认。不确定时留在 Dry-run / Guide 或随时 Esc 两次。</li><li><strong>隐私边界由你选</strong>：默认看整块屏幕并把帧、语音、辅助功能文本发给所选模型供应商；密码字段值永不被读取。要收敛改 Private mode（只选一个应用）或本地模型，此时没有任何遥测。</li><li><strong>Live mode 是 preview</strong>：持续上传语音与约每秒一帧的屏幕；对 OpenAI Realtime 的实际 API 尚未验证，先在非敏感任务上试。</li><li><strong>MCP 权限等同本机操作权</strong>：HTTP 模式绑定 127.0.0.1 且需要 bearer token；拿到 token 的客户端可以看屏图并下达动作，按最小范围共享。</li><li><strong>项目极新</strong>：2026-12-15 创建、两天内冲到 20k star 与 3.7k fork、v0.2.0；路线图列有签名公证、更多 MCP 工具与基准测试，接口和默认值仍可能变。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-17 · 更新于 2026-12-17 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

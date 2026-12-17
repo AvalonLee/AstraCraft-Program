@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CreatorHub 11 平台 AI 创作与矩阵运营工作台 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">研究与信息获取</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">CreatorHub 11 平台 AI 创作与矩阵运营工作台</h1>
+      <p class="hero-subtitle">CreatorHub — Local-First Multi-Platform AI Creation &amp; Matrix Workbench</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>研究与信息获取</span><span>常规</span><span class="verify-badge verify-needs-review">待复核</span><span class="lic-badge lic-commercial" title="LicenseRef-CreatorHub-Source-Available-NC">商用需授权</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">本地优先的 11 平台 AI 创作与矩阵运营工作台：覆盖抖音 / 小红书 / RedNote / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X / Facebook / YouTube，打通推荐流采集、增长预警、三层文案提取与 AI 拆解、节点式生图生视频无限画布、跨平台错峰矩阵群发，内置流式 AI 助手与只读 MCP Server，数据全留本机。</p>
+    <p class="detail-upstream">上游状态：5.0k stars · 2026-12-17 核验</p>
+    <p class="detail-verify-note">该条目待人工复核（许可证或分类需再确认），使用前先核对上游许可证。</p>
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/3441293738/creatorhub" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://3441293738.github.io/creatorhub/" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 方式一：Windows 10/11 x64 安装包（推荐，无需装 Python）
+#   从 https://github.com/3441293738/creatorhub/releases/latest
+#   下载 CreatorHub-Setup-&lt;版本&gt;-windows-x64.exe，双击安装后用快捷方式启动
+#   增量更新：CreatorHub-Delta-&lt;旧版本&gt;-to-&lt;新版本&gt;-windows-x64.zip
+
+# 方式二：源码运行（macOS / Linux / 开发者，需 Python 3.10+ 与桌面环境）
+git clone https://github.com/3441293738/creatorhub.git
+cd creatorhub
+
+# macOS / Linux
+chmod +x start.sh &amp;&amp; ./start.sh
+
+# Windows（PowerShell / cmd）
+.\start.cmd</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>CreatorHub 11 平台 AI 创作与矩阵运营工作台</h1>
+<blockquote>采集 → 拆解 → 二创 → 矩阵群发，一条链路跑在自己的机器上。上游：<a href="https://github.com/3441293738/creatorhub" target="_blank" rel="noopener">3441293738/creatorhub</a> · 许可证：源码公开非商业许可 · 使用指南：<a href="https://3441293738.github.io/creatorhub/guide/" target="_blank" rel="noopener">guide</a></blockquote>
+<h2>这是什么</h2>
+<p>CreatorHub 是本地优先的<strong>多平台 AI 创作与矩阵运营工作台</strong>，用一套 Web 面板把十一个平台的账号、采集、监控、拆解、二创、群发与互动串成一条链路。相比 2026-11 收录时的「五平台内容管理面板」，它已扩展为「采集 → 洞察 → 二创 → 分发」的完整工作流。</p>
+<table><thead><tr><th>模块</th><th>核心能力</th></tr></thead><tbody><tr><td>采集与选题</td><td>11 平台关键词采集、首页个性化推荐流采集与选题去重、无水印视频 / 图集 / 原图与命令行下载</td></tr><tr><td>监控与增长预警</td><td>主页作品 / 评论 / 弹幕秒级监控、播放量与点赞量滑动窗口增长监控与预警、飞书 / 钉钉 / Bark / Telegram / Webhook 推送</td></tr><tr><td>文案提取与拆解</td><td>字幕直读 / ASR 语音转写 / 视觉 OCR 三层流水线，融合高赞评论输出结构化拆解，导出 TXT / SRT / Markdown / Excel</td></tr><tr><td>AI 二创与无限画布</td><td>节点式 AI 生图生视频无限画布（接入即梦 Seedance / 海螺 H3 / 可灵 / 中转网关）、角色与场景资产库、爆款结构复刻、FFmpeg GPU 编译与剪映草稿导出</td></tr><tr><td>矩阵群发与互动</td><td>11 平台一键 / 错峰矩阵群发、本地与平台双草稿箱、自定义封面、全平台聚合私信、自动评论先审后发</td></tr><tr><td>环境隔离与 AI</td><td>独立 Profile、代理池、AdsPower 指纹浏览器免扫码托管、可配置风控中心、流式 AI 助手与本地只读 MCP Server</td></tr></tbody></table>
+<p>平台覆盖：抖音、小红书、海外小红书（RedNote，四域名隔离）、快手、视频号、哔哩哔哩、TikTok、Instagram、X（Twitter）、Facebook、YouTube。技术栈为 Python + FastAPI + SQLite，浏览器侧走系统 Chrome/CDP 或隔离浏览器回退；账号登录态、数据库与媒体文件全部留在本机。</p>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 方式一：Windows 10/11 x64 安装包（推荐，无需装 Python）
+#   从 https://github.com/3441293738/creatorhub/releases/latest
+#   下载 CreatorHub-Setup-&lt;版本&gt;-windows-x64.exe，双击安装后用快捷方式启动
+#   增量更新：CreatorHub-Delta-&lt;旧版本&gt;-to-&lt;新版本&gt;-windows-x64.zip
+
+# 方式二：源码运行（macOS / Linux / 开发者，需 Python 3.10+ 与桌面环境）
+git clone https://github.com/3441293738/creatorhub.git
+cd creatorhub
+
+# macOS / Linux
+chmod +x start.sh &amp;&amp; ./start.sh
+
+# Windows（PowerShell / cmd）
+.\start.cmd</code></pre>
+<p>首次运行会自动创建虚拟环境、安装 Python 依赖、下载浏览器组件并生成 <code>config.yaml</code>，随后打开 <code>http://127.0.0.1:8000</code>。安装与首次启动需保持联网。在线预览站只展示脱敏示例数据，真实登录、采集、二创与发布必须在本地运行。</p>
+<h2>怎么用</h2>
+<p>1. <strong>接账号</strong>：面板里按平台扫码登录，登录态存本地；多账号用独立 Profile / 代理池，或交给 AdsPower 指纹浏览器托管避免互踢。 2. <strong>选题与采集</strong>：按关键词或首页推荐流采集，先做选题去重，再把素材批量下载归档。 3. <strong>盯增长</strong>：对目标主页建监控任务（作品 / 评论 / 弹幕），设播放量与点赞量增长阈值，接通知渠道收预警。 4. <strong>拆解与二创</strong>：跑三层文案提取拿到字幕与结构化拆解，进无限画布做生图生视频与爆款结构复刻，需要时导出剪映草稿继续精修。 5. <strong>矩阵分发</strong>：排错峰矩阵群发，先存本地或平台草稿，自动评论走先审后发；私信在聚合面板统一处理。 6. <strong>给 Agent 用</strong>：开本地只读 MCP Server，让 Agent 读取账号、内容与监控数据做分析与选题建议（写入动作仍回面板）。</p>
+<h2>注意事项</h2>
+<ul><li><strong>不是开源协议</strong>：源码公开但非商业许可，商业场景（含企业内生产环境）虽不收授权费，却必须先取得作者书面确认；出售、付费分发、套壳分发、商业 SaaS 封装均被禁止。</li><li><strong>平台口径要与资产对账</strong>：README 徽章声称支持 Windows / macOS / Linux，但 Release 里始终只有 Windows x64 安装包，macOS / Linux 实际走源码运行。</li><li><strong>平台风控与合规</strong>：采集、群发与互动都依赖浏览器自动化与真实登录态，页面改版或风控会导致失效，账号受限风险自担；须遵守各平台条款与当地法律。</li><li><strong>平台能力有边界</strong>：视频号读取他人内容与下载需先连本机桌面微信；TikTok 只支持单视频发布，不支持图文与直播。</li><li><strong>第三方依赖自备</strong>：AdsPower 指纹浏览器、各通知渠道（飞书 / 钉钉 / Bark / Telegram / Webhook）、即梦 / 海螺 / 可灵等生成服务都要自备账号与额度。</li><li><strong>数据与备份</strong>：默认数据在 <code>data/</code>（<code>creatorhub.db</code>、<code>media/</code>、<code>profiles/</code>），Windows 安装版用户数据在 <code>%LOCALAPPDATA%/CreatorHub/user-data/</code>；升级前备份 <code>config.yaml</code> 与 <code>data/</code>。</li><li><strong>维护状态</strong>：高频更新（最新 v0.12.0，2026-12-11 发布），功能与界面变动较快。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-11-16 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

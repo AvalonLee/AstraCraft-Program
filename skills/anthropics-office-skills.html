@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">商业与办公</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范）</h1>
+      <p class="hero-subtitle">anthropics/skills — Official Agent Skills &amp; Document Skills</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>商业与办公</span><span>观察</span><span class="verify-badge verify-needs-review">待复核</span><span class="lic-badge lic-commercial" title="LicenseRef-Anthropic-Source-Available">商用需授权</span><span>装进 Agent</span>
+    </div>
+    <p class="muted detail-meta">Anthropic 官方 Agent Skills 仓库，两个消费面合为一条：document-skills 四件套（docx 生成编辑 / pdf 读写合并 / pptx 演示稿 / xlsx 表格）生产级可安装；同仓与规范页定义了 SKILL.md 结构与按需三级加载的开放技能格式。source-available 非开源，仅链接不转载。</p>
+    <p class="detail-upstream">上游状态：207.6k stars · 2026-12-17 核验</p>
+    <p class="detail-verify-note">该条目待人工复核（许可证或分类需再确认），使用前先核对上游许可证。</p>
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/anthropics/skills" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/anthropics/skills" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 稀疏检出文档技能子目录（体积小）
+git clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/office-skills
+cd /tmp/office-skills
+git sparse-checkout set skills/document-skills
+
+# 复制到你的 agent 技能目录（仅本地使用，勿再分发）
+cp -r skills/document-skills/* ~/.claude/skills/</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范）</h1>
+<blockquote>一个仓库、两个消费面：可直接装的<strong>文档技能四件套</strong>，和写技能时对照的<strong>开放格式规范</strong>。 上游：<a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">anthropics/skills</a> · 规范：<a href="https://agentskills.io/specification" target="_blank" rel="noopener">agentskills.io/specification</a> · 许可证：source-available（非开源）</blockquote>
+<h2>这是什么</h2>
+<p><code>anthropics/skills</code> 是 Anthropic 官方维护的 Agent Skills 仓库，对本库读者有两条价值路径：</p>
+<p><strong>一、可直接安装的文档技能（<code>document-skills/</code>）</strong>——生产级实现，Claude.ai / Claude Code 等官方场景常用：</p>
+<ul><li><strong>docx</strong>：Word 文档生成与编辑</li><li><strong>pdf</strong>：PDF 阅读、合并、拆分</li><li><strong>pptx</strong>：PowerPoint 演示稿生成</li><li><strong>xlsx</strong>：Excel 表格处理</li></ul>
+<p><strong>二、技能格式规范</strong>——由 Anthropic 发起、社区共建的开放技能格式标准：一个文件夹放一份 <code>SKILL.md</code>（name / description 等 frontmatter + 指令正文，配 scripts / references / assets 目录），智能体运行时按需加载获得某项专门能力。它回答的是「怎么把给智能体的专业知识与工作流打包成可版本化、可跨产品复用的资产」。</p>
+<blockquote>同一仓库里的其他技能（如 <code>skill-creator</code>、<code>algorithmic-art</code> 等）多为 Apache-2.0，与四个文档技能的 source-available 条款不同，取用前逐个看 LICENSE。</blockquote>
+<h2>怎么安装</h2>
+<p>文档技能为 <strong>source-available（非开源）</strong>，禁止再分发——只在<strong>本地自用</strong>时获取：</p>
+<pre><code class="lang-bash"># 稀疏检出文档技能子目录（体积小）
+git clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/office-skills
+cd /tmp/office-skills
+git sparse-checkout set skills/document-skills
+
+# 复制到你的 agent 技能目录（仅本地使用，勿再分发）
+cp -r skills/document-skills/* ~/.claude/skills/</code></pre>
+<p>规范不需要安装，直接读权威最新版：</p>
+<pre><code class="lang-bash"># 在线阅读（推荐，始终最新）
+#   https://agentskills.io/specification
+
+# 需要本地离线快照时（个人阅读用，勿回传本仓库）
+git clone --depth 1 --filter=blob:none --sparse https://github.com/anthropics/skills /tmp/agent-skills-spec
+cd /tmp/agent-skills-spec &amp;&amp; git sparse-checkout set spec</code></pre>
+<h2>怎么用</h2>
+<ul><li><strong>用文档技能</strong>：在对话里直接派活，例如「用 docx 技能把这份大纲生成 Word 文档」「用 xlsx 技能把这份 CSV 整理成表格」。</li><li><strong>写自己的 skill</strong>：按规范的 <code>SKILL.md</code> frontmatter 字段与目录结构组织技能包；本仓库 <code>docs/skill-spec-cheatsheet.md</code> 提供字段速查与常见偏差对照。</li><li><strong>自查</strong>：<code>description</code> 必须同时写清「做什么」与「何时用」，否则 Agent 判断不出加载时机。</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>许可限制再分发</strong>：可本地克隆、阅读并按其条款自用；<strong>不可</strong>把源码提交进公开仓库或未经许可转载，边界以上游 LICENSE 全文为准。</li><li><strong>协议不可机读</strong>：仓库无根 LICENSE，GitHub 报 UNKNOWN，故整条按观察档收录；同仓不同技能的许可还各不相同。</li><li><strong>规范是活标准</strong>：本库不冻结副本，始终指向官方最新版；规范页与仓库均未标注许可证，引用前自行确认授权。</li><li><strong>合并说明</strong>：本条目由 <code>business-office/anthropics-office-skills</code> 与 <code>meta-skillcraft/agent-skills-spec</code> 合并而成（原两条同指一个上游），旧 id 已收进别名，若你此前引用过 <code>agent-skills-spec</code> 链接，请改用本条目。</li><li>本仓库不包含该项目的任何源码，仅提供导航与安装指引。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-08-10 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

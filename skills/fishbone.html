@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FishBone 个人开发者多项目管理工作台 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">商业与办公</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">FishBone 个人开发者多项目管理工作台</h1>
+      <p class="hero-subtitle">FishBone — Multi-Project Workbench for Solo Developers</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>商业与办公</span><span>观察</span><span class="verify-badge verify-needs-review">待复核</span><span class="lic-badge lic-commercial" title="LicenseRef-FishBone-Non-Commercial-1.0">商用需授权</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">给个人开发者用的多项目管理工作台（Electron + React + SQLite）：项目、灵感、需求、BUG、版本迭代与 Obsidian 知识库收进同一个桌面窗口，并通过本地 MCP 端点把项目数据开放给 Claude Code / Codex / Cursor 等 Agent，数据不经过任何服务端。</p>
+    <p class="detail-upstream">上游状态：24 stars · 2026-12-17 核验</p>
+    <p class="detail-verify-note">该条目待人工复核（许可证或分类需再确认），使用前先核对上游许可证。</p>
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/taokoplay/FishBone" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/taokoplay/FishBone" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 从 Releases 取对应安装包（自带 Electron 运行时与 SQLite，无需 Node / 数据库）
+#   https://github.com/taokoplay/FishBone/releases/latest
+#   macOS  : FishBone-&lt;版本&gt;-arm64.dmg / FishBone-&lt;版本&gt;.dmg（Intel）
+#   Windows: FishBone-&lt;版本&gt;-x64-setup.exe（NSIS）/ -x64-portable.exe / -win.zip
+#   Linux  : FishBone-&lt;版本&gt;.AppImage（上游标注未验证）
+
+# macOS 安装包未签名，首次打开：
+xattr -dr com.apple.quarantine /Applications/FishBone.app</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>FishBone 个人开发者多项目管理工作台</h1>
+<blockquote>把项目、需求、BUG、灵感、版本与 Obsidian 知识库收进一个窗口，并留一个 MCP 入口给 Agent。上游：<a href="https://github.com/taokoplay/FishBone" target="_blank" rel="noopener">taokoplay/FishBone</a> · 许可证：FishBone 非商业许可</blockquote>
+<h2>这是什么</h2>
+<p>FishBone 是给<strong>个人开发者</strong>用的多项目管理工作台，Electron 39 + React 19 + better-sqlite3 打包成桌面应用。它解决的是「项目一多就散」的问题：需求、BUG、灵感、版本迭代与知识库原本散在多个工具里，这里合成一个本地应用，数据落在本机 SQLite 与自己的 Obsidian Vault。</p>
+<ul><li><strong>多项目工作台</strong>：项目按分类归档，可配图标、简介与支持设备；项目文件夹带 <code>.fishbone/project.json</code> 标识，丢失或不完整时能检测修复</li><li><strong>灵感池</strong>：随手记 + 月历 + 标签筛选，状态分存储中 / 已采纳 / 已放弃，未归属的留在全局池，可一键收进项目并转成需求（保留溯源）</li><li><strong>需求与 BUG</strong>：同一套表格与右侧抽屉，字段覆盖来源、优先级 / 严重程度、状态、分类、标签、版本、关联灵感与附件，分页 / 排序 / 筛选在数据层完成</li><li><strong>版本迭代</strong>：正式版 / 内测 / 公测双通道，测试包按正式版分组可拖拽排序，发布记录关联需求与 BUG 并生成三段式更新说明</li><li><strong>知识库</strong>：直接绑定 Obsidian Vault，Markdown 预览编辑、<code>[[双链]]</code>、标题导航、图片视频放大、HTML / PDF / Office 只读预览；文件仍归你，FishBone 只读不搬</li><li><strong>MCP / Agent</strong>：本地 HTTP 端点（Streamable HTTP，仅监听 <code>127.0.0.1</code> + Bearer 令牌），Claude Code / Codex / Cursor / DSH 等共用同一个 URL，不必各自拉起进程</li><li><strong>本地优先</strong>：SQLite、项目文件夹、Vault 都在本机，不经过任何服务端；安装包自带运行时，终端用户无需 Node 或数据库</li></ul>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 从 Releases 取对应安装包（自带 Electron 运行时与 SQLite，无需 Node / 数据库）
+#   https://github.com/taokoplay/FishBone/releases/latest
+#   macOS  : FishBone-&lt;版本&gt;-arm64.dmg / FishBone-&lt;版本&gt;.dmg（Intel）
+#   Windows: FishBone-&lt;版本&gt;-x64-setup.exe（NSIS）/ -x64-portable.exe / -win.zip
+#   Linux  : FishBone-&lt;版本&gt;.AppImage（上游标注未验证）
+
+# macOS 安装包未签名，首次打开：
+xattr -dr com.apple.quarantine /Applications/FishBone.app</code></pre>
+<p>开启 MCP 端点后在客户端配置（设置 → MCP 生成令牌；端口与开关存于 <code>~/Library/Application Support/FishBone/mcp.json</code>）：</p>
+<pre><code class="lang-json">{
+  &quot;mcpServers&quot;: {
+    &quot;fishbone&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;http://127.0.0.1:47821/mcp&quot;,
+      &quot;headers&quot;: { &quot;Authorization&quot;: &quot;Bearer &lt;设置页生成的令牌&gt;&quot; }
+    }
+  }
+}</code></pre>
+<h2>怎么用</h2>
+<p>1. 装好后先建项目，按分类与支持设备归档；项目文件夹交给 FishBone 管理（<code>.fishbone/project.json</code>）。 2. 灵感随手记进全局池，评估后一键收进项目或转成需求。 3. 需求与 BUG 用同一套表格管理，靠来源 / 优先级 / 版本字段串起来；版本迭代里维护正式 / 内测 / 公测通道并把需求与 BUG 归进版本。 4. 知识库绑定自己的 Obsidian Vault，直接在 Vault 目录读写；<code>⌘K</code> 全局搜索覆盖文档、需求、BUG 与版本。 5. 接 Agent：设置 → MCP 开启服务、生成令牌，按需打开「允许写入」；Agent 用「项目 + 相对路径」定位知识库文件，删除进 <code>.trash</code>。 6. 收紧权限：设置 → 集成 → 知识库权限里按文件 / 文件夹加「禁止读取」「禁止写入」两把锁（文件夹锁继承到子项，只约束 MCP）。</p>
+<h2>注意事项</h2>
+<ul><li><strong>非商业许可</strong>：个人与非商业项目免费，公司 / 团队经营、生产交付、收费服务、SaaS 或外包交付都要先拿书面授权；协议不授予商标与专利许可。</li><li><strong>平台完整度不一致</strong>：macOS 包未签名需手动去 quarantine；Linux AppImage 上游自述「未在本仓库验证」，生产用别押在 Linux 上。</li><li><strong>MCP 写入与自动确认要收紧</strong>：「允许写入」默认关；收录提议的确认浮窗默认 5 秒倒计时自动确认，建议按需延长或关掉自动确认，避免 Agent 未经复核就落库。</li><li><strong>社区极小</strong>：2026-11-27 创建、★24，属早期项目，遇到问题基本只能自己看源码或提 Issue。</li><li><strong>数据归属清楚</strong>：SQLite 与 Vault 都在本机，卸载前自行备份；知识库只读不搬，不会复制你的笔记。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-13 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

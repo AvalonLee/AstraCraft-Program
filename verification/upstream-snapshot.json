@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:01:45Z",
+  "generated_at": "2026-12-22T02:48:51Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -1943,6 +1943,78 @@
       "license": "MIT",
       "pushed_at": "2026-10-09T17:59:28Z",
       "stars": 3508
+    },
+    "dsh-go": {
+      "repo": "https://github.com/ccch1mneyyy/dsh-go",
+      "head_sha": "77e63ba86aace810860b0326ae175c14d09f6029",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-21T20:59:44Z",
+      "stars": 69001
+    },
+    "arke": {
+      "repo": "https://github.com/koimsurai/arke",
+      "head_sha": "06c1ea9fddf591f1c44345c741b1f3002e8a59bf",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-21T11:26:42Z",
+      "stars": 23041
+    },
+    "rscode": {
+      "repo": "https://github.com/rokartur/rscode",
+      "head_sha": "96107f5a18e43140714fda9aa93fc79d430db353",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T21:41:17Z",
+      "stars": 14557
+    },
+    "argus": {
+      "repo": "https://github.com/ray-lea/argus",
+      "head_sha": "44461ebd2980238940e4406cdfa9691e69db6ed2",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-21T15:50:55Z",
+      "stars": 31257
+    },
+    "clickstack": {
+      "repo": "https://github.com/clickhouse/clickstack",
+      "head_sha": "db33ffbf75ee19c02f5dd2403eae80c111dd9c0a",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-12-22T01:30:06Z",
+      "stars": 10165
+    },
+    "tailremote": {
+      "repo": "https://github.com/lewisorton/tailremote",
+      "head_sha": "f35f2523b973c085f096e1505306072e11428e99",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-21T16:55:03Z",
+      "stars": 13025
     }
   }
 }

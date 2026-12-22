@@ -1,10 +1,10 @@
-# 交接快照（2026-10-29 初版 / 2026-12-17 更新）
+# 交接快照（2026-10-29 初版 / 2026-12-22 更新）
 
 给下一位维护者的项目速览：现状、日常操作、发布链路、定期任务、未了项。细节文档见文末「文档地图」。
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **150 个条目**，数据版本 `261217b`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **158 个条目**，数据版本 `261222a`。
 
 ## 2. 仓库结构速览
 
@@ -54,6 +54,7 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 
 ## 6. 最近发生了什么（2026-10 → 2026-12）
 
+- **12 月 17 日第三批与 12 月 22 日批次收录 + 发版（150 → 158 条，`261217c` + `261222a`）**：`261217c` 收录 `agent-infra/openworker`（MIT，吴恩达团队桌面 AI 协作工作台 + Harness SDK）、`business-office/harness-anything`（MIT，Windows 闭源软件 COM CLI 操控集）；`261222a` 收录 `agent-infra/dsh-go`（AGPL-3.0，DeepSeek Harness 五端社区客户端）、`ops-automation/clickstack`（MIT，ClickHouse 官方可观测性平台，原 HyperDX）、`ops-automation/tailremote`（AGPL-3.0，0.5 MB 原生远程桌面宿主）、`ops-automation/argus`（AGPL-3.0-or-later，Rust + GPUI Windows 任务管理器）、`dev-engineering/rscode`（Apache-2.0，Rust 重写 VS Code 1.151.0）、`business-office/arke`（AGPL-3.0，Rust + GPUI Windows 文件资源管理器）。8 条上游核验全部 `verified`（health 100）。PR #119 合入 `dev`，PR #120 → `main`（`e7ae475`），`deploy.yml` 成功（`gh-pages 4fe5793`，`generated_at 2026-12-22T03:30:00Z`），线上 158 条 / `261222a` 已核验；回流 PR #121 归位。
 - **12 月 17 日两批收录 + 发版（141 → 150 条，`261217b`）**：`261217a` 收录 `agent-infra/freefall`（MIT，macOS 语音 + 屏幕 Agent）、`design-creative/open-3d-skills`（MIT，9 个 3D 网页与动效技能）、`design-creative/cc-blender-skill`（MIT，30 技能 Blender MCP 插件）、`design-creative/mifblender`（自定义源码可见协议，登记 `manual-review.json`，watch）；`261217b` 收录 `agent-infra/freehand`（MIT，微软研究院极简 bash-only harness）、`writing-docs/learn-from-materials`（MIT，学习材料转学习网页技能）、`dev-engineering/skillspector`（Apache-2.0，NVIDIA 技能安全扫描器）、`agent-infra/headroom`（Apache-2.0，上下文压缩层）、`dev-engineering/guard-skills`（MIT，5 个二次把关技能）。9 条上游核验全部 `verified`；`scripts/gen_site.py` 登记 `LicenseRef-MifBlender-Source-Available-1.0` 分桶。PR #115 / #116 → `dev`，PR #117 → `main`，`deploy.yml` 成功（`gh-pages b95cbcf`，`generated_at 2026-12-17T07:20:32Z`），线上 150 条 / `261217b` 已核验；回流 PR #118 归位。
 - **12 月 13–14 日批次（137 → 141 条）**：`261213a`–`261213j` 累计收录 6 条（`sculta` / `vibe-knowledge-film` / `huashu-art-motion` / `vibe-knowledge` / `hypit` / `fishbone`），`creatorhub` 扩为 11 平台并重判自定义非商业协议、`design-studio` 安装指令升 v0.6.1，`mediacrawler` 归档下架、`agent-skills-spec` 并入 `anthropics-office-skills`（142 → 141）；`261214a` 将 `orca` 升主推（core）、`creatorhub` 维持 standard，PR #113 发往 `main` 并由 PR #114 回流。
 
@@ -71,8 +72,8 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | 事项 | 状态 | 下一步 |
 |---|---|---|
 | PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
-| gh-pages / 线上站 | ✅ 已核对（2026-12-17：`gh-pages b95cbcf` / 150 条 / `261217b`；线上 `data/skills.json` 与 9 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
-| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-17 回流 PR #118：`origin/main` 6ad14ea 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+| gh-pages / 线上站 | ✅ 已核对（2026-12-22：`gh-pages 4fe5793` / 158 条 / `261222a`；线上 `data/skills.json` 与 6 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
+| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-22 回流 PR #121：`origin/main` e7ae475 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
 当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
 

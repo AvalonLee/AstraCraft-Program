@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:17:24Z",
+  "generated_at": "2026-12-24T00:53:20Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -2027,6 +2027,18 @@
       "license": "MIT",
       "pushed_at": "2026-12-23T05:12:53Z",
       "stars": 123798
+    },
+    "agent-hud": {
+      "repo": "https://github.com/jazzenchen/agent-hud-open",
+      "head_sha": "280a0eb4f22434ca6cdff82854bfe63eb7ab5338",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T19:24:11Z",
+      "stars": 1734
     }
   }
 }

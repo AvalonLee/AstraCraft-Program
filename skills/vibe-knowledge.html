@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vibe 知识大赏知识短片管线（44 套风格） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">设计与创意</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Vibe 知识大赏知识短片管线（44 套风格）</h1>
+      <p class="hero-subtitle">vibe-knowledge — Knowledge Short-Film Pipeline</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>设计与创意</span><span>观察</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>装进 Agent</span>
+    </div>
+    <p class="muted detail-meta">把「一个知识点」做成有旁白、每句有出处的精品知识短片的 Claude Code 技能：选题 → 查证 facts.md → 写旁白 → 配音 → three.js 逐帧成片 → 1080p60 质检 → 发布包，内置 44 套风格、6 种母版与基础 / 增强两档制作。</p>
+    <p class="detail-upstream">上游状态：1.2k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/andyhuo520/vibe-knowledge" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/andyhuo520/vibe-knowledge" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code>git clone https://github.com/andyhuo520/vibe-knowledge.git
+cp -R vibe-knowledge/skills/vibe-knowledge vibe-knowledge/skills/ai-teardown ~/.claude/skills/
+
+# 渲染用 Python 环境（ai-teardown 的 cine 引擎）
+python3 -m venv ~/.venvs/cine &amp;&amp; ~/.venvs/cine/bin/pip install numpy scipy pillow playwright
+~/.venvs/cine/bin/python -m playwright install chromium-headless-shell
+export CINE_PY=~/.venvs/cine/bin/python
+
+# 另需 ffmpeg；配音密钥
+export MIMO_API_KEY=&lt;你的小米 MiMo Key&gt;</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Vibe 知识大赏知识短片管线（44 套风格）</h1>
+<blockquote>一个知识点 → 一条有旁白、每句有出处的精品知识短片。上游：<a href="https://github.com/andyhuo520/vibe-knowledge" target="_blank" rel="noopener">andyhuo520/vibe-knowledge</a> · 许可证：MIT</blockquote>
+<h2>这是什么</h2>
+<p>一套<strong>端到端的知识短片生产管线</strong>，以 Claude Code 技能形式分发：不是「给模型一句提示词等出片」，而是把选题、查证、写稿、配音、逐帧渲染、质检、发布包串成有确认关口的流程。</p>
+<ul><li><strong>三段确认</strong>：① 选题 + 母版 + 时长 + 风格 + 档位；② 旁白稿与分镜（增强档附镜头清单和报价）；③ 成片与发布包</li><li><strong>每句有出处</strong>：中间产物 <code>facts.md</code> 要求所有数字、人名、年份、引文都有来源，说法有分歧时并列两说</li><li><strong>44 套风格 / 8 个家族</strong>：东方、暗场概念、游戏、剪辑与纪实、明亮流行、图解与设计、印刷与纸、电影感；<code>recommend.py</code> 会按选题推荐 3 套</li><li><strong>6 种母版</strong>：猜谜概念片、两难选择片、痛点原理片、一条主线片、闯关片、六面轮转片</li><li><strong>两档制作</strong>：基础档 0 积分（由模型手写 SVG 分层插画、粒子、数据组件）；增强档只把代码做不好的镜头交给 Renoise 生图，同一份 <code>film.js</code> 两档通用</li><li><strong>渲染与质检</strong>：three.js 逐帧录制到 1080p60，接触表 + OCR 回读对照 facts.md + 响度 + 冻结检测 + BGM 检测</li></ul>
+<h2>怎么安装</h2>
+<pre><code class="lang-bash">git clone https://github.com/andyhuo520/vibe-knowledge.git
+cp -R vibe-knowledge/skills/vibe-knowledge vibe-knowledge/skills/ai-teardown ~/.claude/skills/
+
+# 渲染用 Python 环境（ai-teardown 的 cine 引擎）
+python3 -m venv ~/.venvs/cine &amp;&amp; ~/.venvs/cine/bin/pip install numpy scipy pillow playwright
+~/.venvs/cine/bin/python -m playwright install chromium-headless-shell
+export CINE_PY=~/.venvs/cine/bin/python
+
+# 另需 ffmpeg；配音密钥
+export MIMO_API_KEY=&lt;你的小米 MiMo Key&gt;</code></pre>
+<p>两个技能目录都要装：<code>vibe-knowledge</code> 是本体，<code>ai-teardown</code> 提供 cine 渲染引擎、建工作区与配音脚本。</p>
+<h2>怎么用</h2>
+<p>1. 在 Claude Code 里直接下需求，例如「做一期知识大赏：为什么假账总被数字 1 出卖？」。 2. 第一次使用会打开本地「风格图鉴」，介绍母版、风格与档位；按提示确认时长（速览 / 精讲 / 标准 / 深挖）与档位。 3. 过第一道确认（选题与风格）→ 看 <code>facts.md</code> 查证结果 → 过第二道确认（旁白稿与分镜）才允许生成。 4. 配音默认用仓库自带 AI 音色；要换自己的声音用 <code>new_film.py --voice-ref 你的录音.wav</code>（仅限本人或已授权声音）。 5. 成片后看第三道确认：接触表与 OCR 回读是否与 facts.md 一致，再取发布包（标题、话题、简介、封面）。 6. 想要更「好看」的镜头再开增强档，接 Renoise MCP，先报价后生成。</p>
+<h2>注意事项</h2>
+<ul><li><strong>两个技能目录缺一不可</strong>，只装 <code>vibe-knowledge</code> 会缺渲染引擎。</li><li><strong>环境偏重且偏 macOS</strong>：venv + playwright + ffmpeg 必备；OCR 质检依赖 macOS Vision 与 <code>swiftc</code>，其他平台需自行解决。</li><li><strong>密钥管理</strong>：MiMo Key 只走环境变量或 <code>~/.config/ai-teardown/mimo.env</code>，不要写进项目文件。</li><li><strong>音色合规</strong>：默认音色是 AI 合成非真人；克隆功能仅限本人或已获授权声音。</li><li><strong>增强档是付费第三方</strong>：Renoise 约 8 积分 / 段，基础档 0 积分纯代码。</li><li><strong>BGM 强制</strong>：缺 BGM 会被自动裁剪补齐，自定义整段配乐会被停用。</li><li><strong>维护状态</strong>：2026-10-28 创建后同日最后一次推送，之后无更新，故按观察档收录。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-13 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

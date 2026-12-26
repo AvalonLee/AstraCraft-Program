@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TailRemote 0.5 MB 原生远程桌面（Tailscale / 局域网） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">运维与自动化</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">TailRemote 0.5 MB 原生远程桌面（Tailscale / 局域网）</h1>
+      <p class="hero-subtitle">TailRemote — 0.5 MB Native Remote Desktop over Tailscale &amp; LAN</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>运维与自动化</span><span>常规</span><span class="lic-badge lic-copyleft" title="AGPL-3.0">部分开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">以约 0.5 MB 原生宿主替代上百 MB 的 Electron 远程桌面：macOS / Windows / Linux Wayland 采集并硬件编码 HEVC，经 WebRTC P2P 走 Tailscale 或局域网，任意浏览器打开链接或扫码即可最高 120fps 操控；自带虚拟显示器与远程解锁。</p>
+    <p class="detail-upstream">上游状态：13.0k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/LewisOrton/tailremote" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://tailremote.com" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：交给 Agent 安装（读取官方 SKILL.md 后在本机安装）
+#   Read https://tailremote.com/SKILL.md and install TailRemote on this machine.
+
+# 路线二：macOS 13+（Apple Silicon）下载 dmg（约 0.57 MB）
+curl -fL -o TailRemote-arm64.dmg https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg
+open TailRemote-arm64.dmg          # 将 TailRemote.app 拖入 /Applications，再授予“屏幕录制”与“辅助功能”
+
+# 路线三：Windows 10/11 x64 单文件安装器（约 0.53 MB）
+curl -fL -o TailRemote-windows-x64-setup.exe https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64-setup.exe
+# 运行安装器；另有便携 zip（TailRemote-windows-x64.zip）
+
+# 路线四：Linux（Wayland）从 Releases 取 Arch .pkg.tar.zst 或 Ubuntu/Debian .deb 安装后启用服务
+systemctl --user enable --now tailremote-host.service
+
+# 启动 / 查看状态（macOS、Windows、Linux）
+tailremote start        # Linux 用：tailremote up
+tailremote status       # 输出 URL、显示器、权限、活动会话与对端</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>TailRemote 0.5 MB 原生远程桌面（Tailscale / 局域网）</h1>
+<blockquote>约 0.5 MB 的原生宿主 + 任意浏览器观看，P2P WebRTC 最高 120fps。上游：<a href="https://github.com/LewisOrton/tailremote" target="_blank" rel="noopener">LewisOrton/tailremote</a> · 许可证：AGPL-3.0 · 官网：<a href="https://tailremote.com" target="_blank" rel="noopener">tailremote.com</a> · <a href="https://tailremote.com/docs" target="_blank" rel="noopener">文档</a></blockquote>
+<h2>这是什么</h2>
+<p>TailRemote 是 Lewis Orton 开源的远程桌面宿主：放弃 Electron 与云端中转，用约 0.5 MB 的原生程序在被控机做屏幕采集与硬件 HEVC 编码，经自研纯 C 的 <code>TailRTC</code>（精简 WebRTC 栈）通过 Tailscale WireGuard 隧道或局域网 P2P 直连，观看端只需任意浏览器打开链接或扫二维码。</p>
+<ul><li><strong>零框架原生宿主</strong>：macOS 用 AppKit + ScreenCaptureKit + VideoToolbox；Windows 用 Win32 / Direct2D / DXGI + NVENC / AMF / QuickSync；Linux（Wayland）用 C11 + PipeWire + VA-API；无 WebView、无 FFmpeg、不捆绑运行时 DLL</li><li><strong>体积取向</strong>：macOS <code>.dmg</code> 约 0.57 MB、Windows 安装器约 0.53 MB、Linux 包约 0.30 MB；自研 <code>TailHTTP</code> / <code>TailOpus</code> 取代第三方 HTTP 与音频库，上游以 500 KB 为发布包上限跟踪</li><li><strong>性能对比（上游自测）</strong>：与 Google <code>libwebrtc</code> 对比，1440p120 HEVC 稳态 p99 11.7 ms（对比 87.3 ms）、4K60 p99 23.9 ms（151.2 ms）、3% 丢包 + 80 ms RTT 下 39.6 fps（4.8 fps）</li><li><strong>虚拟显示器与远程解锁</strong>：macOS / Windows / Linux 可建 HiDPI 虚拟显示器；Windows 提供一键签名的虚拟显示驱动；可选本地后台 helper 用于远程解锁锁屏与应答 UAC</li><li><strong>桌面与触屏</strong>：浏览器内以无边框窗口运行；手机 / 平板提供本地光标、悬浮触控、单手握持拖动、修饰键适配、Maxxing / Data Saver 码率模式与拖拽文件传输</li><li><strong>原生 App 与 CLI</strong>：iPad、Android、桌面与 Steam Deck（Steam）有原生客户端；<code>tailremote</code> CLI 提供纯文本输出，供人类与 Agent 使用（官方另发布 <code>SKILL.md</code>）</li></ul>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 路线一：交给 Agent 安装（读取官方 SKILL.md 后在本机安装）
+#   Read https://tailremote.com/SKILL.md and install TailRemote on this machine.
+
+# 路线二：macOS 13+（Apple Silicon）下载 dmg（约 0.57 MB）
+curl -fL -o TailRemote-arm64.dmg https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg
+open TailRemote-arm64.dmg          # 将 TailRemote.app 拖入 /Applications，再授予“屏幕录制”与“辅助功能”
+
+# 路线三：Windows 10/11 x64 单文件安装器（约 0.53 MB）
+curl -fL -o TailRemote-windows-x64-setup.exe https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64-setup.exe
+# 运行安装器；另有便携 zip（TailRemote-windows-x64.zip）
+
+# 路线四：Linux（Wayland）从 Releases 取 Arch .pkg.tar.zst 或 Ubuntu/Debian .deb 安装后启用服务
+systemctl --user enable --now tailremote-host.service
+
+# 启动 / 查看状态（macOS、Windows、Linux）
+tailremote start        # Linux 用：tailremote up
+tailremote status       # 输出 URL、显示器、权限、活动会话与对端</code></pre>
+<h2>怎么用</h2>
+<ul><li>在被控端安装宿主：macOS 拖入 <code>/Applications</code> 并授予屏幕录制 / 辅助功能；Windows 运行单文件安装器；Linux 安装包后启用 <code>tailremote-host.service</code></li><li>在 Tailscale Admin Console 打开 <strong>HTTPS Certificates</strong>；或切到 <strong>LAN / VPN</strong> 模式接入 Headscale、NetBird、ZeroTier 或自定义 WireGuard</li><li>观看端在任意浏览器打开 <code>https://&lt;machine&gt;.ts.net:7443</code>，或扫宿主界面二维码；iPad / Android / 桌面也可装原生 App</li><li>CLI 常用：<code>tailremote start</code>、<code>tailremote status</code>、<code>tailremote display add --width 1920 --height 1080 --hidpi</code>、<code>tailremote wake &lt;peer|mac&gt;</code>、<code>tailremote stop</code>（Linux 分别用 <code>up</code> 与 <code>systemctl --user stop tailremote-host.service</code>）</li><li>交给 Agent：让它读取 <code>https://tailremote.com/SKILL.md</code>，按说明完成安装与启动</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>许可</strong>：AGPL-3.0；修改后对外提供网络服务须开源修改版。外部 PR 自动关闭，缺陷与需求走 Issue</li><li><strong>网络前提</strong>：Tailscale 模式下观看端也必须能访问该 Tailnet；受限 ACL / 防火墙需放行 <code>tcp:7443</code> 与临时 UDP（WebRTC），否则 ICE 停在 checking</li><li><strong>访问面即操控权</strong>：能访问 7443 的 Tailnet 设备即可操控桌面；请用 ACL 限制来源，并保持系统锁屏与账号口令</li><li><strong>平台</strong>：macOS 13+ 仅 Apple Silicon；Windows 10/11 x64；Linux 仅 Wayland（Arch / Ubuntu / Debian）；不支持 Intel Mac</li><li><strong>远程解锁 helper</strong>：可绕过锁屏与 UAC，属高权限能力；只在可信设备开启，不需要时停用</li><li><strong>较新的项目与自测数据</strong>：2026-12-02 创建，当前 v2.4.0（2026-12-21）；性能与体积数据来自上游自测，建议在自己的网络与设备上复测</li><li><strong>下载渠道</strong>：GitHub Releases、官网与官方 R2 镜像（<code>dl.tailremote.com</code>）；不提供云端中转服务器，无供应商账号体系</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-22 · 更新于 2026-12-22 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

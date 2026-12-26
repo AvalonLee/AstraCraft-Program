@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>cc-blender-skill Blender 3D 创作技能插件 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">设计与创意</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">cc-blender-skill Blender 3D 创作技能插件</h1>
+      <p class="hero-subtitle">cc-blender-skill — Blender 3D Artistry Skill Plugin</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>设计与创意</span><span>常规</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>装进 Agent</span>
+    </div>
+    <p class="muted detail-meta">30 个可链式加载的 Agent 技能，把「建模 + 三点布光出主视觉」这类自然语言需求变成 Blender Python，经官方 Blender Lab MCP 或 ahujasid blender-mcp 在 Blender 5.x 中执行；覆盖建模、材质、灯光、摄影机、渲染、动画、导出、线框转 3D 与参考图锁形重建。</p>
+    <p class="detail-upstream">上游状态：255 stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/RobLe3/cc-blender-skill" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/RobLe3/cc-blender-skill" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code>git clone https://github.com/RobLe3/cc-blender-skill.git
+cd cc-blender-skill
+
+# Codex 个人级安装：把 plugin/skills/* 软链进 ~/.agents/skills
+# 项目级改为 &lt;你的项目&gt;/.agents/skills；脚本拒绝覆盖同名目录或链接
+mkdir -p &quot;$HOME/.agents/skills&quot;
+for skill in plugin/skills/*/; do
+    name=$(basename &quot;$skill&quot;)
+    test ! -e &quot;$HOME/.agents/skills/$name&quot; &amp;&amp; test ! -L &quot;$HOME/.agents/skills/$name&quot; || {
+        echo &quot;Refusing to replace $name&quot; &gt;&amp;2; exit 1;
+    }
+done
+for skill in plugin/skills/*/; do
+    name=$(basename &quot;$skill&quot;)
+    ln -s &quot;$(pwd)/$skill&quot; &quot;$HOME/.agents/skills/$name&quot;
+done</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>cc-blender-skill Blender 3D 创作技能插件</h1>
+<blockquote>让编码 Agent 像资深 3D 美术一样用 Blender：自然语言 → Blender Python。上游：<a href="https://github.com/RobLe3/cc-blender-skill" target="_blank" rel="noopener">RobLe3/cc-blender-skill</a> · 许可证：MIT</blockquote>
+<h2>这是什么</h2>
+<p>一份<strong>可移植的 Agent 技能包</strong>（当前 v1.4.0，30 个可链式加载的 <code>SKILL.md</code>），运行在 Codex、Claude Code 等支持 Agent Skills 的宿主里，通过 Blender MCP 后端驱动 Blender。它不自造 MCP 工具，纯粹靠技能编排与配方库把用户意图变成 <code>bpy</code> 代码。</p>
+<ul><li><strong>入口编排器 <code>text-to-blender</code></strong>：接收需求后按意图链式加载子技能（建模、材质、灯光、摄影机、渲染、动画、导出、线框转 3D、参考图锁形重建、UV / 贴图集、验证闭环、外观校准、技能协调器等）</li><li><strong>两个 MCP 后端都支持</strong>：官方 Blender Lab MCP（共享能力首选，需 Blender 5.1+）或 ahujasid <code>blender-mcp</code>（旧装法继续可用）；需要资产下载 / 生成类工具时一开始就选用 ahujasid，选定后整轮任务不切换</li><li><strong>参考图锁形重建栈（v1.2.9 起）</strong>：<code>reference-to-3d</code> + <code>contour-to-mesh</code> + <code>orthographic-registration</code> + <code>reference-analysis-validator</code> + <code>multiview-fit-loop</code> + <code>fit-repair-optimizer</code>——从模板 / 参考图 / 贴图包反推几何，用 mask、IoU、SSIM、bbox、质心与叠加图做「导出前失败」校验</li><li><strong>质量自循环（v1.3.0 起）</strong>：<code>quality-refinement-autoloop</code> 在产物不达标时先冻结产物、诊断失败维度、判断现有技能是否够用，再把教训脱敏成通用指引，最后修产物；另有关闭曲面 UV 覆盖率闸门与动画接触表 QA</li><li><strong>专业工作流</strong>：分阶段串起「白盒 → 摄影机 → 布光 → 体块 → 材质 → 细节 → 渲染 → 合成 → 导出」，按 Blender Studio 命名约定（<code>GEO-</code> / <code>MAT-</code> / <code>LGT-</code>）落地</li><li><strong>Unreal 碰撞导出预检（v1.4.0）</strong>：导出前检查碰撞体命名、evaluated geometry、闭合性、法线朝向、凸性与同文件选择；Multires 烘焙对准导出笼（level 0）</li></ul>
+<h2>怎么安装</h2>
+<p>前置：兼容的 Agent 宿主（Codex / Claude Code 等）；<strong>一个已配置好的 Blender MCP 后端</strong>（官方 Blender Lab MCP 需 Blender ≥5.1 + 插件 + 独立 MCP 进程；ahujasid blender-mcp 需 Blender ≥4.0）；图像辅助脚本另需 Python 3.9+ 与 <code>opencv-python numpy scipy Pillow</code>。宿主配置细节见 <code>plugin/skills/text-to-blender/references/agent-hosts.md</code> 与 <code>mcp-backends.md</code>。</p>
+<pre><code class="lang-bash">git clone https://github.com/RobLe3/cc-blender-skill.git
+cd cc-blender-skill
+
+# Codex 个人级安装：把 plugin/skills/* 软链进 ~/.agents/skills
+# 项目级改为 &lt;你的项目&gt;/.agents/skills；脚本拒绝覆盖同名目录或链接
+mkdir -p &quot;$HOME/.agents/skills&quot;
+for skill in plugin/skills/*/; do
+    name=$(basename &quot;$skill&quot;)
+    test ! -e &quot;$HOME/.agents/skills/$name&quot; &amp;&amp; test ! -L &quot;$HOME/.agents/skills/$name&quot; || {
+        echo &quot;Refusing to replace $name&quot; &gt;&amp;2; exit 1;
+    }
+done
+for skill in plugin/skills/*/; do
+    name=$(basename &quot;$skill&quot;)
+    ln -s &quot;$(pwd)/$skill&quot; &quot;$HOME/.agents/skills/$name&quot;
+done</code></pre>
+<p>完整安装与验证步骤见仓库的 <code>plugin/README.md</code>；Claude Code 安装与项目级示例见 <code>plugin/skills/text-to-blender/references/agent-hosts.md</code>。Windows 若没有符号链接权限，可把 <code>plugin/skills/*</code> 直接复制到宿主技能目录。</p>
+<h2>怎么用</h2>
+<p>安装后直接用自然语言提需求，编排器会自动挑技能链：</p>
+<pre><code class="lang-text">Make a 3D model of a teapot and render it with three-point lighting.</code></pre>
+<p>或显式点名技能：</p>
+<pre><code class="lang-text">$wireframe-to-3d ./glasses_front.png</code></pre>
+<ul><li>画线框 / 戴眼镜等线稿转 3D：<code>wireframe-to-3d</code>；有参考图 / 贴图包要严格锁形：<code>reference-to-3d</code> 系列</li><li>想指定材质、灯光或渲染器直接说，编排器会加载 <code>blender-materials</code> / <code>blender-lighting</code> / <code>blender-rendering</code> 等对应配方</li><li>输出不好别只说「重做」：把失败现象告诉 Agent 会走 <code>quality-refinement-autoloop</code> 或 <code>fit-repair-optimizer</code> 修</li><li>仓库自带测试证据（<code>docs/test-results/</code>）与原始研究（<code>knowledge/</code> 16 个领域）可查，便于排查「为什么这样建」</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>实测范围窄</strong>：仅 Blender 5.1.1 + Codex 走通全部检查；Claude Code 发现 / 路由、Blender 4.x、Unreal 导入行为、225 条触发集均未验证；4.x 兼容代码未实测。</li><li><strong>设计质量 ≠ 构建正确</strong>：生成件几何可用，但造型美观、真人脸与细金属高光不在自动能力范围内；人脸建议改走雕刻、外部资产或人工。</li><li><strong>数字不一致</strong>：仓库描述称 10 个技能，README 与 <code>plugin/skills/</code> 为 30 个（v1.4.0）；以目录为准。</li><li><strong>需要外部后端</strong>：没有可用 MCP 后端或 Blender 版本不满足时，技能无法执行；官方 MCP 与旧版插件不通用，按 <code>mcp-backends.md</code> 选一个并全程不切换。</li><li><strong>安装是手动软链</strong>：克隆后自建链接；升级时先删旧链接再重链。</li><li><strong>维护状态</strong>：2026-04-27 创建、最后推送 2026-10-12（v1.4.0），之后约两个月无提交，Issue 区为空；255 star，属小团队/个人维护。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-17 · 更新于 2026-12-17 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

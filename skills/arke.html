@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Arke 高性能 Windows 文件资源管理器 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">商业与办公</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Arke 高性能 Windows 文件资源管理器</h1>
+      <p class="hero-subtitle">Arke — A Fast Windows File Explorer in Rust &amp; GPUI</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>商业与办公</span><span>常规</span><span class="lic-badge lic-copyleft" title="AGPL-3.0">部分开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">Rust + GPUI 写的 Windows 文件资源管理器：列表、排序、缩略图、搜索、复制与删除都在 UI 线程之外，20,011 个文件复制 22.2 s、整目录进回收站 0.2 s、全盘找文件 3.4 s；带标签侧栏、双栏对照、Quick Look、本地文件名索引与布局编辑器。</p>
+    <p class="detail-upstream">上游状态：23.0k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/Koimsurai/Arke" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/Koimsurai/Arke" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：安装版或便携版（Windows 10 / 11，x64 与 ARM64）
+#   安装版：arke-setup.exe / arke-arm64-setup.exe（当前用户安装，无需管理员批准）
+#   便携版：arke.exe / arke-arm64.exe（单文件，任意目录运行）
+#   从 GitHub Releases 获取并核对 SHA-256：
+#   https://github.com/Koimsurai/Arke/releases/latest
+
+# 路线二：Linux 预览版（release candidate；X11 / Wayland，x86_64 / ARM64；安装到主目录，免 root）
+curl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh | sh</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Arke 高性能 Windows 文件资源管理器</h1>
+<blockquote>Rust + GPUI 写的 Windows 文件资源管理器，不卡顿。上游：<a href="https://github.com/Koimsurai/Arke" target="_blank" rel="noopener">Koimsurai/Arke</a> · 许可证：AGPL-3.0 · <a href="https://github.com/Koimsurai/Arke/blob/main/docs/README.md" target="_blank" rel="noopener">文档</a></blockquote>
+<h2>这是什么</h2>
+<p>Arke 是 Koimsurai 开源的 Windows 文件资源管理器替代品，用 Rust + GPUI（Zed 的 UI 框架）写成单 exe：列表、排序、缩略图、搜索与文件操作都放在 UI 线程之外，离线网络共享或十万文件的目录也不会冻结界面。</p>
+<ul><li><strong>性能（上游同机对比文件资源管理器）</strong>：复制 20,011 个小文件 22.2 s（资源管理器 208.1 s）、整目录 20,011 个文件进回收站 0.2 s（22.0 s）、全盘找文件 3.4 s（90 s 无结果）、解压 10,019 个文件 7.7 s（120.2 s）</li><li><strong>文件操作</strong>：多文件并行复制、可逐项暂停的任务、撤销 / 重做、批量重命名、文件置物架（shelf）、整目录一步进回收站</li><li><strong>视图</strong>：详细信息、列表、图标、列、Photos（照片按原比例显示、按年月分组）；每个文件夹记住自己的视图、排序、分组与列</li><li><strong>搜索</strong>：边输入边搜，可限定当前文件夹或整机，按类型 / 大小 / 日期筛选，支持搜文件内容；本地磁盘文件名索引（ReFS 130 万项约 10.2 s）</li><li><strong>多文件夹</strong>：垂直侧栏标签页、工作区、同步浏览或对比内容的双栏视图</li><li><strong>Quick Look</strong>：空格预览图片、相机 RAW、PDF、Office、Markdown、代码、压缩包、视频与音频</li><li><strong>Places</strong>：离线快速失败的网络共享（并发小文件）、OneDrive 状态、手机、SFTP、WebDAV / FTP（实验）、zip / 7z / tar / RAR</li><li><strong>系统集成</strong>：可选接管「用 Arke 打开文件夹」；脚本与启动器可通过集成 API 调用；全键盘可达与可改键位，经 NVDA 屏幕阅读器检查</li><li><strong>克制与安全</strong>：默认无遥测、无账号、无广告；不内置插件，不默认向其他程序注入代码；其他程序的 shell 扩展在独立进程运行，崩溃不会带倒 Arke</li><li><strong>外观</strong>：布局编辑器（直接拖拽工具栏按钮与侧栏区）、明 / 暗 / 深灰主题、强调色、背景着色或图片；14 种界面语言</li></ul>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 路线一：安装版或便携版（Windows 10 / 11，x64 与 ARM64）
+#   安装版：arke-setup.exe / arke-arm64-setup.exe（当前用户安装，无需管理员批准）
+#   便携版：arke.exe / arke-arm64.exe（单文件，任意目录运行）
+#   从 GitHub Releases 获取并核对 SHA-256：
+#   https://github.com/Koimsurai/Arke/releases/latest
+
+# 路线二：Linux 预览版（release candidate；X11 / Wayland，x86_64 / ARM64；安装到主目录，免 root）
+curl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh | sh</code></pre>
+<h2>怎么用</h2>
+<p>Windows 上用 Scoop（自动跟随更新）：</p>
+<pre><code class="lang-bash">scoop bucket add arke https://github.com/Koimsurai/scoop-bucket
+scoop install arke/arke</code></pre>
+<ul><li>首次运行若 SmartScreen / 杀毒软件提示：核对 SHA-256，或用 <code>gh attestation verify arke-&lt;version&gt;.exe -R Koimsurai/Arke</code> 校验构建来源后放行</li><li>快捷键：空格 Quick Look、<code>Ctrl+F</code> 搜索等，完整列表见 <code>docs/keyboard.md</code>；搜索语法与筛选见 <code>docs/search.md</code></li><li>想接管系统：在设置中开启「Open folders in Arke」；想做双栏对比或工作区，右键标签或拖拽到双栏</li><li>卸载与还原：<strong>设置 › 关于与更新 › Remove Arke from this PC</strong>，可移除注册表键、文件与可选服务（详见 <code>docs/system-changes.md</code>）</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>许可</strong>：AGPL-3.0；个人与公司内部使用无额外义务，分发修改版或修改后对外提供网络服务须开源</li><li><strong>只从官方渠道下载</strong>：GitHub Releases、Koimsurai 的 Scoop bucket 与 SourceForge 镜像；<strong><code>arke-explorer.com</code> 与 <code>github.com/arke-file-explorer</code> 传播恶意软件</strong>，第三方下载站文件与官方不一致</li><li><strong>未做商业代码签名</strong>：exe 没有 Windows 代码签名，SmartScreen 与杀毒软件可能对新版本告警或拦截；自动更新只安装本项目密钥签名的文件，被杀毒软件拦截时回滚旧版</li><li><strong>系统改动可逆</strong>：安装器、可选搜索服务与「Open folders in Arke」设置会写注册表 / 文件，均可在卸载或关闭时还原；不主动申请管理员权限</li><li><strong>平台与阶段</strong>：Windows 10 / 11（x64 与 ARM64）；Linux 仅 release candidate 预览（X11 / Wayland，安装脚本为 <code>curl | sh</code>）；macOS 尚无日期；1.0 前不接受外部 PR、不内置插件</li><li><strong>数据为上游自测</strong>：性能对比来自 README 同机测试，受杀毒软件、硬件与文件类型影响</li><li><strong>版本</strong>：2026-11-08 创建，当前 v0.14.1（2026-12-20），更新频繁</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-22 · 更新于 2026-12-22 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SkillSpector AI Agent 技能安全扫描器 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">研发与代码</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">SkillSpector AI Agent 技能安全扫描器</h1>
+      <p class="hero-subtitle">SkillSpector — Security Scanner for AI Agent Skills</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>研发与代码</span><span>常规</span><span class="lic-badge lic-open" title="Apache-2.0">完全开源</span><span>接入 Agent</span>
+    </div>
+    <p class="muted detail-meta">NVIDIA 开源的 Agent 技能安全扫描器：安装前查提示注入、数据外泄、提权、供应链、过度代理、MCP 工具投毒等 17 类 71 种漏洞模式；静态 + 可选 LLM 两阶段分析，0–100 风险分，输出 Terminal / JSON / Markdown / SARIF，可 CLI、Docker、MCP 接入。</p>
+    <p class="detail-upstream">上游状态：29.9k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/NVIDIA/SkillSpector" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://docs.nvidia.com/skills/scanning-agent-skills" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># PyPI 路线
+python -m pip install --upgrade skillspector
+python -m pip install --upgrade &#x27;skillspector[mcp]&#x27;      # 需要 MCP server 时加装
+
+# uv 路线（从 Git 安装）
+uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git
+uv tool install --python 3.13 &#x27;skillspector[mcp] @ git+https://github.com/NVIDIA/skillspector.git&#x27;
+
+# 或克隆后安装
+git clone https://github.com/NVIDIA/skillspector.git &amp;&amp; cd skillspector
+uv venv --python 3.13 .venv &amp;&amp; source .venv/bin/activate
+make install
+
+skillspector --version</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>SkillSpector AI Agent 技能安全扫描器</h1>
+<blockquote>装技能前先问一句：这玩意儿安全吗？上游：<a href="https://github.com/NVIDIA/SkillSpector" target="_blank" rel="noopener">NVIDIA/SkillSpector</a> · 许可证：Apache-2.0 · 文档：<a href="https://docs.nvidia.com/skills/scanning-agent-skills" target="_blank" rel="noopener">docs.nvidia.com/skills/scanning-agent-skills</a></blockquote>
+<h2>这是什么</h2>
+<p>SkillSpector 是 NVIDIA 开源的 <strong>AI Agent 技能安全扫描器</strong>（也是 NVIDIA Verified Skills 流水线的扫描环节）：对 Claude Code / Codex CLI / Gemini CLI 等用的技能目录、<code>SKILL.md</code>、Git 仓库、URL、zip 包或单个文件做安装前体检，给出风险分与处置建议。</p>
+<ul><li><strong>71 种漏洞模式、17 个类别</strong>：提示注入、数据外泄、提权、供应链、过度代理、输出处理、系统提示泄露、记忆投毒、工具误用、流氓 Agent、反拒绝、触发器滥用、危险代码（AST）、污点追踪、YARA 签名、MCP 最小权限、MCP 工具投毒</li><li><strong>两阶段分析</strong>：阶段一静态（正则 + AST 行为分析 + YARA + OSV.dev 漏洞查询）；阶段二可选 LLM 语义评估（确认的发现只升不降；模型未确认的标 <code>llm-unconfirmed</code>，原始确定性发现始终保留在报告里）</li><li><strong>风险分与输出</strong>：0–100 分 + 严重级 + 建议；Terminal / JSON / Markdown / SARIF（SARIF 可接 CI/IDE），<code>--report FORMAT=PATH</code> 可一次多写</li><li><strong>批与扫</strong>：<code>--recursive</code> 扫集合的每个子技能；<code>contrib.batch_scan.batch_scan</code> 批量扫；基线支持按 glob / fingerprint 抑制已知误报</li><li><strong>MCP server</strong>：一个 <code>scan_skill(target, use_llm, output_format, include_report)</code> 工具，把扫描变成 Agent 的运行时门禁；也可装成 Pi / OpenCode 扩展</li><li><strong>来源</strong>：基于论文《Agent Skills in the Wild》的分析口径（42,447 个技能，其中 31,132 个做了漏洞统计）</li></ul>
+<h2>怎么接入</h2>
+<p>前置：Python 3.12 或 3.13（建议用 uv / pipx 隔离环境，避免装进系统 Python）。</p>
+<pre><code class="lang-bash"># PyPI 路线
+python -m pip install --upgrade skillspector
+python -m pip install --upgrade &#x27;skillspector[mcp]&#x27;      # 需要 MCP server 时加装
+
+# uv 路线（从 Git 安装）
+uv tool install --python 3.13 git+https://github.com/NVIDIA/skillspector.git
+uv tool install --python 3.13 &#x27;skillspector[mcp] @ git+https://github.com/NVIDIA/skillspector.git&#x27;
+
+# 或克隆后安装
+git clone https://github.com/NVIDIA/skillspector.git &amp;&amp; cd skillspector
+uv venv --python 3.13 .venv &amp;&amp; source .venv/bin/activate
+make install
+
+skillspector --version</code></pre>
+<p>Docker（免装 Python；<code>make docker-build</code> 后使用）：</p>
+<pre><code class="lang-bash">docker run --rm -v &quot;$PWD/my-skill:/scan:ro&quot; skillspector scan /scan --no-llm</code></pre>
+<p>MCP 客户端（Claude Code / Codex / Cursor 等）：</p>
+<pre><code class="lang-bash"># stdio 传输
+claude mcp add skillspector -- skillspector mcp
+
+# 本机回环 HTTP 传输（无认证，只许绑 127.0.0.1 / ::1；远端须自加认证代理）
+skillspector mcp --transport http --host 127.0.0.1 --port 8000</code></pre>
+<h2>怎么用</h2>
+<pre><code class="lang-bash"># 基本扫描（默认带 LLM 语义分析；需先配置 provider 与 Key）
+skillspector scan ./my-skill/
+export SKILLSPECTOR_PROVIDER=anthropic ANTHROPIC_API_KEY=sk-ant-...
+skillspector scan ./my-skill/
+
+# 纯静态、不把内容发出本机
+skillspector scan ./my-skill/ --no-llm
+
+# 指定 provider / 模型（也支持 openai / bedrock / azure_openai / minimax / nv_build / gemini / ollama / openai_compatible 与本地 CLI）
+export SKILLSPECTOR_PROVIDER=openai OPENAI_API_KEY=...
+export SKILLSPECTOR_MODEL=gpt-5.2
+skillspector scan ./my-skills/ --recursive --no-llm --format json --report markdown=report.md --report sarif=report.sarif
+
+# 扫描对象可以是目录 / SKILL.md / Git URL / zip
+skillspector scan https://github.com/user/my-skill
+skillspector scan ./my-skill.zip
+
+# 基线：先接受当前发现，之后只报新增
+# （按上游「Suppressing False Positives (baseline)」一节生成基线文件后）
+skillspector scan ./my-skill/ --baseline ./skillspector-baseline.yaml</code></pre>
+<ul><li>LLM 阶段不配置也能跑（仅静态，结果会标注未用 LLM，低分不代表完整扫描）</li><li>依赖包漏洞查询 SC4 默认走 OSV.dev，可设 <code>SKILLSPECTOR_OSV_DB_PATH</code> 用本地快照</li><li>CI / 斜杠命令：<code>--fail-on-incomplete</code> 可让不完整范围直接失败；OpenCode 用 <code>/skillspector</code> 命令，Pi 用对应扩展</li><li>完整 provider 表、结构化输出方法与输出字段见 README</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>默认会把技能内容发给 LLM 端点</strong>（LLM 分析默认开启）——涉密 / 未公开技能用 <code>--no-llm</code>；SC4 默认向 OSV.dev 发依赖名与版本。</li><li><strong>是扫描器不是沙箱</strong>：高召回、中等精度，会误报；不执行被扫描代码，也不在你安装后隔离它。</li><li><strong>盲区</strong>：图片里的文字、加密 / 编译内容、非英文内容，以及运行时行为（纯静态）都覆盖不到；不验证签名与证书链。</li><li><strong>HTTP MCP 无认证</strong>：仅回环 + 自动拒绝本地路径；不要直接暴露公网，需加认证反代。</li><li><strong>环境坑</strong>：Python 3.14/3.15 装 yara-python 需本地编译；WDAC 管理的 Windows 可能被拦未签名 <code>.pyd</code>（改 WSL / Docker）。</li><li><strong>数据口径</strong>：26.1% 有漏洞、5.2% 疑似恶意来自上游论文，未独立复现；29.9k star，2026-03 创建、持续更新。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-17 · 更新于 2026-12-17 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

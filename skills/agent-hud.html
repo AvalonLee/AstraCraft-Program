@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Agent HUD 多 Agent 统一工作台与屏幕 HUD · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Agent HUD 多 Agent 统一工作台与屏幕 HUD</h1>
+      <p class="hero-subtitle">Agent HUD — One Workbench for Your AI Agents</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>常规</span><span class="lic-badge lic-open" title="Apache-2.0">完全开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">Apache-2.0 开源的多 Agent 统一工作台：Tauri 2 桌面 HUD + 本机浏览器工作台，把 Claude Code、Codex、DeepSeek Harness、Cursor、OpenCode、WorkBuddy 等 28 个编码 Agent 的额度、Token、会话、审批与回复集中一处，可直接批准请求、一键回到会话，并经内置 MCP 让 Agent 互发消息。</p>
+    <p class="detail-upstream">上游状态：1.7k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/jazzenchen/agent-hud-open" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://agenthud.app" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：Mac 主发布（macOS 14+，Apple Silicon 或 Intel；签名公证、自动更新）
+brew install --cask jazzenchen/tap/agent-hud
+
+# 路线二：跨平台安装器（macOS / Windows x64 / Linux x86_64，需 Node.js）
+npx @agenthud/install
+
+# 路线三：直接下发行版
+#   https://agenthud.app/mac 或 GitHub Releases（当前 v0.7.16）
+#   macOS：Agent-HUD-0.7.16-arm64.dmg / x86_64.dmg
+#   Windows：Agent-HUD-0.7.16-windows-x86_64-unsigned-setup.exe（未签名，SmartScreen 会告警，手动更新）
+#   Linux：AppImage / .deb（未签名测试构建，手动更新）
+
+# 路线四：从源码构建（只构建当前系统；需 Node.js 24+、pnpm、Rust 1.90+、Tauri 2 系统依赖）
+git clone https://github.com/jazzenchen/agent-hud-open.git
+cd agent-hud-open
+pnpm install
+pnpm run check
+pnpm run build:macos    # Windows 用 build:windows，Linux 用 build:linux；产物在 target/release/bundle
+
+# 开发模式：浏览器打开 http://127.0.0.1:1420 跑实时数据
+pnpm run engine:build
+pnpm run dev</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Agent HUD 多 Agent 统一工作台与屏幕 HUD</h1>
+<blockquote>把电脑上的 Claude Code、Codex、DeepSeek Harness 等 Agent 收进同一个工作台：屏幕边缘的 HUD + 本机浏览器 + iPhone / Apple Watch。上游：<a href="https://github.com/jazzenchen/agent-hud-open" target="_blank" rel="noopener">jazzenchen/agent-hud-open</a> · 许可证：Apache-2.0 · 官网：<a href="https://agenthud.app" target="_blank" rel="noopener">agenthud.app</a> · <a href="https://github.com/jazzenchen/agent-hud-open/tree/main/docs" target="_blank" rel="noopener">文档</a></blockquote>
+<h2>这是什么</h2>
+<p>Agent HUD（<code>agenthud.app</code>，仓库 <code>jazzenchen/agent-hud-open</code>）是 2026-10-22 创建的 Tauri 2 桌面应用：Rust 核心 + React 界面，各平台一层薄原生壳。它自己不训练模型、不做 Agent 框架，而是把你本机已经装好并登录的编码 Agent 汇到一处——看谁在忙、谁在等你，直接批准请求，接着聊下一轮。</p>
+<ul><li><strong>支持的 Agent</strong>：共 28 个。全部显示 Token 与会话；Claude Code、Codex、Antigravity、DeepSeek Harness 四项做全（额度 / 余额、实时状态、审批、提问、回复、一键回到会话、Agent 间消息，Antigravity 多项为 Opt-in）；其余覆盖 Cursor、Grok CLI / Grok Bot、GitHub Copilot CLI、OpenCode、Kilo Code、MiMo Code、Kimi、Pi、Oh My Pi、OpenClaw、Hermes Agent、Factory Droid、TRAE、Qoder、ZCode、CodeBuddy、WorkBuddy、Qwen Code、Devin、Cline、Roo Code、Goose、Alma 等，能力各有差异（额度、通知、Hook 支持各不相同），以 README 矩阵为准。另有 GLM Coding Plan、OpenCode Go、MiniMax、Volcengine Ark 套餐额度。</li><li><strong>屏幕上的 HUD</strong>：刘海形态（MacBook 刘海或模拟条）与任意屏幕边缘的简约形态。光晕按每个 Agent 用量最高的额度变色（&lt;70% 绿、≥70% 黄、≥90% 红）；悬停展开额度 / 重置时间 / 余额 / 过去 24 小时 Token / 会话；点击切换为消耗速率与额度预测；工具调用审批、提问、回复提醒与「回到会话」都能在 HUD 上直接处理（跳回终端 pane 需 iTerm2）。</li><li><strong>本机浏览器工作台</strong>：Release 版由本机自己的地址提供页面，同一网络里的手机、平板、另一台电脑都能打开。左侧按项目分组列出所有会话与等待数，中间是完整会话（拒绝 / 允许按钮、模型与思考强度选择、回复框），右侧时间线展示各轮与跨 Agent 分支、每个文件改了什么。</li><li><strong>Token 统计</strong>：按今天 / 7 / 30 / 90 天 / 一年看 Token 与按 API 标价估算的费用、各套餐值不值、Agent 与模型占比、会话与子 Agent Token、上下文填充与缓存命中；数据只留本机。</li><li><strong>Agent 互相发消息</strong>：内置 MCP server，让 Claude Code 请 Codex 会话评审一次改动并拿回结果，或把任务派给新会话；只传 Agent 写出的文字，不传整段会话。</li><li><strong>手机与手表</strong>：iPhone / Apple Watch 在同一网络下免费查看额度、余额、Token 统计与会话；Agent HUD Remote 经你自己的 iCloud 解锁对话、消息、工具调用、提问、语音笔记开新会话、提醒与 Live Activities，属 App Store 订阅功能。</li><li><strong>轻量</strong>：Tauri 2 实现，上游在 macOS 实测空闲约 1 核的 7% CPU、约 240 MB 内存、8 小时约 0.1 Wh。</li></ul>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 路线一：Mac 主发布（macOS 14+，Apple Silicon 或 Intel；签名公证、自动更新）
+brew install --cask jazzenchen/tap/agent-hud
+
+# 路线二：跨平台安装器（macOS / Windows x64 / Linux x86_64，需 Node.js）
+npx @agenthud/install
+
+# 路线三：直接下发行版
+#   https://agenthud.app/mac 或 GitHub Releases（当前 v0.7.16）
+#   macOS：Agent-HUD-0.7.16-arm64.dmg / x86_64.dmg
+#   Windows：Agent-HUD-0.7.16-windows-x86_64-unsigned-setup.exe（未签名，SmartScreen 会告警，手动更新）
+#   Linux：AppImage / .deb（未签名测试构建，手动更新）
+
+# 路线四：从源码构建（只构建当前系统；需 Node.js 24+、pnpm、Rust 1.90+、Tauri 2 系统依赖）
+git clone https://github.com/jazzenchen/agent-hud-open.git
+cd agent-hud-open
+pnpm install
+pnpm run check
+pnpm run build:macos    # Windows 用 build:windows，Linux 用 build:linux；产物在 target/release/bundle
+
+# 开发模式：浏览器打开 http://127.0.0.1:1420 跑实时数据
+pnpm run engine:build
+pnpm run dev</code></pre>
+<h2>怎么用</h2>
+<p>1. <strong>先装好并登录要跟踪的 Agent</strong>：Agent HUD 会自己发现它们，不需要逐个配置；首次打开后在 Settings → Agents 里选择启用的 Agent 与各 Agent 的可选项（Antigravity 路由优先选 <code>agy</code>，DeepSeek Harness 的审批 / 提问需装 Agent HUD 插件，Copilot 的审批与额度需在设置里单独打开，Qoder / WorkBuddy / TRAE 的额度要在 Agent HUD 窗口内登录供应商站点后显示）。 2. <strong>开启客户端 Hook</strong>：在 Settings 中安装各 Agent 的 Hook（写入该 Agent 自己的设置），之后工具调用审批、提问与多数回复才会出现在 HUD 和浏览器里；关闭即从设置中移除。 3. <strong>看屏幕边缘与工作台</strong>：HUD 停在刘海或屏幕边缘，悬停看额度与最近 24 小时 Token，点击看消耗速率；需要处理时直接在 HUD 上允许 / 拒绝，或点「回到会话」；离开座位后在浏览器地址打开同一台电脑提供的工作台继续对话、看计划与文件改动。 4. <strong>看用量</strong>：打开 Statistics 窗口，按时间、Agent、模型、会话查看 Token、缓存命中、API 标价估算成本与套餐回本情况。 5. <strong>让 Agent 互发消息</strong>：保存 Agent HUD 的 MCP 工具到各 Agent 后，在 Claude Code 里让它给某个 Codex 会话发消息评审改动或把任务派给新会话；开发时可用 <code>pnpm --silent run mcp</code> 以 stdio 运行 MCP server。 6. <strong>配手机 / 手表</strong>：同一网络下在 Settings → Local Network 打开「Share with paired phones」，用「Pair a device」生成二维码或 <code>agenthud://pair?...</code> 邀请（5 分钟内有效、仅一次）；需要离家访问时在 iPhone / Apple Watch 上使用 Agent HUD Remote（订阅）。 7. <strong>源码构建试用</strong>：构建产物可在启动时带 <code>--demo</code> 以示例数据试用界面（不接真实 Agent）。</p>
+<h2>注意事项</h2>
+<ul><li><strong>许可</strong>：主体 Apache-2.0，可商用；界面组件、供应商标识与 Clawd 像素形象保留各自声明（见 <code>docs/third-party.md</code>）。iPhone / Apple Watch App 为 App Store 分发，Remote 功能为订阅制。</li><li><strong>数据在哪</strong>：官方称从源码构建的版本不上传数据；会话、用量历史、你填入的 API Key 与供应商登录态存在本机（SQLite / 仅当前用户可读的文件）；Release 版会向已配对手机同步（局域网 HTTPS 自签证书 + 证书指纹固定），Remote 经你自己的 iCloud 端到端加密，Live Activities 经官方中继转发到 Apple 推送（中继只保留转发所需数据、无账号身份、30 天无心跳删除）。</li><li><strong>局域网暴露面</strong>：本机共享默认关闭，需手动开启；开启后局域网设备可凭配对令牌查看会话并可发起审批，仅在可信网络使用，用完在设置里撤销已配对设备。</li><li><strong>Hook 与多副本</strong>：Hook 会改写各 Agent 的设置文件；从源码构建默认不装 Hook 也不写 MCP 工具，需按 <code>docs/build-from-source.md</code> 在 <code>main.rs</code> 指定 <code>canonical_executable</code> 并复制到 <code>target/</code> 外的固定目录，且只保留一份装 Hook 的副本，否则副本间互相改写路径、Codex 会跳过其 Hook 直到重新信任。</li><li><strong>Antigravity 的已知问题</strong>：审批 / 提问 / 回复等为 Opt-in 且默认关闭；<code>agy</code> 路由在 1.5.17+ 存在新启动的 <code>agy</code> 接管其他 <code>agy</code> 会话的缺陷（上游已复现，无外部规避法，建议无其他 Antigravity CLI 会话在跑时再用）；不要启用 Antigravity 本地 Language Server 路由（Google 称第三方不应调用，可能停用账号）。</li><li><strong>平台差异</strong>：macOS 14+ 为主发布且自动更新；Windows x64 安装器未做发布者签名、SmartScreen 告警、手动更新，且多数能力上游标为 Not verified（无 Claude 桌面端登录态额度）；Linux 为未签名测试构建、手动更新（Wayland 需 wlr-layer-shell，X11 摆放依赖窗口管理器）。源码构建依赖打过补丁的 Tao fork，需 Node.js 24+、pnpm、Rust 1.90+、Tauri 2 依赖。</li><li><strong>能力边界</strong>：28 个 Agent 能力不一致，部分为 Limited（只在一轮结束时收消息、空闲会话收不到）；Codex CLI 审批需在 Codex 内信任其 Hook；跳回终端 pane 需 iTerm2；DeepSeek Harness 在 Windows 的一键返回只前置桌面端窗口而非具体会话；Cursor 只能打开云端会话的对话、本地会话的文件夹。</li><li><strong>性能数字为上游自测</strong>：7% CPU / 240 MB / 0.1 Wh 为 macOS Release 版空闲实测口径（见 <code>docs/performance.md</code>），其他平台与繁忙场景会不同。</li><li><strong>迭代节奏</strong>：2026-10-22 创建、当前 v0.7.16（2026-12-22），周更节奏，功能与界面变化快；示例数据可用 <code>--demo</code> 启动。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-24 · 更新于 2026-12-24 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

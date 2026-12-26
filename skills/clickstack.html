@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ClickStack 开源可观测性平台（原 HyperDX） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">运维与自动化</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">ClickStack 开源可观测性平台（原 HyperDX）</h1>
+      <p class="hero-subtitle">ClickStack — Open-Source Observability Platform (formerly HyperDX)</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>运维与自动化</span><span>常规</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">ClickHouse 官方开源的统一可观测性平台（原 HyperDX）：在任意 ClickHouse 集群上把日志、指标、链路追踪、会话回放与错误收进一处，内置 OpenTelemetry 采集、全文与属性检索、告警与仪表盘，另带终端 TUI/CLI。</p>
+    <p class="detail-upstream">上游状态：10.2k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/ClickHouse/ClickStack" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://clickhouse.com/clickstack" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 最快起法：一体化镜像（内置 ClickHouse、ClickStack UI、OpenTelemetry Collector、MongoDB）
+docker run -p 8080:8080 -p 4317:4317 -p 4318:4318 docker.clickhouse.com/clickhouse/clickstack-all-in-one
+
+# 打开 http://localhost:8080 进入 ClickStack UI
+# 应用侧将 OpenTelemetry SDK 的 OTLP 端点指向 http://localhost:4318
+
+# 终端路线：安装 CLI（含 hdx TUI）
+npm install -g @hyperdx/cli
+hdx auth login
+hdx tui</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>ClickStack 开源可观测性平台（原 HyperDX）</h1>
+<blockquote>在任意 ClickHouse 上把日志、指标、链路、会话回放与错误收进一处。上游：<a href="https://github.com/ClickHouse/ClickStack" target="_blank" rel="noopener">ClickHouse/ClickStack</a> · 许可证：MIT · 官网：<a href="https://clickhouse.com/clickstack" target="_blank" rel="noopener">clickhouse.com/clickstack</a> · <a href="https://clickhouse.com/docs/use-cases/observability/clickstack/overview" target="_blank" rel="noopener">文档</a></blockquote>
+<h2>这是什么</h2>
+<p>ClickStack 是 ClickHouse 官方开源的统一可观测性平台，前身 HyperDX，常被类比为「面向 ClickHouse 的 Kibana」：把日志、指标、链路追踪（traces）、会话回放与错误集中搜索和可视化，直接跑在你已有的 ClickHouse 集群上，不要求固定 schema（schema agnostic）。</p>
+<ul><li><strong>OpenTelemetry 开箱即用</strong>：Collector 接收 OTLP（gRPC 4317 / HTTP 4318）；官方提供 Browser、Node.js、Python 等 SDK，任何支持 OTel 的语言 / 平台（Kubernetes、Java、Go、.NET、Rust 等）都可上报</li><li><strong>搜索与可视化</strong>：全文 + 属性检索语法（如 <code>level:err</code>），SQL 可选；JSON 原生查询；实时 tail 日志与链路；事件增量趋势分析；高基数事件仪表盘</li><li><strong>告警与 APM</strong>：几次点击配置告警；覆盖 HTTP 请求到数据库查询的健康与性能监控</li><li><strong>一体化镜像</strong>：<code>clickstack-all-in-one</code> 打包 ClickHouse、ClickStack UI、OpenTelemetry Collector 与 MongoDB，一条 <code>docker run</code> 即可试用</li><li><strong>终端 TUI / CLI</strong>：<code>@hyperdx/cli</code>（<code>hdx</code>）提供交互式全屏 TUI（类 vim 键位）与命令行，支持原始 SQL、NDJSON 输出与 Drain 日志模式挖掘，对 Agent 与脚本友好</li><li><strong>部署形态</strong>：一体化镜像、Docker Compose、Kubernetes / Helm、已有 ClickHouse 集群，或 ClickHouse Cloud 托管</li></ul>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 最快起法：一体化镜像（内置 ClickHouse、ClickStack UI、OpenTelemetry Collector、MongoDB）
+docker run -p 8080:8080 -p 4317:4317 -p 4318:4318 docker.clickhouse.com/clickhouse/clickstack-all-in-one
+
+# 打开 http://localhost:8080 进入 ClickStack UI
+# 应用侧将 OpenTelemetry SDK 的 OTLP 端点指向 http://localhost:4318
+
+# 终端路线：安装 CLI（含 hdx TUI）
+npm install -g @hyperdx/cli
+hdx auth login
+hdx tui</code></pre>
+<p>防火墙 / 安全组需按需放通 8080（UI）、8000（API）与 4318（OTel Collector）；一体化镜像本次映射了 8080、4317、4318。生产环境请按官方 deployment 文档选择部署方式。</p>
+<h2>怎么用</h2>
+<ul><li>浏览器打开 <code>http://localhost:8080</code> 进入 ClickStack UI，按引导建立数据源连接（一体化镜像自带 ClickHouse）</li><li>应用接入：把 OpenTelemetry SDK 的 OTLP HTTP 端点指向 <code>http://localhost:4318</code>（gRPC 走 4317），或使用官方 Browser / Node.js / Python SDK</li><li>终端与 Agent：<code>hdx auth login</code> 后 <code>hdx tui</code> 交互检索，或直接用 <code>hdx</code> 子命令输出原始 SQL / NDJSON 供脚本消费</li><li>告警、仪表盘、会话回放与权限配置的完整步骤见<a href="https://clickhouse.com/docs/use-cases/observability/clickstack/overview" target="_blank" rel="noopener">官方文档</a>与 <a href="https://clickhouse.com/docs/use-cases/observability/clickstack/deployment" target="_blank" rel="noopener">deployment 文档</a></li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>许可</strong>：MIT（仓库 LICENSE）；可商用，第三方依赖与素材以各自许可为准</li><li><strong>一体化镜像适合试用</strong>：上游建议至少 4 GB 内存、2 核；生产需选 Docker Compose / Kubernetes / 托管 ClickHouse，并自行启用鉴权、TLS 与持久化</li><li><strong>默认收集匿名使用数据</strong>：开源部署默认上报，可用环境变量 <code>USAGE_STATS_ENABLED=false</code> 关闭</li><li><strong>数据敏感</strong>：日志、trace 与会话回放可能含用户隐私与凭据；自托管须收紧 UI / API / OTLP 端口暴露面，开启会话回放前确认脱敏与录制授权</li><li><strong>版本与治理</strong>：仓库 2023-09 创建（前身 HyperDX），现由 ClickHouse 官方维护；最新 Release 为 CLI <code>@hyperdx/cli</code> v0.9.3（2026-12-14），UI 随 monorepo 发版。外部 PR 采用 Vouch：首次贡献由维护者背书后才进入评审</li><li><strong>CLI 是补充而非替代</strong>：TUI 与 NDJSON 适合终端与 Agent；复杂图表与仪表盘仍回 Web UI 操作</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-22 · 更新于 2026-12-22 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

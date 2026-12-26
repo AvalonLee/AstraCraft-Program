@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>3AGameFactory 3A 游戏生成技能与资产框架 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">设计与创意</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">3AGameFactory 3A 游戏生成技能与资产框架</h1>
+      <p class="hero-subtitle">3AGameFactory (GameFactory-3A)</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>设计与创意</span><span>常规</span><span class="lic-badge lic-open" title="Apache-2.0">完全开源</span><span>装进 Agent</span>
+    </div>
+    <p class="muted detail-meta">把一句游戏需求变成可玩切片：Coding Agent 先做章节规划与白盒，再调用管线生成图片、3D 物体与场景、动作、音频、CG 视频、玩法与 UI，落地 UE5、Blender、Unity、Godot 4、three.js 工程；模型可走云 API（Tripo / Meshy / Seedance 等）或本地权重（TRELLIS 2 等，需 GPU）。</p>
+    <p class="detail-upstream">上游状态：1.9k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/OpenDCAI/GameFactory-3A" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/OpenDCAI/GameFactory-3A" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 1) 克隆框架（技能、管线、模型封装与引擎适配器同仓）
+git clone https://github.com/OpenDCAI/GameFactory-3A.git
+cd GameFactory-3A
+
+# 2) 按需安装资产环境——示例 A：本地 3D 物体 TRELLIS.2（需 GPU，自带 torch 2.6.0+cu124 与扩展编译）
+bash scripts/asset_env_setup/3d_object/trellis2_install.sh
+
+#    示例 B：云 API 路线（配好 MESHY_API_KEY / TRIPO_API_KEY 后）
+bash scripts/asset_env_setup/3d_object/cloud_api_install.sh
+
+#    图片 / 动作 / 音频 / CG 视频各有对应安装脚本，见 scripts/asset_env_setup/README.md
+
+# 3) 在仓库根目录打开 Coding Agent
+codex   # 或 claude / gemini</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>3AGameFactory 3A 游戏生成技能与资产框架</h1>
+<blockquote>一句需求进，可玩切片出。上游：<a href="https://github.com/OpenDCAI/GameFactory-3A" target="_blank" rel="noopener">OpenDCAI/GameFactory-3A</a> · 许可证：Apache-2.0 · 中文文档：<a href="https://github.com/OpenDCAI/GameFactory-3A/blob/main/README_zh.md" target="_blank" rel="noopener">README_zh.md</a></blockquote>
+<h2>这是什么</h2>
+<p>3AGameFactory（仓库名 GameFactory-3A）把「做一个 3A 质感的游戏」拆给 Coding Agent 执行：Agent 读 <code>agent_skills/setting_overview.md</code> 后被路由到技能与管线，先做设计（章节、玩法、布局）并搭可玩白盒，再按需生成资产（图片与 T-pose、3D 物体、3D 场景、动作、音频、CG 视频）与玩法 / UI 代码，最后导入 UE5、Blender、Unity、Godot 4 或 three.js 工程反复验证。</p>
+<ul><li><strong>四层资产链路</strong>：<code>models/</code>（单模型封装，统一 load / infer / unload）→ <code>operators/</code>（任务语义与产物命名）→ <code>pipeline/</code>（批量入口与评测）→ <code>agent_skills/</code>（Agent 工作流、资产 QA 与引擎 API 上下文），依赖只向下</li><li><strong>模型双路线</strong>：云 API（Tripo / Meshy / Seedream / Seedance / SeedAudio / MiniMax 等，按量计费）或本地权重（TRELLIS 2、Qwen Image Edit、WorldMirror、Puppeteer + MoMask、Qwen3-TTS 等，需 GPU），同一切换点可换后端不改调用方</li><li><strong>五个引擎适配器</strong>：<code>engine_adapters/</code> 提供项目创建、素材导入与启动脚本；<code>scripts/engine_install/</code> 有各引擎的初始化入口（Godot 自动下载校验）</li><li><strong>质量闭环</strong>：白盒先跑通玩家循环，资产过结构与视觉 QA 后按稳定资产 ID 替换占位物，最后构建、启动、实玩、录像、复盘——编译成功不算完成</li><li><strong>CPU 冒烟契约</strong>：<code>test/harness</code> 用桩模型在无 GPU、无权重时跑通整条链，贡献模型 / 算子 / 管线者先过这关</li></ul>
+<p>仓库创建于 2026-07，演示视频覆盖 Unity / UE5 / Godot 4 / Blender / three.js 五个平台的格斗、FPS、赛车、RPG 等类型，另含 4 段 CG 视频（MiniMax H3 本地 720P 生成）。上游同时预告了「重大更新与简化」的改版。</p>
+<h2>怎么安装</h2>
+<p>前置：Git；可用的 Coding Agent（Codex / Claude Code / Gemini CLI 或其他兼容 Agent）；按资产路线二选一——<strong>云 API</strong> 自备 Key（<code>TRIPO_API_KEY</code> / <code>MESHY_API_KEY</code> / <code>ARK_API_KEY</code> / <code>SEED_AUDIO_API_KEY</code> / <code>MINIMAX_API_KEY</code> 等），<strong>本地权重</strong>要 NVIDIA GPU、conda 与 CUDA 12.4；目标引擎（UE5 / Unity / Godot / Blender / three.js）自行安装。</p>
+<pre><code class="lang-bash"># 1) 克隆框架（技能、管线、模型封装与引擎适配器同仓）
+git clone https://github.com/OpenDCAI/GameFactory-3A.git
+cd GameFactory-3A
+
+# 2) 按需安装资产环境——示例 A：本地 3D 物体 TRELLIS.2（需 GPU，自带 torch 2.6.0+cu124 与扩展编译）
+bash scripts/asset_env_setup/3d_object/trellis2_install.sh
+
+#    示例 B：云 API 路线（配好 MESHY_API_KEY / TRIPO_API_KEY 后）
+bash scripts/asset_env_setup/3d_object/cloud_api_install.sh
+
+#    图片 / 动作 / 音频 / CG 视频各有对应安装脚本，见 scripts/asset_env_setup/README.md
+
+# 3) 在仓库根目录打开 Coding Agent
+codex   # 或 claude / gemini</code></pre>
+<p>引擎侧：Godot 可 <code>bash scripts/engine_install/godot/install.sh --json</code> 自动安装（Windows 用 <code>install.cmd</code>）；UE5 需启用 Python Editor Script Plugin；Unity 需加 glTFast 包；three.js 用 <code>create_project.sh/.cmd</code> 建项目。细节见 <code>scripts/engine_install/README.md</code>。</p>
+<h2>怎么用</h2>
+<p>1. 在 Agent 里给出游戏需求（目标引擎、类型、玩家循环、平台、美术风格、验收标准），并要求它先读 <code>agent_skills/setting_overview.md</code>。 2. 它会先做章节规划与逐章任务清单，用简单几何与占位反馈搭可玩白盒，把场景、玩法、UI 与章节切换串成完整玩家循环。 3. 白盒跑通后按 TODO 生产资产：每类资产读对应 <code>agent_skills/asset_qa/*/SKILL.md</code>，云 API 与本地权重可换后端；生成物过 QA 后按稳定 ID 替换占位物，并记录来源与许可证据。 4. 玩法与 UI 代码走 <code>pipeline/code_gen/</code> 与所选引擎的 API 上下文；一次只选一个引擎，不混用 API。 5. 最后反复构建、启动、实玩、录像、复盘；未实玩的产物不算完成。</p>
+<p>也可直接跑单条管线，例如 <code>python pipeline/assets_gen/gen_3d_object/run.py --backend meshy</code>（或 <code>trellis2</code> / <code>tripo</code>）；要加模型、算子或管线，按 <code>agent_skills/develop_harness/README.md</code> 的契约先过 CPU 冒烟。</p>
+<h2>注意事项</h2>
+<ul><li><strong>先有 Agent 与预算</strong>：框架不含托管服务；长流程会消耗大量 token，云 API 按量计费，本地权重路线要 GPU、磁盘与编译时间。云 API 会把提示与图片发给对应服务商。</li><li><strong>脚本以 bash 为主</strong>：资产环境脚本假定 Linux / macOS（或 Windows 的 Git Bash / WSL + conda），仅 Godot / three.js 的引擎工具提供 <code>.cmd</code>；UE5 / Unity 的编辑器路径示例按 Windows 写。</li><li><strong>无 release / tag，上游预告大改版</strong>：仓库创建于 2026-07，README 开头挂出「重大更新与简化」预告，目录与技能结构可能变动，跟随时留意。</li><li><strong>许可证分层</strong>：仓库本体 Apache-2.0；第三方引擎、模型权重（如 Woosh 权重 CC-BY-NC）、演示素材与各云服务条款各自独立，商用前逐项核对；生成内容的知识产权与合规由使用者负责。</li><li><strong>效果为上游演示</strong>：游戏与 CG 演示为作者录制，多使用 Meshy / Hunyuan3D / Mixamo / 引擎资产库混合生产，未在本机独立复现；「3A 质感」依赖模型与预算，不等于开箱即得。</li><li><strong>产物路径有约定</strong>：生成物统一落在 <code>test_data/outputs/</code>（按游戏 / 运行 / 任务类型 / 任务 ID 组织），Agent 与贡献者应使用 <code>pipeline/common/paths.py</code>，不要手写输出路径。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-11-17 · 更新于 2026-12-13 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

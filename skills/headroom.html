@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Headroom Agent 上下文压缩层（库 / 代理 / MCP） · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Headroom Agent 上下文压缩层（库 / 代理 / MCP）</h1>
+      <p class="hero-subtitle">Headroom — Context Compression Layer for AI Agents</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>常规</span><span class="lic-badge lic-open" title="Apache-2.0">完全开源</span><span>接入 Agent</span>
+    </div>
+    <p class="muted detail-meta">在工具输出、日志、RAG 片段、文件与对话历史到达 LLM 前就地压缩：SmartCrusher 压 JSON、CodeCompressor 压源码 AST、Kompress-v2 压长文，CCR 本地保留原文按需取回；提供 Python / TS 库、本地代理、wrap 一行接入与 MCP server。</p>
+    <p class="detail-upstream">上游状态：82.2k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://docs.headroomlabs.ai/docs" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 安装 CLI / 代理（[all] 含代理、图像、MCP 等，但不含各框架适配器）
+pip install &quot;headroom-ai[all]&quot;
+uv tool install --python 3.13 &quot;headroom-ai[all]&quot;      # 推荐：隔离环境里的 headroom 命令
+npm install headroom-ai                                # 仅 TypeScript SDK（不含 CLI）
+
+# 持久的本地代理部署（可选，另有 headroom install apply 可选持久服务 / 计划任务 / Docker）
+headroom deploy</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Headroom Agent 上下文压缩层（库 / 代理 / MCP）</h1>
+<blockquote>让 Agent 少读点 token，答案不变。上游：<a href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">headroomlabs-ai/headroom</a> · 许可证：Apache-2.0 · 文档：<a href="https://docs.headroomlabs.ai/docs" target="_blank" rel="noopener">docs.headroomlabs.ai</a></blockquote>
+<h2>这是什么</h2>
+<p>Headroom 是一个<strong>在上下文进入 LLM 前做压缩的本地层</strong>：工具输出、日志、RAG 片段、文件、图片与对话历史先经过它，再发给模型，从而少花输入 token。它不改变你的应用或 Agent 的工作方式，提供四种接入形态：</p>
+<table><thead><tr><th>形态</th><th>怎么用</th><th>适合</th></tr></thead><tbody><tr><td>Python 库</td><td><code>from headroom import compress; compress(messages, model=...)</code></td><td>自己拼提示词的应用</td></tr><tr><td>TypeScript SDK</td><td><code>npm install headroom-ai</code>（<code>await compress(messages, { model })</code>）</td><td>TS 应用（配合本地代理）</td></tr><tr><td>本地代理</td><td><code>headroom proxy --port 8787</code></td><td>任何语言 / 客户端零改码接入</td></tr><tr><td>Agent wrap</td><td><code>headroom wrap &lt;agent&gt;</code>（claude / codex / cursor / copilot / aider 等）</td><td>编码 Agent 一行接上，<code>headroom unwrap</code> 撤销</td></tr><tr><td>MCP server</td><td><code>headroom mcp serve</code> / <code>headroom mcp install</code></td><td>MCP 客户端拿 <code>headroom_compress</code> / <code>headroom_retrieve</code> / <code>headroom_stats</code></td></tr></tbody></table>
+<p>压缩流水线：<strong>CacheAligner</strong>（标记会破坏 KV-cache 前缀的易变内容，不改写提示词）→ <strong>ContentRouter</strong>（识别内容类型）→ <strong>SmartCrusher</strong>（JSON：按字段方差保留异常值、首尾边界）／<strong>CodeCompressor</strong>（Python / JS / TS / Go / Rust / Java / C/C++ / C# / PHP 的 AST 压缩）／<strong>Kompress-v2-base</strong>（HuggingFace 长文模型）→ <strong>CCR</strong> 可逆缓存（原文留在本地，模型需要时调 <code>headroom_retrieve</code> 取回）。</p>
+<ul><li><strong>其他能力</strong>：跨 Agent 共享记忆（Claude / Codex / Gemini / Grok，自动去重）、<code>headroom learn</code>（挖掘失败会话并生成改正记录到 <code>CLAUDE.local.md</code> / <code>AGENTS.md</code> 等）、输出 token 缩减、<code>SharedContext</code> 多 Agent 传上下文</li><li><strong>集成面</strong>：Anthropic / OpenAI SDK 包装、Vercel AI SDK middleware、LiteLLM callback、LangChain、Agno、Strands、ASGI middleware 等</li><li><strong>本地运行</strong>：压缩在你自己机器上做，不把提示词或文件内容发给 Headroom 服务器（模型请求仍按你的配置发往所选 provider）</li></ul>
+<h2>怎么接入</h2>
+<p>前置：Python 3.11+（原生命令需要）；TypeScript SDK 需 Node。</p>
+<pre><code class="lang-bash"># 安装 CLI / 代理（[all] 含代理、图像、MCP 等，但不含各框架适配器）
+pip install &quot;headroom-ai[all]&quot;
+uv tool install --python 3.13 &quot;headroom-ai[all]&quot;      # 推荐：隔离环境里的 headroom 命令
+npm install headroom-ai                                # 仅 TypeScript SDK（不含 CLI）
+
+# 持久的本地代理部署（可选，另有 headroom install apply 可选持久服务 / 计划任务 / Docker）
+headroom deploy</code></pre>
+<pre><code class="lang-python">from headroom import compress
+from openai import OpenAI
+
+messages = [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Analyze these results&quot;}]
+result = compress(messages, model=&quot;gpt-4o&quot;)        # 生成压缩后的 messages
+client = OpenAI()
+client.chat.completions.create(model=&quot;gpt-4o&quot;, messages=result.messages)
+print(result.tokens_saved, result.compression_ratio)</code></pre>
+<p>MCP 客户端（Claude Desktop / Cursor / Codex 等）：</p>
+<pre><code class="lang-json">{
+  &quot;mcpServers&quot;: {
+    &quot;headroom&quot;: { &quot;command&quot;: &quot;/Users/you/.local/bin/headroom&quot;, &quot;args&quot;: [&quot;mcp&quot;, &quot;serve&quot;] }
+  }
+}</code></pre>
+<blockquote>桌面客户端通常拿不到交互式 shell 的 PATH，<code>command</code> 要写 <code>command -v headroom</code> 给出的绝对路径，否则 <code>headroom</code> 起不来。</blockquote>
+<h2>怎么用</h2>
+<pre><code class="lang-bash"># 包一层编码 Agent（自动起本地代理并配置该 Agent 走压缩）
+headroom wrap claude
+headroom wrap codex
+headroom unwrap claude          # 撤销 wrap 写入的配置
+
+# 或直接起代理，任意客户端把 base URL 指过来
+headroom proxy --port 8787
+
+# 体检、看节省与仪表盘
+headroom doctor
+headroom savings
+headroom perf
+headroom dashboard
+
+# 失败会话学习（默认写 gitignore 的 CLAUDE.local.md，可 --target CLAUDE.md / AGENTS.md / GEMINI.md）
+headroom learn</code></pre>
+<ul><li>离线 / 纯本地：<code>HEADROOM_OFFLINE=1</code>；纯库调用不联网、无需 Key</li><li><code>headroom wrap</code> 是会话级的：代理在无流量约 15 分钟后自行退出；要跨重启常驻，用 <code>headroom deploy</code> / <code>headroom install apply</code></li><li>什么时候<strong>不该用</strong>：短对话、散文类内容省得很少（低于 <code>min_input_words</code> 阈值的块原样返回）；若所用 provider 的原生压缩已覆盖需求且不需要可逆与跨 Agent 记忆，可不接</li><li>完整配置与环境变量见上游 <code>docs/</code>（Architecture / CCR / Configuration / Proxy / MCP）</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>默认遥测</strong>：匿名信标会上报压缩比、计数、provider / 模型 ID、OS 与架构（不含提示词、补全、代码、文件路径）；用 <code>HEADROOM_BEACON=off</code> / <code>HEADROOM_TELEMETRY=off</code> / <code>DO_NOT_TRACK=1</code> 关闭。</li><li><strong>会改 Agent 配置</strong>：<code>headroom wrap</code> 会写对应 Agent 配置（如 <code>~/.claude.json</code>）并起本地代理，<code>headroom unwrap</code> 撤销。</li><li><strong>收益是上游自测</strong>：4 个场景省 21–57% 输入 token、重复 JSON / 日志 90%+、散文几乎不省；准确率基准「无显著差异」（TruthfulQA +0.03 也不能说明提升），未独立复现。</li><li><strong>压缩有损但可逆</strong>：原文缓存在本机 CCR（按 TTL），需注意本地存储占用与可检索性；敏感数据取回时模型仍能看到原文。</li><li><strong>安装坑</strong>：Python 3.11+；<code>[all]</code> 不含框架适配器；Intel macOS 无预编译 ONNX Runtime，需按 README 用系统 onnxruntime；x86 无 AVX2 会回退非 ONNX 路径；SSL 中间人网络可能需先装 Rust 或配 <code>HEADROOM_CA_BUNDLE</code>。</li><li><strong>商业分层</strong>：开源版是框架，团队级省 token / 本地部署 / 归因能力属付费的 Headroom Enterprise；2026-01 创建、82k star、迭代快。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-17 · 更新于 2026-12-17 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

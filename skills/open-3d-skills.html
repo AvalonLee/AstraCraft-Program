@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Open 3D Skills 网页 3D 与动效技能集 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">设计与创意</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Open 3D Skills 网页 3D 与动效技能集</h1>
+      <p class="hero-subtitle">Open 3D Skills — Nine Agent Skills for 3D &amp; Animated Websites</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>设计与创意</span><span>常规</span><span class="lic-badge lic-open" title="MIT">完全开源</span><span>装进 Agent</span>
+    </div>
+    <p class="muted detail-meta">九个给编码 Agent 的 3D 网页与动效技能：three.js 代码搭实时场景、滚动驱动短片、透明视频、跟随光标的角色绑定、机器爆炸图、产品快剪、AI 动图规划，以及无头浏览器自检与 60fps 帧级录屏；一条 npx 命令装入 Claude Code / Codex / Cursor / Gemini CLI 等宿主。</p>
+    <p class="detail-upstream">上游状态：774 stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/Moh4696/open-3d-skills" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://github.com/Moh4696/open-3d-skills" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 主路线：npx skills 交互选择要装的技能与目标 Agent（Claude Code / Codex / Cursor / Gemini CLI / OpenCode / Antigravity 等）
+npx skills add Moh4696/open-3d-skills
+
+# 非交互：全部技能、全局、所有 Agent
+npx skills add Moh4696/open-3d-skills -g -y
+
+# 只装某一个技能 / 之后升级
+npx skills add Moh4696/open-3d-skills --skill threejs-scene
+npx skills update
+
+# 不用 Node 的 shell 安装器（克隆到 ~/.open-3d-skills 后软链进检测到的各 Agent；支持 --copy / --uninstall / 指定技能）
+curl -fsSL https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/install.sh | bash</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Open 3D Skills 网页 3D 与动效技能集</h1>
+<blockquote>让编码 Agent 用代码做出 3D 网页、滚动短片与产品 reel。上游：<a href="https://github.com/Moh4696/open-3d-skills" target="_blank" rel="noopener">Moh4696/open-3d-skills</a> · 许可证：MIT</blockquote>
+<h2>这是什么</h2>
+<p>一套 <strong>九个面向编码 Agent 的 3D / 动效技能</strong>（每个技能就是带 <code>SKILL.md</code> 的普通目录，兼容任何 Agent Skills 宿主）。所有技法都先在真实站点里用过、脚本在真实素材上跑过，主路线是「用代码建 3D」，而不是加载模型文件。</p>
+<table><thead><tr><th>技能</th><th>做什么</th><th>自带</th></tr></thead><tbody><tr><td><code>threejs-scene</code></td><td>用代码搭实时 3D 站点（建筑、车辆、机器、风景）：天空与太阳预设混合、柔和贴合阴影、AO、Bloom、实例化、轮廓放样、着色器补丁、镜头飞行、画质分档</td><td>60fps 起步场景 + 灯光 / 几何 / 着色器 / 性能笔记</td></tr><tr><td><code>scroll-film</code></td><td>由生成片段做滚动驱动短片：首尾帧串联、字幕停留、手机版、加载顺序、减弱动效</td><td><code>scroll-film.js</code> 引擎、帧 / 视频预处理脚本、接缝检查</td></tr><tr><td><code>motion-assets</code></td><td>规划与生成 AI 图片与片段而不烧钱：先出资产清单（提示词 + 成本）、统一视觉、按能力选模型、限流与日志</td><td>循环点检查修复、外扩图贴回工具</td></tr><tr><td><code>alpha-cutout</code></td><td>从按键色底板素材做透明视频：逐帧底板测量、边缘去混色、输出涵盖 Safari</td><td>底板生成、抠像（叠加 alpha MP4、VP9 alpha、WebP 帧）、WebGL alpha 播放器</td></tr><tr><td><code>cursor-rig</code></td><td>画出来的角色扭头跟随光标：同一固定身体上的姿态网格 + 实时眨眼</td><td>绑定生成（对齐、等步、补间）与弹簧驱动的 canvas 播放器</td></tr><tr><td><code>exploded-view</code></td><td>解释机器如何运转：分阶段爆炸、透视、剖切、带引线的标注、拾取</td><td><code>explode.js</code> + 电机演示</td></tr><tr><td><code>render-reel</code></td><td>快速「3D 工序感」产品 reel：一模型穿过珊瑚色灯箱、单色棚拍 + 镜面地板、外观切换、自绘线框碎成尘再凝固，按参考片逐拍对时</td><td><code>reel.js</code> 套件 + 读参考视频出对照表 / 剪辑点 / 节奏图的脚本</td></tr><tr><td><code>site-check</code></td><td>用无头 Chromium 与 WebKit 在三种尺寸下检查 3D / 动效页：帧时、draw call、报错、空白画布、溢出、减弱动效</td><td>出报告与对照表的检查器、支持 Range 的本地服务</td></tr><tr><td><code>frame-capture</code></td><td>用虚拟时钟对任意页面做帧精确的 60fps 录屏；可出带标注的并排 / 叠放对比</td><td>录制器、对比构建器、本地服务</td></tr></tbody></table>
+<h2>怎么安装</h2>
+<p>前置：Node <strong>22.20+</strong>（<code>npx skills</code> CLI 要求）。技能本身只是说明文件，但脚本另需 Python 3.9+ 与下列依赖。</p>
+<pre><code class="lang-bash"># 主路线：npx skills 交互选择要装的技能与目标 Agent（Claude Code / Codex / Cursor / Gemini CLI / OpenCode / Antigravity 等）
+npx skills add Moh4696/open-3d-skills
+
+# 非交互：全部技能、全局、所有 Agent
+npx skills add Moh4696/open-3d-skills -g -y
+
+# 只装某一个技能 / 之后升级
+npx skills add Moh4696/open-3d-skills --skill threejs-scene
+npx skills update
+
+# 不用 Node 的 shell 安装器（克隆到 ~/.open-3d-skills 后软链进检测到的各 Agent；支持 --copy / --uninstall / 指定技能）
+curl -fsSL https://raw.githubusercontent.com/Moh4696/open-3d-skills/main/install.sh | bash</code></pre>
+<p>其他宿主：</p>
+<pre><code class="lang-bash"># Claude Code 插件市场
+/plugin marketplace add Moh4696/open-3d-skills
+/plugin install open-3d-skills@open-3d-skills
+
+# Codex 插件市场
+codex plugin marketplace add Moh4696/open-3d-skills
+codex plugin add open-3d-skills@open-3d-skills
+
+# Gemini CLI 扩展
+gemini extensions install https://github.com/Moh4696/open-3d-skills</code></pre>
+<p>运行时依赖（到一个能跑脚本的仓库根目录执行）：</p>
+<pre><code class="lang-bash">python3 --version              # 需要 3.9+
+pip install -r requirements.txt
+python3 -m playwright install chromium webkit
+ffmpeg -version                # 需在 PATH 中</code></pre>
+<h2>怎么用</h2>
+<p>四步流水线，可整体交给 Agent，也可单点调用：</p>
+<p>1. <strong>规划</strong> ── <code>motion-assets</code>：写出概念、资产清单、每条提示词与成本，<strong>等你确认后才花钱</strong>。 2. <strong>制作</strong> ── 用 <code>threejs-scene</code> 建能实时交互的部分；用 <code>scroll-film</code> / <code>alpha-cutout</code> / <code>cursor-rig</code> 把生成片段变成页面动效；用 <code>exploded-view</code> 拆机器、用 <code>render-reel</code> 按参考片节奏剪产品 reel。 3. <strong>自检</strong> ── <code>site-check</code> 在真实浏览器（Chromium + WebKit × 三种尺寸）逐状态取图，遇报错、空白画布、手机布局破损即判失败。 4. <strong>交付</strong> ── <code>frame-capture</code> 把结果录成顺滑 60fps 视频，并生成前后对比图。</p>
+<p>典型指令（交给已装技能的 Agent）：</p>
+<pre><code class="lang-text">用 open-3d-skills 给这个产品页做一个 threejs-scene 实时 3D 场景，
+再写一条 4 秒的 render-reel 产品短片；完成后用 site-check 检查三种尺寸并导出 60fps 录屏。
+
+只调用 exploded-view：把这个电机的层级改成“外壳抬起 → 端盖/风扇/转子沿轴滑出 → 外壳转透视 → 复位”。</code></pre>
+<ul><li>模块是纯 ES Module，与 React / Vue / Svelte 无关都能用；<code>exploded-view</code> 也支持加载 GLB 模型</li><li>每个技能互相引用但可单独安装（<code>--skill &lt;name&gt;</code>）</li><li>与同作者的 <a href="https://github.com/Moh4696/cinematic-skill" target="_blank" rel="noopener">Cinematic Skill</a> 等技能配合时，由 <code>motion-assets</code> 供图</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>自相矛盾的文案</strong>：README 写「nine agent skills」，仓库描述仍写「Eight」；以 <code>skills/</code> 下 9 个目录为准。</li><li><strong>一半技能需要生成服务</strong>：<code>scroll-film</code>、<code>motion-assets</code>、<code>alpha-cutout</code>、<code>cursor-rig</code> 本质是处理 AI 生成的图片 / 视频 / 片段，需自备任意一家生成服务与 Key；<code>threejs-scene</code>、<code>exploded-view</code>、<code>render-reel</code>、<code>site-check</code>、<code>frame-capture</code> 无需生成服务。</li><li><strong>环境偏重</strong>：Node 22.20+、Playwright 双内核浏览器、FFmpeg 三样缺一不可；Windows 上 shell 安装器请加 <code>--copy</code> 或改用 <code>npx skills</code>。</li><li><strong>远端安装脚本</strong>：<code>curl ... | bash</code> 会克隆到 <code>~/.open-3d-skills</code> 并写入多个 Agent 的技能目录，先读脚本内容再执行；<code>--uninstall</code> 可清理。</li><li><strong>素材与版权</strong>：生成或复刻的素材来自第三方模型与你的自有素材，最终成片的版权与商用合规需自行确认。</li><li><strong>维护状态</strong>：2026-10-31 创建、最后推送 2026-11-30（约 2 周无更新），774 star；单人作者维护，<code>npx skills</code> 首次使用后建议记下版本。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-17 · 更新于 2026-12-17 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

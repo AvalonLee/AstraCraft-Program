@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Argus Windows 现代任务管理器 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">运维与自动化</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Argus Windows 现代任务管理器</h1>
+      <p class="hero-subtitle">Argus — A Modern Windows Task Manager in Rust &amp; GPUI</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>运维与自动化</span><span>常规</span><span class="lic-badge lic-copyleft" title="AGPL-3.0">部分开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">Rust + GPUI Kit 重写的 Windows 任务管理器：直调原生接口，页面切换 28–52 ms、冷启动 739 ms；按应用 / 进程树 / 分布查看，CPU 温度与功耗、磁盘 SMART、30 天历史回溯、文件占用与端口排查，另带只读本机 MCP。</p>
+    <p class="detail-upstream">上游状态：31.3k stars · 2026-12-26 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://argustask.com" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：安装版或免安装版（Windows 10 22H2+ / Windows 11，x64 与 ARM64）
+#   从 GitHub Releases 或官网下载页获取最新版
+#   https://github.com/Ray-lea/Argus/releases/latest
+#   https://argustask.com/download/
+
+# 路线二：从源码构建（仓库根目录，PowerShell）
+#   前置：Rust stable MSVC 工具链（1.100+）、Node.js 26.15+（或 24.24+ LTS）与 pnpm 12.30.1、
+#        Visual Studio Build Tools（含“使用 C++ 的桌面开发”）
+.\start.bat           # 开发模式：Rust 与资源修改后自动编译重启
+.\start.bat build     # 发布构建：生成 target\release\argus.exe</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Argus Windows 现代任务管理器</h1>
+<blockquote>Rust + GPUI Kit 重写的 Windows 任务管理器。上游：<a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">Ray-lea/Argus</a> · 许可证：AGPL-3.0-or-later · 官网：<a href="https://argustask.com" target="_blank" rel="noopener">argustask.com</a> · <a href="https://argustask.com/docs/" target="_blank" rel="noopener">文档</a> · <a href="https://github.com/Ray-lea/Argus/blob/main/docs/guide/README.md" target="_blank" rel="noopener">使用指南</a></blockquote>
+<h2>这是什么</h2>
+<p>Argus 是 Ray-lea 开源的 Windows 任务管理器替代品，用 Rust 直接调用 Windows 原生接口，界面基于 GPUI Kit 原生组件构建（非 WebView / Electron）。项目名取自希腊神话的百眼巨人 Argus Panoptes。</p>
+<ul><li><strong>快</strong>：README 同机对比系统任务管理器——页面切换与排序 28–52 ms（系统 127–871 ms）、冷启动 739 ms（系统 2970 ms）；电脑繁忙时差距更大</li><li><strong>进程</strong>：按应用 / 进程树 / 列表 / 分布查看，搜索、排序、结束进程树、多选批量操作、调优先级与 CPU 核心亲和性；进程检查（句柄、模块、线程）；标出 32 位、未签名、未响应与疑似资源泄漏</li><li><strong>性能</strong>：CPU 每核心利用率、频率、温度与功耗（需开启内核传感器）、内存、磁盘 SMART 健康、显卡与网络速率</li><li><strong>历史回溯</strong>：默认保留 30 天资源历史；选时间范围后点曲线上任意时刻，查看当时最忙的进程</li><li><strong>排查工具</strong>：拖入文件 / 文件夹列出占用它的进程；按端口查连接与所属进程并可断开</li><li><strong>服务与启动项</strong>：启停 / 删除服务、改启动类型；启用 / 禁用 / 删除启动项；启动页含非系统计划任务</li><li><strong>桌面常驻</strong>：托盘图标显示 CPU 占用，桌面与任务栏监控读数；全局 <code>Ctrl+Alt+Esc</code> 显示 / 隐藏窗口</li><li><strong>替换任务管理器</strong>：可替换系统任务管理器并响应 <code>Ctrl+Shift+Esc</code>；运行新任务可选五种身份；可重启资源管理器</li><li><strong>AI 访问（MCP）</strong>：本机 AI 客户端可经 MCP 只读查询进程、性能、历史、服务与启动项，默认关闭</li><li><strong>界面</strong>：Mica 材质，跟随系统强调色与深浅主题，支持 14 种界面语言；应用内更新分稳定版 / 测试版通道</li></ul>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-powershell"># 路线一：安装版或免安装版（Windows 10 22H2+ / Windows 11，x64 与 ARM64）
+#   从 GitHub Releases 或官网下载页获取最新版
+#   https://github.com/Ray-lea/Argus/releases/latest
+#   https://argustask.com/download/
+
+# 路线二：从源码构建（仓库根目录，PowerShell）
+#   前置：Rust stable MSVC 工具链（1.100+）、Node.js 26.15+（或 24.24+ LTS）与 pnpm 12.30.1、
+#        Visual Studio Build Tools（含“使用 C++ 的桌面开发”）
+.\start.bat           # 开发模式：Rust 与资源修改后自动编译重启
+.\start.bat build     # 发布构建：生成 target\release\argus.exe</code></pre>
+<h2>怎么用</h2>
+<ul><li>安装版直接安装；免安装版解压即用。首次运行常规权限即可查看全部进程，遇到特权操作再按需提权</li><li><code>Ctrl+1</code> … <code>Ctrl+9</code> 切换页面，<code>Ctrl+Tab</code> / <code>Ctrl+Shift+Tab</code> 翻页，<code>Ctrl+F</code> 搜索当前页；<code>Enter</code> 打开详细信息</li><li><code>Alt+E</code> 或 <code>Delete</code> 结束进程（<code>Shift+Delete</code> 跳过确认）；<code>Ctrl+Alt+Esc</code> 全局显示 / 隐藏窗口</li><li>CPU 温度 / 功耗：在设置中开启内核传感器（安装官方 PawnIO 签名驱动）</li><li>想把历史记录交给 AI 排查：在 <strong>设置 → AI 访问</strong> 开启本机 MCP（只读），再让支持 MCP 的客户端接入</li><li>完整按键在「设置 → 快捷键 → 查看快捷键」；启动页、服务页与连接页可做进一步排查</li></ul>
+<h2>注意事项</h2>
+<ul><li><strong>许可</strong>：AGPL-3.0-or-later；个人与公司内部使用无额外义务，修改后对外提供网络服务须开放修改版源码</li><li><strong>系统要求</strong>：Windows 10 22H2（19045）及以上 / Windows 11，x64 与 ARM64，需 DirectX 11 显卡与驱动</li><li><strong>权限与驱动</strong>：常规权限足够看全部进程；内核传感器（PawnIO 驱动）、管理员特权与 AI 访问都是可选项，开启前评估边界</li><li><strong>破坏性操作</strong>：结束进程 / 服务、禁用启动项、调整优先级会影响系统稳定性，确认后再执行</li><li><strong>隐私与联网</strong>：README 声明无遥测、广告追踪与自动崩溃上报；设置 / 历史 / 日志留本机，自动更新与驱动下载会联网</li><li><strong>数据为上游自测</strong>：任务管理器对比数字来自上游 README，硬件与系统差异会导致不同结果</li><li><strong>版本较新</strong>：2026-10-12 创建，当前 v0.9.2（2026-12-21），路线图仍在扩展硬件传感器与快捷键能力</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-22 · 更新于 2026-12-22 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

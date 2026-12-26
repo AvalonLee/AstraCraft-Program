@@ -170,7 +170,7 @@ def write_snapshot_atomic(path: Path, snapshot: dict) -> None:
     content = json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n"
     handle, temp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
     try:
-        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+        with os.fdopen(handle, "w", encoding="utf-8", newline="\n") as stream:
             stream.write(content)
         Path(temp_name).replace(path)
     except BaseException:

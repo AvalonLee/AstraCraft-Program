@@ -4,7 +4,7 @@
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **158 个条目**，数据版本 `261222a`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **161 个条目**，数据版本 `261226a`。
 
 ## 2. 仓库结构速览
 
@@ -54,6 +54,7 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 
 ## 6. 最近发生了什么（2026-10 → 2026-12）
 
+- **12 月 23–26 日三批收录 + 脚本修复 + 发版（158 → 161 条，`261223a` → `261226a`）**：`261223a` 收录 `agent-infra/paperclip`（MIT，Paperclip Labs 开源 Agent 团队编排平台）；`261224a` 收录 `agent-infra/agent-hud`（Apache-2.0，Tauri 2 多 Agent 统一工作台与屏幕 HUD，覆盖 28 个编码 Agent）；`261226a` 收录 `ops-automation/smooth`（GPL-3.0，Rust + Windows 合成器的 Windows 11 桌面壳层：玻璃岛栏 + 胶囊面板，`--try` 可并排试用），并把 `monitoring` 增补进 `tag_vocabulary.json` primary。同期 `gen_site.py`（skills.json / 详情页）与 `verify_upstreams.py`（`write_snapshot_atomic`）补 `newline="\n"`，消除 Windows 下写出 CRLF 与 `eol=lf` 的偏差。3 条上游核验全部 `verified`（health 100）。PR #122 合入 `dev`，PR #123 → `main`（`5ac6194`），`deploy.yml` 成功（`gh-pages 7ceb4a1`，`generated_at 2026-12-26T14:23:58Z`），线上 161 条 / `261226a` 已核验；回流 PR #124 归位。
 - **12 月 17 日第三批与 12 月 22 日批次收录 + 发版（150 → 158 条，`261217c` + `261222a`）**：`261217c` 收录 `agent-infra/openworker`（MIT，吴恩达团队桌面 AI 协作工作台 + Harness SDK）、`business-office/harness-anything`（MIT，Windows 闭源软件 COM CLI 操控集）；`261222a` 收录 `agent-infra/dsh-go`（AGPL-3.0，DeepSeek Harness 五端社区客户端）、`ops-automation/clickstack`（MIT，ClickHouse 官方可观测性平台，原 HyperDX）、`ops-automation/tailremote`（AGPL-3.0，0.5 MB 原生远程桌面宿主）、`ops-automation/argus`（AGPL-3.0-or-later，Rust + GPUI Windows 任务管理器）、`dev-engineering/rscode`（Apache-2.0，Rust 重写 VS Code 1.151.0）、`business-office/arke`（AGPL-3.0，Rust + GPUI Windows 文件资源管理器）。8 条上游核验全部 `verified`（health 100）。PR #119 合入 `dev`，PR #120 → `main`（`e7ae475`），`deploy.yml` 成功（`gh-pages 4fe5793`，`generated_at 2026-12-22T03:30:00Z`），线上 158 条 / `261222a` 已核验；回流 PR #121 归位。
 - **12 月 17 日两批收录 + 发版（141 → 150 条，`261217b`）**：`261217a` 收录 `agent-infra/freefall`（MIT，macOS 语音 + 屏幕 Agent）、`design-creative/open-3d-skills`（MIT，9 个 3D 网页与动效技能）、`design-creative/cc-blender-skill`（MIT，30 技能 Blender MCP 插件）、`design-creative/mifblender`（自定义源码可见协议，登记 `manual-review.json`，watch）；`261217b` 收录 `agent-infra/freehand`（MIT，微软研究院极简 bash-only harness）、`writing-docs/learn-from-materials`（MIT，学习材料转学习网页技能）、`dev-engineering/skillspector`（Apache-2.0，NVIDIA 技能安全扫描器）、`agent-infra/headroom`（Apache-2.0，上下文压缩层）、`dev-engineering/guard-skills`（MIT，5 个二次把关技能）。9 条上游核验全部 `verified`；`scripts/gen_site.py` 登记 `LicenseRef-MifBlender-Source-Available-1.0` 分桶。PR #115 / #116 → `dev`，PR #117 → `main`，`deploy.yml` 成功（`gh-pages b95cbcf`，`generated_at 2026-12-17T07:20:32Z`），线上 150 条 / `261217b` 已核验；回流 PR #118 归位。
 - **12 月 13–14 日批次（137 → 141 条）**：`261213a`–`261213j` 累计收录 6 条（`sculta` / `vibe-knowledge-film` / `huashu-art-motion` / `vibe-knowledge` / `hypit` / `fishbone`），`creatorhub` 扩为 11 平台并重判自定义非商业协议、`design-studio` 安装指令升 v0.6.1，`mediacrawler` 归档下架、`agent-skills-spec` 并入 `anthropics-office-skills`（142 → 141）；`261214a` 将 `orca` 升主推（core）、`creatorhub` 维持 standard，PR #113 发往 `main` 并由 PR #114 回流。
@@ -72,8 +73,8 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | 事项 | 状态 | 下一步 |
 |---|---|---|
 | PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
-| gh-pages / 线上站 | ✅ 已核对（2026-12-22：`gh-pages 4fe5793` / 158 条 / `261222a`；线上 `data/skills.json` 与 6 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
-| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-22 回流 PR #121：`origin/main` e7ae475 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+| gh-pages / 线上站 | ✅ 已核对（2026-12-26：`gh-pages 7ceb4a1` / 161 条 / `261226a`；线上 `data/skills.json` 与 3 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
+| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-26 回流 PR #124：`origin/main` 5ac6194 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
 当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
 

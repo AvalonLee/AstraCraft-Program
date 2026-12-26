@@ -582,12 +582,12 @@ def main(argv: list[str] | None = None) -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     SKILLS_DIR.mkdir(parents=True, exist_ok=True)
     for name, content in details.items():
-        (SKILLS_DIR / name).write_text(content, encoding="utf-8")
+        (SKILLS_DIR / name).write_text(content, encoding="utf-8", newline="\n")
     for stale in SKILLS_DIR.glob("*.html"):
         if stale.name not in details:
             stale.unlink()
     (DATA_DIR / "skills.json").write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
     )
 
     if not quiet:

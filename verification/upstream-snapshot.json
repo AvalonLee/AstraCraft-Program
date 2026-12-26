@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:53:20Z",
+  "generated_at": "2026-12-26T14:16:55Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -2039,6 +2039,18 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-12-23T19:24:11Z",
       "stars": 1734
+    },
+    "smooth": {
+      "repo": "https://github.com/fursonek/smooth",
+      "head_sha": "54532c464760170e32c128003fa35e560bff170e",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-25T22:48:08Z",
+      "stars": 4991
     }
   }
 }

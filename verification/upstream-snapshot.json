@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:16:55Z",
+  "generated_at": "2026-12-28T05:32:58Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -2051,6 +2051,18 @@
       "license": "GPL-3.0",
       "pushed_at": "2026-12-25T22:48:08Z",
       "stars": 4991
+    },
+    "deeptutor": {
+      "repo": "https://github.com/hkuds/deeptutor",
+      "head_sha": "37d9d984683e014a17c01751baf391dbe2933eec",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-28T03:31:53Z",
+      "stars": 69527
     }
   }
 }

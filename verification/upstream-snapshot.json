@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:32:58Z",
+  "generated_at": "2026-12-29T14:29:15Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -2063,6 +2063,18 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-12-28T03:31:53Z",
       "stars": 69527
+    },
+    "cinetic": {
+      "repo": "https://github.com/leonxlnx/cinetic",
+      "head_sha": "07e41b240ad41e3831732b2257e491882b6c4ef3",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "MIT",
+      "pushed_at": "2026-12-26T18:28:23Z",
+      "stars": 15600
     }
   }
 }

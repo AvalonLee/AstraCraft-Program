@@ -26,6 +26,7 @@
 
 ### 更新
 
+- **人工复核证据路径与哈希修复（2027-01-01）**：修正 `remotion-skills` 复核证据路径 `LICENSE` → 实际的 **`LICENSE.md`**（原路径在上游下次推送提交后因 404 会失效），哈希不变；`beeftv` 上游 `LICENSE`（路径正确）文本已更新，核对新 Part A 条款与条目 `risk_notes` 一致后更新 `evidence_sha` 与复核日期为 `2027-01-01`。两条目核验快照恢复 `verified`（保留原始 `issues` 供审计），`skills.json` 重新生成（主库 140 条不变），数据版本 `270101b`。
 - **25 条非 AI 核心条目转入周边副清单（`scope: ecosystem`）**：
   - 桌面与系统工具（7）：`arke`（文件管理器）、`argus`（任务管理器）、`tailremote`（远程桌面）、`smooth`（桌面壳，AI 卡片仅挂件）、`xiaotang-daozai`（灵动岛，AI 圆环仅挂件）、`openscreen`（录屏工具，上游已归档保留警示）、`opencut`（剪辑器，MCP 未落地且停推 3 月+）。
   - 通用开发与运维工具（6）：`rscode`（编辑器明确去掉 AI 功能）、`clickstack`（通用可观测平台）、`plane`（通用 Jira 替代无原生 MCP）、`sherlock`（OSINT 检索）、`ruoyi-vue-pro`（企业脚手架 AI 仅模块之一）、`trek`（旅行规划 AI 仅 addon）。

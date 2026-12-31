@@ -15,7 +15,7 @@ homepage: https://microsoft.github.io/FreeHand/
 repo: https://github.com/microsoft/FreeHand
 tier: standard
 metrics:
-  stars: 15507
+  stars: 15511
   pushed_at: "2026-12-31T12:38:28Z"
   checked_at: "2026-12-31"
   archived: false

@@ -16,7 +16,7 @@ repo: https://github.com/Renly1994/xiaotang-daozai
 docs_url: https://github.com/Renly1994/xiaotang-daozai/blob/main/docs/USAGE.md
 tier: standard
 metrics:
-  stars: 3037
+  stars: 3038
   pushed_at: "2026-12-31T02:28:00Z"
   checked_at: "2026-12-31"
   archived: false

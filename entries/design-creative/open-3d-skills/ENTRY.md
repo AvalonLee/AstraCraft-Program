@@ -15,7 +15,7 @@ homepage: https://github.com/Moh4696/open-3d-skills
 repo: https://github.com/Moh4696/open-3d-skills
 tier: standard
 metrics:
-  stars: 957
+  stars: 959
   pushed_at: "2026-11-30T17:25:54Z"
   checked_at: "2026-12-31"
   archived: false

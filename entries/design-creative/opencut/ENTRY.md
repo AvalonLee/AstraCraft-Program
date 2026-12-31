@@ -15,7 +15,7 @@ homepage: https://opencut.app
 repo: https://github.com/OpenCut-app/editor
 tier: standard
 metrics:
-  stars: 101440
+  stars: 101444
   pushed_at: "2026-09-24T09:24:44Z"
   checked_at: "2026-12-31"
   archived: false

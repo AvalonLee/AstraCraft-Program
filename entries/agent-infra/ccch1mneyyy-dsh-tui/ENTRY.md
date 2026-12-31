@@ -15,8 +15,8 @@ homepage: https://github.com/ccch1mneyyy/dsh-TUI
 repo: https://github.com/ccch1mneyyy/dsh-TUI
 tier: standard
 metrics:
-  stars: 9996
-  pushed_at: "2026-12-31T12:51:49Z"
+  stars: 9997
+  pushed_at: "2026-12-31T15:05:34Z"
   checked_at: "2026-12-31"
   archived: false
 related: []

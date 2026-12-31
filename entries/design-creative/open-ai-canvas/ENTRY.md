@@ -15,7 +15,7 @@ homepage: https://github.com/ddcat-ai/open-ai-canvas
 repo: https://github.com/ddcat-ai/open-ai-canvas
 tier: standard
 metrics:
-  stars: 2429
+  stars: 2431
   pushed_at: "2026-12-31T06:23:09Z"
   checked_at: "2026-12-31"
   archived: false

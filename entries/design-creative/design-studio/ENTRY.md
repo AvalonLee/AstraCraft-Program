@@ -15,7 +15,7 @@ homepage: https://itspatmorgan.com/design-studio
 repo: https://github.com/itspatmorgan/design-studio
 tier: watch
 metrics:
-  stars: 233
+  stars: 234
   pushed_at: "2026-12-30T17:04:48Z"
   checked_at: "2026-12-31"
   archived: false

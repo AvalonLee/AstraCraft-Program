@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:38:20Z",
+  "generated_at": "2026-12-31T15:49:08Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -76,7 +76,7 @@
     "agent-hud": {
       "repo": "https://github.com/jazzenchen/agent-hud-open",
       "canonical_repo": "https://github.com/jazzenchen/agent-hud-open",
-      "head_sha": "81c20e4e1a3b2c205bbad0f2ca38b8c1502d9140",
+      "head_sha": "bb427d50ea518ae3d7b0db46a352169981e81d96",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -84,8 +84,8 @@
       "archived": false,
       "has_readme": true,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-31T11:18:32Z",
-      "stars": 2471,
+      "pushed_at": "2026-12-31T15:42:35Z",
+      "stars": 2486,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -145,7 +145,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T08:35:36Z",
-      "stars": 77476,
+      "stars": 77483,
       "topics": [
         "ai",
         "ai-agents",
@@ -212,7 +212,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T06:30:43Z",
-      "stars": 31456,
+      "stars": 31458,
       "topics": [
         "agent-skills",
         "auto-publish",
@@ -247,7 +247,7 @@
       "has_readme": true,
       "license": "UNKNOWN",
       "pushed_at": "2026-04-20T10:05:04Z",
-      "stars": 244257,
+      "stars": 244271,
       "topics": [],
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "manual_review": {
@@ -269,7 +269,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-21T11:41:26Z",
-      "stars": 5744,
+      "stars": 5746,
       "topics": [
         "components",
         "framer-motion",
@@ -299,7 +299,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-16T11:14:29Z",
-      "stars": 76795,
+      "stars": 76798,
       "topics": [
         "animation",
         "anime",
@@ -323,7 +323,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T19:53:58Z",
-      "stars": 7237,
+      "stars": 7238,
       "topics": [
         "agent-skill",
         "ai-agent",
@@ -355,7 +355,7 @@
       "has_readme": true,
       "license": "UNKNOWN",
       "pushed_at": "2026-12-22T19:50:01Z",
-      "stars": 213962,
+      "stars": 213970,
       "topics": [
         "agent-skills"
       ],
@@ -405,7 +405,7 @@
     "argus": {
       "repo": "https://github.com/ray-lea/argus",
       "canonical_repo": "https://github.com/ray-lea/argus",
-      "head_sha": "11d493793a44669d6b76328f65b88d03e22878b8",
+      "head_sha": "3ae1d5382a934b0e2bc94434ca475b5091313365",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -413,8 +413,8 @@
       "archived": false,
       "has_readme": true,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-31T13:23:21Z",
-      "stars": 46231,
+      "pushed_at": "2026-12-31T15:23:42Z",
+      "stars": 46295,
       "topics": [
         "gpui",
         "process-manager",
@@ -438,7 +438,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-31T04:33:49Z",
-      "stars": 33568,
+      "stars": 33606,
       "topics": [
         "file-explorer",
         "file-manager",
@@ -488,8 +488,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-31T14:13:10Z",
-      "stars": 38390,
+      "pushed_at": "2026-12-31T15:31:14Z",
+      "stars": 38394,
       "topics": [],
       "description": "An open source design system that's fully customizable and agent ready"
     },
@@ -543,7 +543,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-17T00:26:42Z",
-      "stars": 37051,
+      "stars": 37053,
       "topics": [
         "agents",
         "ai-image-generation",
@@ -561,7 +561,7 @@
     "awesome-reverse-engineered": {
       "repo": "https://github.com/alexgaoth/awesome-reverse-engineered",
       "canonical_repo": "https://github.com/alexgaoth/awesome-reverse-engineered",
-      "head_sha": "f7979702c961455e0e4bdf636cdd1c1c488ffb87",
+      "head_sha": "9fed2777a4398b040d54911121c92f115255d164",
       "status": "needs-review",
       "health_score": 100,
       "max_tier": "core",
@@ -571,8 +571,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-30T15:10:53Z",
-      "stars": 2039,
+      "pushed_at": "2026-12-31T14:46:26Z",
+      "stars": 2040,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -624,7 +624,7 @@
     "beeftv": {
       "repo": "https://github.com/glanderness/beeftv",
       "canonical_repo": "https://github.com/glanderness/beeftv",
-      "head_sha": "d631a139a6197ea1b521a63dbf621b8d2b65387e",
+      "head_sha": "fde103ed5d987f43472fce2fc1f44d365de4fca1",
       "status": "needs-review",
       "health_score": 75,
       "max_tier": "standard",
@@ -634,7 +634,7 @@
       "archived": false,
       "has_readme": true,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-31T14:38:11Z",
+      "pushed_at": "2026-12-31T15:35:59Z",
       "stars": 3124,
       "topics": [
         "ai-image-generation",
@@ -692,7 +692,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T07:44:22Z",
-      "stars": 2339,
+      "stars": 2340,
       "topics": [
         "animated-components",
         "animation",
@@ -819,7 +819,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-28T19:28:53Z",
-      "stars": 124753,
+      "stars": 124756,
       "topics": [
         "ai-agents",
         "ai-tools",
@@ -903,7 +903,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-29T21:35:16Z",
-      "stars": 129708,
+      "stars": 129722,
       "topics": [
         "ai",
         "anthropic",
@@ -930,7 +930,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-10-12T15:39:04Z",
-      "stars": 286,
+      "stars": 287,
       "topics": [
         "3d-modeling",
         "ai-3d",
@@ -993,8 +993,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-31T14:26:02Z",
-      "stars": 165502,
+      "pushed_at": "2026-12-31T14:44:45Z",
+      "stars": 165513,
       "topics": [
         "ai-tools",
         "claude-code",
@@ -1029,8 +1029,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-31T12:51:49Z",
-      "stars": 9996,
+      "pushed_at": "2026-12-31T15:05:34Z",
+      "stars": 9997,
       "topics": [
         "claude-code",
         "coding-agent",
@@ -1166,7 +1166,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-26T18:28:23Z",
-      "stars": 16722,
+      "stars": 16760,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -1191,7 +1191,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-11-09T23:33:14Z",
-      "stars": 45286,
+      "stars": 45290,
       "topics": [
         "ai-agents",
         "ai-assisted-development",
@@ -1282,7 +1282,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-31T08:02:40Z",
-      "stars": 34042,
+      "stars": 34040,
       "topics": [],
       "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服"
     },
@@ -1330,7 +1330,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-09T02:50:59Z",
-      "stars": 6120,
+      "stars": 6121,
       "topics": [],
       "description": ""
     },
@@ -1346,7 +1346,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-25T15:59:14Z",
-      "stars": 89631,
+      "stars": 89633,
       "topics": [
         "ai",
         "ai-agents",
@@ -1380,8 +1380,8 @@
       "archived": false,
       "has_readme": true,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-31T14:11:00Z",
-      "stars": 5811,
+      "pushed_at": "2026-12-31T15:33:28Z",
+      "stars": 5813,
       "topics": [
         "ai-agent",
         "bilibili",
@@ -1453,7 +1453,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-29T13:05:22Z",
-      "stars": 303283,
+      "stars": 303308,
       "topics": [
         "ai-agents",
         "cordis",
@@ -1513,7 +1513,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-31T14:24:06Z",
-      "stars": 70143,
+      "stars": 70149,
       "topics": [
         "ai-agents",
         "ai-tutor",
@@ -1530,7 +1530,7 @@
     "dembrandt": {
       "repo": "https://github.com/dembrandt/dembrandt",
       "canonical_repo": "https://github.com/dembrandt/dembrandt",
-      "head_sha": "67d439f9705343d8da508a4390b028b8f07dd25f",
+      "head_sha": "d3590009a52be5d92ca84f0838e4db7b2606b9f9",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -1538,7 +1538,7 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-30T14:37:10Z",
+      "pushed_at": "2026-12-31T15:36:07Z",
       "stars": 4396,
       "topics": [
         "agent-skills",
@@ -1592,7 +1592,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T17:04:48Z",
-      "stars": 233,
+      "stars": 234,
       "topics": [
         "ai-agents",
         "design-systems",
@@ -1707,7 +1707,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-31T13:21:41Z",
-      "stars": 86962,
+      "stars": 87059,
       "topics": [
         "ai-agent",
         "android",
@@ -1735,7 +1735,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T18:17:00Z",
-      "stars": 15825,
+      "stars": 15831,
       "topics": [
         "deepseek-harness",
         "dsh-plugin",
@@ -1755,7 +1755,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-28T05:56:09Z",
-      "stars": 69607,
+      "stars": 69622,
       "topics": [
         "agent-skills",
         "animation",
@@ -1824,7 +1824,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T17:25:09Z",
-      "stars": 48105,
+      "stars": 48140,
       "topics": [
         "ai-agent",
         "claude",
@@ -1859,7 +1859,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T12:38:28Z",
-      "stars": 15507,
+      "stars": 15511,
       "topics": [
         "agent-harness",
         "agentopt",
@@ -1883,7 +1883,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-28T11:17:39Z",
-      "stars": 18165,
+      "stars": 18166,
       "topics": [
         "deepseek-v4",
         "edge",
@@ -1908,7 +1908,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14T21:44:07Z",
-      "stars": 9855,
+      "stars": 9856,
       "topics": [
         "ai",
         "rag",
@@ -1929,7 +1929,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-29T10:17:13Z",
-      "stars": 2098,
+      "stars": 2103,
       "topics": [
         "3a-game",
         "3a-game-generation",
@@ -1959,7 +1959,7 @@
       "archived": false,
       "has_readme": true,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-31T13:49:14Z",
+      "pushed_at": "2026-12-31T15:39:05Z",
       "stars": 49363,
       "topics": [],
       "description": "GitNexus: The Zero-Server Code Intelligence Engine ",
@@ -1982,7 +1982,7 @@
       "has_readme": true,
       "license": "UNKNOWN",
       "pushed_at": "2026-11-04T00:56:41Z",
-      "stars": 33488,
+      "stars": 33491,
       "topics": [
         "animation",
         "canvas",
@@ -2068,7 +2068,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-10-09T17:59:28Z",
-      "stars": 3804,
+      "stars": 3805,
       "topics": [
         "ai-agent",
         "automation",
@@ -2085,7 +2085,7 @@
     "headroom": {
       "repo": "https://github.com/headroomlabs-ai/headroom",
       "canonical_repo": "https://github.com/headroomlabs-ai/headroom",
-      "head_sha": "c289bb13c8959d7b13afbf5bf246acf41d86497d",
+      "head_sha": "cc71418edd173c41dd9ee5d0f07c0841523bc2b1",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -2093,8 +2093,8 @@
       "archived": false,
       "has_readme": true,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-31T14:29:04Z",
-      "stars": 82849,
+      "pushed_at": "2026-12-31T15:48:23Z",
+      "stars": 82852,
       "topics": [
         "agent",
         "ai",
@@ -2138,7 +2138,7 @@
     "heroui": {
       "repo": "https://github.com/heroui-inc/heroui",
       "canonical_repo": "https://github.com/heroui-inc/heroui",
-      "head_sha": "ed313eb638299bf2c0ab42c5a0c3a2b3a5c11165",
+      "head_sha": "a1370f4e8944724e7a99f30bd7b5e1ddd0c5ad39",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -2146,7 +2146,7 @@
       "archived": false,
       "has_readme": true,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-31T13:35:12Z",
+      "pushed_at": "2026-12-31T15:20:49Z",
       "stars": 31509,
       "topics": [
         "component-library",
@@ -2168,7 +2168,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T05:46:50Z",
-      "stars": 1391,
+      "stars": 1392,
       "topics": [],
       "description": "一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型"
     },
@@ -2184,7 +2184,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-27T09:20:34Z",
-      "stars": 9351,
+      "stars": 9353,
       "topics": [
         "agent-skills",
         "animation",
@@ -2250,7 +2250,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-28T23:46:02Z",
-      "stars": 2503,
+      "stars": 2504,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2308,7 +2308,7 @@
     "hyperframes": {
       "repo": "https://github.com/heygen-com/hyperframes",
       "canonical_repo": "https://github.com/heygen-com/hyperframes",
-      "head_sha": "b091a57706427a78f4cd726f586db7e374536c82",
+      "head_sha": "f510304a888d27b398961cc56b4cbf02e3c05255",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -2316,8 +2316,8 @@
       "archived": false,
       "has_readme": true,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-31T14:31:27Z",
-      "stars": 117467,
+      "pushed_at": "2026-12-31T15:51:01Z",
+      "stars": 117496,
       "topics": [
         "agent-skills",
         "ai",
@@ -2356,7 +2356,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-30T22:10:24Z",
-      "stars": 33918,
+      "stars": 33924,
       "topics": [
         "agentic-ai",
         "ai",
@@ -2415,7 +2415,7 @@
       "has_readme": true,
       "license": "GPL-3.0",
       "pushed_at": "2026-12-31T07:50:02Z",
-      "stars": 11460,
+      "stars": 11463,
       "topics": [
         "ancient-china",
         "cartography",
@@ -2442,7 +2442,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-28T09:16:40Z",
-      "stars": 62287,
+      "stars": 62292,
       "topics": [
         "agent-skills",
         "ai-scientist",
@@ -2476,7 +2476,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T12:47:16Z",
-      "stars": 10211,
+      "stars": 10212,
       "topics": [
         "hono",
         "issue-management",
@@ -2553,8 +2553,8 @@
       "archived": false,
       "has_readme": true,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-31T14:07:56Z",
-      "stars": 44135,
+      "pushed_at": "2026-12-31T15:41:49Z",
+      "stars": 44138,
       "topics": [
         "browser",
         "browser-automation",
@@ -2579,7 +2579,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-29T11:38:46Z",
-      "stars": 4293,
+      "stars": 4294,
       "topics": [
         "ai",
         "ai-agent",
@@ -2727,7 +2727,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T03:45:48Z",
-      "stars": 151612,
+      "stars": 151618,
       "topics": [
         "ai-video-generator",
         "content-creation",
@@ -2846,7 +2846,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-29T09:09:53Z",
-      "stars": 34414,
+      "stars": 34415,
       "topics": [
         "agent",
         "ai",
@@ -2868,7 +2868,7 @@
     "oh-story-claudecode": {
       "repo": "https://github.com/zenstory-ai/oh-story",
       "canonical_repo": "https://github.com/zenstory-ai/oh-story",
-      "head_sha": "21c504891e6ec4bf3c3de88103fea762ae79d07f",
+      "head_sha": "8db1929088b7aa46714470a4cf460ae01bd433c4",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -2876,8 +2876,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-31T13:10:48Z",
-      "stars": 10095,
+      "pushed_at": "2026-12-31T15:29:16Z",
+      "stars": 10097,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -2944,7 +2944,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-11-30T17:25:54Z",
-      "stars": 957,
+      "stars": 959,
       "topics": [
         "3d",
         "agent-skills",
@@ -2973,7 +2973,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-31T06:23:09Z",
-      "stars": 2429,
+      "stars": 2431,
       "topics": [],
       "description": "【影策】立志做好一个能让 个人OPC/团队/企业 放心并且免费的企业级画布系统，面向 AI 影视创作的开源无限画布工作台，集成多模态生成、分镜编排、素材管理与 Agent 工作流。",
       "manual_review": {
@@ -2993,7 +2993,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-31T14:10:29Z",
-      "stars": 62431,
+      "stars": 62432,
       "topics": [
         "agent",
         "agent-skills",
@@ -3045,7 +3045,7 @@
     "openbot": {
       "repo": "https://github.com/openbot-hub/openbot",
       "canonical_repo": "https://github.com/openbot-hub/openbot",
-      "head_sha": "e3fe67a2bddb05da205f47830088cdd05728ca37",
+      "head_sha": "6776d44db7b0fa218e94f914b664ec8b821d7fa4",
       "status": "verified",
       "health_score": 75,
       "max_tier": "standard",
@@ -3055,8 +3055,8 @@
       "archived": false,
       "has_readme": true,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-31T14:38:21Z",
-      "stars": 20776,
+      "pushed_at": "2026-12-31T15:49:32Z",
+      "stars": 20783,
       "topics": [
         "ai-agents",
         "bun",
@@ -3085,7 +3085,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-09-24T09:24:44Z",
-      "stars": 101440,
+      "stars": 101444,
       "topics": [
         "editor",
         "oss",
@@ -3105,7 +3105,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-31T08:31:01Z",
-      "stars": 33764,
+      "stars": 33768,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -3133,7 +3133,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-28T19:48:41Z",
-      "stars": 92214,
+      "stars": 92224,
       "topics": [
         "agent",
         "agentic-ai",
@@ -3169,14 +3169,14 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T03:10:58Z",
-      "stars": 2802,
+      "stars": 2803,
       "topics": [],
       "description": "AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You."
     },
     "openpencil": {
       "repo": "https://github.com/zseven-w/op-studio",
       "canonical_repo": "https://github.com/zseven-w/op-studio",
-      "head_sha": "8ce1aee64fa38519cfc7b72e2cb54a10fb620744",
+      "head_sha": "244af82f2b8fb8d2eaca4131e6dff971595e9ad6",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -3184,7 +3184,7 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-30T06:15:50Z",
+      "pushed_at": "2026-12-31T15:16:19Z",
       "stars": 8179,
       "topics": [
         "agent",
@@ -3224,7 +3224,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-10-17T03:25:14Z",
-      "stars": 40024,
+      "stars": 40025,
       "topics": [
         "electron",
         "open-source",
@@ -3253,7 +3253,7 @@
     "orca": {
       "repo": "https://github.com/stablyai/orca",
       "canonical_repo": "https://github.com/stablyai/orca",
-      "head_sha": "75ab5408d41dd49783bc8540a621064a477f2242",
+      "head_sha": "0d9a65d3d3f464e01dc86227512a6806ac8bdcba",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -3261,8 +3261,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-31T14:38:44Z",
-      "stars": 227774,
+      "pushed_at": "2026-12-31T15:49:12Z",
+      "stars": 227883,
       "topics": [
         "ade",
         "agent-ide",
@@ -3299,7 +3299,7 @@
       "has_readme": true,
       "license": "GPL-3.0",
       "pushed_at": "2026-12-22T06:33:09Z",
-      "stars": 14964,
+      "stars": 14963,
       "topics": [
         "ai-video",
         "claude",
@@ -3314,7 +3314,7 @@
     "paperclip": {
       "repo": "https://github.com/paperclipai/paperclip",
       "canonical_repo": "https://github.com/paperclipai/paperclip",
-      "head_sha": "52c4b411785da35381ddc5fdb51dd2c2f365f785",
+      "head_sha": "f9cf8c05407912e1f4ff27cb790c8e00cf07a849",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -3322,8 +3322,8 @@
       "archived": false,
       "has_readme": true,
       "license": "MIT",
-      "pushed_at": "2026-12-31T14:38:51Z",
-      "stars": 125864,
+      "pushed_at": "2026-12-31T15:46:43Z",
+      "stars": 125878,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -3360,7 +3360,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-08T04:02:16Z",
-      "stars": 37321,
+      "stars": 37323,
       "topics": [
         "ai-agents",
         "ai-security-tool",
@@ -3395,7 +3395,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-31T03:31:47Z",
-      "stars": 5028,
+      "stars": 5029,
       "topics": [],
       "description": "Task-oriented AI Agent productivity platform"
     },
@@ -3411,7 +3411,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-06-14T12:40:58Z",
-      "stars": 31203,
+      "stars": 31204,
       "topics": [
         "aigc",
         "comfyui",
@@ -3433,7 +3433,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-31T08:39:38Z",
-      "stars": 64882,
+      "stars": 64884,
       "topics": [
         "boards",
         "bug-tracker",
@@ -3488,7 +3488,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-27T07:32:06Z",
-      "stars": 507533,
+      "stars": 507541,
       "topics": [
         "api",
         "apis",
@@ -3520,7 +3520,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-30T17:27:47Z",
-      "stars": 518020,
+      "stars": 518072,
       "topics": [
         "agent-skills",
         "ai",
@@ -3559,7 +3559,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-30T18:03:10Z",
-      "stars": 10689,
+      "stars": 10691,
       "topics": [],
       "description": "Agent Skills",
       "manual_review": {
@@ -3579,14 +3579,14 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-20T03:20:13Z",
-      "stars": 47071,
+      "stars": 47074,
       "topics": [],
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端"
     },
     "rscode": {
       "repo": "https://github.com/rokartur/rscode",
       "canonical_repo": "https://github.com/rokartur/rscode",
-      "head_sha": "54de8c230f07ffb7697afd7193fbfbe0310b31e0",
+      "head_sha": "43a0fe2e4602f76f1c37c1c9bf94d27fc1a5e401",
       "status": "verified",
       "health_score": 100,
       "max_tier": "core",
@@ -3594,8 +3594,8 @@
       "archived": false,
       "has_readme": true,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-31T14:39:47Z",
-      "stars": 17248,
+      "pushed_at": "2026-12-31T15:48:03Z",
+      "stars": 17252,
       "topics": [],
       "description": "Visual Studio Code, rebuilt in Rust"
     },
@@ -3611,7 +3611,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T01:14:38Z",
-      "stars": 41249,
+      "stars": 41250,
       "topics": [
         "flowable",
         "mybatis-plus",
@@ -3636,7 +3636,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-03-13T09:06:47Z",
-      "stars": 2644,
+      "stars": 2645,
       "topics": [
         "3dmap",
         "react",
@@ -3656,7 +3656,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-29T09:22:53Z",
-      "stars": 42942,
+      "stars": 42970,
       "topics": [
         "3d",
         "3mf",
@@ -3681,7 +3681,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-10-03T01:39:10Z",
-      "stars": 8782,
+      "stars": 8784,
       "topics": [],
       "description": "Comprehensive production pipeline for quad-modal AI filmmaking with Seedance 2.0"
     },
@@ -3697,7 +3697,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T08:01:22Z",
-      "stars": 132139,
+      "stars": 132146,
       "topics": [
         "ai",
         "base-ui",
@@ -3733,7 +3733,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T11:13:03Z",
-      "stars": 124839,
+      "stars": 124845,
       "topics": [
         "cli",
         "cti",
@@ -3809,7 +3809,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-31T05:20:12Z",
-      "stars": 31340,
+      "stars": 31347,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -3853,7 +3853,7 @@
       "has_readme": true,
       "license": "GPL-3.0",
       "pushed_at": "2026-12-29T15:32:21Z",
-      "stars": 13956,
+      "stars": 14018,
       "topics": [],
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
     },
@@ -3885,7 +3885,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2025-09-30T18:07:21Z",
-      "stars": 32112,
+      "stars": 32111,
       "topics": [
         "agentic-rag",
         "deep-research",
@@ -3911,7 +3911,7 @@
       "has_readme": true,
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-31T10:38:18Z",
-      "stars": 20775,
+      "stars": 20789,
       "topics": [
         "hevc",
         "hyprland",
@@ -3943,7 +3943,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-31T14:07:36Z",
-      "stars": 31765,
+      "stars": 31767,
       "topics": [
         "agent",
         "ai-agent",
@@ -3972,7 +3972,7 @@
       "archived": false,
       "has_readme": true,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-30T13:27:10Z",
+      "pushed_at": "2026-12-31T15:29:33Z",
       "stars": 8,
       "topics": [
         "ai-agents",
@@ -4016,7 +4016,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T12:46:20Z",
-      "stars": 26007,
+      "stars": 26013,
       "topics": [
         "ai-agents",
         "ai-comic",
@@ -4089,7 +4089,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-10-28T15:30:54Z",
-      "stars": 1313,
+      "stars": 1315,
       "topics": [
         "chinese",
         "claude-code",
@@ -4150,7 +4150,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-29T12:47:54Z",
-      "stars": 30114,
+      "stars": 30124,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -4183,7 +4183,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-23T07:36:20Z",
-      "stars": 3031,
+      "stars": 3032,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -4232,7 +4232,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T09:14:22Z",
-      "stars": 13834,
+      "stars": 13835,
       "topics": [
         "agentic-aigc",
         "video-generation"
@@ -4288,7 +4288,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-16T05:30:15Z",
-      "stars": 64194,
+      "stars": 64197,
       "topics": [
         "ai",
         "cuda",
@@ -4313,7 +4313,7 @@
       "has_readme": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-11-09T07:36:59Z",
-      "stars": 47091,
+      "stars": 47103,
       "topics": [
         "audio",
         "deeplearning",
@@ -4386,7 +4386,7 @@
       "has_readme": true,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-31T10:39:47Z",
-      "stars": 40370,
+      "stars": 40377,
       "topics": [
         "agent",
         "agentic",
@@ -4427,7 +4427,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-28T01:06:30Z",
-      "stars": 44305,
+      "stars": 44308,
       "topics": [
         "agent-skills",
         "agentic-ai",
@@ -4464,7 +4464,7 @@
       "has_readme": true,
       "license": "MIT",
       "pushed_at": "2026-12-31T02:28:00Z",
-      "stars": 3037,
+      "stars": 3038,
       "topics": [
         "desktop-widget",
         "dynamic-island",

@@ -15,7 +15,7 @@ homepage: https://github.com/RobLe3/cc-blender-skill
 repo: https://github.com/RobLe3/cc-blender-skill
 tier: standard
 metrics:
-  stars: 286
+  stars: 287
   pushed_at: "2026-10-12T15:39:04Z"
   checked_at: "2026-12-31"
   archived: false

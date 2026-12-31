@@ -15,7 +15,7 @@ homepage: https://github.com/siddharthvaddem/openscreen
 repo: https://github.com/siddharthvaddem/openscreen
 tier: watch
 metrics:
-  stars: 40024
+  stars: 40025
   pushed_at: "2026-10-17T03:25:14Z"
   checked_at: "2026-12-31"
   archived: true

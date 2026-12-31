@@ -15,7 +15,7 @@ homepage: https://github.com/alchaincyf/huashu-skills
 repo: https://github.com/alchaincyf/huashu-skills
 tier: standard
 metrics:
-  stars: 2503
+  stars: 2504
   pushed_at: "2026-12-28T23:46:02Z"
   checked_at: "2026-12-31"
   archived: false

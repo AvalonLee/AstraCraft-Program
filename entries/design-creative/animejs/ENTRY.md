@@ -16,7 +16,7 @@ repo: https://github.com/juliangarnier/anime
 docs_url: https://animejs.com/documentation
 tier: core
 metrics:
-  stars: 76795
+  stars: 76798
   pushed_at: "2026-12-16T11:14:29Z"
   checked_at: "2026-12-31"
   archived: false

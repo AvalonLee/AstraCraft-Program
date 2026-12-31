@@ -15,7 +15,7 @@ homepage: https://github.com/ai-job-search-dev/ai-job-search
 repo: https://github.com/ai-job-search-dev/ai-job-search
 tier: core
 metrics:
-  stars: 77476
+  stars: 77483
   pushed_at: "2026-12-31T08:35:36Z"
   checked_at: "2026-12-31"
   archived: false

@@ -16,7 +16,7 @@ repo: https://github.com/makeplane/plane
 docs_url: https://developers.plane.so/
 tier: standard
 metrics:
-  stars: 64882
+  stars: 64884
   pushed_at: "2026-12-31T08:39:38Z"
   checked_at: "2026-12-31"
   archived: false

@@ -15,7 +15,7 @@ homepage: https://github.com/OpenDCAI/GameFactory-3A
 repo: https://github.com/OpenDCAI/GameFactory-3A
 tier: standard
 metrics:
-  stars: 2098
+  stars: 2103
   pushed_at: "2026-12-29T10:17:13Z"
   checked_at: "2026-12-31"
   archived: false

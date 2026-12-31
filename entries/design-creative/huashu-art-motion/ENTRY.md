@@ -15,7 +15,7 @@ homepage: https://www.huasheng.ai/skills/huashu-art-motion/
 repo: https://github.com/alchaincyf/huashu-art-motion
 tier: standard
 metrics:
-  stars: 9351
+  stars: 9353
   pushed_at: "2026-12-27T09:20:34Z"
   checked_at: "2026-12-31"
   archived: false

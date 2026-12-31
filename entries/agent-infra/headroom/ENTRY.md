@@ -15,8 +15,8 @@ homepage: https://docs.headroomlabs.ai/docs
 repo: https://github.com/headroomlabs-ai/headroom
 tier: standard
 metrics:
-  stars: 82849
-  pushed_at: "2026-12-31T14:29:04Z"
+  stars: 82852
+  pushed_at: "2026-12-31T15:48:23Z"
   checked_at: "2026-12-31"
   archived: false
 related: [caveman, tencentdb-agent-memory]

@@ -16,7 +16,7 @@ repo: https://github.com/dembrandt/dembrandt
 tier: standard
 metrics:
   stars: 4396
-  pushed_at: "2026-12-30T14:37:10Z"
+  pushed_at: "2026-12-31T15:36:07Z"
   checked_at: "2026-12-31"
   archived: false
 related: []

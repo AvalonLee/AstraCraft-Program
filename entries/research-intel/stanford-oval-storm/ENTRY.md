@@ -15,7 +15,7 @@ homepage: https://github.com/stanford-oval/storm
 repo: https://github.com/stanford-oval/storm
 tier: watch
 metrics:
-  stars: 32112
+  stars: 32111
   pushed_at: "2025-09-30T18:07:21Z"
   checked_at: "2026-12-31"
   archived: false

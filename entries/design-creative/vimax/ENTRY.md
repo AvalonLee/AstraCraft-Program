@@ -15,7 +15,7 @@ homepage: https://github.com/HKUDS/ViMax
 repo: https://github.com/HKUDS/ViMax
 tier: standard
 metrics:
-  stars: 13834
+  stars: 13835
   pushed_at: "2026-12-31T09:14:22Z"
   checked_at: "2026-12-31"
   archived: false

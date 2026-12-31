@@ -15,7 +15,7 @@ homepage: https://github.com/ZWD11/house-plan-designer
 repo: https://github.com/ZWD11/house-plan-designer
 tier: standard
 metrics:
-  stars: 1391
+  stars: 1392
   pushed_at: "2026-12-30T05:46:50Z"
   checked_at: "2026-12-31"
   archived: false

@@ -15,8 +15,8 @@ homepage: https://lightpanda.io
 repo: https://github.com/lightpanda-io/browser
 tier: standard
 metrics:
-  stars: 44135
-  pushed_at: "2026-12-31T14:07:56Z"
+  stars: 44138
+  pushed_at: "2026-12-31T15:41:49Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: [lightpanda, Lightpanda]

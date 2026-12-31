@@ -15,7 +15,7 @@ homepage: https://github.com/anthropics/skills
 repo: https://github.com/anthropics/skills
 tier: standard
 metrics:
-  stars: 213962
+  stars: 213970
   pushed_at: "2026-12-22T19:50:01Z"
   checked_at: "2026-12-31"
   archived: false

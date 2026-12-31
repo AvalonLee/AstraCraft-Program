@@ -15,7 +15,7 @@ homepage: https://doc.iocoder.cn/
 repo: https://github.com/YunaiV/ruoyi-vue-pro
 tier: standard
 metrics:
-  stars: 41249
+  stars: 41250
   pushed_at: "2026-12-31T01:14:38Z"
   checked_at: "2026-12-31"
   archived: false

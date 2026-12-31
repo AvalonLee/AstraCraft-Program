@@ -15,7 +15,7 @@ homepage: https://github.com/Vincentwei1021/video-shotcraft
 repo: https://github.com/Vincentwei1021/video-shotcraft
 tier: standard
 metrics:
-  stars: 30114
+  stars: 30124
   pushed_at: "2026-12-29T12:47:54Z"
   checked_at: "2026-12-31"
   archived: false

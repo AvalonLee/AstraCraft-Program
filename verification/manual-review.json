@@ -27,11 +27,11 @@
     },
     "beeftv": {
       "license": "LicenseRef-BeefTV-Source-Available-1.0",
-      "head_sha": "bdaa37fb9ceed6f3e67338ac02aa592c883b0e6e",
+      "head_sha": "fde103ed5d987f43472fce2fc1f44d365de4fca1",
       "evidence_path": "LICENSE",
-      "evidence_sha": "1d2dab287b73ead9aee94b57ab3f6dab211d0997",
-      "reviewed_at": "2026-10-29",
-      "evidence": "https://github.com/glanderness/BeefTV/blob/bdaa37fb9ceed6f3e67338ac02aa592c883b0e6e/LICENSE"
+      "evidence_sha": "ad6e66580517a9136e2594d084ac03b026d65c34",
+      "reviewed_at": "2027-01-01",
+      "evidence": "https://github.com/glanderness/BeefTV/blob/fde103ed5d987f43472fce2fc1f44d365de4fca1/LICENSE"
     },
     "bigbanana-ai-director": {
       "license": "PolyForm-Noncommercial-1.0.0",
@@ -132,10 +132,10 @@
     "remotion-skills": {
       "license": "LicenseRef-Remotion-License",
       "head_sha": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
-      "evidence_path": "LICENSE",
+      "evidence_path": "LICENSE.md",
       "evidence_sha": "b0ad889f2b3eaee020de507ca6e98f1f1b664c9d",
-      "reviewed_at": "2026-12-31",
-      "evidence": "https://github.com/remotion-dev/skills/blob/82b4a2d87e24bab5384976b91a8aa2ed3da4162a/LICENSE"
+      "reviewed_at": "2027-01-01",
+      "evidence": "https://github.com/remotion-dev/skills/blob/82b4a2d87e24bab5384976b91a8aa2ed3da4162a/LICENSE.md"
     },
     "open-ai-canvas": {
       "license": "LicenseRef-MITNC-1.1",

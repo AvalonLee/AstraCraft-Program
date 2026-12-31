@@ -15,14 +15,14 @@ homepage: https://mifshowcase.store/mifblender
 repo: https://github.com/mifsopo1/MifBlender
 tier: watch
 metrics:
-  stars: 372
-  pushed_at: "2026-12-15T18:08:01Z"
-  checked_at: "2026-12-17"
+  stars: 439
+  pushed_at: "2026-12-27T02:23:06Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [cc-blender-skill, sculta]
 aliases: [MifBlender, MifBlender MCP, mifblender-mcp]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "协议是分层的自定义「源码可见」许可（GitHub 识别为 NOASSERTION，非 OSI 开源）：Blender 插件本体 MIT；MCP server / 启动器与打包文件免费用于任何用途（含商业），但不得出售或再许可，只能原样分享且仅限许可列出的渠道（官方下载页、GitHub 官方仓库的 fork 功能、包索引与镜像），不得发布修改版；随附《MifBridge Field Manual》为 CC BY-NC-ND 4.0；assets 目录另有 assets/LICENSE。安全面：`run_python` 默认开启，可在 Blender 里跑任意 Python——不信任助手或在受限环境使用时，应在插件偏好取消 Allow run_python，只用类型化工具；`bl_gen_*` 为生成类工具，会把提示词发给你自建的 ComfyUI，没有 ComfyUI 就不工作，可用 MIF_GENERATIVE=off 或取消 Allow generative tools 关掉。`MIF_HINTS` 默认开启：导出 / 检查成功后回复里可能附带付费产品 MifBridge 的一句推广（?ref= 固定标签、不含用户信息），可设 MIF_HINTS=off 或取消插件里的 Mention MifBridge 选项。令牌由 setup 生成并存于 ~/.mifbridge/blender_token，插件只监听 127.0.0.1:8792，不需要账号。数据安全：bl_error_report 只在本地写一个脱敏 JSON，不会外发。平台：Windows 在 Blender 3.6–5.3 多个版本实测；macOS 仅经贡献者冒烟（Apple Silicon、Blender 5.3），全量套件未跑；Linux 为社区测试，1.5.6 的安装探测仅用模拟安装验证。若发行版包管理器装的是 mcp 2.x，需为项目单独 pip / uvx 建环境（本包依赖 mcp 1.x）。已知 Blender 缺陷：默认 deform 网格源且挂碰撞或粒子修改器的刚体，在下一帧变化时会让 Blender 崩溃，用 run_python 自写代码时要自行把网格源设为 base。文案不一致：仓库描述写 741 个工具，README 与徽章为 759（v1.5.6）。2026-11-09 创建、发版频繁（v1.5.6 / 2026-12-15），仍处早期；其商业版 MifBridge 与作者同源，但 MifBlender 可独立使用。"
 ---
 

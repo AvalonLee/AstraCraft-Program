@@ -15,15 +15,15 @@ homepage: https://github.com/TencentCloud/TencentDB-Agent-Memory
 repo: https://github.com/TencentCloud/TencentDB-Agent-Memory
 tier: standard
 metrics:
-  stars: 31489
-  pushed_at: "2026-12-13T14:08:50Z"
-  checked_at: "2026-12-13"
+  stars: 31765
+  pushed_at: "2026-12-31T02:11:02Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: [TencentDB Agent Memory, tencent-agent-memory]
 risk_notes: 默认分支为迭代中的 feat/server_team；README 安装段 clone URL 有笔误（Tencent 应为 TencentCloud）；需 Docker 三件套 + LLM 配置，非即插即用。
 added_at: "2026-08-13"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # TencentDB Agent Memory

@@ -15,15 +15,15 @@ homepage: https://github.com/NickPittas/DirectorsConsole
 repo: https://github.com/NickPittas/DirectorsConsole
 tier: watch
 metrics:
-  stars: 378
+  stars: 380
   pushed_at: "2026-11-08T19:09:14Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: ["DirectorsConsole", "Director Console"]
 risk_notes: "MIT 可商用，需保留版权声明；需同时准备 Python、Node.js、Git 和至少一个 ComfyUI 实例；上游更新节奏较慢，最近推送为 2026-10-02。"
 added_at: "2026-09-10"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Director's Console AI 影视工作台

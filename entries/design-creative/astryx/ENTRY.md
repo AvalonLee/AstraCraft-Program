@@ -12,23 +12,23 @@ languages: [typescript, react, stylex]
 doc_languages: [en]
 license: MIT
 homepage: https://astryx.atmeta.com
-repo: https://github.com/facebook/astryx
+repo: https://github.com/meta/astryx
 docs_url: https://astryx.atmeta.com
 tier: core
 metrics:
-  stars: 36148
-  pushed_at: "2026-12-13T14:01:51Z"
-  checked_at: "2026-12-13"
+  stars: 38388
+  pushed_at: "2026-12-31T13:28:42Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [astryx-design, Astryx DS]
 risk_notes: "Beta 状态，API 可能变动；需要 React 19+（peer dependency）；StyleX 为内部实现但消费者不可见，覆盖样式用 className 即可；agent 覆盖面依赖 init 写入的 AGENTS.md 块，新组件需重新运行 init 或手动更新。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Astryx 设计系统
 
-> Meta 内部打磨八年、13,000+ apps 在用的设计系统，现在开源了。上游：[facebook/astryx](https://github.com/facebook/astryx) · 许可证：MIT · [文档](https://astryx.atmeta.com) · [Storybook](https://facebook.github.io/astryx/storybook/)
+> Meta 内部打磨八年、13,000+ apps 在用的设计系统，现在开源了。上游：[meta/astryx](https://github.com/meta/astryx) · 许可证：MIT · [文档](https://astryx.atmeta.com) · [Storybook](https://facebook.github.io/astryx/storybook/)
 
 ## 这是什么
 
@@ -114,6 +114,7 @@ Agent 可用 `--json` 获取 typed 输出，用 `--zh` 获取中文文档，用 
 
 ## 注意事项
 
+- **上游组织迁移**：原仓库 `facebook/astryx` 已迁移至 `meta/astryx`（GitHub 旧链接自动跳转，条目 `repo` 已更新）。
 - **许可证 MIT**：可自由商用。
 - **Beta 状态**：API 可能变动，建议关注 GitHub Releases 或用 `astryx upgrade` 做 codemod 迁移。
 - **React 19+ 必需**：`react` 和 `react-dom` >= 19.0.0 是 peer dependency。

@@ -17,13 +17,13 @@ tier: watch
 metrics:
   stars: 148
   pushed_at: "2026-09-21T04:23:11Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: ["H3 Studio", "MiniMax H3 Studio"]
 risk_notes: "项目仍为 alpha，把音频-视频模型 H3 改用于图像生成，高分辨率/加速/后处理路径实验性强；暂不支持 ComfyUI Nodes 2.0；不自动下载核心 H3 模型，模型与显存要求较高。"
 added_at: "2026-09-10"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # MiniMax H3 Studio ComfyUI 图像工作流

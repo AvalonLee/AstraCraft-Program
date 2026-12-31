@@ -105,7 +105,7 @@ frontmatter 关键字段：
 - **在线预览站**：搜索 + 分类 / 消费方式 / 标签 / 评级 / 协议筛选，点开即看上手命令
 - **机器契约**：`site/data/skills.json` 带 `schema_version`、`mode`、核验状态与上手命令，harness 无需克隆仓库
 - **中文导读与索引**：`INDEX.md` 七视图交叉索引，附英文摘要
-- **CI 保障**：`index-check` 校验条目完整性，`link-check` 定期扫死链，`upstream-refresh` 每周核验上游
+- **CI 保障**：`index-check` 校验条目完整性，`link-check` 定期扫死链，`upstream-refresh` 每周核验上游并自动回写指标向 `dev` 提刷新 PR
 
 ## 收录内容
 

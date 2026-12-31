@@ -15,14 +15,14 @@ homepage: https://clickhouse.com/clickstack
 repo: https://github.com/ClickHouse/ClickStack
 tier: standard
 metrics:
-  stars: 10165
-  pushed_at: "2026-12-22T01:30:06Z"
-  checked_at: "2026-12-22"
+  stars: 10201
+  pushed_at: "2026-12-31T11:13:17Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [plane, kaneo]
 aliases: [ClickStack, HyperDX, clickhouse-clickstack]
 added_at: "2026-12-22"
-updated_at: "2026-12-22"
+updated_at: "2026-12-31"
 risk_notes: "MIT 许可（仓库 LICENSE），可商用，第三方依赖与素材以各自许可为准。一体化镜像 `clickstack-all-in-one` 打包 ClickHouse、ClickStack UI、OpenTelemetry Collector 与 MongoDB，上游定位为快速试用 / 单容器本地验证（建议至少 4 GB 内存、2 核）；生产部署需按官方文档选择 Docker Compose / Kubernetes / 已有 ClickHouse 集群 / ClickHouse Cloud（托管为付费选项），并自行配置鉴权、TLS 与持久化。开源部署默认收集匿名使用数据，可设 `USAGE_STATS_ENABLED=false` 关闭。数据敏感：日志、trace、metrics 与会话回放可能包含用户隐私、凭据与业务数据，自托管须限制 UI（8080）、API（8000）与 OTLP（4317 / 4318）暴露面，开启会话回放前确认脱敏与录音 / 录制授权。代码贡献采用 Vouch 机制（首次 PR 需维护者背书后才审），属治理流程而非使用限制。当前最新 Release 为 CLI `@hyperdx/cli` v0.9.3（2026-12-14），UI 与后端随 monorepo 发版；仓库 2023-09 创建、前身 HyperDX，现由 ClickHouse 官方维护。"
 ---
 

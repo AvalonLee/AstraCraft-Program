@@ -15,14 +15,14 @@ homepage: https://skills.sh/amElnagdy/guard-skills
 repo: https://github.com/amElnagdy/guard-skills
 tier: standard
 metrics:
-  stars: 1345
+  stars: 1354
   pushed_at: "2026-11-24T09:14:20Z"
-  checked_at: "2026-12-17"
+  checked_at: "2026-12-31"
   archived: false
 related: [wshobson-agents, open-code-review]
 aliases: [guard-skills, Guard Skills, wp-guard, woo-guard]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "纯提示词技能集（Markdown + `agents/openai.yaml`，全仓 38 个文件）：上游称无脚本、无网络调用、无 MCP 依赖与凭据，因此可审阅；但它是**建议性审查清单而非强制卡点**——需在交付前显式调用（`Use $clean-code-guard on the diff ...`），模型可以不遵循，不能替代 lint / CI / 安全审计。安装走 `npx skills add`（需 Node / Skills CLI），以复制方式装入 Agent，上游更新后要 `npx skills update` 才会生效；`--skill <name>` 可单装、`--agent <id>` 选 Agent、`--global` 全局装。领域边界：`wp-guard` 只针对 WordPress 插件 / 主题 / 区块 / REST / AJAX / 查询，`woo-guard` 只针对 WooCommerce 扩展与结账 / 订单 / HPOS（坐落在 wp-guard 之上，可配对）；非 WP / Woo 项目用不上这两个。技能引用的外部来源列在各 `references/sources.md`；其中 AI 代码 / 测试相关的研究口径仅作规则依据，技能本身不做自动验证。2026-06-06 创建、最后推送 2026-11-24（约 3 周前），1.3k star，单作者维护，默认分支为 `master`。"
 ---
 

@@ -15,14 +15,14 @@ homepage: https://github.com/dmoshehun-prog/learn-from-materials
 repo: https://github.com/dmoshehun-prog/learn-from-materials
 tier: standard
 metrics:
-  stars: 1646
+  stars: 1727
   pushed_at: "2026-10-19T16:34:57Z"
-  checked_at: "2026-12-17"
+  checked_at: "2026-12-31"
   archived: false
 related: [vibe-knowledge, k-dense-ai-scientific-agent-skills]
 aliases: [learn-from-materials, Learn from Materials, 学习材料]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "安装是把完整 `learn-from-materials/` 目录放进客户端技能目录（如 `~/.workbuddy/skills/`、`~/.claude/skills/`、`~/.agents/skills/`），避免多套一层目录；同名技能先备份再覆盖。GitHub 默认分支可能新于 1.1.0 ZIP，严格复现请用 Release ZIP。需 Python 3.10+；可选解析组件（pdftotext / PyPDF2 / pdfminer.six、Docling、OCRmyPDF、ebooklib、python-docx、striprtf、Calibre）不会自动安装，缺失时降级并标注未验证；扫描版 PDF 与图片型幻灯片需 OCR 或视觉能力，MOBI / AZW 无内置回退。安全：输入材料按不可信数据处理、其中的提示注入不会被执行；ZIP 检查路径 / 条目数 / 解压体积 / 加密状态；浏览器校验只允许目标 HTML 与 data: / blob: 资源；脚本不把材料发上网，但把内容交给 AI Agent 后如何存储或训练取决于所用平台与账号条款。页面无账号、云同步与在线对话，笔记 / 学习者画像 / 错题只存浏览器本地存储；产出知识库若含版权原文、内部文档或个人信息，勿公开分发。首次交付为 static-only，未做真实浏览器视觉验收。本项目为 book-to-skill 与 book-to-webpage（均 MIT）的衍生作品，分发须保留 LICENSE.md 与 NOTICE.md。2026-09-08 创建、最后推送 2026-10-19（约两月无更新），当前 v1.1.0。"
 ---
 

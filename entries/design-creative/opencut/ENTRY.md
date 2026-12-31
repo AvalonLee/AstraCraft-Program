@@ -12,27 +12,27 @@ languages: [typescript, rust]
 doc_languages: [en]
 license: MIT
 homepage: https://opencut.app
-repo: https://github.com/OpenCut-app/OpenCut
+repo: https://github.com/OpenCut-app/editor
 tier: standard
 metrics:
-  stars: 100383
+  stars: 101439
   pushed_at: "2026-09-24T09:24:44Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: [capcut-mate, hyperframes]
 aliases: [opencut-app]
 risk_notes: "主仓库处于重写期：README 明确「架构设计阶段尚未准备好接收外部贡献」，重写版尚未成品。今天可用的产品是 opencut.app 上运行的 classic 版，其源码仓 opencut-app/opencut-classic 已于 2026-05-17 归档（251 star）。本地跑主仓库需要先安装 proto 与 moon 工具链，不是开箱即用的成品。MIT 可商用。"
 added_at: "2026-09-19"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # OpenCut 开源视频剪辑器（CapCut 替代）
 
-> 免费开源的 web / 桌面 / 移动端视频剪辑器。上游：[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) · 许可证：MIT
+> 免费开源的 web / 桌面 / 移动端视频剪辑器。上游：[OpenCut-app/OpenCut](https://github.com/OpenCut-app/editor) · 许可证：MIT
 
 ## 这是什么
 
-OpenCut（89.8k star）是目前 star 最高的「CapCut 开源替代」项目：浏览器里完成时间线剪辑、轨道、字幕与导出，无需上传素材到云端。
+OpenCut 是目前 star 最高的「CapCut 开源替代」项目：浏览器里完成时间线剪辑、轨道、字幕与导出，无需上传素材到云端。
 
 需要知道的是它**正在被彻底重写**。按 README 的 Status 一节，重写版的方向是：
 
@@ -57,8 +57,8 @@ https://opencut.app
 
 ```bash
 bash <(curl -fsSL https://moonrepo.dev/install/proto.sh)   # Linux / macOS / WSL
-git clone https://github.com/OpenCut-app/OpenCut.git
-cd OpenCut
+git clone https://github.com/OpenCut-app/editor.git
+cd editor
 proto use
 moon run web:dev       # localhost:5173
 moon run api:dev       # localhost:8787
@@ -74,6 +74,7 @@ moon run desktop:dev   # 见 apps/desktop/README.md
 
 ## 注意事项
 
+- **仓库更名与停推**：上游主仓库已由 `OpenCut-app/OpenCut` 更名为 `OpenCut-app/editor`（clone 目录变为 `editor`）；最后推送为 2026-09-24，已超 3 个月无新提交，重写版仍未成品。
 - **许可证 MIT**：可商用。
 - **成熟度**：主仓库为重写中的代码，README 明确暂不接受外部贡献；产品化程度低于 star 数字给人的预期。
 - **classic 已归档**：可用版本的上游不再演进，长期看要跟随重写版迁移。

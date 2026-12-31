@@ -15,14 +15,14 @@ homepage: https://github.com/Moh4696/open-3d-skills
 repo: https://github.com/Moh4696/open-3d-skills
 tier: standard
 metrics:
-  stars: 774
+  stars: 957
   pushed_at: "2026-11-30T17:25:54Z"
-  checked_at: "2026-12-17"
+  checked_at: "2026-12-31"
   archived: false
 related: [huashu-art-motion, vibe-knowledge-film, remotion-skills]
 aliases: [Open 3D Skills, open3d-skills]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "仓库文案与工具数自相矛盾：README 正文与徽章写 nine / 9 个技能，仓库描述仍写 Eight，实际 `skills/` 下是 9 个目录，以目录为准。脚本依赖不轻：`npx skills` 要 Node 22.20+；Python 3.9+ 需装 Playwright / Pillow / NumPy / OpenCV（`pip install -r requirements.txt` 后 `python3 -m playwright install chromium webkit`）与 PATH 里的 ffmpeg。九个技能里有四个需要自备任意一家的图像或视频生成服务与 Key：scroll-film / motion-assets / alpha-cutout / cursor-rig，会产生外部费用且素材会发给所选服务；其余五个不需要生成服务。`curl ... install.sh | bash` 是远端脚本，会 clone 到 `~/.open-3d-skills` 并软链到各 Agent 目录，执行前先读一遍；带 `--uninstall` 可撤销。技能声明不偷装东西、不保存 API Key，但 skill 只给指令，实际出片靠本机浏览器与生成服务。2026-10-31 创建、最后推送 2026-11-30，迭代较快。"
 ---
 

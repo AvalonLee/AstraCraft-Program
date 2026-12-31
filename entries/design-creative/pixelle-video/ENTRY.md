@@ -14,17 +14,17 @@ license: Apache-2.0
 homepage: https://ath-maas.github.io/Pixelle-Video/zh
 repo: https://github.com/ATH-MaaS/Pixelle-Video
 docs_url: https://ath-maas.github.io/Pixelle-Video/zh
-tier: standard
+tier: watch
 metrics:
-  stars: 30885
+  stars: 31202
   pushed_at: "2026-06-14T12:40:58Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: [money-printer-turbo, comfyui-minimax-h3-studio, voxcpm]
 aliases: [pixelle]
-risk_notes: "仓库已从 AIDC-AI 组织迁移到 ATH-MaaS（旧仓库地址自动跳转，但 README 内链接仍大量写 AIDC-AI，其文档域名 aidc-ai.github.io 已 404，可用地址为 ath-maas.github.io）。最近一次推送 2026-06-14，距今约 3 个月。出片链路依赖外部模型与额度：LLM API Key 为必填，图像/视频需三选一（本地 ComfyUI、RunningHub 按量、或直连 DashScope/OpenAI/ARK/Kling 等 API），TTS 默认 Edge-TTS 免费、可换 Index-TTS；另需自备 ffmpeg。Apache-2.0 可商用，注意仓库含 NOTICE 文件。"
+risk_notes: "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；仓库已从 AIDC-AI 组织迁移到 ATH-MaaS（旧仓库地址自动跳转，但 README 内链接仍大量写 AIDC-AI，其文档域名 aidc-ai.github.io 已 404，可用地址为 ath-maas.github.io）。最近一次推送 2026-06-14，距今约 3 个月。出片链路依赖外部模型与额度：LLM API Key 为必填，图像/视频需三选一（本地 ComfyUI、RunningHub 按量、或直连 DashScope/OpenAI/ARK/Kling 等 API），TTS 默认 Edge-TTS 免费、可换 Index-TTS；另需自备 ffmpeg。Apache-2.0 可商用，注意仓库含 NOTICE 文件。"
 added_at: "2026-09-19"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Pixelle-Video AI 全自动短视频引擎
@@ -72,6 +72,7 @@ Docker：仓库自带 `Dockerfile` 与 `docker-compose.yml`，另有 `docker-sta
 
 ## 注意事项
 
+- **上游超 6 个月未更新**：最后推送为 2026-06-14，已超 6 个月无新提交；外部模型 API 变动可能使部分生成流程需自行适配。
 - **上游组织迁移**：仓库现属 `ATH-MaaS`，README 内仍大量写 `AIDC-AI`；旧文档域名 `aidc-ai.github.io` 已 404，clone 与查文档都用新地址。
 - **更新节奏**：最近推送 2026-06-14，功能列表停在 2026-06-01，选型时留意是否仍活跃。
 - **成本**：真正决定出片质量与费用的是所配的图像/视频模型额度；Edge-TTS 免费但稳定性一般，README 记录过锁定 edge-tts 版本修 TTS 不稳定的处理。

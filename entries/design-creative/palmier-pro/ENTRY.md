@@ -15,14 +15,14 @@ homepage: https://github.com/palmier-io/palmier-pro
 repo: https://github.com/palmier-io/palmier-pro
 tier: standard
 metrics:
-  stars: 14853
-  pushed_at: "2026-12-12T04:43:58Z"
-  checked_at: "2026-12-13"
+  stars: 14964
+  pushed_at: "2026-12-22T06:33:09Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [Palmier Pro, palmier]
 risk_notes: "仅 macOS 26 (Tahoe) + Apple Silicon (M 系列)；v0.7.6 及之前源码为 GPLv3，后续二进制版本为专有许可（源码未发布）；仓库不再接受代码贡献；14 语 README。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Palmier Pro AI 视频剪辑

@@ -4,7 +4,7 @@
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **163 个条目**，数据版本 `261229a`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **165 个条目**，数据版本 `261231c`。
 
 ## 2. 仓库结构速览
 
@@ -44,16 +44,18 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 4. **零路径差异的 PR 会永久卡死**：index-check 系列必需检查按路径触发，纯历史归位类 PR 不触发就一直停在 expected。对策：在 `.github/workflows/index-check.yml` 加一行注释作为触发锚点（PR #61 是现成例子）。
 5. 并行的收录/刷新 PR 会在 `data-version.json` / `docs/CHANGELOG.md` / `README.md`（entries 徽标）三处冲突，后合并方负责把版本号与条目计数归位。
 
-## 5. 定期任务：上游指标刷新（约每月一次）
+## 5. 定期任务：上游指标刷新（每周一自动 + 本地手动）
 
-- **取数**：`gh api repos/<owner>/<repo>` 逐仓取 stars / pushed_at / archived / license，全量落盘再应用。每周一 `upstream-refresh.yml` 也会自动跑 `verify_upstreams.py --refresh` 并把快照上传为 artifact，可直接下载对比。**本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries`——脚本读的是 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 150 条 × 3 请求必然卡死在限流重试（2026-10-29 踩过）。
-- **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；**正文不用动**——正文星数已于 2026-10-28 全部退役，详情页「上游状态」行由快照自动渲染。
+- **GitHub 自动闭环（2026-12-31 升级）**：`upstream-refresh.yml` 每周一 `06:30 UTC`（北京时间 14:30）或手动 `workflow_dispatch` 自动跑快照 → `sync_upstream_metrics.py` 回写全部 `ENTRY.md` 的 `metrics`（归档自动降 `watch` 并补说明；404 标 `E_REPO_NOT_FOUND` 待人工下架，不自动删）→ 重建 `INDEX.md` / `site/data/skills.json` → 递增 `data-version.json` → 用 `peter-evans/create-pull-request@v7` 向 `dev` 创建/更新固定分支 PR（`chore/auto-upstream-refresh`），并用 `workflow_dispatch` 触发必需检查（兼容默认 `GITHUB_TOKEN` 不触发 `pull_request` 事件的限制；也可配置 Secret `UPSTREAM_REFRESH_TOKEN` PAT）。PR 合入 `dev` 后仍需按 §4 发 `dev` → `main` 才上线 Pages。注意 GitHub 定时工作流只读默认分支 `main` 上的 workflow 文件。
+- **本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries` → `python scripts/sync_upstream_metrics.py --report /tmp/upstream-report.md` → `gen_index.py` + `gen_site.py`。脚本读 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 165 条 × 3 请求会被限流卡死（2026-10-29 踩过）；代理环境下 REST 串行刷新较慢，也可 GraphQL 批量取数后经 `build_snapshot` 生成。瞬时非 404 失败现在会保留上次指标，不再写成 `stars: 0`。
+- **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；详情页「上游状态」行与 `skills.json` 的 `stars` 读快照，`INDEX.md` Star 榜读 `metrics`，`sync_upstream_metrics.py` 保证两边同源。
 - **许可证判读**：一切以上游 **LICENSE 文件原文**为准（README 徽章可能过时）；GitHub API 返回 `NOASSERTION` = 有 LICENSE 但机器读不出（去人工复核清单登记），`UNKNOWN` 才是真没有。
 - **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。
-- **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（YYMMDD+字母，同日多次刷新递增字母）。
+- **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（`sync_upstream_metrics.py` 在有变更时自动递增 YYMMDD+字母后缀，同日连刷递增字母）。
 
 ## 6. 最近发生了什么（2026-10 → 2026-12）
 
+- **12 月 31 日 Issue #100/#101 收录 + 发版（163 → 165 条，`261231a`）**：收录 `agent-infra/agenterm`（Apache-2.0，Heming9 的远程电脑 Agent 协助，MCP + Rust CLI，mode deploy，tier standard）与 `agent-infra/theorem-os`（AGPL-3.0-only，西湖大学 WestlakeNLP 的 Lean 4 定理证明工作台与 Agent 运行时，mode deploy，tier watch；repo 指向更名后的 `HuggingMath/theorem-os-harness`）；2 条上游核验全部 `verified`（health 100）；`tag_vocabulary.json` primary 增补 `theorem-proving`、`formal-verification`。PR #128 合入 `dev`，PR #129 → `main`（`fe9d3ba`），`deploy.yml` 成功（`gh-pages 335d003`，`generated_at 2026-12-31T13:54:10Z`），线上 165 条 / `261231a` 已核验（2 条新详情页均 200）；回流 PR #130 归位。
 - **12 月 28–31 日两批收录 + 发版（161 → 163 条，`261228a` → `261229a`）**：`261228a` 收录 `research-intel/deeptutor`（Apache-2.0，港大 HKUDS 的 Agent 原生终身学习工作台，deploy 自托管，并把 `education` 增补进 `tag_vocabulary.json` primary）；`261229a` 收录 `design-creative/cinetic`（MIT，Leonxlnx 的编码 Agent 电影级动态设计技能，install）。2 条上游核验全部 `verified`。PR #125 合入 `dev`，PR #126 → `main`（`17003db`），`deploy.yml` 成功（`gh-pages 40e5cd0`，`generated_at 2026-12-31T13:37:02Z`），线上 163 条 / `261229a` 已核验；回流 PR #127 归位。
 - **12 月 23–26 日三批收录 + 脚本修复 + 发版（158 → 161 条，`261223a` → `261226a`）**：`261223a` 收录 `agent-infra/paperclip`（MIT，Paperclip Labs 开源 Agent 团队编排平台）；`261224a` 收录 `agent-infra/agent-hud`（Apache-2.0，Tauri 2 多 Agent 统一工作台与屏幕 HUD，覆盖 28 个编码 Agent）；`261226a` 收录 `ops-automation/smooth`（GPL-3.0，Rust + Windows 合成器的 Windows 11 桌面壳层：玻璃岛栏 + 胶囊面板，`--try` 可并排试用），并把 `monitoring` 增补进 `tag_vocabulary.json` primary。同期 `gen_site.py`（skills.json / 详情页）与 `verify_upstreams.py`（`write_snapshot_atomic`）补 `newline="\n"`，消除 Windows 下写出 CRLF 与 `eol=lf` 的偏差。3 条上游核验全部 `verified`（health 100）。PR #122 合入 `dev`，PR #123 → `main`（`5ac6194`），`deploy.yml` 成功（`gh-pages 7ceb4a1`，`generated_at 2026-12-26T14:23:58Z`），线上 161 条 / `261226a` 已核验；回流 PR #124 归位。
 - **12 月 17 日第三批与 12 月 22 日批次收录 + 发版（150 → 158 条，`261217c` + `261222a`）**：`261217c` 收录 `agent-infra/openworker`（MIT，吴恩达团队桌面 AI 协作工作台 + Harness SDK）、`business-office/harness-anything`（MIT，Windows 闭源软件 COM CLI 操控集）；`261222a` 收录 `agent-infra/dsh-go`（AGPL-3.0，DeepSeek Harness 五端社区客户端）、`ops-automation/clickstack`（MIT，ClickHouse 官方可观测性平台，原 HyperDX）、`ops-automation/tailremote`（AGPL-3.0，0.5 MB 原生远程桌面宿主）、`ops-automation/argus`（AGPL-3.0-or-later，Rust + GPUI Windows 任务管理器）、`dev-engineering/rscode`（Apache-2.0，Rust 重写 VS Code 1.151.0）、`business-office/arke`（AGPL-3.0，Rust + GPUI Windows 文件资源管理器）。8 条上游核验全部 `verified`（health 100）。PR #119 合入 `dev`，PR #120 → `main`（`e7ae475`），`deploy.yml` 成功（`gh-pages 4fe5793`，`generated_at 2026-12-22T03:30:00Z`），线上 158 条 / `261222a` 已核验；回流 PR #121 归位。
@@ -74,10 +76,10 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | 事项 | 状态 | 下一步 |
 |---|---|---|
 | PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
-| gh-pages / 线上站 | ✅ 已核对（2026-12-31：`gh-pages 40e5cd0` / 163 条 / `261229a`；线上 `data/skills.json` 与 2 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
-| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #127：`origin/main` 17003db 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+| gh-pages / 线上站 | ✅ 已核对（2026-12-31 第二次发版：`gh-pages 335d003` / 165 条 / `261231a`；线上 `data/skills.json` 与 2 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
+| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #130：`origin/main` fe9d3ba 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
-当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
+当前无阻塞未了项；周一 `upstream-refresh.yml` 会自动向 `dev` 提交/更新上游刷新 PR（需合并进 `dev` 并按需发版到 `main` 后，线上指标才会更新；本次 `261231c` 改动若尚未合入 `main` 亦按 §4 发版）。
 
 ## 8. 文档地图
 

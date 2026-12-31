@@ -15,15 +15,15 @@ homepage: https://bencho.dev
 repo: https://github.com/cabralorenzo/bencho
 tier: watch
 metrics:
-  stars: 218
-  pushed_at: "2026-11-26T09:42:13Z"
-  checked_at: "2026-12-13"
+  stars: 277
+  pushed_at: "2026-12-19T23:17:20Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: ["Bencho", "bencho.dev"]
 related: [shadcn-ui, animate-ui]
 risk_notes: "单人维护、创建约三周、无 release 与版本 tag、无 CI 与测试，升级需手动重拷目录；PR 实际不合并（仓库由 bencho.dev 生成，真源在站点），只能靠 Issue 反馈；免费 46 块属完整 MIT，站点上的 Pro 块另按 Bencho Pro 许可，Bencho 名称与 goat 商标、站点照片不在授权范围；beacon / plop 两个音效重建自第三方素材，依赖 framer-motion、lucide-react 等各自协议。"
 added_at: "2026-11-06"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Bencho 交互动效块与界面音效

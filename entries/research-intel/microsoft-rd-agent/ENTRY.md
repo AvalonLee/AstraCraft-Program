@@ -14,11 +14,16 @@ license: MIT
 homepage: https://github.com/microsoft/RD-Agent
 repo: https://github.com/microsoft/RD-Agent
 tier: standard
+metrics:
+  stars: 16038
+  pushed_at: "2026-12-10T16:02:43Z"
+  checked_at: "2026-12-31"
+  archived: false
 related: []
 aliases: []
 risk_notes: "本条目只提供导航；安装会下载并运行第三方代码，执行前应复核上游 README、依赖、权限与许可证全文。"
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # RD-Agent 研发自动化（RD-Agent）

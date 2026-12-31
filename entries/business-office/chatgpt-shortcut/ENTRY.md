@@ -15,15 +15,15 @@ homepage: https://www.aishort.top
 repo: https://github.com/rockbenben/ChatGPT-Shortcut
 tier: standard
 metrics:
-  stars: 9028
-  pushed_at: "2026-12-10T02:08:09Z"
-  checked_at: "2026-12-13"
+  stars: 9093
+  pushed_at: "2026-12-29T02:02:45Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: [chatgpt-shortcut, aishort, ai-short]
 risk_notes: 非 SKILL.md 项目：主体是提示词库网站与浏览器扩展，不能作为 Agent 技能安装；提示词面向通用对话模型且由社区贡献，质量参差，实际使用前需自行校准。
 added_at: "2026-08-30"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # ChatGPT Shortcut 提示词快捷指令库

@@ -14,10 +14,15 @@ license: MIT
 homepage: https://github.com/Toolsai/Depth-Studio
 repo: https://github.com/Toolsai/Depth-Studio
 tier: watch
+metrics:
+  stars: 18
+  pushed_at: "2026-07-17T13:32:56Z"
+  checked_at: "2026-12-31"
+  archived: false
 aliases: [Depth Studio]
 risk_notes: 仅约 3 次提交、单维护者、无正式 release，属早期项目；首次运行需联网下载约 116 MB 的 Video-Depth-Anything Small 模型（Apache 2.0）；本项目只生成深度视频，能否增强最终效果取决于后续所用的 AI 视频工具是否支持 depth guide。
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Depth Studio

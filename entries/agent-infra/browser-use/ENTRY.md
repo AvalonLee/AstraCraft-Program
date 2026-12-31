@@ -16,15 +16,15 @@ repo: https://github.com/browser-use/browser-use
 docs_url: https://docs.browser-use.com
 tier: core
 metrics:
-  stars: 123355
-  pushed_at: "2026-12-12T03:48:42Z"
-  checked_at: "2026-12-13"
+  stars: 124752
+  pushed_at: "2026-12-28T19:28:53Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [mcp, ai-agent]
 aliases: [Browser Use, browseruse]
 risk_notes: "MIT 许可，但开源库默认会向浏览器执行真实点击、输入、上传与数据读取；使用前必须确认目标网站条款、账号策略与隐私影响，为敏感站点配置人工审批或最小权限。生产规模建议使用远程浏览器与代理管理；LLM 与云服务调用会产生费用，且仓库另有 Cloud 服务条款。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Browser Use 浏览器 Agent

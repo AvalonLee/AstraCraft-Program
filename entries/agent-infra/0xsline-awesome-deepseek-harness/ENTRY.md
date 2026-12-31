@@ -14,11 +14,16 @@ license: CC0-1.0
 homepage: https://github.com/0xsline/awesome-deepseek-harness
 repo: https://github.com/0xsline/awesome-deepseek-harness
 tier: standard
+metrics:
+  stars: 1462
+  pushed_at: "2026-12-31T01:06:02Z"
+  checked_at: "2026-12-31"
+  archived: false
 related: []
 aliases: []
 risk_notes: "本条目只提供导航；安装会下载并运行第三方代码，执行前应复核上游 README、依赖、权限与许可证全文。"
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # DeepSeek Harness Ultimate（Awesome DeepSeek Harness）

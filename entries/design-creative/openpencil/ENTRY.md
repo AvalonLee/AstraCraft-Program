@@ -1,8 +1,8 @@
 ---
 record_type: entry-record
 id: openpencil
-name_zh: "OpenPencil AI 原生矢量设计工具"
-name_en: "OpenPencil"
+name_zh: "OP Studio（原 OpenPencil）AI 原生设计工具"
+name_en: "OP Studio (formerly OpenPencil)"
 summary_zh: "首个开源 AI 原生矢量设计工具：Prompt → Canvas、并发 Agent Teams 并行作画、Design-as-Code（.op 文件 JSON 可 diff）、MCP Server 一键接入 Claude Code / Codex、多模型智能适配、10+ 平台代码导出（React / Vue / SwiftUI / Flutter 等）。"
 summary_en: "First open-source AI-native vector design tool: prompt-to-canvas streaming, concurrent Agent Teams, Design-as-Code, MCP server, and code export to React, Vue, SwiftUI, Flutter."
 category: design-creative
@@ -11,27 +11,27 @@ tags: [design-system, ui-generation, ai-agent, mcp, codex, claude-code, self-hos
 languages: [rust, typescript]
 doc_languages: [en, zh, ja, ko, fr, es, de, pt, ru, hi, tr, th, vi, id]
 license: MIT
-homepage: https://github.com/ZSeven-W/openpencil
-repo: https://github.com/ZSeven-W/openpencil
+homepage: https://github.com/ZSeven-W/op-studio
+repo: https://github.com/ZSeven-W/op-studio
 tier: core
 metrics:
-  stars: 7595
-  pushed_at: "2026-12-12T08:24:31Z"
-  checked_at: "2026-12-13"
+  stars: 8178
+  pushed_at: "2026-12-30T06:15:50Z"
+  checked_at: "2026-12-31"
   archived: false
-aliases: [open-pencil, OpenPencil]
-risk_notes: "Windows 安装器可能触发杀毒软件启发式误报（官方提供验证文档）；Rust 核心 + 3 个 submodule（jian / casement / agent-rs）从源码构建需 clone --recurse-submodules；Web 版凭据默认存浏览器 localStorage，服务端持久化需显式开启且仅限可信部署；多模型智能按模型能力自适应（Claude 完整 prompt / GPT-4o 关闭 thinking / 小模型简化），费用自担。"
+aliases: [open-pencil, OpenPencil, OP Studio, op-studio]
+risk_notes: "上游已由 ZSeven-W/openpencil 更名为 ZSeven-W/op-studio（产品名 OP Studio），条目 id 保留 openpencil 不变，安装包与 Homebrew/Scoop 名称已改用 op-studio；旧用户注意区分新旧 cask 名称。Windows 安装器可能触发杀毒软件启发式误报（官方提供验证文档）；Rust 核心 + 3 个 submodule（jian / casement / agent-rs）从源码构建需 clone --recurse-submodules；Web 版凭据默认存浏览器 localStorage，服务端持久化需显式开启且仅限可信部署；多模型智能按模型能力自适应（Claude 完整 prompt / GPT-4o 关闭 thinking / 小模型简化），费用自担。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
-# OpenPencil AI 原生矢量设计工具
+# OP Studio（原 OpenPencil）AI 原生设计工具
 
-> The world's first open-source AI-native vector design tool。上游：[ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil) · 许可证：MIT
+> OP Studio（原 OpenPencil），AI 原生矢量 / 原型 / 3D 设计工具。上游：[ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) · 许可证：MIT
 
 ## 这是什么
 
-OpenPencil 是第一个开源的 AI 原生矢量设计工具：不是给传统设计工具加一个 AI 插件，而是从内核开始把 AI 作为一等公民。Rust 核心 + GPU-Skia 渲染（无浏览器引擎）+ 前端（React），单二进制跨 macOS / Windows / Linux 桌面 + Web。
+**OP Studio 是 OpenPencil 的新名称**（2026-12 上游更名，`.op` 旧文件可直接打开，部分 release 文件名仍以 `OpenPencil-` 开头），新增原生 3D 舞台与材质/GLB 导出，同画布整合 UI、动效与可编辑 3D 场景。它是第一个开源的 AI 原生矢量设计工具：不是给传统设计工具加一个 AI 插件，而是从内核开始把 AI 作为一等公民。Rust 核心 + GPU-Skia 渲染（无浏览器引擎）+ 前端（React），单二进制跨 macOS / Windows / Linux 桌面 + Web。
 
 **核心特性**：
 
@@ -53,25 +53,24 @@ OpenPencil 是第一个开源的 AI 原生矢量设计工具：不是给传统�
 **macOS（Homebrew）：**
 
 ```bash
-brew tap zseven-w/openpencil
-brew install --cask openpencil
+brew install --cask op-studio
 ```
 
 **Windows（Scoop）：**
 
 ```powershell
-scoop bucket add openpencil https://github.com/zseven-w/scoop-openpencil
-scoop install openpencil
+scoop bucket add op-studio https://github.com/zseven-w/scoop-op-studio
+scoop install op-studio/op-studio
 ```
 
-**Linux / 直接下载**：[GitHub Releases](https://github.com/ZSeven-W/openpencil/releases)（`.AppImage` / `.deb` / `.exe`）。
+**Linux / 直接下载**：[GitHub Releases](https://github.com/ZSeven-W/op-studio/releases)（当前主发行版名 Cloudspire · 云阙，部分附件名仍以 `OpenPencil-` 开头）。
 
 **CLI（`op`）：**
 
 ```bash
-brew install zseven-w/openpencil/op
+brew install zseven-w/op-studio/op
 # 或
-curl -fsSL https://raw.githubusercontent.com/ZSeven-W/openpencil/main/scripts/install-op.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ZSeven-W/op-studio/main/scripts/install-op.sh | bash
 ```
 
 **MCP 安装到 Agent：**
@@ -103,6 +102,6 @@ cat my-design.op.dsl | op design --stdin
 
 - **许可证 MIT**：可自由商用。
 - **Rust 核心 + 3 submodule**：从源码构建需 `git clone --recurse-submodules`（vendor/jian、vendor/casement、vendor/agent-rs）。
-- **Windows 杀毒误报**：新发布低普及度触发启发式误报，官方提供[验证文档](https://github.com/ZSeven-W/openpencil/blob/main/docs/security/antivirus-false-positives.md)。
+- **Windows 杀毒误报**：新发布低普及度触发启发式误报，官方提供[验证文档](https://github.com/ZSeven-W/op-studio/blob/main/docs/security/antivirus-false-positives.md)。
 - **Web 版凭据**：默认存浏览器 localStorage（同源隔离）；服务端持久化需 `OPENPENCIL_PERSIST_WEB_CREDENTIALS_SERVER=true`，仅限可信 HTTPS 部署。
 - **维护极其活跃**（2026-09-05 当天仍有提交），提供 14 语 README、Discord 社区和 Trendshift 徽章。

@@ -3,7 +3,7 @@ record_type: entry-record
 id: openscreen
 name_zh: "OpenScreen 开源录屏演示工具"
 name_en: "OpenScreen"
-summary_zh: "Screen Studio 的免费开源替代：录屏 + 自动缩放跟随光标 + 自定义光标主题 + 本地离线字幕 + 运动模糊 + 时间线标注，导出 MP4 / GIF 多比例多分辨率；100% 免费（个人和商用）、无订阅、无水印、无付费墙。已官宣即将归档，社区 fork 由核心贡献者继续维护。"
+summary_zh: "Screen Studio 的免费开源替代：录屏 + 自动缩放跟随光标 + 自定义光标主题 + 本地离线字幕 + 运动模糊 + 时间线标注，导出 MP4 / GIF 多比例多分辨率；100% 免费（个人和商用）、无订阅、无水印、无付费墙。上游已正式归档（GitHub Archived 只读），社区 fork 由核心贡献者继续维护。"
 summary_en: "Open-source alternative to Screen Studio: screen recording with auto-zoom, cursor themes, offline captions, motion blur, timeline annotations, and MP4/GIF export."
 category: design-creative
 mode: deploy
@@ -15,19 +15,19 @@ homepage: https://github.com/siddharthvaddem/openscreen
 repo: https://github.com/siddharthvaddem/openscreen
 tier: watch
 metrics:
-  stars: 40035
+  stars: 40024
   pushed_at: "2026-10-17T03:25:14Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: true
 aliases: [openscreen, Open Screen, Screen Studio alternative]
 risk_notes: "上游仓库已归档（原 README 顶部 WARNING 已兑现），社区 fork 由核心贡献者在 [EtienneLescot/openscreen](https://github.com/EtienneLescot/openscreen) 继续维护——长期使用建议改用 fork；不是 Screen Studio 1:1 克隆，覆盖核心功能但有 bug；macOS 需要 Screen Recording + Accessibility 权限，升级后需重置隐私权限。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # OpenScreen 开源录屏演示工具
 
-> Free, open-source alternative to Screen Studio。上游：[siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen) · 许可证：MIT · 已官宣即将归档
+> Free, open-source alternative to Screen Studio。上游：[siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen) · 许可证：MIT · 已归档（Archived）
 
 ## 这是什么
 
@@ -72,7 +72,9 @@ winget install SiddharthVaddem.OpenScreen
 
 ## 注意事项
 
+- **上游已归档（只读）**：上游 GitHub 仓库已设为 Archived（只读归档，最后推送 2026-10-17），官方不再维护；本条目仅作参考保留，不建议新项目采用。
+
 - **许可证 MIT**：100% 免费商用，无水印。
-- **项目即将归档**：原作者已官宣（README 顶部 WARNING），社区 fork 由核心贡献者在 [EtienneLescot/openscreen](https://github.com/EtienneLescot/openscreen) 继续维护；长期使用建议关注 fork 或自行维护。
+- **上游已归档（Archived）**：原作者已将仓库设为 GitHub 归档只读（不再接受官方更新），社区 fork 由核心贡献者在 [EtienneLescot/openscreen](https://github.com/EtienneLescot/openscreen) 继续维护；长期使用建议改用 fork。
 - **macOS 权限**：需要 Screen Recording + Accessibility 权限；升级后权限失效需在系统设置删除旧条目重装。
 - **bug 预期**：side project 起家非生产级，核心功能覆盖但可能有 bug。

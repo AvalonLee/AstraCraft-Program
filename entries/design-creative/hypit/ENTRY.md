@@ -15,14 +15,14 @@ homepage: https://hypit.ai
 repo: https://github.com/hypit-ai/hypit
 tier: standard
 metrics:
-  stars: 33195
-  pushed_at: "2026-12-13T03:19:37Z"
-  checked_at: "2026-12-13"
+  stars: 33916
+  pushed_at: "2026-12-30T22:10:24Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [vibe-knowledge-film, pixelle-video]
 aliases: [hypit, Hypit, SVML]
 added_at: "2026-12-13"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 risk_notes: "协议为「Apache-2.0 + 附加条件」的自定义许可（GitHub 识别为 NOASSERTION）：自有组织内部使用（含为你的客户做商业项目）与单租户自托管部署均免费，但①把功能以多租户 SaaS / 托管服务形式提供给第三方、②带商业收益地再分发（无论独立还是嵌入产品打包），都须获 Hypit.AI 书面授权；分叉修改后发布须沿用同一许可且不得用于商业收益。不得移除 CLI、运行报告与产物清单里的名称 / LOGO / 版权信息（不向终端用户暴露这些界面的用法不受限）。用 Hypit 产出的视频、音频、图像与清单归使用者所有，许可不对其附加条件；但经第三方模型生成的素材另受该服务商条款约束。需 Node 22.15+ 与 pnpm 10.33；CLI 未发布到 npm registry，仅 GitHub Release 提供 hypit-hypit-*.tgz，首次使用由 Agent 检查并准备可执行文件。生成模型是可选项：纯代码渲字幕与动效可零生成费用；一旦接 Seedance / GPT Image 等服务即按各自计费（官方示例片总成本约 1.15 美元）。2026-07-29 创建、2026-12-13 仍在推送，当前 v0.3.8、pre-1.0，语言与接口会变。"
 ---
 

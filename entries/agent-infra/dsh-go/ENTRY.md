@@ -15,14 +15,14 @@ homepage: https://github.com/ccch1mneyyy/dsh-Go
 repo: https://github.com/ccch1mneyyy/dsh-Go
 tier: standard
 metrics:
-  stars: 69001
-  pushed_at: "2026-12-21T20:59:44Z"
-  checked_at: "2026-12-22"
+  stars: 86915
+  pushed_at: "2026-12-31T13:21:41Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [ccch1mneyyy-dsh-tui, deepseek-ai-deepseek-harness, orca, openbot]
 aliases: [DSH Go, dsh-go, dshgo, ccch1mneyyy-dsh-go]
 added_at: "2026-12-22"
-updated_at: "2026-12-22"
+updated_at: "2026-12-31"
 risk_notes: "非 DeepSeek 官方产品：ccch1mneyyy（DSH-TUI 作者）的社区客户端，与 DeepSeek 无隶属关系。许可分层：核心 AGPL-3.0，`sdk/` 与 `examples/` 为 MIT；名称、LOGO 与吉祥物不在 AGPL 范围内，发布修改版须换自有品牌并履行 AGPL 源码义务。平台与签名：Android 8.0+（arm64 APK，支持应用内更新）、iOS 15+（`*-ios-unsigned.ipa` 需自签）、HarmonyOS 7.0+ / API 26+（`*-ohos-unsigned.hap` 侧载）、Windows x64（zip，内置 Node 22 与 VC++ 运行时）、Linux x64（AppImage / tar.gz）；iOS 与鸿蒙包明确未签名。数据面：模型请求直连你配置的供应商并按供应商计价；默认开启匿名聚合统计（可在 Settings › Privacy and sharing 关闭，鸿蒙端始终关闭），声明不含提示词、聊天、密钥与文件。手机控制是真实设备权限：可选开启 Android 辅助功能 / Shizuku、iOS CoreDevice / XCTest、鸿蒙系统动作，密码与付款等敏感步骤默认拦截，误操作会影响真实账号与数据。项目 2026-10-25 创建、迭代快（当前 v2.2.0 / 2026-12-20），仓库体积约 1.2 GB；外部 PR 目前关闭，问题走 Issue。"
 ---
 

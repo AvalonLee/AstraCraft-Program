@@ -15,15 +15,15 @@ homepage: https://github.com/HKUDS/AutoSwarm
 repo: https://github.com/HKUDS/AutoSwarm
 tier: standard
 metrics:
-  stars: 2766
-  pushed_at: "2026-12-13T12:56:46Z"
-  checked_at: "2026-12-13"
+  stars: 2802
+  pushed_at: "2026-12-30T03:10:58Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [orca, pilotdeck, openbot]
 aliases: [AutoSwarm, OpenOPC, opc, AI-Native Company]
 risk_notes: "仓库已由 OpenOPC 更名为 AutoSwarm（HKUDS/OpenOPC 会重定向到 HKUDS/AutoSwarm），本条目沿用 openopc 作为稳定 id，检索请按 AutoSwarm。定位已从「个人 AI 原生公司运行时」转为「把多个异构 Agent 统一成协作团队」，旧的组织自建 / 自运行 / 自成长叙事与 Company Mode 描述可能已不适用，以当前 README 与 desktop/README 为准。LLM 与各 Agent 自身的调用费用自担（LiteLLM / OpenRouter 兼容配置）；外部 agent（Codex / Claude Code / Cursor 等）的审批与沙箱设置独立于 AutoSwarm 的权限体系，需在各自 harness 里分别配置；工作区信任绑定配置指纹，改安全相关 YAML 后需重新授权；渠道入站默认拒绝，需显式白名单。桌面端为 Windows / macOS（Apple silicon 与 Intel 分开打包），Linux 走源码。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # AutoSwarm 多 Agent 统一协作平台（原 OpenOPC）

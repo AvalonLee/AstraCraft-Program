@@ -16,15 +16,15 @@ repo: https://github.com/yb2460/harness-anything
 docs_url: https://github.com/yb2460/harness-anything/blob/master/README_CN.md
 tier: standard
 metrics:
-  stars: 3508
+  stars: 3804
   pushed_at: "2026-10-09T17:59:28Z"
-  checked_at: "2026-12-17"
+  checked_at: "2026-12-31"
   archived: false
 related: [officecli, anthropics-office-skills, monkeycode]
 aliases: [Harness Anything, cli-anything-wps, cli-anything-zotero, cli-anything-photoshop]
 risk_notes: "仅 Windows：靠 COM 自动化操控本机已安装的 WPS / Microsoft Office、Zotero、Photoshop、Illustrator（均为闭源付费或需单独安装），macOS / Linux 不可用。CLI 会直接驱动真实桌面软件并读写你的文档 / 文献库，先在副本上验证；上游指出 WPS COM 进程不会自动退出、需清理，部分 VBA 方法在 WPS 与 MS Office 行为不同。打包与文档多处不一致：根 setup.py 只注册 cli-anything-wps 命令（Zotero 需 `python -m cli_anything.zotero`，且 README 所写 `zotero/agent-harness` 路径不存在）；Illustrator harness 的 setup.py 是 PowerPoint 遗留副本（声明 cli-anything-powerpoint 并引用不存在的 cli_anything.powerpoint），按 README 安装不可用，包目录也未对齐 cli_anything.illustrator；上游 README 安装命令仍指向旧仓名 yb2460/cli-anything-wps（GitHub 重定向）。Zotero 可选接 OpenAI 分析时会把文献内容发给所选供应商。2026-05-27 创建、最后推送 2026-10-09，无版本标签，58 个单测仅覆盖 WPS 核心；属早期合集，使用前先核对自己要用的子项目。"
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 ---
 
 # Harness Anything 闭源软件 CLI 操控集

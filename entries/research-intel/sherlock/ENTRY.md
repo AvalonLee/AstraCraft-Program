@@ -15,14 +15,14 @@ homepage: https://sherlockproject.xyz
 repo: https://github.com/sherlock-project/sherlock
 tier: standard
 metrics:
-  stars: 122691
-  pushed_at: "2026-12-13T05:14:33Z"
-  checked_at: "2026-12-13"
+  stars: 124837
+  pushed_at: "2026-12-31T11:13:03Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [sherlock, Sherlock]
 risk_notes: "OSINT 双用途工具：只应查询公开信息并用于合法授权场景（自查账号足迹、渗透测试授权范围、反诈溯源），不得用于骚扰、跟踪或人肉；结果存在误报 / 漏报，站点规则持续变化；一次查询会向数百个站点发请求，可能被限流或封 IP，必要时配代理与超时；--nsfw 会纳入成人站点，默认关闭；上游提示 ParrotOS 与 Ubuntu 24.04 的第三方包已损坏，请用 pipx / uv / pip 或 Docker 安装。"
 added_at: "2026-11-16"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Sherlock 用户名跨平台检索

@@ -11,23 +11,23 @@ tags: [job-search, career, cv, cover-letter, interview-prep, ai-agent, claude-co
 languages: [python, typescript, latex]
 doc_languages: [en]
 license: MIT
-homepage: https://github.com/MadsLorentzen/ai-job-search
-repo: https://github.com/MadsLorentzen/ai-job-search
+homepage: https://github.com/ai-job-search-dev/ai-job-search
+repo: https://github.com/ai-job-search-dev/ai-job-search
 tier: core
 metrics:
-  stars: 75782
-  pushed_at: "2026-12-13T11:37:01Z"
-  checked_at: "2026-12-13"
+  stars: 77474
+  pushed_at: "2026-12-31T08:35:36Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [ai-job-search-framework, AI 求职申请框架]
 risk_notes: "GitHub 不允许公开仓库的私有 fork，而 /setup 会把姓名、履历、期望薪资等个人数据写入 tracked 文件——用于自己的求职时应建私有仓库并把本仓库设为 upstream，fork 仅用于贡献回上游；LinkedIn 门户技能走公开未认证接口，自动化访问违反其 ToS，仅限个人低量使用；职位门户抓取需遵守 robots.txt 与各门户访问条款；求职信与 CV 编译依赖 LaTeX（lualatex/xelatex + 字体包），环境配置较重；框架对职位描述做 instruction-level 防护而非沙箱隔离，对陌生门户的抓取结果与产出应人工复核后再投递。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # AI Job Search 求职申请框架
 
-> The job search that runs on your machine：把 Claude Code 变成全栈求职申请助手。上游：[MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) · 许可证：MIT
+> The job search that runs on your machine：把 Claude Code 变成全栈求职申请助手。上游：[ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) · 许可证：MIT
 
 ## 这是什么
 
@@ -55,7 +55,7 @@ AI Job Search 是一个建在 [Claude Code](https://claude.com/claude-code) 上�
 
 ## 怎么部署运行
 
-前置条件：[Claude Code](https://claude.com/claude-code) CLI（用 Codex/Gemini CLI 等可从 [AGENTS.md](https://github.com/MadsLorentzen/ai-job-search/blob/master/AGENTS.md) 起步）、Python 3.10+、[Bun](https://bun.sh)、LaTeX 发行版（含 `lualatex` 与 `xelatex`）。
+前置条件：[Claude Code](https://claude.com/claude-code) CLI（用 Codex/Gemini CLI 等可从 [AGENTS.md](https://github.com/ai-job-search-dev/ai-job-search/blob/master/AGENTS.md) 起步）、Python 3.10+、[Bun](https://bun.sh)、LaTeX 发行版（含 `lualatex` 与 `xelatex`）。
 
 > **重要：不要直接 fork。** GitHub 公开仓库的 fork 必定公开，而 `/setup` 会把个人数据写入 tracked 文件。用于自己的求职时，应建**私有仓库**并把本仓库设为 `upstream`（两分钟教程见上游 SETUP.md 第 8 节）。fork 仅用于贡献代码。
 
@@ -63,7 +63,7 @@ AI Job Search 是一个建在 [Claude Code](https://claude.com/claude-code) 上�
 # 私有仓库方式（推荐个人使用）
 gh repo create my-job-search --private --clone
 cd my-job-search
-git remote add upstream https://github.com/MadsLorentzen/ai-job-search.git
+git remote add upstream https://github.com/ai-job-search-dev/ai-job-search.git
 git fetch upstream master
 git merge upstream/master
 
@@ -97,6 +97,7 @@ claude
 
 ## 注意事项
 
+- **上游组织迁移**：原仓库 `MadsLorentzen/ai-job-search` 已迁移至组织 `ai-job-search-dev/ai-job-search`（GitHub 旧链接跳转，条目 `repo` 与 upstream remote 已更新）。
 - **许可证 MIT**：可自由使用、修改与分发。
 - **隐私与 fork**：公开 fork + tracked 个人数据 = 泄露。务必用私有仓库 + upstream 模式（见上文安装说明）。
 - **LinkedIn ToS**：`linkedin-search` 走公开未认证接口，自动化访问违反 LinkedIn 服务条款，仅限个人低量使用，风险自担。

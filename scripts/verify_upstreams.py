@@ -16,9 +16,9 @@ from pathlib import Path
 from typing import Callable
 
 try:
-    from scripts.upstream_verify import UpstreamFacts, normalize_github_repo, verify_entry
+    from scripts.upstream_verify import UpstreamFacts, licenses_agree, normalize_github_repo, verify_entry
 except ModuleNotFoundError:  # direct: python scripts/verify_upstreams.py
-    from upstream_verify import UpstreamFacts, normalize_github_repo, verify_entry
+    from upstream_verify import UpstreamFacts, licenses_agree, normalize_github_repo, verify_entry
 
 try:
     from scripts._common import MODE_HEADINGS, discover_entries, extract_section_code
@@ -113,31 +113,52 @@ def _evidence_blob_sha(repo: str, path: str) -> str:
     return str(data.get("sha") or "")
 
 
+def _previous_lookup(previous: dict[str, dict] | None) -> tuple[dict[str, dict], dict[str, dict]]:
+    by_id: dict[str, dict] = {}
+    by_repo: dict[str, dict] = {}
+    for key, value in (previous or {}).items():
+        by_id[str(key)] = value
+        if value.get("repo"):
+            by_repo[normalize_github_repo(str(value["repo"]))] = value
+    return by_id, by_repo
+
+
 def build_snapshot(
     entries: list[dict],
     fetcher: Fetcher,
     generated_at: str,
     manual_review: dict[str, dict] | None = None,
     blob_sha: Callable[[str, str], str] | None = None,
+    previous: dict[str, dict] | None = None,
 ) -> tuple[dict, int]:
     results: dict[str, dict] = {}
     blocked = False
+    prev_by_id, prev_by_repo = _previous_lookup(previous)
     for entry in entries:
+        norm_repo = normalize_github_repo(str(entry["repo"]))
+        prev = prev_by_id.get(str(entry["id"])) or prev_by_repo.get(norm_repo) or {}
         try:
             payload = fetcher(str(entry["repo"]))
-        except Exception:  # 单条网络/命令失败不该毁掉整轮核验
+        except Exception as error:  # 单条网络/命令失败不该毁掉整轮核验
+            is_404 = isinstance(error, urllib.error.HTTPError) and error.code == 404
             results[str(entry["id"])] = {
-                "repo": normalize_github_repo(str(entry["repo"])),
+                "repo": norm_repo,
                 "head_sha": "",
-                "status": "needs-review",
+                "status": "blocked" if is_404 else "needs-review",
                 "health_score": 0,
-                "max_tier": "watch",
-                "issues": ["E_UPSTREAM_UNREACHABLE"],
-                "archived": False,
-                "license": "UNKNOWN",
-                "pushed_at": "",
-                "stars": 0,
+                "max_tier": "blocked" if is_404 else "watch",
+                # 区分真 404（删库/转私有）与瞬时网络失败；瞬时失败保留上次指标，避免写成 stars=0
+                "issues": ["E_REPO_NOT_FOUND"] if is_404 else ["E_UPSTREAM_UNREACHABLE"],
+                "archived": bool(prev.get("archived", False)) if not is_404 else False,
+                "license": prev.get("license") or str(entry.get("license") or "UNKNOWN"),
+                "pushed_at": prev.get("pushed_at") or "",
+                "stars": int(prev.get("stars") or 0),
+                "has_readme": prev.get("has_readme", False),
+                "topics": list(prev.get("topics") or []),
+                "description": prev.get("description") or "",
             }
+            if is_404:
+                blocked = True
             continue
         time.sleep(0.15)  # 放慢批量请求，降低 GitHub 二次限流概率
         facts = UpstreamFacts(**payload)
@@ -147,15 +168,19 @@ def build_snapshot(
         blocked = blocked or status == "blocked"
         results[str(entry["id"])] = {
             "repo": normalize_github_repo(facts.repo),
+            "canonical_repo": facts.canonical_repo or normalize_github_repo(facts.repo),
             "head_sha": facts.head_sha,
             "status": status,
             "health_score": result.health_score,
             "max_tier": result.max_tier,
             "issues": list(result.issue_codes),
             "archived": facts.archived,
+            "has_readme": facts.has_readme,
             "license": facts.api_license,
             "pushed_at": facts.pushed_at,
             "stars": facts.stars,
+            "topics": list(facts.topics),
+            "description": facts.description,
             **(
                 {"manual_review": {"reviewed_at": override.get("reviewed_at"), "evidence": override.get("evidence")}}
                 if override
@@ -248,6 +273,7 @@ def fetch_github_facts(repo: str) -> dict:
     commit = _request_json(f"{base}/commits/{branch}")
     return {
         "repo": normalized,
+        "canonical_repo": normalize_github_repo(str(data.get("html_url") or normalized)),
         "head_sha": str(commit.get("sha") or ""),
         "archived": bool(data.get("archived")),
         "stars": int(data.get("stargazers_count") or 0),
@@ -279,7 +305,12 @@ def _offline_check(entries: list[dict], snapshot: dict, manual_review: dict[str,
         declared = str(entry.get("license", "UNKNOWN"))
         detected = str(value.get("license", declared))
         reviewed = (manual_review or {}).get(str(entry.get("id")), {}).get("license") == declared
-        if not reviewed and declared not in {"UNKNOWN", "NOASSERTION", ""} and detected != declared:
+        if (
+            not reviewed
+            and declared not in {"UNKNOWN", "NOASSERTION", ""}
+            and detected not in {"UNKNOWN", "NOASSERTION", ""}
+            and not licenses_agree(declared, detected)
+        ):
             return 1
     return 0
 
@@ -314,12 +345,22 @@ def main(argv: list[str] | None = None, fetcher: Fetcher | None = None) -> int:
         current = json.loads(args.snapshot.read_text(encoding="utf-8"))
         return _offline_check(entries, current, manual_review)
 
+    previous_entries: dict[str, dict] = {}
+    if args.refresh and args.snapshot.exists():
+        try:
+            previous_entries = dict(
+                (json.loads(args.snapshot.read_text(encoding="utf-8")).get("entries")) or {}
+            )
+        except (OSError, json.JSONDecodeError):
+            previous_entries = {}
+
     fresh, blocked = build_snapshot(
         entries,
         fetcher or fetch_github_facts,
         generated_at,
         manual_review,
         _evidence_blob_sha if manual_review else None,
+        previous=previous_entries,
     )
     if args.refresh:
         if args.merge and args.snapshot.exists():

@@ -15,14 +15,14 @@ homepage: https://docs.headroomlabs.ai/docs
 repo: https://github.com/headroomlabs-ai/headroom
 tier: standard
 metrics:
-  stars: 82194
-  pushed_at: "2026-12-17T01:58:58Z"
-  checked_at: "2026-12-17"
+  stars: 82848
+  pushed_at: "2026-12-31T13:52:58Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [caveman, tencentdb-agent-memory]
 aliases: [Headroom, headroom-ai, headroomlabs]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "默认开启匿名遥测信标：上报压缩比、计数、provider / 模型 ID、OS 与架构，不上报提示词、补全、代码或文件路径；用 `HEADROOM_BEACON=off`、`HEADROOM_TELEMETRY=off`、`DO_NOT_TRACK=1` 或 `HEADROOM_OFFLINE=1` 关闭；代理启动时每天最多查一次 PyPI 更新（`HEADROOM_UPDATE_CHECK=off` 可关）。`headroom wrap claude|codex|cursor|...` 会启动本地代理并改写对应 Agent 配置（如 `~/.claude.json`），用 `headroom unwrap <tool>` 撤销；wrap 的代理在无流量后约 15 分钟自动退出（`HEADROOM_WRAP_ORPHAN_GRACE_SECONDS` 可调），常驻用 `headroom deploy` / `headroom install apply`；`--code-memory serena` 会额外装 Serena 并注册为 MCP。压缩收益均为上游自测：4 个场景省 21–57% 输入 token、重复 JSON 数组与日志 90%+、散文几乎不压缩、单次压缩 < 1ms；准确率基准称置信区间内无显著差异（TruthfulQA +0.03 上游亦承认不可判定为提升），未独立复现。压缩对原文有损，但 CCR 本地缓存原文可按需 retrieve，注意 TTL 与本地存储占用。环境：Python 3.11+；`[all]` 不含框架适配器（按需 `[langchain]` / `[agno]` / `[strands]` 等）；原生 wheel 覆盖 Windows / Linux x86_64·aarch64 / macOS，但 Intel macOS 无预编译 ONNX Runtime（需 `brew install onnxruntime` 并配 `ORT_STRATEGY=system` 等环境变量）；x86 主机跑 ONNX 特性需 AVX2，否则回退。企业 SSL 中间人网络安装可能需先装 Rust 或配 `HEADROOM_CA_BUNDLE` / `HEADROOM_TLS_STRICT=0`。开源版是框架，团队级能力由付费的 Headroom Enterprise 提供。2026-01-07 创建、82k star、迭代很快。"
 ---
 

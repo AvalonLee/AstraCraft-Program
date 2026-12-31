@@ -15,14 +15,14 @@ homepage: https://github.com/fursonek/smooth
 repo: https://github.com/fursonek/smooth
 tier: standard
 metrics:
-  stars: 4991
-  pushed_at: "2026-12-25T22:48:08Z"
-  checked_at: "2026-12-26"
+  stars: 13932
+  pushed_at: "2026-12-29T15:32:21Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [argus, arke]
 aliases: [Smooth, fursonek-smooth, smooth-shell]
 added_at: "2026-12-26"
-updated_at: "2026-12-26"
+updated_at: "2026-12-31"
 risk_notes: "许可：主程序 GPL-3.0（分发修改版需按 GPL 开源）；随仓的 motion / shapes / compose 三个 crate 另行以 MIT 或 Apache-2.0 授权；天气数据来自 Open-Meteo（CC BY 4.0）。授权范围：项目为独立开源项目，与 Microsoft 无关联。平台与成熟度：仅 Windows 11 x64，上游自述只在一个 Windows build（26300）上跑过，版本 0.5、明确标注早期（expect rough edges）；触屏、输入法、独占全屏游戏与 ARM64 完全未测试，电池 / 笔记本亮度 / 加入 Wi-Fi 等部分只用虚构数据验证。系统接管面：正式模式会隐藏任务栏并接管 Win / Win+A / Win+V / Alt+Tab 等按键，单项可在设置中交还 Windows；不修改系统文件、不向其他程序注入、无需管理员权限；有独立守护进程，Smooth 退出 / 崩溃 / 被杀（含进程树被杀）后恢复任务栏，运行不足一分钟的崩溃不自动重启；兜底命令 `smooth --restore`；`--try` 可与系统任务栏并排运行且不改任何设置。更新与联网：内置自更新，仅在点击 Update now 后安装，可在 Settings → About 关闭检查；默认每天数次向 GitHub 查询新版本（可关闭）；开启后才会联网的功能：天气（输入地名与坐标发往 Open-Meteo）、GitHub 活跃度（输入的公开用户名）、日历（添加的 .ics 地址）、AI 额度（自行添加的 https 地址）。无遥测、无账号；设置、待办、剪贴板历史与截图存本机 `%LOCALAPPDATA%\\Smooth`，密码管理器标记为私密的内容不进入剪贴板列表，剪贴板记录可整体关闭。AI 额度与 Agent 提醒：只读本机 T3 Code、Claude Code 状态行、Codex 等已有文件，Smooth 不登录任何服务；T3 Code 的 Agent 通知默认关闭，需手动开启。分发风险：smooth.exe 未签名，Windows SmartScreen 首次运行会告警；只从 GitHub Releases 或自建源码构建获取。性能数字（3.6 MB 程序、120–150 ms 启动、25–36 MB 私有内存、空闲 0.4–0.9% 单核）为上游在 Ryzen 7 9800X3D / Windows 11 26300 上的自测口径。已知限制：虚拟桌面与 Win+Tab 仍留给 Windows；夜间模式与投屏无公开接口，磁贴只打开系统页面；管理员程序在前台时 Windows 会拦截 Win 键与 Alt+Tab；通知区域图标经快速设置间接操作。迭代节奏：2026-12-24 创建，当前 v0.5.0（2026-12-25），发版非常频繁。"
 ---
 

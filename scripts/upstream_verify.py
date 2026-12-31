@@ -26,6 +26,7 @@ class UpstreamFacts:
     text_license: str
     topics: list[str]
     description: str
+    canonical_repo: str = ""
 
 
 @dataclass(frozen=True)

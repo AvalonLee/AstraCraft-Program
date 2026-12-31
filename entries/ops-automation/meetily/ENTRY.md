@@ -15,14 +15,14 @@ homepage: https://meetily.ai
 repo: https://github.com/Zackriya-Solutions/meetily
 tier: core
 metrics:
-  stars: 33472
-  pushed_at: "2026-12-08T09:38:20Z"
-  checked_at: "2026-12-13"
+  stars: 33886
+  pushed_at: "2026-12-30T10:05:21Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [meetily, meeting-minutes, Meetily AI]
 risk_notes: "100% 本地处理，但本地 LLM（Ollama）摘要质量取决于设备算力；转写模型首次需下载（Parakeet / Whisper），断网可用但首次配置需网络；PRO 版（付费）提供增强精度、高级导出和团队功能，社区版为 MIT。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Meetily 隐私优先 AI 会议助手

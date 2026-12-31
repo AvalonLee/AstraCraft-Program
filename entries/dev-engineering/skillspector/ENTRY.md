@@ -15,14 +15,14 @@ homepage: https://docs.nvidia.com/skills/scanning-agent-skills
 repo: https://github.com/NVIDIA/SkillSpector
 tier: standard
 metrics:
-  stars: 29907
-  pushed_at: "2026-12-16T23:55:16Z"
-  checked_at: "2026-12-17"
+  stars: 31337
+  pushed_at: "2026-12-31T05:20:12Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [guard-skills, open-code-review]
 aliases: [SkillSpector, skillspector, SkillSpector MCP]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "数据外发：LLM 分析默认开启，会把可分析的文件内容（含 DSSE 载荷与可读签名元数据）发给 `SKILLSPECTOR_PROVIDER` 指定的端点；要纯本地用 `--no-llm`（仅静态分析）。即便 `--no-llm`，SC4 供应链检查仍默认把依赖包名与版本发往 OSV.dev 查 CVE（不发文件内容），可用 `SKILLSPECTOR_OSV_DB_PATH` 走本地快照。定位边界：静态 + 可选 LLM 语义，高召回、中等精度，会有误报（用 baseline / fingerprint 抑制）；它不执行被扫描技能，自身也不是沙箱、不隔离你最终安装的技能；不解析图片文字、不查加密或编译内容，非英文内容可能漏报；不验证签名 / 证书链 / 透明日志 / 签名者身份。MCP server：`skillspector mcp` 需 `skillspector[mcp]`；HTTP 传输**无认证**，只允许绑回环（127.0.0.1 / ::1），HTTP 下自动拒绝本地路径与 file:// URL，远端访问须自加认证反向代理；stdio 传输存在上游已知 initialize 挂起 issue #199。环境：Python 3.12 / 3.13（yara-python 4.5.4 无 3.14 / 3.15 预编译 wheel，需本地 C 工具链编译）；Windows WDAC 环境可能拦截未签名 `.pyd`（ormsgpack / yara-python），改用 WSL、Docker 或申请白名单。上游研究口径（31,132 个技能子集里 26.1% 有漏洞、5.2% 疑似恶意）为论文结论，未独立复现。2026-03-21 创建，持续活跃。"
 ---
 

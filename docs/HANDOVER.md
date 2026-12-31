@@ -4,7 +4,7 @@
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **165 个条目**，数据版本 `261231a`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **165 个条目**，数据版本 `261231c`。
 
 ## 2. 仓库结构速览
 
@@ -44,13 +44,14 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 4. **零路径差异的 PR 会永久卡死**：index-check 系列必需检查按路径触发，纯历史归位类 PR 不触发就一直停在 expected。对策：在 `.github/workflows/index-check.yml` 加一行注释作为触发锚点（PR #61 是现成例子）。
 5. 并行的收录/刷新 PR 会在 `data-version.json` / `docs/CHANGELOG.md` / `README.md`（entries 徽标）三处冲突，后合并方负责把版本号与条目计数归位。
 
-## 5. 定期任务：上游指标刷新（约每月一次）
+## 5. 定期任务：上游指标刷新（每周一自动 + 本地手动）
 
-- **取数**：`gh api repos/<owner>/<repo>` 逐仓取 stars / pushed_at / archived / license，全量落盘再应用。每周一 `upstream-refresh.yml` 也会自动跑 `verify_upstreams.py --refresh` 并把快照上传为 artifact，可直接下载对比。**本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries`——脚本读的是 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 150 条 × 3 请求必然卡死在限流重试（2026-10-29 踩过）。
-- **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；**正文不用动**——正文星数已于 2026-10-28 全部退役，详情页「上游状态」行由快照自动渲染。
+- **GitHub 自动闭环（2026-12-31 升级）**：`upstream-refresh.yml` 每周一 `06:30 UTC`（北京时间 14:30）或手动 `workflow_dispatch` 自动跑快照 → `sync_upstream_metrics.py` 回写全部 `ENTRY.md` 的 `metrics`（归档自动降 `watch` 并补说明；404 标 `E_REPO_NOT_FOUND` 待人工下架，不自动删）→ 重建 `INDEX.md` / `site/data/skills.json` → 递增 `data-version.json` → 用 `peter-evans/create-pull-request@v7` 向 `dev` 创建/更新固定分支 PR（`chore/auto-upstream-refresh`），并用 `workflow_dispatch` 触发必需检查（兼容默认 `GITHUB_TOKEN` 不触发 `pull_request` 事件的限制；也可配置 Secret `UPSTREAM_REFRESH_TOKEN` PAT）。PR 合入 `dev` 后仍需按 §4 发 `dev` → `main` 才上线 Pages。注意 GitHub 定时工作流只读默认分支 `main` 上的 workflow 文件。
+- **本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries` → `python scripts/sync_upstream_metrics.py --report /tmp/upstream-report.md` → `gen_index.py` + `gen_site.py`。脚本读 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 165 条 × 3 请求会被限流卡死（2026-10-29 踩过）；代理环境下 REST 串行刷新较慢，也可 GraphQL 批量取数后经 `build_snapshot` 生成。瞬时非 404 失败现在会保留上次指标，不再写成 `stars: 0`。
+- **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；详情页「上游状态」行与 `skills.json` 的 `stars` 读快照，`INDEX.md` Star 榜读 `metrics`，`sync_upstream_metrics.py` 保证两边同源。
 - **许可证判读**：一切以上游 **LICENSE 文件原文**为准（README 徽章可能过时）；GitHub API 返回 `NOASSERTION` = 有 LICENSE 但机器读不出（去人工复核清单登记），`UNKNOWN` 才是真没有。
 - **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。
-- **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（YYMMDD+字母，同日多次刷新递增字母）。
+- **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（`sync_upstream_metrics.py` 在有变更时自动递增 YYMMDD+字母后缀，同日连刷递增字母）。
 
 ## 6. 最近发生了什么（2026-10 → 2026-12）
 
@@ -78,7 +79,7 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | gh-pages / 线上站 | ✅ 已核对（2026-12-31 第二次发版：`gh-pages 335d003` / 165 条 / `261231a`；线上 `data/skills.json` 与 2 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
 | `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #130：`origin/main` fe9d3ba 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
-当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
+当前无阻塞未了项；周一 `upstream-refresh.yml` 会自动向 `dev` 提交/更新上游刷新 PR（需合并进 `dev` 并按需发版到 `main` 后，线上指标才会更新；本次 `261231c` 改动若尚未合入 `main` 亦按 §4 发版）。
 
 ## 8. 文档地图
 

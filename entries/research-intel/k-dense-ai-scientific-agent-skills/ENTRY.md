@@ -14,11 +14,16 @@ license: MIT
 homepage: https://github.com/K-Dense-AI/scientific-agent-skills
 repo: https://github.com/K-Dense-AI/scientific-agent-skills
 tier: standard
+metrics:
+  stars: 62286
+  pushed_at: "2026-12-28T09:16:40Z"
+  checked_at: "2026-12-31"
+  archived: false
 related: []
 aliases: []
 risk_notes: "本条目只提供导航；安装会下载并运行第三方代码，执行前应复核上游 README、依赖、权限与许可证全文。"
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # 科学研究 Agent Skills（Scientific Agent Skills）

@@ -14,11 +14,16 @@ license: MIT
 homepage: https://github.com/wshobson/agents
 repo: https://github.com/wshobson/agents
 tier: standard
+metrics:
+  stars: 44304
+  pushed_at: "2026-12-28T01:06:30Z"
+  checked_at: "2026-12-31"
+  archived: false
 related: []
 aliases: []
 risk_notes: "本条目只提供导航；安装会下载并运行第三方代码，执行前应复核上游 README、依赖、权限与许可证全文。"
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # 工程 Agent 与插件集合（Engineering Agents and Plugins）

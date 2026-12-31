@@ -10,25 +10,25 @@ mode: read
 tags: [writing, social-media, short-video, image-generation, agent-skills, claude-code, skill-collection, cn-localization]
 languages: [python, markdown]
 doc_languages: [zh, en]
-license: UNKNOWN
+license: MIT
 homepage: https://github.com/alchaincyf/huashu-skills
 repo: https://github.com/alchaincyf/huashu-skills
 tier: standard
 metrics:
-  stars: 2427
-  pushed_at: "2026-12-08T03:57:24Z"
-  checked_at: "2026-12-13"
+  stars: 2503
+  pushed_at: "2026-12-28T23:46:02Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [huashu-design, shuohao-skills]
 aliases: [花叔技能, 花叔 Skills 总目录, huashu]
-risk_notes: 仓库未提供 LICENSE 文件，协议不明，商用前需与作者确认；内置 22 个 skill 需克隆后复制子目录安装；huashu-design 有独立仓库完整版与内置轻量版同名冲突，两者不能装进同一目录；部分 skill 依赖豆包/Codex 环境内置 image_gen 或外部 AI 服务，费用与可用性随平台变化。
+risk_notes: "本总目录仓库已补充 MIT LICENSE（2026-12-31 核对原文），可自由使用与分发；16 个旗舰等独立子仓库各自协议仍需以各仓库 LICENSE 为准；内置 22 个 skill 需克隆后复制子目录安装；huashu-design 有独立仓库完整版与内置轻量版同名冲突，两者不能装进同一目录；部分 skill 依赖豆包/Codex 环境内置 image_gen 或外部 AI 服务，费用与可用性随平台变化。"
 added_at: "2026-08-29"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # 花叔开源 Skills 总目录
 
-> 花叔（alchaincyf）全部开源 Agent Skills 的总目录，52 个标准 `SKILL.md` 技能分三层收录。上游：[alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) · 许可证：未标注（UNKNOWN）
+> 花叔（alchaincyf）全部开源 Agent Skills 的总目录，52 个标准 `SKILL.md` 技能分三层收录。上游：[alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) · 许可证：MIT（独立子仓库以各自 LICENSE 为准）
 
 ## 这是什么
 
@@ -73,7 +73,7 @@ cp -r /tmp/huashu-skills/huashu-slides ~/.claude/skills/
 
 ## 注意事项
 
-- **协议不明**：仓库未附 LICENSE 文件，frontmatter 标注 `UNKNOWN`；个人使用一般无碍，商用或再分发前建议向作者确认授权。
+- **许可证 MIT**：总目录仓库已附 MIT LICENSE（原 UNKNOWN 已更正）；其中收录的独立子仓库（如 `huashu-design` 等）协议以各子仓库 LICENSE 为准，商用前注意逐个核对。
 - **同名冲突**：`huashu-design` 独立仓库（完整设计系统）与本仓库内置版（轻量设计哲学顾问）目录名相同，不能同时装在 `~/.claude/skills/huashu-design/`。
 - **平台依赖**：部分 skill（如 `huashu-icon-set`、`huashu-slide-doubao`）依赖豆包/Codex 环境内置的 image_gen，部分需调用外部 AI 服务，可能产生费用。
 - **非 Skill 仓库**：上游生态里 `huashu-doubao-search` 是 MCP server、`fanbox` 是桌面 App、橙皮书系列是电子书，按上游说明区分，不要装进 skills 目录。

@@ -15,15 +15,15 @@ homepage: https://gpt-image2.canghe.ai
 repo: https://github.com/freestylefly/awesome-gpt-image-2
 tier: standard
 metrics:
-  stars: 36639
-  pushed_at: "2026-12-07T03:32:05Z"
-  checked_at: "2026-12-13"
+  stars: 37051
+  pushed_at: "2026-12-17T00:26:42Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: [gpt-image2, prompt-as-code, gpt-image-2]
 risk_notes: MIT 可商用；本质是 Markdown 提示词/模板库（clone 即"安装"，无需构建）；自带的 GPT-Image2 Style Library Agent Skill 可直接装入 Claude Code / Cursor。案例与模板持续更新，生产生图依赖外部 GPT-Image-2 API（按量计费）。
 added_at: "2026-08-26"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # GPT-Image2 工业级提示词引擎与模板库

@@ -77,7 +77,17 @@
     "tier": {
       "type": "string",
       "enum": ["core", "standard", "watch"],
-      "description": "core=主推（有实测或公认优质） standard=常规 watch=观察期"
+      "description": "core=主推（有实测或公认优质） standard=常规 watch=观察期；仅对 scope=main 的主库展示生效"
+    },
+    "scope": {
+      "type": "string",
+      "enum": ["main", "ecosystem"],
+      "description": "main=主库 AI/Agent 精选（默认，不写即 main） ecosystem=周边好物副清单（不进 skills.json 与推荐器）"
+    },
+    "ecosystem_group": {
+      "type": "string",
+      "enum": ["desktop-system", "dev-tools", "frontend-ui", "general-resources"],
+      "description": "副清单子类分组：仅当 scope=ecosystem 时必填；scope=main 时不得填写"
     },
     "featured": {
       "type": "boolean",

@@ -31,3 +31,53 @@ def test_extract_section_code_skips_fence_language() -> None:
     body = "## 怎么接入\n\n```bash\necho ok\n```\n\n## 怎么用\n"
     assert extract_section_code(body, ("## 怎么接入",)) == "echo ok"
     assert extract_section_code(body, ("## 怎么部署运行",)) == ""
+
+
+def _fake_entry(meta: dict):
+    from scripts._common import Entry
+
+    return Entry(path=REPO_ROOT / "entries" / "agent-infra" / str(meta.get("id", "fake-item")), meta=meta)
+
+
+def test_main_unknown_license_must_be_watch() -> None:
+    from scripts._common import Reporter
+    from scripts.validate import check_scope_rules
+
+    rep = Reporter("t")
+    check_scope_rules(_fake_entry({"id": "a", "tier": "standard", "license": "UNKNOWN"}), rep)
+    assert rep.errors
+
+    ok = Reporter("t")
+    check_scope_rules(_fake_entry({"id": "b", "tier": "watch", "license": "UNKNOWN"}), ok)
+    assert ok.errors == []
+
+
+def test_ecosystem_group_required_only_for_ecosystem_scope() -> None:
+    from scripts._common import Reporter
+    from scripts.validate import check_scope_rules
+
+    missing = Reporter("t")
+    check_scope_rules(_fake_entry({"id": "a", "tier": "standard", "scope": "ecosystem"}), missing)
+    assert missing.errors
+
+    stray = Reporter("t")
+    check_scope_rules(
+        _fake_entry({"id": "b", "tier": "standard", "ecosystem_group": "dev-tools"}), stray
+    )
+    assert stray.errors
+
+    valid = Reporter("t")
+    check_scope_rules(
+        _fake_entry({"id": "c", "tier": "standard", "scope": "ecosystem", "ecosystem_group": "dev-tools"}),
+        valid,
+    )
+    assert valid.errors == []
+
+
+def test_related_must_reference_real_entry_ids() -> None:
+    from scripts._common import Reporter
+    from scripts.validate import check_related
+
+    rep = Reporter("t")
+    check_related(_fake_entry({"id": "a", "related": ["b", "mcp", "a"]}), {"a", "b"}, rep)
+    assert len(rep.errors) == 2  # "mcp" 标签词与自指 "a" 被拒，"b" 放行

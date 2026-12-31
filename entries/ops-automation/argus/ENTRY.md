@@ -14,6 +14,8 @@ license: AGPL-3.0
 homepage: https://argustask.com
 repo: https://github.com/Ray-lea/Argus
 tier: standard
+scope: ecosystem
+ecosystem_group: desktop-system
 metrics:
   stars: 46295
   pushed_at: "2026-12-31T15:23:42Z"
@@ -22,7 +24,7 @@ metrics:
 related: [xiaotang-daozai, arke]
 aliases: [Argus, argustask, Ray-lea-Argus]
 added_at: "2026-12-22"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 risk_notes: "许可：AGPL-3.0-or-later（GitHub API 返回 AGPL-3.0；README 与 LICENSE 声明或更高版本），个人与内部使用无额外义务，修改后对外提供网络服务须开放修改版源码。平台：Windows 10 22H2（19045）及以上 / Windows 11，x64 与 ARM64，需支持 DirectX 11 的显卡与驱动。权限分层：常规权限即可查看全部进程；特权服务、管理员运行与 AI 访问按需开启。CPU 温度与功耗依赖可选内核传感器（官方 PawnIO 签名驱动），开启会安装驱动并扩大系统面，不需要时保持关闭。AI 访问（本机 MCP）默认关闭，开启后本机 AI 客户端可只读查询进程、性能、历史、服务与启动项——注意模型会把查询结果带出本机。破坏性操作（结束进程 / 服务、禁用启动项、调整优先级）可能影响系统稳定，操作前确认。隐私：README 声明无使用遥测、广告追踪与自动崩溃上报，设置、历史（默认保留 30 天）与诊断日志留本机；自动更新、驱动下载与外部服务按隐私策略联网。数据：性能对比（页面切换 28–52 ms、冷启动 739 ms 等）为上游自测，硬件与系统版本不同结果会变。版本：2026-10-12 创建，当前 v0.9.2（2026-12-21），迭代快。"
 ---
 

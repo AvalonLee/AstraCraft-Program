@@ -15,6 +15,8 @@ homepage: https://gsap.com
 repo: https://github.com/greensock/GSAP
 docs_url: https://gsap.com/docs/v3/
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 33491
   pushed_at: "2026-11-04T00:56:41Z"
@@ -24,7 +26,7 @@ related: [remotion-skills]
 aliases: [GreenSock Animation Platform, GreenSock]
 risk_notes: 评级由 core 下调为 standard：核心评级要求「协议清晰可商用（非 UNKNOWN）」，而上游无根 LICENSE 文件、机器无法识别协议（GitHub 报 UNKNOWN）。package.json 标注 Standard 'no charge' license（https://gsap.com/standard-license），属自定义非 OSI 协议；使用或商用前需复核许可全文。安装会引入第三方运行时代码；官方文档以英文为主。
 added_at: "2026-09-05"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # GSAP 动画平台

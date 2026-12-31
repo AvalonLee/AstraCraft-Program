@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一个装给 AI 代码客户端（Claude Code、Codex、Cursor、OpenCode、Cline、Kiro 等）的**安全技能路由包**（★43.7k）：当 Agent 遇到 APK、原生二进制、前端 JS 加密、CTF 题目或渗透测试目标时，按 44 条路由规则（R0–R45）把它导向正确的方法论、检查本机可用工具并执行可复现的工作流，而不是瞎猜命令。核心是一份结构化路由配置（PRIMARY 阶梯 + 全量矩阵），经 175 例回归基准与 Windows / Ubuntu 跨平台 CI 验证，与可选的客户端适配器分离；工具、MCP 与脚本按需自举，执行过程中的时间线、证据链（Evidence→Finding→Path）沉淀为经验库与现场日志供后续任务复用。
+一个装给 AI 代码客户端（Claude Code、Codex、Cursor、OpenCode、Cline、Kiro 等）的**安全技能路由包**：当 Agent 遇到 APK、原生二进制、前端 JS 加密、CTF 题目或渗透测试目标时，按 44 条路由规则（R0–R45）把它导向正确的方法论、检查本机可用工具并执行可复现的工作流，而不是瞎猜命令。核心是一份结构化路由配置（PRIMARY 阶梯 + 全量矩阵），经 175 例回归基准与 Windows / Ubuntu 跨平台 CI 验证，与可选的客户端适配器分离；工具、MCP 与脚本按需自举，执行过程中的时间线、证据链（Evidence→Finding→Path）沉淀为经验库与现场日志供后续任务复用。
 
 ## 怎么安装
 

@@ -33,7 +33,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-PentAGI（★32.7k，VXControl 出品）是开源自托管的多 Agent 自主渗透测试系统：用自然语言描述目标与意图，一组分工明确的 Agent（含研究 / 开发 / 基础设施委托）自动规划并执行测试步骤，在隔离 Docker 沙箱内调用 nmap、Metasploit、sqlmap 等 20+ 专业工具，结果与成功路径存入 PostgreSQL + pgvector 供后续复用，可选 Graphiti / Neo4j 知识图谱跟踪主机、服务与发现，Grafana / Prometheus 监控执行，最终产出带利用指引的漏洞报告。模型层开放：10+ 云供应商（OpenAI / Anthropic / Gemini / Bedrock / DeepSeek / GLM / Kimi / Qwen 等）或经 Ollama / vLLM 用本地模型，另有 REST + GraphQL API 供自动化集成。注意当前定位是自主 / 辅助渗透测试平台，不是预定义攻击链的 BAS / 对手模拟产品。
+PentAGI（VXControl 出品）是开源自托管的多 Agent 自主渗透测试系统：用自然语言描述目标与意图，一组分工明确的 Agent（含研究 / 开发 / 基础设施委托）自动规划并执行测试步骤，在隔离 Docker 沙箱内调用 nmap、Metasploit、sqlmap 等 20+ 专业工具，结果与成功路径存入 PostgreSQL + pgvector 供后续复用，可选 Graphiti / Neo4j 知识图谱跟踪主机、服务与发现，Grafana / Prometheus 监控执行，最终产出带利用指引的漏洞报告。模型层开放：10+ 云供应商（OpenAI / Anthropic / Gemini / Bedrock / DeepSeek / GLM / Kimi / Qwen 等）或经 Ollama / vLLM 用本地模型，另有 REST + GraphQL API 供自动化集成。注意当前定位是自主 / 辅助渗透测试平台，不是预定义攻击链的 BAS / 对手模拟产品。
 
 ## 怎么部署运行
 

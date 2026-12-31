@@ -15,6 +15,8 @@ homepage: https://heroui.com
 repo: https://github.com/heroui-inc/heroui
 docs_url: https://heroui.com/docs
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 31509
   pushed_at: "2026-12-31T15:20:49Z"
@@ -24,7 +26,7 @@ aliases: ["NextUI", "HeroUI"]
 related: [shadcn-ui, boardui]
 risk_notes: "硬约束 React 19+ 与 Tailwind CSS v4，Tailwind v3 / React 18 项目须先整体升级；v2 到 v3 破坏性变更大（移除 HeroUIProvider、部分 hooks 改名或废弃、集合项改用 id+textValue、Autocomplete 并入 ComboBox），官方明确 v2/v3 不可共存；npm 上残留 alpha/rc 标签易误装，应显式锁 ^3.2；旧资料仍以 NextUI 命名易踩错版本；CLI、MCP 与 heroui-native 分属独立仓库与包，版本不联动。"
 added_at: "2026-11-06"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # HeroUI React 组件库
@@ -33,7 +35,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一个「开箱即用」型的现代 React 组件库（★31.1k，248 位贡献者）：89 个组件，无障碍底层用 React Aria，样式是 Tailwind CSS v4 的纯 CSS（无 CSS-in-JS 运行时、v3 起不再需要 `<Provider>` 包裹），API 采用复合组件写法（`Card.Header`、`Select.Item`）。与 shadcn/ui 的「复制粘贴再改」不同，HeroUI 走 **npm 依赖**路线，靠 CLI 做装包、脚手架、升级与健康检查。发布节奏稳定（近一年 100+ 版本，最新稳定 v3.2.7），另有 React Native 版 `heroui-native`（独立仓库）。
+一个「开箱即用」型的现代 React 组件库：89 个组件，无障碍底层用 React Aria，样式是 Tailwind CSS v4 的纯 CSS（无 CSS-in-JS 运行时、v3 起不再需要 `<Provider>` 包裹），API 采用复合组件写法（`Card.Header`、`Select.Item`）。与 shadcn/ui 的「复制粘贴再改」不同，HeroUI 走 **npm 依赖**路线，靠 CLI 做装包、脚手架、升级与健康检查。发布节奏稳定（近一年 100+ 版本，最新稳定 v3.2.7），另有 React Native 版 `heroui-native`（独立仓库）。
 
 ## 怎么安装
 

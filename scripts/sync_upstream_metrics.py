@@ -359,6 +359,9 @@ def main(argv: list[str] | None = None) -> int:
     snap_entries: dict[str, dict] = snapshot.get("entries") or {}
     changed = 0
     for entry in discover_entries():
+        if entry.scope != "main":
+            # 副清单（scope=ecosystem）的星数与详情页直接读快照，不重写 ENTRY.md 的 metrics
+            continue
         item = snap_entries.get(entry.id)
         if not item:
             continue
@@ -376,17 +379,26 @@ def main(argv: list[str] | None = None) -> int:
     valid_ids = {e.id for e in discover_entries()}
     recomputed["entries"] = {k: v for k, v in recomputed["entries"].items() if k in valid_ids}
 
+    all_discovered = discover_entries()
+    main_count = sum(1 for e in all_discovered if e.scope == "main")
+    eco_count = len(all_discovered) - main_count
     version_changed = False
     if args.data_version.exists():
         version_data = json.loads(args.data_version.read_text(encoding="utf-8"))
-        if not args.no_bump_version and not args.check and changed > 0:
-            version_data = bump_data_version(version_data, args.checked_date, len(valid_ids))
-            version_changed = True
-            args.data_version.write_text(
-                json.dumps(version_data, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
-                newline="\n",
-            )
+        should_bump = not args.no_bump_version and not args.check and changed > 0
+        counts_changed = version_data.get("main_count") != main_count or version_data.get("ecosystem_count") != eco_count
+        if should_bump or (counts_changed and not args.check):
+            if should_bump:
+                version_data = bump_data_version(version_data, args.checked_date, len(valid_ids))
+                version_changed = True
+            version_data["main_count"] = main_count
+            version_data["ecosystem_count"] = eco_count
+            if not args.check:
+                args.data_version.write_text(
+                    json.dumps(version_data, ensure_ascii=False, indent=2) + "\n",
+                    encoding="utf-8",
+                    newline="\n",
+                )
 
     if not args.check:
         args.snapshot.write_text(

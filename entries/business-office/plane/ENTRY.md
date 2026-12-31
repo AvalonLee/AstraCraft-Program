@@ -3,7 +3,7 @@ record_type: entry-record
 id: plane
 name_zh: "Plane 开源项目管理平台"
 name_en: "Plane"
-summary_zh: "开源的 Jira / Linear / ClickUp 替代品（★61k+）：工作项、周期（Sprint）、模块、看板与甘特图、项目文档与收件箱分诊一体，API 与 Webhook 齐全；自托管提供 Docker Compose 与 Kubernetes 两种部署并带实例管理面板（God Mode），另有云服务版。Django + Next.js 构建。"
+summary_zh: "开源的 Jira / Linear / ClickUp 替代品：工作项、周期（Sprint）、模块、看板与甘特图、项目文档与收件箱分诊一体，API 与 Webhook 齐全；自托管提供 Docker Compose 与 Kubernetes 两种部署并带实例管理面板（God Mode），另有云服务版。Django + Next.js 构建。"
 summary_en: "An open-source Jira/Linear alternative for project management: work items, cycles, modules, kanban boards, gantt charts, docs and inbox triage; self-host via Docker Compose or Kubernetes."
 category: business-office
 mode: deploy
@@ -15,16 +15,18 @@ homepage: https://plane.so
 repo: https://github.com/makeplane/plane
 docs_url: https://developers.plane.so/
 tier: standard
+scope: ecosystem
+ecosystem_group: dev-tools
 metrics:
   stars: 64884
   pushed_at: "2026-12-31T08:39:38Z"
   checked_at: "2026-12-31"
   archived: false
-related: [office, self-hosted]
+related: []
 aliases: ["Plane Labs", "makeplane"]
 risk_notes: "AGPL-3.0：对 Plane 做修改后以网络服务对外提供，需按协议开源修改版本；品牌与商标使用受上游政策约束；自托管版默认面向可信网络设计，暴露公网前先做访问控制与加固。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Plane 开源项目管理平台
@@ -33,7 +35,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-Plane 是开源（AGPL-3.0）的现代项目管理平台（★61k+）：以工作项（Work Items）为中心，配富文本编辑器与子属性引用；周期（Cycles）跑 Sprint、模块（Modules）按功能切分、视图（Views）自定义筛选、甘特图与看板可视化进度；项目文档（Pages）协作、收件箱（Inbox）分诊缺陷与反馈。提供完整 API 与 Webhook，方便接入自动化。
+Plane 是开源（AGPL-3.0）的现代项目管理平台：以工作项（Work Items）为中心，配富文本编辑器与子属性引用；周期（Cycles）跑 Sprint、模块（Modules）按功能切分、视图（Views）自定义筛选、甘特图与看板可视化进度；项目文档（Pages）协作、收件箱（Inbox）分诊缺陷与反馈。提供完整 API 与 Webhook，方便接入自动化。
 
 技术栈 Django + Next.js + PostgreSQL/Redis；交付形态三种：Plane Cloud（免运维）、自托管 Docker Compose、自托管 Kubernetes，自托管附带实例管理面板 God Mode（统一配置 SMTP、认证方式等）。
 

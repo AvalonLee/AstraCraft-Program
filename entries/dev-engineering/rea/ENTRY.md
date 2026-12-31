@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-REA（Reverse Engineer Anything，★404k）把逆向工程的工具面统一成一个 MCP server + CLI：Agent 通过 MCP 检查目标、追踪相关代码，返回的结论**附带证据与局限**，Agent 再据此追问、解释行为或实现并验证一个自己的版本。分析覆盖 30+ 类目标——原生二进制（伪代码 / 汇编 / 符号 / 调用引用）、桌面安装、JS/Electron 应用、网站与抓包（HAR/SAZ/pcap）、.NET 程序集、Android APK 与设备（ADB）、固件、Go/Rust/IL2CPP/Godot/PyInstaller 产物、GPU 代码对象（CUDA/HIP/PTX）、模型文件（GGUF/safetensors）、EVM 字节码、SQLite、崩溃转储等。分析在本地运行；JS/Electron 与 .NET 静态分析无需原生分析引擎，原生深度分析可接 Ghidra / IDA / Hopper / Kuna。还支持把录制的 Web 会话导出为可跑任务的 RL 环境做训练评测。
+REA（Reverse Engineer Anything）把逆向工程的工具面统一成一个 MCP server + CLI：Agent 通过 MCP 检查目标、追踪相关代码，返回的结论**附带证据与局限**，Agent 再据此追问、解释行为或实现并验证一个自己的版本。分析覆盖 30+ 类目标——原生二进制（伪代码 / 汇编 / 符号 / 调用引用）、桌面安装、JS/Electron 应用、网站与抓包（HAR/SAZ/pcap）、.NET 程序集、Android APK 与设备（ADB）、固件、Go/Rust/IL2CPP/Godot/PyInstaller 产物、GPU 代码对象（CUDA/HIP/PTX）、模型文件（GGUF/safetensors）、EVM 字节码、SQLite、崩溃转储等。分析在本地运行；JS/Electron 与 .NET 静态分析无需原生分析引擎，原生深度分析可接 Ghidra / IDA / Hopper / Kuna。还支持把录制的 Web 会话导出为可跑任务的 RL 环境做训练评测。
 
 ## 怎么接入
 

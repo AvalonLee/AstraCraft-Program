@@ -14,6 +14,8 @@ license: Apache-2.0
 homepage: https://knight-l.github.io/sc-datav/
 repo: https://github.com/knight-L/sc-datav
 tier: watch
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 2645
   pushed_at: "2026-03-13T09:06:47Z"
@@ -22,7 +24,7 @@ metrics:
 aliases: [sc-datav, SCDataV]
 risk_notes: "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；内置地理数据只有四川省（sc.json / sc_outline.json 与轮廓贴图），换省市要替换 GeoJSON、轮廓与贴图，不是改标题即可，轮廓贴图可用配套 sat-hunter 工具生成；上游最后推送 2026-03（约 8 个月无更新，未归档），依赖用 React 19.1 / Three 0.181 / Vite Rolldown 版，自行升级需回归；大屏图表与数值为演示数据，接真实数据要改数据源与刷新逻辑；3D 地图 + 多 ECharts 实例对低端设备有压力；省份地理数据可能有来源与商用授权要求。"
 added_at: "2026-11-16"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # sc-datav 3D 地图可视化大屏

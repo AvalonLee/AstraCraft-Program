@@ -15,6 +15,8 @@ homepage: https://github.com/Koimsurai/Arke
 repo: https://github.com/Koimsurai/Arke
 docs_url: https://github.com/Koimsurai/Arke/blob/main/docs/README.md
 tier: standard
+scope: ecosystem
+ecosystem_group: desktop-system
 metrics:
   stars: 33606
   pushed_at: "2026-12-31T04:33:49Z"
@@ -23,7 +25,7 @@ metrics:
 related: [argus, xiaotang-daozai, toolknit-desktop]
 aliases: [Arke, Koimsurai-Arke, arke-file-manager]
 added_at: "2026-12-22"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 risk_notes: "许可：AGPL-3.0；个人与公司内部使用无额外义务，分发修改版或修改后对外提供网络服务须开源（README FAQ 明确说明）。下载渠道（重要）：官方仅 GitHub Releases、Koimsurai 的 Scoop bucket 与 SourceForge 镜像；README 点名 `arke-explorer.com` 与 `github.com/arke-file-explorer` 传播恶意软件，第三方下载站文件与官方不一致。签名：Windows exe 未做商业代码签名，SmartScreen / 杀毒软件可能对新版本告警或拦截（部分杀软会直到放行才允许新版本，Arke 检测更新失败会回滚旧版）；每次发布附 SHA-256 与 VirusTotal 扫描，可用 `gh attestation verify arke-<version>.exe -R Koimsurai/Arke` 校验构建来源。系统改动可逆：仅在你要求时写入注册表 / 文件（安装器、可选搜索服务、可选「Open folders in Arke」设置），均可在设置 › 关于与更新 › Remove Arke from this PC 撤销；不主动请求管理员权限。平台：Windows 10 / 11（x64 与 ARM64）；Linux 仅为 release candidate 预览（X11 / Wayland，x86_64 / ARM64，安装到主目录免 root，`curl | sh`），macOS 尚无日期；约 1.0 前不接受外部 PR、不内置插件、不做默认浏览器或读写对话框注入。隐私：无遥测，仅检查 GitHub 新版本（可关）、下载更新与访问你打开的网络位置。数据：性能对比为上游同机 README 自测，受杀毒软件与硬件影响。版本：2026-11-08 创建，当前 v0.14.1（2026-12-20）。"
 ---
 

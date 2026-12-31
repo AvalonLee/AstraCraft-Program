@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一个开源的**企业级一站式 Agent 平台**（★12.1k、fork 1.99k，2023 年起持续维护，作者为数据元素）：给目标即可跑的**任务模式**通用 Agent，主 Agent 动态拆任务清单、子 Agent 并行做调研，遇到只有你知道的关键信息会停下等人（Human in the loop），交付报告 / PPT / Excel / Word 且结论带可点开原文的引用角标；内置 PPT、Excel、Word 三个技能包，也能从本地或 GitHub 导入团队自己的技能。工作流编排不区分 chatflow 与 workflow，支持**画圈成环、并行、批量**与流程中途等人确认。知识空间按多级文件夹与标签组织，权限细到单个文件（RBAC 管功能菜单、ReBAC 管空间/文件夹/文件），检索时会再校验权限；另有频道订阅（公众号与网站自动聚合）、统一模型管理、评测、数据集与 SFT 微调，以及基于五年数据沉淀的高精度文档解析（印刷体 / 手写体 / 生僻字 / 表格 / 版式 / 印章，可免费私有化）。企业侧提供部门与配额、操作审批、审计、API Key 权限边界、信创适配（MySQL 与达梦 DM8）。桌面客户端基于 DeepSeek Harness（DSH）开发，与平台协同，另有开源的 [bisheng-desktop](https://github.com/dataelement/bisheng-desktop) 可改造。
+一个开源的**企业级一站式 Agent 平台**（2023 年起持续维护，作者为数据元素）：给目标即可跑的**任务模式**通用 Agent，主 Agent 动态拆任务清单、子 Agent 并行做调研，遇到只有你知道的关键信息会停下等人（Human in the loop），交付报告 / PPT / Excel / Word 且结论带可点开原文的引用角标；内置 PPT、Excel、Word 三个技能包，也能从本地或 GitHub 导入团队自己的技能。工作流编排不区分 chatflow 与 workflow，支持**画圈成环、并行、批量**与流程中途等人确认。知识空间按多级文件夹与标签组织，权限细到单个文件（RBAC 管功能菜单、ReBAC 管空间/文件夹/文件），检索时会再校验权限；另有频道订阅（公众号与网站自动聚合）、统一模型管理、评测、数据集与 SFT 微调，以及基于五年数据沉淀的高精度文档解析（印刷体 / 手写体 / 生僻字 / 表格 / 版式 / 印章，可免费私有化）。企业侧提供部门与配额、操作审批、审计、API Key 权限边界、信创适配（MySQL 与达梦 DM8）。桌面客户端基于 DeepSeek Harness（DSH）开发，与平台协同，另有开源的 [bisheng-desktop](https://github.com/dataelement/bisheng-desktop) 可改造。
 
 ## 怎么部署运行
 

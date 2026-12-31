@@ -4,6 +4,7 @@
   "use strict";
 
   var DATA_URL = "data/skills.json";
+  var ECO_DATA_URL = "data/ecosystem.json";
   var GROUPS = ["category", "mode", "tag", "tier", "license"];
   var MODE_ORDER = ["install", "connect", "deploy", "read"];
   var TAG_LIMIT = 20;     // 标签折叠态兜底上限：有效标签过多时仍只显示前 N 个
@@ -396,7 +397,102 @@
     if (state.q) $("search-input").value = state.q;
   }
 
+  // ---- 周边好物副清单：独立于主库 skills.json，不进推荐器，不显示 tier ----
+  var ecoState = { items: [], groups: [], group: "", q: "" };
+
+  function formatStars(n) {
+    if (typeof n !== "number") return "";
+    return n >= 1000 ? (n / 1000).toFixed(1) + "k★" : n + "★";
+  }
+
+  function ecoCardHtml(s) {
+    var meta = [];
+    meta.push('<span class="tier-badge tier-standard">' + esc(s.group_label) + "</span>");
+    if (s.stars != null) meta.push('<span class="card-tag">' + esc(formatStars(s.stars)) + "</span>");
+    if (s.archived) meta.push('<span class="verify-badge verify-blocked">已归档</span>');
+    var lbKey = s.license_bucket || licenseBucket(s);
+    var lb = BUCKET_META[lbKey];
+    if (lb) meta.push('<span class="lic-badge lic-' + lbKey + '">' + esc(lb.label) + "</span>");
+
+    var actions = '<a class="card-action card-action-primary" href="' + esc(s.detail_url) + '">查看详情</a>';
+    if (s.repo) actions += '<a class="card-action" href="' + esc(s.repo) + '" target="_blank" rel="noopener">查看源</a>';
+    return (
+      '<div class="card">' +
+        '<p class="card-kicker">' + esc(s.group_label) + " · " + esc(s.mode_label) + "</p>" +
+        '<h3 class="card-title"><a href="' + esc(s.detail_url) + '">' + esc(s.name_zh) + "</a></h3>" +
+        (s.summary_zh ? '<p class="card-subtitle">' + esc(s.summary_zh) + "</p>" : "") +
+        (meta.length ? '<div class="card-meta">' + meta.join("") + "</div>" : "") +
+        '<div class="card-actions">' + actions + "</div>" +
+      "</div>"
+    );
+  }
+
+  function renderEco() {
+    var box = $("eco-results");
+    if (!box) return;
+    var chipsBox = $("eco-chips");
+    chipsBox.innerHTML = "";
+    var allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "chip" + (ecoState.group === "" ? " active" : "");
+    allBtn.textContent = "全部子类";
+    allBtn.addEventListener("click", function () { ecoState.group = ""; renderEco(); });
+    chipsBox.appendChild(allBtn);
+    ecoState.groups.forEach(function (g) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip" + (ecoState.group === g.key ? " active" : "");
+      b.textContent = g.label;
+      b.addEventListener("click", function () { ecoState.group = g.key; renderEco(); });
+      chipsBox.appendChild(b);
+    });
+
+    var q = ecoState.q;
+    var list = ecoState.items.filter(function (s) {
+      if (ecoState.group && s.group !== ecoState.group) return false;
+      if (q) {
+        var hay = (s.name_zh + " " + s.name_en + " " + s.summary_zh + " " + s.group_label).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+    $("eco-count").textContent = "周边副清单共 " + ecoState.items.length + " 个条目" +
+      (list.length !== ecoState.items.length ? "（当前筛选出 " + list.length + " 个）" : "") + "；仅作周边参考，不进主库推荐。";
+
+    var html = "";
+    ecoState.groups.forEach(function (g) {
+      if (ecoState.group && ecoState.group !== g.key) return;
+      var sub = list.filter(function (s) { return s.group === g.key; });
+      if (!sub.length) return;
+      html += '<h3 class="section-title" style="font-size:17px;margin:20px 0 12px;">' + esc(g.label) + "（" + sub.length + "）</h3>" +
+        '<div class="card-grid">' + sub.map(ecoCardHtml).join("") + "</div>";
+    });
+    box.innerHTML = html || '<p class="muted" style="padding:8px 2px;">没有匹配的周边条目。</p>';
+  }
+
+  function initEcosystem() {
+    if (!$("eco-results")) return;
+    fetch(ECO_DATA_URL, { cache: "no-cache" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        ecoState.items = data.items || [];
+        ecoState.groups = data.groups || [];
+        $("eco-q").addEventListener("input", function (e) {
+          ecoState.q = e.target.value.trim().toLowerCase();
+          renderEco();
+        });
+        renderEco();
+      })
+      .catch(function (err) {
+        $("eco-count").textContent = "周边好物数据加载失败：" + err.message;
+      });
+  }
+
   function init() {
+    initEcosystem();
     fetch(DATA_URL, { cache: "no-cache" })
       .then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);

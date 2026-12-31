@@ -14,6 +14,8 @@ license: MIT
 homepage: https://bencho.dev
 repo: https://github.com/cabralorenzo/bencho
 tier: watch
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 277
   pushed_at: "2026-12-19T23:17:20Z"
@@ -23,7 +25,7 @@ aliases: ["Bencho", "bencho.dev"]
 related: [shadcn-ui, animate-ui]
 risk_notes: "单人维护、创建约三周、无 release 与版本 tag、无 CI 与测试，升级需手动重拷目录；PR 实际不合并（仓库由 bencho.dev 生成，真源在站点），只能靠 Issue 反馈；免费 46 块属完整 MIT，站点上的 Pro 块另按 Bencho Pro 许可，Bencho 名称与 goat 商标、站点照片不在授权范围；beacon / plop 两个音效重建自第三方素材，依赖 framer-motion、lucide-react 等各自协议。"
 added_at: "2026-11-06"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Bencho 交互动效块与界面音效
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一组**复制目录即用**的 React 交互动效块（★87，新项目）：46 个免费块按悬停、拖拽、滑动、按压、输入、选择六种手势分类，每块是一个 `.tsx` + `.css` + props 说明的独立目录，不依赖 Tailwind，用原生 CSS 变量做明暗配色。附带 24 个**合成音效**：全部写在一个 7.8KB 的 `sounds/sounds.ts` 里（Web Audio 现场合成，零音频文件、零依赖），`play("tick", { volume: 0.8 })` 一行调用。没有 npm 包，走的是「把文件夹拷进你的项目」路线。
+一组**复制目录即用**的 React 交互动效块（新项目）：46 个免费块按悬停、拖拽、滑动、按压、输入、选择六种手势分类，每块是一个 `.tsx` + `.css` + props 说明的独立目录，不依赖 Tailwind，用原生 CSS 变量做明暗配色。附带 24 个**合成音效**：全部写在一个 7.8KB 的 `sounds/sounds.ts` 里（Web Audio 现场合成，零音频文件、零依赖），`play("tick", { volume: 0.8 })` 一行调用。没有 npm 包，走的是「把文件夹拷进你的项目」路线。
 
 ## 怎么安装
 

@@ -14,6 +14,8 @@ license: MIT
 homepage: https://libraries.dev
 repo: https://github.com/Jakubantalik/Libraries.dev
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 5710
   pushed_at: "2026-12-24T16:27:37Z"
@@ -23,7 +25,7 @@ aliases: ["Libraries.dev", "libraries-dev"]
 related: [shadcn-ui, animate-ui, beui]
 risk_notes: "双层许可：代码 MIT，站点下载的 .mfxl 模型文件另按 LICENSE-MODEL（免费仅限开发/原型/非商业，商用发布需订阅），Studio 导出与 Pro 预设按订阅授权；Pro 技能、MCP 与调参后端 api.libraries.dev 在私有仓库、不可自托管，强依赖订阅 token；单人维护（675 次提交全为作者）、已关闭 Issue 为 0、13 个 PR 挂空，协作通道基本不开放；「按等待时长选效果」是作者主观约定而非客观基准；img-fx / metal-fx 走 WebGL，有体积与性能成本；README 部分文档链接已失效。"
 added_at: "2026-11-06"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Libraries.dev AI 界面效果库
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一个面向「AI 产品界面」的 monorepo（★4.6k）：`packages/` 下 7 至 9 个各含单个组件的 React 小包——光束边框 `border-beam`、思考态圆球 `thinking-orbs`、机器人头像 `bot-avatars`、液态模糊 `liquid-gooey`、语音波形 `voice-glow`、金属质感 `metal-fx`、图像特效 `img-fx` 等，除个别需要 `three` 外**零运行时依赖**，已实际发布 10 个 npm 包。配套一份 Agent 技能（`skills/libraries-dev/SKILL.md` + 7 份参数参考）：按用户等待时长（<2 秒 / ≥2 秒 / >3 秒）决定该给哪种反馈效果，再落到具体包与参数。另有 CLI、站点的 Studio 调参后端与 `llms.txt` 入口。
+一个面向「AI 产品界面」的 monorepo：`packages/` 下 7 至 9 个各含单个组件的 React 小包——光束边框 `border-beam`、思考态圆球 `thinking-orbs`、机器人头像 `bot-avatars`、液态模糊 `liquid-gooey`、语音波形 `voice-glow`、金属质感 `metal-fx`、图像特效 `img-fx` 等，除个别需要 `three` 外**零运行时依赖**，已实际发布 10 个 npm 包。配套一份 Agent 技能（`skills/libraries-dev/SKILL.md` + 7 份参数参考）：按用户等待时长（<2 秒 / ≥2 秒 / >3 秒）决定该给哪种反馈效果，再落到具体包与参数。另有 CLI、站点的 Studio 调参后端与 `llms.txt` 入口。
 
 ## 怎么安装
 

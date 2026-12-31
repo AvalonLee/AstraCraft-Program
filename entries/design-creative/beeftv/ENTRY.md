@@ -19,11 +19,11 @@ metrics:
   pushed_at: "2026-12-31T15:35:59Z"
   checked_at: "2026-12-31"
   archived: false
-related: [canvas, video-production]
+related: []
 aliases: ["BeefTV", "beeftv"]
 risk_notes: "自定义「BeefTV Source Available License 1.0」（GitHub 识别为 NOASSERTION，以 LICENSE 原文为准）：个人、学习、研究与组织内部使用（含对客户交付创作成果）免费，对外提供托管 / API 形式的 External Service 需另行取得商务授权；历史 MIT 材料保留 MIT（Part B）。桌面版需从 Releases 下载安装，生成类功能需自备模型 API Key。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # BeefTV AI 原生视频创作工作台
@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-面向 AI 时代的视频创作工作台（★1.9k，中英双语）：核心是一张**自由画布**，把创意、模型与素材作为节点自由连接，从分镜、素材到成片在同一工程里推进，产出可继续编辑、迭代和积累，而不是一次性出片。
+面向 AI 时代的视频创作工作台（中英双语）：核心是一张**自由画布**，把创意、模型与素材作为节点自由连接，从分镜、素材到成片在同一工程里推进，产出可继续编辑、迭代和积累，而不是一次性出片。
 
 三个抓手：**BeefTV Agent** 作为创作助手贯通分镜方案、制作与成片导出，带影音检查；**Skills** 市场用技能扩展创作方法，支持固定版本安装、回退与私人改写；**工作流**把过程沉淀为可复用流程。生成能力覆盖 AI 图片 / 视频 / 音乐（Seedream 图层拆分、Topaz 超分等），桌面版 macOS / Windows 本地优先。
 

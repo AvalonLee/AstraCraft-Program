@@ -20,11 +20,11 @@ metrics:
   pushed_at: "2026-05-22T02:35:51Z"
   checked_at: "2026-12-31"
   archived: false
-related: [seedance]
+related: []
 aliases: [InfiniteTalk, MeiGen InfiniteTalk]
 risk_notes: "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；推理需要 NVIDIA GPU（显存依赖模型规格，低显存模式可用但速度更慢）；社区已集成 Wan2GP（低显存优化）与 ComfyUI（kijai WanVideoWrapper）；项目已发布后续版本 LongCat-Video-Avatar（2026-05），InfiniteTalk 本体更新频率放缓，长期维护以 LongCat 系列为主；生成人物视频需注意肖像权与深度伪造合规。"
 added_at: "2026-09-05"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # InfiniteTalk 无限长口播视频生成

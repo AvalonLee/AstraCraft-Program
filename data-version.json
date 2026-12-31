@@ -1,7 +1,7 @@
 {
-  "version": "261229a",
-  "updated_at": "2026-12-29",
-  "entry_count": 163,
+  "version": "261231a",
+  "updated_at": "2026-12-31",
+  "entry_count": 165,
   "source": "https://github.com/AvalonLee/AstraCraft-Program",
   "note": "项目数据库版本号（YYMMDD）。每次维护者刷新 entries/ 后递增，并与 data-version.json 一并提交。"
 }

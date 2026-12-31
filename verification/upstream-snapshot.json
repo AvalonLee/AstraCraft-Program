@@ -625,7 +625,7 @@
       "repo": "https://github.com/glanderness/beeftv",
       "canonical_repo": "https://github.com/glanderness/beeftv",
       "head_sha": "fde103ed5d987f43472fce2fc1f44d365de4fca1",
-      "status": "needs-review",
+      "status": "verified",
       "health_score": 75,
       "max_tier": "standard",
       "issues": [
@@ -646,7 +646,11 @@
         "infinite-canvas",
         "local-first"
       ],
-      "description": "High-performance · Lightweight · AI Native Video workspace. 面向 AI 时代的视频创作工作台。 在画布中，和Agent一起自由连接创意和素材。"
+      "description": "High-performance · Lightweight · AI Native Video workspace. 面向 AI 时代的视频创作工作台。 在画布中，和Agent一起自由连接创意和素材。",
+      "manual_review": {
+        "reviewed_at": "2027-01-01",
+        "evidence": "https://github.com/glanderness/BeefTV/blob/fde103ed5d987f43472fce2fc1f44d365de4fca1/LICENSE"
+      }
     },
     "bencho": {
       "repo": "https://github.com/cabralorenzo/bencho",
@@ -3563,8 +3567,8 @@
       "topics": [],
       "description": "Agent Skills",
       "manual_review": {
-        "reviewed_at": "2026-12-31",
-        "evidence": "https://github.com/remotion-dev/skills/blob/82b4a2d87e24bab5384976b91a8aa2ed3da4162a/LICENSE"
+        "reviewed_at": "2027-01-01",
+        "evidence": "https://github.com/remotion-dev/skills/blob/82b4a2d87e24bab5384976b91a8aa2ed3da4162a/LICENSE.md"
       }
     },
     "reverse-skill": {

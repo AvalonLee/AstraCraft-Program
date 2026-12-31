@@ -19,11 +19,11 @@ metrics:
   pushed_at: "2026-12-30T05:46:50Z"
   checked_at: "2026-12-31"
   archived: false
-related: [ai-agent, skill]
+related: []
 aliases: ["户型图设计器", "house-plan-designer"]
 risk_notes: "识别与布置质量依赖上游对图纸的解析，复杂图纸可能误读，上游明确建议不要用豆包等弱工具型模型跑满血流程；算量报价仅供参考，正式施工以专业设计与现场复核为准。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # House Plan Designer 户型图设计器技能

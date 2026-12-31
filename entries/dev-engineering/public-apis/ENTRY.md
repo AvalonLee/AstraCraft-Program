@@ -14,6 +14,8 @@ license: MIT
 homepage: https://publicapis.lol
 repo: https://github.com/public-apis/public-apis
 tier: core
+scope: ecosystem
+ecosystem_group: general-resources
 metrics:
   stars: 507541
   pushed_at: "2026-12-27T07:32:06Z"
@@ -22,7 +24,7 @@ metrics:
 aliases: [public-apis, Public APIs, PublicAPIs]
 risk_notes: "这是索引不是运行时：条目由社区手工维护，可能过期、下线、收费化或缩减免费额度，Auth / HTTPS / CORS 标注也未必准确（常见 Unknown）；接入前务必读官方文档与条款，免费不等于无限制（限流、注册、署名要求都可能存在）；MIT 只覆盖清单本身，不覆盖各 API 的数据与使用条款；README 顶部有赞助商内容，部分条目是付费服务的免费档。"
 added_at: "2026-11-16"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Public APIs 免费 API 合集

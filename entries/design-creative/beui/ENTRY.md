@@ -14,6 +14,8 @@ license: MIT
 homepage: https://beui.dev
 repo: https://github.com/starc007/ui-components
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 2340
   pushed_at: "2026-12-31T07:44:22Z"
@@ -23,7 +25,7 @@ aliases: ["beUI", "ui-components"]
 related: [shadcn-ui, animate-ui, boardui]
 risk_notes: "仓库名（ui-components）与产品名（beUI）不一致，检索与引用时以 beui.dev 为准；无 npm 包可锁版本，升级依赖 registry URL 的公开契约；运行前提为 React 19 + Tailwind v4 + motion 12，停在旧版本的项目有摩擦；含 casino 类博彩组件（Crash / Mines / Plinko），上线前自行确认合规；beUI Pro 与部分 Agent 技能在付费墙后；单人主导（作者 695 次提交），bus factor 低，测试以可访问性为主、动效质量靠人工浏览器验证。"
 added_at: "2026-11-06"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # beUI 动效组件库
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一套以动效为主轴的 React 组件库（★1.9k，产品名 **beUI**，仓库名沿用旧称 `ui-components`）：109 个条目分五类——动效件 51、页面区块 20、Agent 组件 18、图表 17、博彩演示件 3，其中 156 个 slug 可直接安装。动效全部基于 `motion`（framer-motion 的后继），无障碍与交互件沿用 React 生态常见约定。分发走 **shadcn 兼容 registry**：组件以源码形式拷进项目，已注册进 shadcn 官方目录的 `@beui` 命名空间，因此任何 shadcn 项目或编码 Agent 都能一条命令加装；同时提供 Agent 技能、`llms.txt` 与托管 MCP 服务端。
+一套以动效为主轴的 React 组件库（产品名 **beUI**，仓库名沿用旧称 `ui-components`）：109 个条目分五类——动效件 51、页面区块 20、Agent 组件 18、图表 17、博彩演示件 3，其中 156 个 slug 可直接安装。动效全部基于 `motion`（framer-motion 的后继），无障碍与交互件沿用 React 生态常见约定。分发走 **shadcn 兼容 registry**：组件以源码形式拷进项目，已注册进 shadcn 官方目录的 `@beui` 命名空间，因此任何 shadcn 项目或编码 Agent 都能一条命令加装；同时提供 Agent 技能、`llms.txt` 与托管 MCP 服务端。
 
 ## 怎么安装
 

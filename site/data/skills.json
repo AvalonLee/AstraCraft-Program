@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "dataset_version": "261231e",
-  "generated_at": "2026-12-31T15:53:14Z",
-  "count": 165,
+  "dataset_version": "270101a",
+  "generated_at": "2026-12-31T16:33:28Z",
+  "count": 140,
   "modes": [
     {
       "value": "install",
@@ -43,11 +43,6 @@
       "desc": "检索、调研、信息聚合、竞品分析"
     },
     {
-      "dir": "ops-automation",
-      "name": "运维与自动化",
-      "desc": "自托管服务、部署、CI/CD、脚本、系统维护"
-    },
-    {
       "dir": "business-office",
       "name": "商业与办公",
       "desc": "办公文档、协作、流程、商务"
@@ -66,6 +61,7 @@
   "skills": [
     {
       "id": "0xsline-awesome-deepseek-harness",
+      "scope": "main",
       "name_zh": "DeepSeek Harness Ultimate",
       "name_en": "Awesome DeepSeek Harness",
       "summary_zh": "社区维护的 DSH 可复现配置与插件组合，覆盖编码、工作流、可靠性和生产力场景。",
@@ -110,6 +106,7 @@
     },
     {
       "id": "agent-hud",
+      "scope": "main",
       "name_zh": "Agent HUD 多 Agent 统一工作台与屏幕 HUD",
       "name_en": "Agent HUD — One Workbench for Your AI Agents",
       "summary_zh": "Apache-2.0 开源的多 Agent 统一工作台：Tauri 2 桌面 HUD + 本机浏览器工作台，把 Claude Code、Codex、DeepSeek Harness、Cursor、OpenCode、WorkBuddy 等 28 个编码 Agent 的额度、Token、会话、审批与回复集中一处，可直接批准请求、一键回到会话，并经内置 MCP 让 Agent 互发消息。",
@@ -166,6 +163,7 @@
     },
     {
       "id": "agenterm",
+      "scope": "main",
       "name_zh": "Agenterm 远程电脑 Agent 协助",
       "name_en": "Agenterm — Remote Computer Assistance for AI Agents",
       "summary_zh": "通过 MCP 与轻量 Rust CLI 让 AI Agent 协助操作远程电脑的 Apache-2.0 自托管服务：Agent 发邀请、目标机授权、经 WebSocket 中继终端会话，支持多设备与 P2P 文件传输，无需目标机配 SSH 或第二套模型账号。",
@@ -218,6 +216,7 @@
     },
     {
       "id": "aitoearn",
+      "scope": "main",
       "name_zh": "AiToEarn AI 内容营销智能体",
       "name_en": "AiToEarn — AI Content Marketing Agent",
       "summary_zh": "面向一人公司与创作者的 AI 内容营销平台：用 Agent 批量生成视频/图文，排期分发到抖音、小红书、TikTok、YouTube、X 等平台，并支持自动化互动、评论转化信号识别与 CPS/CPE/CPM 内容变现。",
@@ -273,6 +272,7 @@
     },
     {
       "id": "awesome-dsh-plugin-dsh-find-plugin",
+      "scope": "main",
       "name_zh": "DSH 插件发现助手",
       "name_en": "DSH Find Plugin",
       "summary_zh": "通过自然语言需求在 DeepSeek Harness 插件目录中检索并推荐合适插件的发现工具。",
@@ -317,6 +317,7 @@
     },
     {
       "id": "bisheng",
+      "scope": "main",
       "name_zh": "BISHENG 企业级 Agent 平台",
       "name_en": "BISHENG",
       "summary_zh": "开源的企业级一站式 Agent 平台：任务模式的多步 Agent 与子 Agent 并行、可成环并行的工作流编排、权限细到单文件的知识空间、评测与 SFT、OCR 文档解析，Docker Compose 私有化部署。",
@@ -370,6 +371,7 @@
     },
     {
       "id": "browser-use",
+      "scope": "main",
       "name_zh": "Browser Use 浏览器 Agent",
       "name_en": "Browser Use — AI Browser Agent",
       "summary_zh": "让 AI Agent 像人一样操作浏览器的开源框架：打开页面、点击、输入、填表和提取结构化数据；可作为 Python 库嵌入自动化流程，也可通过 CLI/技能接入 Claude Code、Codex、Cursor 等编码 Agent，并支持自定义工具与多种 LLM。",
@@ -400,17 +402,14 @@
       "tier": "core",
       "tier_label": "主推",
       "featured": false,
-      "related": [
-        "mcp",
-        "ai-agent"
-      ],
+      "related": [],
       "aliases": [
         "Browser Use",
         "browseruse"
       ],
       "risk_notes": "MIT 许可，但开源库默认会向浏览器执行真实点击、输入、上传与数据读取；使用前必须确认目标网站条款、账号策略与隐私影响，为敏感站点配置人工审批或最小权限。生产规模建议使用远程浏览器与代理管理；LLM 与云服务调用会产生费用，且仓库另有 Cloud 服务条款。",
       "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 124756,
@@ -421,6 +420,7 @@
     },
     {
       "id": "caveman",
+      "scope": "main",
       "name_zh": "Caveman Agent 省 Token 工具集",
       "name_en": "Caveman",
       "summary_zh": "让 AI 编码 Agent 说更少、读更省的组合工具：Apache-2.0 技能让输出 token 省 65%（30+ Agent 可装），本地 Go 代理压缩输入流（Claude Code 基准 -33.2%、18/18 正确性通过），原内容本地备份可恢复，/caveman 分级模式含 wenyan 文言文风。",
@@ -468,6 +468,7 @@
     },
     {
       "id": "cc-haha",
+      "scope": "main",
       "name_zh": "Claude Code Haha 桌面工作台",
       "name_en": "Claude Code Haha",
       "summary_zh": "本地优先的跨平台桌面端 Claude Code / Agent 工作台：多会话与 Worktree、Diff 审阅、模型与 MCP 管理、SubAgent 与 Workflow 编排、Computer Use、技能市场、H5 与 IM 接入。",
@@ -519,6 +520,7 @@
     },
     {
       "id": "cc-switch",
+      "scope": "main",
       "name_zh": "CC Switch 多 Agent 供应商切换器",
       "name_en": "CC Switch",
       "summary_zh": "跨平台桌面应用，统一管理 Claude Code、Codex、Gemini CLI、OpenCode、OpenClaw、Grok Build 与 Hermes 等 8 款 AI 编程工具的供应商切换、MCP/Skills/Prompts 同步、本地代理故障转移与用量统计。",
@@ -574,6 +576,7 @@
     },
     {
       "id": "ccch1mneyyy-dsh-tui",
+      "scope": "main",
       "name_zh": "DSH 终端界面",
       "name_en": "DSH TUI",
       "summary_zh": "为 DeepSeek Harness 提供键盘优先的全屏终端界面，展示流式输出、状态、上下文和会话控制。",
@@ -617,6 +620,7 @@
     },
     {
       "id": "codex-taskboard",
+      "scope": "main",
       "name_zh": "Codex Taskboard 本地任务看板",
       "name_en": "Codex Taskboard",
       "summary_zh": "本地优先的 issue 看板，可在浏览器运行并通过 CDP 启动器或注入脚本嵌入 Codex；同一套 HTTP API 驱动 React UI 与随附 Codex Skill 使用的 taskctl CLI。",
@@ -663,6 +667,7 @@
     },
     {
       "id": "codexplusplus",
+      "scope": "main",
       "name_zh": "Codex++ Codex 桌面增强器",
       "name_en": "Codex++ (CodexPlusPlus)",
       "summary_zh": "面向 OpenAI Codex / ChatGPT 桌面应用的外部启动器与管理工具，通过 CDP 注入提供供应商切换、协议转换、会话管理与界面增强，不修改官方应用文件。",
@@ -715,6 +720,7 @@
     },
     {
       "id": "deepseek-ai-deepseek-harness",
+      "scope": "main",
       "name_zh": "DeepSeek Harness",
       "name_en": "DeepSeek Harness",
       "summary_zh": "DeepSeek 官方开源 Agent Harness，以 Cordis 为基础提供一切皆插件的模型、工具、界面与技能运行时。",
@@ -758,6 +764,7 @@
     },
     {
       "id": "deepseek-pp",
+      "scope": "main",
       "name_zh": "DeepSeek++ 浏览器 Agent 工作台",
       "name_en": "DeepSeek++",
       "summary_zh": "把 DeepSeek 网页版扩展成浏览器内 AI Agent 工作台：支持 MCP 工具、长期记忆、Skills、多模态媒体分析、网页控制、保存项、产物下载、对话导出与定时自动化。",
@@ -808,6 +815,7 @@
     },
     {
       "id": "dsh-go",
+      "scope": "main",
       "name_zh": "DSH Go 口袋 Agent 客户端（Android / iOS / 鸿蒙 / 桌面）",
       "name_en": "DSH Go — DeepSeek Harness & Coding Agents in Your Pocket",
       "summary_zh": "DeepSeek Harness 与多 Agent 的社区移动 / 桌面客户端：手机本机运行 DSH，也能经 SSH 或 DSH Remote 遥控电脑；同一界面切换 Claude Code、Codex、Gemini CLI、OpenCode 等 ACP Agent，带 Agent Hive 蜂巢协作、插件市场与 MCP 管理。",
@@ -866,6 +874,7 @@
     },
     {
       "id": "dsh-market-dsh-market",
+      "scope": "main",
       "name_zh": "DSH 插件市场",
       "name_en": "DSH Market",
       "summary_zh": "嵌入 DeepSeek Harness 的插件市场，用于浏览、安装、更新、启停和备份社区插件。",
@@ -909,6 +918,7 @@
     },
     {
       "id": "freefall",
+      "scope": "main",
       "name_zh": "Freefall 语音与屏幕 Agent（macOS）",
       "name_en": "Freefall — Voice & Screen Agent for macOS",
       "summary_zh": "开源版 OpenAI Skydive 替代：对着 Mac 说话，它看屏幕、挪光标并替你点击输入。任意模型（OpenAI / Anthropic / Gemini / OpenRouter / 本地 Ollama / ChatGPT 订阅经 Codex CLI），规划模型逐行出指令、快决策模型判风险；发送、删除、付款与输密码前先确认，Esc 两次随时停。",
@@ -961,6 +971,7 @@
     },
     {
       "id": "freehand",
+      "scope": "main",
       "name_zh": "Freehand 微软极简 Bash 编码 Agent 运行器",
       "name_en": "Freehand — A Minimal Bash-Only Agent Harness",
       "summary_zh": "微软研究院把「苦涩的教训」搬进 Agent harness：对前沿模型只给约 200 词运行说明、一个 bash 工具与自管上下文，另有上下文 / 成本 / 耗时仪表；五个基准 × 三个模型家族上得分最高、成本最低，附终端、Web 与桌面端。",
@@ -1015,6 +1026,7 @@
     },
     {
       "id": "freetoken",
+      "scope": "main",
       "name_zh": "FreeToken 边缘 MoE 推理引擎",
       "name_en": "FreeToken",
       "summary_zh": "面向消费级硬件的边缘 MoE 推理引擎：协同 GPU、CPU 与主机内存，在游戏 PC 上跑 290B+ 开源大模型；支持 DeepSeek-V4 / Qwen3 / GLM-5 / gpt-oss / Gemma-4 等与 GGUF，暴露 OpenAI / Anthropic 兼容 API，一条命令接 Claude Code / Codex 等编码 Agent。",
@@ -1063,6 +1075,7 @@
     },
     {
       "id": "headroom",
+      "scope": "main",
       "name_zh": "Headroom Agent 上下文压缩层（库 / 代理 / MCP）",
       "name_en": "Headroom — Context Compression Layer for AI Agents",
       "summary_zh": "在工具输出、日志、RAG 片段、文件与对话历史到达 LLM 前就地压缩：SmartCrusher 压 JSON、CodeCompressor 压源码 AST、Kompress-v2 压长文，CCR 本地保留原文按需取回；提供 Python / TS 库、本地代理、wrap 一行接入与 MCP server。",
@@ -1116,6 +1129,7 @@
     },
     {
       "id": "kaneo",
+      "scope": "main",
       "name_zh": "Kaneo 开源极简项目管理平台",
       "name_en": "Kaneo",
       "summary_zh": "极简开放式项目管理平台：看板、甘特图、Issue、项目与标签一体管理，集成 GitHub，支持自托管，每个实例内置 HTTP MCP 端点并发布官方 @kaneo/mcp，Claude、Cursor 等 MCP 客户端可直接在对话中创建与推进任务。",
@@ -1162,6 +1176,7 @@
     },
     {
       "id": "lightpanda",
+      "scope": "main",
       "name_zh": "Lightpanda 轻量无头浏览器",
       "name_en": "Lightpanda Browser",
       "summary_zh": "用 Zig 从零编写的无头浏览器，专为 AI 与自动化设计：兼容 CDP 与 WebDriver BiDi，可替换 Puppeteer / Playwright 的浏览器端点；官方基准称内存约为无头 Chrome 的 1/16、速度快约 9 倍，支持 HTML / Markdown / PDF 导出、MCP 服务与内置 Agent 模式。",
@@ -1209,6 +1224,7 @@
     },
     {
       "id": "openbot",
+      "scope": "main",
       "name_zh": "OpenBot 本地优先多 Agent 桌面工作台",
       "name_en": "OpenBot — Local-first Multi-Agent Desktop Workspace",
       "summary_zh": "本地优先的多 Agent 桌面工作台：每个 Agent 独立工作区与持久会话，经 ACP 接管 Codex、Claude Code、Grok、OpenCode、Gemini、Cursor、Kimi 等 CLI；带 FIFO 队列、Agent 间消息、共享频道、内嵌浏览器与 Computer Use，另有 Linux 服务器、Docker 与 Nix 部署形态。",
@@ -1262,6 +1278,7 @@
     },
     {
       "id": "openmausbot",
+      "scope": "main",
       "name_zh": "OpenMausBot 多 Bot 桌面 Agent 工作台",
       "name_en": "OpenMausBot",
       "summary_zh": "开源版 Grok Bot：像聊天软件一样管理一队 AI Agent，每个 Bot 有自己的模型、人格、记忆与一台虚拟机；底层跑你本机已登录的 Claude / Codex / Grok CLI，数据留在 ~/.openmausbot，敏感操作先弹审批卡，可通过 Composio 接 500+ 应用。",
@@ -1313,6 +1330,7 @@
     },
     {
       "id": "openopc",
+      "scope": "main",
       "name_zh": "AutoSwarm 多 Agent 统一协作平台（原 OpenOPC）",
       "name_en": "AutoSwarm — Unify All Your Agents",
       "summary_zh": "港大 HKUDS 出品，把碎片化异构 Agent 统一成一支协作团队：按能力挑 Agent、共享上下文与记忆、并行执行、验证并综合结果；可调 Codex / Claude Code / Cursor / Kimi Code 等 13 种引擎，另有 AutoSwarm Desk 桌面端（Windows / macOS）。",
@@ -1370,6 +1388,7 @@
     },
     {
       "id": "openworker",
+      "scope": "main",
       "name_zh": "OpenWorker 桌面 AI 协作工作台与 Harness SDK",
       "name_en": "OpenWorker — Desktop AI Coworker & Agent Harness SDK",
       "summary_zh": "吴恩达团队的本地优先桌面 AI 协作工作台与 Agent Harness SDK：用自备或本地模型完成研究、写作、代码审查与跨工具任务，带审批分级、审计记录与 OpenShell 沙箱，另附终端 Agent 团队 CLI。",
@@ -1425,6 +1444,7 @@
     },
     {
       "id": "orca",
+      "scope": "main",
       "name_zh": "Orca 多 Bot Agent 编排 IDE",
       "name_en": "Orca — Bots inside your agent IDE",
       "summary_zh": "在自己订阅上跑一队 Bot 的 Agent IDE：Claude Code、Codex、Grok 等任意 CLI Agent 可接入，worktree 并行、协调 Agent 拆任务给 worker，Bots 可在 Slack / Linear / GitHub 领活并交付 PR；桌面 / iOS / Android，支持 SSH、自建 Remote Server 与云 VM。",
@@ -1479,6 +1499,7 @@
     },
     {
       "id": "paperclip",
+      "scope": "main",
       "name_zh": "Paperclip 管理 AI Agent 团队的开源公司控制台",
       "name_en": "Paperclip — The Open-Source App to Manage AI Agent Teams",
       "summary_zh": "MIT 开源自托管的 AI Agent 团队编排平台：把 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、OpenClaw 等编成有组织架构、目标、预算、审批与心跳的「公司」；内置任务线程、技能工作室、定时任务、连接器 / MCP 网关与成本硬停。",
@@ -1534,6 +1555,7 @@
     },
     {
       "id": "pilotdeck",
+      "scope": "main",
       "name_zh": "PilotDeck 任务型 Agent 生产力平台",
       "name_en": "PilotDeck",
       "summary_zh": "OpenBMB 与清华 THUNLP 等联合开源的 Agent 生产力平台：以 WorkSpace 隔离文件、记忆与技能，主打白盒可追溯记忆、按任务难度智能路由降本与后台常驻执行；自带 Web UI / CLI / IM 前端，原生支持 MCP，可本地一键安装或 Docker 自托管。",
@@ -1581,6 +1603,7 @@
     },
     {
       "id": "sculta",
+      "scope": "main",
       "name_zh": "Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎",
       "name_en": "Sculta — Pure-Rust Headless 3D Modeling Engine for AI Agents",
       "summary_zh": "纯 Rust 无头 3D 实体建模引擎（原生约 1.7 MB / WASM 约 0.8 MB），定位为 headless Blender 的轻量替代：声明式 Sculta-Pipe 管道语言配语义选择器，严格水密流形布尔、B-rep STEP 与 GLB / 3MF / STL 导出，零 GPU 四视图 PNG 与矢量工程蓝图，另带 MCP 服务与 CLI。",
@@ -1633,6 +1656,7 @@
     },
     {
       "id": "staffdeck",
+      "scope": "main",
       "name_zh": "StaffDeck 企业数字员工平台",
       "name_en": "StaffDeck — Enterprise Digital Employee Platform",
       "summary_zh": "OpenBMB 开源的企业数字员工平台：把业务经验、SOP、决策标准与知识库沉淀为可持续运行的数字员工，支持状态机流程、文档感知检索、MCP/HTTP 工具执行、长期记忆与审计。",
@@ -1683,6 +1707,7 @@
     },
     {
       "id": "tencentdb-agent-memory",
+      "scope": "main",
       "name_zh": "TencentDB Agent Memory",
       "name_en": "TencentDB Agent Memory",
       "summary_zh": "腾讯云出品的 Agent 团队级记忆中心（Memory Hub）：把对话、文档与代码沉淀为 Chat Memory / Skill / LLM-Wiki / CodeGraph 四类可复用资产，支持治理、共享并跨 Agent 与框架装备。",
@@ -1733,6 +1758,7 @@
     },
     {
       "id": "theorem-os",
+      "scope": "main",
       "name_zh": "TheoremOS Harness Lean 4 定理证明工作台",
       "name_en": "TheoremOS Harness — Lean 4 Proof Workbench & Agent Runtime",
       "summary_zh": "西湖大学 WestlakeNLP 开源的 Lean 4 数学研究工作台与 Agent 运行时：把自然语言、TeX 或 Lean 题目冻结在隔离工作树中，由 Codex 求解器或 2–8 人 Agent 团队搜索证明，宿主独立复核后才判定通过，含 Docker 网页工作台与 CLI。",
@@ -1786,6 +1812,7 @@
     },
     {
       "id": "weknora",
+      "scope": "main",
       "name_zh": "WeKnora 开源 LLM 知识平台",
       "name_en": "WeKnora — LLM Knowledge Platform",
       "summary_zh": "腾讯开源的企业级 LLM 知识平台：把文档转成可检索 RAG、自主推理 Agent 与自维护 Wiki；支持多源知识库、MCP Server、DSH 插件、Agent Skills、Web/API/CLI/IM 渠道与私有化部署。",
@@ -1839,6 +1866,7 @@
     },
     {
       "id": "ai-job-search",
+      "scope": "main",
       "name_zh": "AI Job Search 求职申请框架",
       "name_en": "AI Job Search",
       "summary_zh": "基于 Claude Code 的开源求职申请框架：建档、职位抓取与批量评分、fit 评估、drafter-reviewer 流水线生成 LaTeX 定制 CV 与求职信（PDF 排版 + ATS 文本层双重校验）、面试准备与模拟，共 13 个斜杠命令；作者实测 69 份申请拿到 offer。",
@@ -1890,6 +1918,7 @@
     },
     {
       "id": "anthropics-office-skills",
+      "scope": "main",
       "name_zh": "Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范）",
       "name_en": "anthropics/skills — Official Agent Skills & Document Skills",
       "summary_zh": "Anthropic 官方 Agent Skills 仓库，两个消费面合为一条：document-skills 四件套（docx 生成编辑 / pdf 读写合并 / pptx 演示稿 / xlsx 表格，现已开源为 Apache-2.0）生产级可安装；同仓与规范页定义了 SKILL.md 结构与按需三级加载的开放技能格式。",
@@ -1946,61 +1975,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/anthropics-office-skills/ENTRY.md"
     },
     {
-      "id": "arke",
-      "name_zh": "Arke 高性能 Windows 文件资源管理器",
-      "name_en": "Arke — A Fast Windows File Explorer in Rust & GPUI",
-      "summary_zh": "Rust + GPUI 写的 Windows 文件资源管理器：列表、排序、缩略图、搜索、复制与删除都在 UI 线程之外，20,011 个文件复制 22.2 s、整目录进回收站 0.2 s、全盘找文件 3.4 s；带标签侧栏、双栏对照、Quick Look、本地文件名索引与布局编辑器。",
-      "summary_en": "A GPU-rendered Windows file explorer built with Rust and GPUI: all listing, search and file operations off the UI thread, tabs, split view, Quick Look, local filename index and a layout editor.",
-      "category_dir": "business-office",
-      "category_name": "商业与办公",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "desktop-app",
-        "windows",
-        "rust",
-        "productivity",
-        "file-management",
-        "cli"
-      ],
-      "languages": [
-        "rust",
-        "powershell"
-      ],
-      "doc_languages": [
-        "en",
-        "zh"
-      ],
-      "license": "AGPL-3.0",
-      "license_bucket": "copyleft",
-      "homepage": "https://github.com/Koimsurai/Arke",
-      "repo": "https://github.com/Koimsurai/Arke",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "argus",
-        "xiaotang-daozai",
-        "toolknit-desktop"
-      ],
-      "aliases": [
-        "Arke",
-        "Koimsurai-Arke",
-        "arke-file-manager"
-      ],
-      "risk_notes": "许可：AGPL-3.0；个人与公司内部使用无额外义务，分发修改版或修改后对外提供网络服务须开源（README FAQ 明确说明）。下载渠道（重要）：官方仅 GitHub Releases、Koimsurai 的 Scoop bucket 与 SourceForge 镜像；README 点名 `arke-explorer.com` 与 `github.com/arke-file-explorer` 传播恶意软件，第三方下载站文件与官方不一致。签名：Windows exe 未做商业代码签名，SmartScreen / 杀毒软件可能对新版本告警或拦截（部分杀软会直到放行才允许新版本，Arke 检测更新失败会回滚旧版）；每次发布附 SHA-256 与 VirusTotal 扫描，可用 `gh attestation verify arke-<version>.exe -R Koimsurai/Arke` 校验构建来源。系统改动可逆：仅在你要求时写入注册表 / 文件（安装器、可选搜索服务、可选「Open folders in Arke」设置），均可在设置 › 关于与更新 › Remove Arke from this PC 撤销；不主动请求管理员权限。平台：Windows 10 / 11（x64 与 ARM64）；Linux 仅为 release candidate 预览（X11 / Wayland，x86_64 / ARM64，安装到主目录免 root，`curl | sh`），macOS 尚无日期；约 1.0 前不接受外部 PR、不内置插件、不做默认浏览器或读写对话框注入。隐私：无遥测，仅检查 GitHub 新版本（可关）、下载更新与访问你打开的网络位置。数据：性能对比为上游同机 README 自测，受杀毒软件与硬件影响。版本：2026-11-08 创建，当前 v0.14.1（2026-12-20）。",
-      "added_at": "2026-12-22",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 33606,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 路线一：安装版或便携版（Windows 10 / 11，x64 与 ARM64）\n#   安装版：arke-setup.exe / arke-arm64-setup.exe（当前用户安装，无需管理员批准）\n#   便携版：arke.exe / arke-arm64.exe（单文件，任意目录运行）\n#   从 GitHub Releases 获取并核对 SHA-256：\n#   https://github.com/Koimsurai/Arke/releases/latest\n\n# 路线二：Linux 预览版（release candidate；X11 / Wayland，x86_64 / ARM64；安装到主目录，免 root）\ncurl -fsSL https://github.com/Koimsurai/Arke/releases/latest/download/install.sh | sh",
-      "detail_url": "skills/arke.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/arke/ENTRY.md"
-    },
-    {
       "id": "chatgpt-shortcut",
+      "scope": "main",
       "name_zh": "ChatGPT Shortcut 提示词快捷指令库",
       "name_en": "ChatGPT Shortcut (AiShort)",
       "summary_zh": "面向普通用户的可检索提示词库——按职业与场景分类的现成提示词卡片，拿来就用，支持搜索、筛选、收藏自己的常用库，覆盖文案、办公、营销、编程等场景，配浏览器扩展与 Docker 自托管方案。注意：非 SKILL.md 形态，作为提示词参考库使用而非可安装技能。",
@@ -2051,6 +2027,7 @@
     },
     {
       "id": "dootask",
+      "scope": "main",
       "name_zh": "DooTask 开源任务管理与团队协作系统",
       "name_en": "DooTask — Open Source Task Management & Team Collaboration",
       "summary_zh": "开源自托管任务管理与团队协作系统（PHP/Laravel + Vue）：任务、看板、团队 IM、文件与流程一体，Docker Compose 部署、`./cmd` 一键运维，仓库内置 5 个 Claude Code 运维技能与 AGENTS.md。",
@@ -2100,6 +2077,7 @@
     },
     {
       "id": "fishbone",
+      "scope": "main",
       "name_zh": "FishBone 个人开发者多项目管理工作台",
       "name_en": "FishBone — Multi-Project Workbench for Solo Developers",
       "summary_zh": "给个人开发者用的多项目管理工作台（Electron + React + SQLite）：项目、灵感、需求、BUG、版本迭代与 Obsidian 知识库收进同一个桌面窗口，并通过本地 MCP 端点把项目数据开放给 Claude Code / Codex / Cursor 等 Agent，数据不经过任何服务端。",
@@ -2149,6 +2127,7 @@
     },
     {
       "id": "harness-anything",
+      "scope": "main",
       "name_zh": "Harness Anything 闭源软件 CLI 操控集",
       "name_en": "Harness Anything — CLI Harnesses for Closed-Source Apps",
       "summary_zh": "面向 AI Agent 的 Windows 闭源软件操控集：用 CLI 经 COM 自动化驱动 WPS / Microsoft Office、Zotero、Photoshop 与 Illustrator，内含 47 个 WPS 命令、27 个学术技能与 WPS PPT 生成引擎。",
@@ -2203,7 +2182,57 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/harness-anything/ENTRY.md"
     },
     {
+      "id": "meetily",
+      "scope": "main",
+      "name_zh": "Meetily 隐私优先 AI 会议助手",
+      "name_en": "Meetily",
+      "summary_zh": "隐私优先的 AI 会议助手：完全本地运行——Parakeet / Whisper 实时转写（4 倍速）、说话人分离、Ollama 本地摘要，零云端依赖；支持自定义 OpenAI 兼容端点、多会议平台、导入已有音频并重转写；macOS / Windows 桌面应用，数据 100% 不离开本机。",
+      "summary_en": "Privacy-first AI meeting assistant running entirely locally: Parakeet/Whisper real-time transcription, speaker diarization, Ollama summarization, zero cloud dependency.",
+      "category_dir": "business-office",
+      "category_name": "商业与办公",
+      "mode": "deploy",
+      "mode_label": "部署运行",
+      "tags": [
+        "self-hosted",
+        "ai-agent",
+        "meeting",
+        "privacy",
+        "docker"
+      ],
+      "languages": [
+        "rust",
+        "typescript"
+      ],
+      "doc_languages": [
+        "en"
+      ],
+      "license": "MIT",
+      "license_bucket": "open",
+      "homepage": "https://meetily.ai",
+      "repo": "https://github.com/Zackriya-Solutions/meetily",
+      "tier": "core",
+      "tier_label": "主推",
+      "featured": false,
+      "related": [],
+      "aliases": [
+        "meetily",
+        "meeting-minutes",
+        "Meetily AI"
+      ],
+      "risk_notes": "100% 本地处理，但本地 LLM（Ollama）摘要质量取决于设备算力；转写模型首次需下载（Parakeet / Whisper），断网可用但首次配置需网络；PRO 版（付费）提供增强精度、高级导出和团队功能，社区版为 MIT。",
+      "added_at": "2026-09-05",
+      "updated_at": "2027-01-01",
+      "verification_status": "verified",
+      "health_score": 100,
+      "stars": 33886,
+      "checked_at": "2026-12-31T15:49:08Z",
+      "quickstart": "git clone https://github.com/Zackriya-Solutions/meetily.git\ncd meetily/frontend\npnpm install\n./build-gpu.sh",
+      "detail_url": "skills/meetily.html",
+      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/meetily/ENTRY.md"
+    },
+    {
       "id": "monkeycode",
+      "scope": "main",
       "name_zh": "百智办公 MonkeyAI 团队 AI 工作台",
       "name_en": "MonkeyCode / MonkeyAI",
       "summary_zh": "长亭科技开源的企业级团队 AI 办公工作台：用自然语言让 AI 完成 PPT / 文档 / 表格、编程与设计任务并直接交付成果；自带企业管理面板，统一管理模型、知识库、技能、专家、MCP 与规则，支持权限审计与用量计费，可私有化部署。",
@@ -2255,6 +2284,7 @@
     },
     {
       "id": "officecli",
+      "scope": "main",
       "name_zh": "OfficeCLI AI Office 套件",
       "name_en": "OfficeCLI",
       "summary_zh": "专为 AI Agent 设计的 Office 套件 CLI：单二进制无需安装 Office，读写编辑 Word / Excel / PowerPoint；内置渲染引擎（HTML / PNG / watch 实时预览）、350+ Excel 函数求值、原生数据透视表、模板合并与 round-trip dump，MCP server 一键接入主流 Agent。",
@@ -2307,57 +2337,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/officecli/ENTRY.md"
     },
     {
-      "id": "plane",
-      "name_zh": "Plane 开源项目管理平台",
-      "name_en": "Plane",
-      "summary_zh": "开源的 Jira / Linear / ClickUp 替代品（★61k+）：工作项、周期（Sprint）、模块、看板与甘特图、项目文档与收件箱分诊一体，API 与 Webhook 齐全；自托管提供 Docker Compose 与 Kubernetes 两种部署并带实例管理面板（God Mode），另有云服务版。Django + Next.js 构建。",
-      "summary_en": "An open-source Jira/Linear alternative for project management: work items, cycles, modules, kanban boards, gantt charts, docs and inbox triage; self-host via Docker Compose or Kubernetes.",
-      "category_dir": "business-office",
-      "category_name": "商业与办公",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "office",
-        "project-management",
-        "kanban",
-        "self-hosted",
-        "docker"
-      ],
-      "languages": [
-        "typescript",
-        "python"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "AGPL-3.0",
-      "license_bucket": "copyleft",
-      "homepage": "https://plane.so",
-      "repo": "https://github.com/makeplane/plane",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "office",
-        "self-hosted"
-      ],
-      "aliases": [
-        "Plane Labs",
-        "makeplane"
-      ],
-      "risk_notes": "AGPL-3.0：对 Plane 做修改后以网络服务对外提供，需按协议开源修改版本；品牌与商标使用受上游政策约束；自托管版默认面向可信网络设计，暴露公网前先做访问控制与加固。",
-      "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 64884,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "curl -fsSL https://raw.githubusercontent.com/makeplane/plane/master/deployments/cli/community/install.sh | bash\n# 浏览器打开 http://localhost 完成工作区初始化；升级与迁移脚本在同目录",
-      "detail_url": "skills/plane.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/plane/ENTRY.md"
-    },
-    {
       "id": "toolknit-desktop",
+      "scope": "main",
       "name_zh": "ToolKnit Desktop 本地文件工作台（桌面 / CLI / MCP）",
       "name_en": "ToolKnit Desktop — Local-first File Workbench with CLI and MCP",
       "summary_zh": "Tauri 2 + Rust 的源可用本地文件工作台：桌面端 12 类 68 项工具覆盖 PDF、PPT、图像、音视频、文本转写、清理与开发者工具；同一套能力经 @toolknit/cli 与 MCP 暴露给 IDE Agent，输出 JSON、退出码分级、原子写入且不覆盖源文件。",
@@ -2409,55 +2390,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/toolknit-desktop/ENTRY.md"
     },
     {
-      "id": "xiaotang-daozai",
-      "name_zh": "岛仔 Daozai 桌面信息岛",
-      "name_en": "Daozai",
-      "summary_zh": "Rust + egui 构建的 Windows 桌面信息岛：贴在屏幕顶部收起为一条小刘海，展开即音乐歌词、邮件验证码、日程提醒、待办、饮水专注与 AI 额度圆环，重要信息轻轻出现、不打断手头的事。",
-      "summary_en": "A Windows desktop info island built with Rust and egui: docks at the screen top as a slim notch, expanding into music lyrics, email codes, calendar reminders, todos and AI usage rings.",
-      "category_dir": "business-office",
-      "category_name": "商业与办公",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "desktop-app",
-        "office",
-        "windows",
-        "productivity",
-        "email",
-        "calendar"
-      ],
-      "languages": [
-        "rust"
-      ],
-      "doc_languages": [
-        "zh"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://github.com/Renly1994/xiaotang-daozai",
-      "repo": "https://github.com/Renly1994/xiaotang-daozai",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "岛仔",
-        "Daozai",
-        "xiaotang-daozai"
-      ],
-      "risk_notes": "当前程序未做商业代码签名，Windows 可能提示未知发布者，安装前用 Release 附带的 SHA256SUMS.txt 核对校验值；邮箱/日历/AI 额度需提供授权码或本机登录凭据，密码存 Windows 凭据管理器，勿上传到 Issue；Windows 11 已实测，Win10、不同显卡与多显示器组合兼容性待更多反馈；钉钉/企业微信日历接入尚未完成真实账号验收；仅提供 Windows 10/11 x64 成品包。",
-      "added_at": "2026-11-04",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 3038,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "Get-FileHash -Algorithm SHA256 .\\Daozai-Setup-v0.6.49-x64.exe   # 与发布页 SHA256SUMS.txt 比对\n.\\Daozai-Setup-v0.6.49-x64.exe",
-      "detail_url": "skills/xiaotang-daozai.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/business-office/xiaotang-daozai/ENTRY.md"
-    },
-    {
       "id": "abogen",
+      "scope": "main",
       "name_zh": "Abogen 有声书生成器",
       "name_en": "Abogen",
       "summary_zh": "把 ePub / PDF / 文本 / Markdown / 字幕文件转为高质量音频并生成同步字幕：基于 Kokoro-82M 本地 TTS，支持语音混合器、章节控制、队列批量处理、多输出格式（WAV / FLAC / MP3 / OPUS / M4B 带章节），跨 Windows / macOS / Linux。",
@@ -2502,6 +2436,7 @@
     },
     {
       "id": "aigc-line",
+      "scope": "main",
       "name_zh": "AIGC CANVAS 短剧生产工作台",
       "name_en": "AIGC Canvas — AI Short-Drama Production Workbench",
       "summary_zh": "面向完整 AI 短剧生产闭环的 Harness Engineering 桌面工作台：从剧本解析、角色一致性底图、场景图与分镜到多模态视频生成与分析，Agent 通过内置 Skill 与 MCP 画布工具持续操作同一张无限画布。",
@@ -2550,6 +2485,7 @@
     },
     {
       "id": "aimangastudio",
+      "scope": "main",
       "name_zh": "AIMangaStudio 漫画创作",
       "name_en": "AIMangaStudio",
       "summary_zh": "利用 AI 制作漫画的工具，覆盖脚本创作、分镜设计与角色风格控制，集成剧情生成、分镜布局、角色设定与页间连续性分析，支持多页漫画导出为 PNG/PDF。",
@@ -2594,106 +2530,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/aimangastudio/ENTRY.md"
     },
     {
-      "id": "animate-ui",
-      "name_zh": "Animate UI 动效组件库",
-      "name_en": "Animate UI",
-      "summary_zh": "给 shadcn/ui 组件一键加动效的 Radix/Base UI/React Aria 动画基元库：换一行 import 就有 Motion 弹簧动效，附带 CLI codemod、Vue 版本与 Agent 技能，让现有组件原地「活」起来。",
-      "summary_en": "Animated drop-in primitives for Radix UI, Base UI and React Aria built with Motion: swap the import to keep your shadcn/ui components, with a CLI codemod, Vue port and an agent skill.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "design-system",
-        "motion-design",
-        "framework",
-        "react",
-        "tailwindcss"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "LicenseRef-MIT-Commons-Clause",
-      "license_bucket": "commercial",
-      "homepage": "https://animate-ui.com",
-      "repo": "https://github.com/imskyleen/animate-ui",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "shadcn-ui"
-      ],
-      "aliases": [
-        "Animate UI",
-        "animate-ui"
-      ],
-      "risk_notes": "协议为 MIT + Commons Clause：可用于任何应用/网站/产品（含商用），但不得单独或打包出售、再分发组件本体；复制进项目后自行维护升级，上游更新不自动同步；CLI codemod 会原地改写组件文件，建议先提交工作区或用 --dry-run 预览。",
-      "added_at": "2026-11-03",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 75,
-      "stars": 5746,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npx @animate-ui/cli@latest animate all      # 已装的 shadcn/ui 组件全部换用动画基元（原地改写）\nnpx @animate-ui/cli@latest animate dialog tooltip   # 或只动指定组件；--dry-run 先预览",
-      "detail_url": "skills/animate-ui.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/animate-ui/ENTRY.md"
-    },
-    {
-      "id": "animejs",
-      "name_zh": "Anime.js 动画引擎",
-      "name_en": "Anime.js — JavaScript Animation Engine",
-      "summary_zh": "轻量多用途 JavaScript 动画引擎：用统一 API 驱动 CSS、SVG、DOM 属性与 JavaScript 对象；V4 提供模块化时间轴、弹簧缓动、滚动、拖拽、文本拆分、WAAPI 与 Three.js 适配，适合界面、图表和创意页面动效。",
-      "summary_en": "A lightweight JavaScript animation engine for CSS, SVG, DOM attributes, JavaScript objects and optional Three.js scenes, with modular timelines, springs, scrolling, dragging and WAAPI support.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "connect",
-      "mode_label": "接入 Agent",
-      "tags": [
-        "animejs",
-        "animation",
-        "web-animation",
-        "motion-design",
-        "frontend",
-        "framework"
-      ],
-      "languages": [
-        "javascript",
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://animejs.com",
-      "repo": "https://github.com/juliangarnier/anime",
-      "tier": "core",
-      "tier_label": "主推",
-      "featured": false,
-      "related": [
-        "gsap",
-        "remotion-skills"
-      ],
-      "aliases": [
-        "Anime.js",
-        "animejs"
-      ],
-      "risk_notes": "MIT 许可，主体免费可商用；V4 采用 ES 模块和函数式 API，与 V3 的默认导入写法差异较大，升级项目需先读迁移指南。Three.js 适配为可选 peer dependency，复杂 DOM/SVG/WebGL 动画仍需关注性能与浏览器兼容。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 76798,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npm install animejs",
-      "detail_url": "skills/animejs.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/animejs/ENTRY.md"
-    },
-    {
       "id": "answer-me-with-html",
+      "scope": "main",
       "name_zh": "Answer me with HTML 网页讲解技能",
       "name_en": "Answer me with HTML",
       "summary_zh": "让 AI Agent 用一页可读的 HTML 回答复杂问题：Agent 只写 Markdown 草稿，技能内置 CLI 把它渲染成带 SVG 图解、对比表格与时间线的单文件页面，离线可用；上游基准显示写页 token 约为手写 HTML 的 1/8，还支持 3b1b 风格讲解视频。适配 Claude Code、Codex、Cursor、OpenCode 等。",
@@ -2723,17 +2561,14 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "ai-agent",
-        "claude-code"
-      ],
+      "related": [],
       "aliases": [
         "Answer me with HTML",
         "answer-me-with-html"
       ],
       "risk_notes": "上游 2026-10-02 创建、迭代很快，安装方式与行为可能随版本变化；生成的页面落盘在 ~/.answer-me-with-html/pages/，内容含提问与相关代码片段，注意隐私；token 与耗时节省为上游小样本自测基准（Claude Sonnet 5.5），随模型与问题而异。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 7238,
@@ -2744,6 +2579,7 @@
     },
     {
       "id": "arcreel",
+      "scope": "main",
       "name_zh": "ArcReel AI 视频生产工作台",
       "name_en": "ArcReel — Self-Hosted AI Video Production Workbench",
       "summary_zh": "开源自托管的 AI 视频生产工作台：将小说、剧本或商品素材转化为角色一致、过程可控、成本可追踪的短视频，支持 Docker 一键部署、Agent 编排、剪映草稿导出。",
@@ -2791,56 +2627,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/arcreel/ENTRY.md"
     },
     {
-      "id": "astryx",
-      "name_zh": "Astryx 设计系统",
-      "name_en": "Astryx Design System",
-      "summary_zh": "Meta 八年打磨的开源 React 19 设计系统：150+ 可访问组件、7 主题、agent-ready CLI（能力清单 + typed JSON + 稳定错误码），`astryx init` 自动写入 AGENTS.md；内置 StyleX 但不锁定样式，Tailwind / CSS 原生覆盖。",
-      "summary_en": "Open-source React 19 design system from Meta: 150+ accessible components, 7 themes, dark mode, page templates, and an agent-ready CLI with capability manifests, typed JSON, and stable error codes.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "connect",
-      "mode_label": "接入 Agent",
-      "tags": [
-        "design-system",
-        "ui-generation",
-        "framework",
-        "ai-agent",
-        "claude-code",
-        "codex"
-      ],
-      "languages": [
-        "typescript",
-        "react",
-        "stylex"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://astryx.atmeta.com",
-      "repo": "https://github.com/meta/astryx",
-      "tier": "core",
-      "tier_label": "主推",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "astryx-design",
-        "Astryx DS"
-      ],
-      "risk_notes": "Beta 状态，API 可能变动；需要 React 19+（peer dependency）；StyleX 为内部实现但消费者不可见，覆盖样式用 className 即可；agent 覆盖面依赖 init 写入的 AGENTS.md 块，新组件需重新运行 init 或手动更新。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 38394,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# npm\nnpm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex\nnpm install -D @astryxdesign/cli",
-      "detail_url": "skills/astryx.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/astryx/ENTRY.md"
-    },
-    {
       "id": "awesome-design-md-cn",
+      "scope": "main",
       "name_zh": "中文 DESIGN.md 设计资源集",
       "name_en": "Awesome DESIGN.md CN",
       "summary_zh": "面向中文用户的 DESIGN.md 资源集合：整理 70+ 个真实网站的设计系统文档（Google Stitch 提出的纯文本设计语言），复制一份到项目即可让 AI Agent 生成风格一致的 UI。",
@@ -2868,8 +2656,8 @@
       "license_bucket": "unknown",
       "homepage": "https://fchangjun.github.io/awesome-design-md-cn/",
       "repo": "https://github.com/fchangjun/awesome-design-md-cn",
-      "tier": "standard",
-      "tier_label": "常规",
+      "tier": "watch",
+      "tier_label": "观察",
       "featured": true,
       "related": [],
       "aliases": [
@@ -2878,7 +2666,7 @@
       ],
       "risk_notes": "上游 cn 仓库未包含 LICENSE 文件（GitHub license 字段为 null）。它基于 MIT 许可的 VoltAgent/awesome-design-md 做中文本地化整理，但本仓库未显式声明许可证；商用或再分发前请确认授权范围。",
       "added_at": "2026-08-26",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 153,
@@ -2889,6 +2677,7 @@
     },
     {
       "id": "awesome-gpt-image-2",
+      "scope": "main",
       "name_zh": "GPT-Image2 工业级提示词引擎与模板库",
       "name_en": "GPT-Image2 Prompt System (Prompt as Code)",
       "summary_zh": "面向 GPT-Image2 的工业级提示词引擎与模板库：530+ 逆向工程案例、20+ 套结构化模板，把散文提示词压缩为可复用的 Prompt-as-Code 协议，便于 Agent 批量生图。",
@@ -2936,6 +2725,7 @@
     },
     {
       "id": "background-removal-js",
+      "scope": "main",
       "name_zh": "Background Removal JS 浏览器端抠图库",
       "name_en": "@imgly/background-removal",
       "summary_zh": "IMG.LY 开源的浏览器 / Node.js 图片背景移除库：ONNX Runtime + ISNet 分割模型全部在本地设备推理，图片不上传、无按张计费；npm 一行接入，支持输出前景 / 背景 / 蒙版、GPU（WebGPU）加速、量化小模型与模型资产自托管。",
@@ -2983,6 +2773,7 @@
     },
     {
       "id": "beeftv",
+      "scope": "main",
       "name_zh": "BeefTV AI 原生视频创作工作台",
       "name_en": "BeefTV",
       "summary_zh": "面向 AI 时代的视频创作工作台：在一张自由画布里连接创意、模型与素材，与 BeefTV Agent 一起从分镜、素材推进到成片，用 Skills 扩展方法、用工作流复用过程；桌面版（macOS / Windows）本地优先，工程全程可继续编辑、迭代和积累。",
@@ -3011,17 +2802,14 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "canvas",
-        "video-production"
-      ],
+      "related": [],
       "aliases": [
         "BeefTV",
         "beeftv"
       ],
       "risk_notes": "自定义「BeefTV Source Available License 1.0」（GitHub 识别为 NOASSERTION，以 LICENSE 原文为准）：个人、学习、研究与组织内部使用（含对客户交付创作成果）免费，对外提供托管 / API 形式的 External Service 需另行取得商务授权；历史 MIT 材料保留 MIT（Part B）。桌面版需从 Releases 下载安装，生成类功能需自备模型 API Key。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 3124,
@@ -3031,106 +2819,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/beeftv/ENTRY.md"
     },
     {
-      "id": "bencho",
-      "name_zh": "Bencho 交互动效块与界面音效",
-      "name_en": "Bencho",
-      "summary_zh": "四十余个可直接拷进项目的 React 交互动效块（悬停、拖拽、滑动、按压、输入、选择六类）配约 30 个零素材合成的界面音效，一个单文件播放；无 npm 包，复制目录即用（上游计数不一致：仓库描述为 41 块 / 24 音效，README 为 43 块 / 30 音效）。",
-      "summary_en": "46 interactive React blocks (hover, drag, swipe, press, type, select) plus 24 synthesized UI sounds in one zero-asset file: copy a folder, ship it.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "motion-design",
-        "react",
-        "micro-interactions",
-        "web-audio",
-        "ui-animation"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://bencho.dev",
-      "repo": "https://github.com/cabralorenzo/bencho",
-      "tier": "watch",
-      "tier_label": "观察",
-      "featured": false,
-      "related": [
-        "shadcn-ui",
-        "animate-ui"
-      ],
-      "aliases": [
-        "Bencho",
-        "bencho.dev"
-      ],
-      "risk_notes": "单人维护、创建约三周、无 release 与版本 tag、无 CI 与测试，升级需手动重拷目录；PR 实际不合并（仓库由 bencho.dev 生成，真源在站点），只能靠 Issue 反馈；免费 46 块属完整 MIT，站点上的 Pro 块另按 Bencho Pro 许可，Bencho 名称与 goat 商标、站点照片不在授权范围；beacon / plop 两个音效重建自第三方素材，依赖 framer-motion、lucide-react 等各自协议。",
-      "added_at": "2026-11-06",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 75,
-      "stars": 277,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "cp -r blocks/like src/components/like\nnpm install framer-motion lucide-react   # 按 blocks/README.md 的依赖表逐块选装",
-      "detail_url": "skills/bencho.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/bencho/ENTRY.md"
-    },
-    {
-      "id": "beui",
-      "name_zh": "beUI 动效组件库",
-      "name_en": "beUI (ui-components)",
-      "summary_zh": "109 个动效 React 组件的 shadcn 兼容注册表：motion 驱动的动效块、区块、Agent 组件、图表与博彩组件，一条 `npx shadcn add @beui/...` 拷源码进项目，另有 Agent 技能与托管 MCP。",
-      "summary_en": "109 motion-driven React components shipped as a shadcn-compatible registry: copy source with one `npx shadcn@latest add @beui/<slug>`, plus an agent skill and hosted MCP server.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "design-system",
-        "motion-design",
-        "react",
-        "shadcn",
-        "mcp"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://beui.dev",
-      "repo": "https://github.com/starc007/ui-components",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "shadcn-ui",
-        "animate-ui",
-        "boardui"
-      ],
-      "aliases": [
-        "beUI",
-        "ui-components"
-      ],
-      "risk_notes": "仓库名（ui-components）与产品名（beUI）不一致，检索与引用时以 beui.dev 为准；无 npm 包可锁版本，升级依赖 registry URL 的公开契约；运行前提为 React 19 + Tailwind v4 + motion 12，停在旧版本的项目有摩擦；含 casino 类博彩组件（Crash / Mines / Plinko），上线前自行确认合规；beUI Pro 与部分 Agent 技能在付费墙后；单人主导（作者 695 次提交），bus factor 低，测试以可访问性为主、动效质量靠人工浏览器验证。",
-      "added_at": "2026-11-06",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 2340,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npx shadcn@latest add @beui/animated-toast-stack        # 官方命名空间装单个组件\nnpx shadcn@latest add https://beui.dev/r/<slug>.json    # 或直接指定 registry URL",
-      "detail_url": "skills/beui.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/beui/ENTRY.md"
-    },
-    {
       "id": "bigbanana-ai-director",
+      "scope": "main",
       "name_zh": "BigBanana AI 漫剧导演工场",
       "name_en": "BigBanana AI Director",
       "summary_zh": "面向短剧与漫剧的一站式 AI 导演平台：导入小说或创意后生成结构化剧本，沉淀角色/场景/道具一致性资产，再用首尾帧或九宫格分镜驱动镜头生成，最后完成预览、粗剪与成片交付。",
@@ -3181,56 +2871,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/bigbanana-ai-director/ENTRY.md"
     },
     {
-      "id": "boardui",
-      "name_zh": "BoardUI 智能体界面设计系统",
-      "name_en": "BoardUI",
-      "summary_zh": "面向 Agent 产品的 React 设计系统：聊天、思考态、Agent 日志、输入框与仪表盘表格卡片同属一套视觉语言，69 个免费组件以源码拷进项目，自带可用的 AI 聊天首页与 MCP / Agent 技能接入。",
-      "summary_en": "A React design system for agentic interfaces: chat, thinking, agent-log and dashboard blocks in one visual language, 69 free components as source, homepage is a runnable AI chat.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "design-system",
-        "react",
-        "tailwindcss",
-        "ai-agent",
-        "mcp",
-        "agent-skills"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://www.boardui.com",
-      "repo": "https://github.com/BoardUI/boardui",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "shadcn-ui",
-        "animate-ui"
-      ],
-      "aliases": [
-        "BoardUI"
-      ],
-      "risk_notes": "仓库由 BoardUI 源自动生成、明确不接受 PR，组件更新只能靠 CLI 重装；本仓库为免费层 69 项，付费组件不在此；自带聊天首页对任何拿到 URL 的人开放，模型 Key 虽只在服务端读取，仍须给 Key 设花费上限；MCP 与 Agent 技能会向项目写入组件源码文件，安装前确认工作区状态。",
-      "added_at": "2026-11-06",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 1756,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npx boardui@latest list                # 看全部组件\nnpx boardui@latest add data-table      # 装单个组件及其依赖\nnpx boardui@latest add --all           # 装下本仓库全部免费组件",
-      "detail_url": "skills/boardui.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/boardui/ENTRY.md"
-    },
-    {
       "id": "capcut-mate",
+      "scope": "main",
       "name_zh": "CapCut Mate 剪映自动化",
       "name_en": "CapCut Mate API",
       "summary_zh": "开源剪映草稿自动化助手（FastAPI）：让大模型具备剪映基础剪辑能力——创建草稿、添加视频/音频/图片/贴纸/字幕/特效/蒙版、关键帧控制、文本样式与动画；支持独立部署、Coze/n8n 工作流集成、剪映云渲染直接生成成片，提供 Coze 插件一键导入。",
@@ -3280,6 +2922,7 @@
     },
     {
       "id": "cc-blender-skill",
+      "scope": "main",
       "name_zh": "cc-blender-skill Blender 3D 创作技能插件",
       "name_en": "cc-blender-skill — Blender 3D Artistry Skill Plugin",
       "summary_zh": "30 个可链式加载的 Agent 技能，把「建模 + 三点布光出主视觉」这类自然语言需求变成 Blender Python，经官方 Blender Lab MCP 或 ahujasid blender-mcp 在 Blender 5.x 中执行；覆盖建模、材质、灯光、摄影机、渲染、动画、导出、线框转 3D 与参考图锁形重建。",
@@ -3333,6 +2976,7 @@
     },
     {
       "id": "character-casting-studio-skill",
+      "scope": "main",
       "name_zh": "人物角色 Casting 工作室 Skill",
       "name_en": "Character Casting Studio Skill",
       "summary_zh": "面向 Codex 的素材参考驱动写实人物 casting Skill：为广告、影视、电影与时尚视觉生成原创、真实、可继续开发的人物形象，附蜡像感与网红脸硬规则。",
@@ -3359,8 +3003,8 @@
       "license_bucket": "unknown",
       "homepage": "https://github.com/dacnay816y62-hub/character-casting-studio-skill",
       "repo": "https://github.com/dacnay816y62-hub/character-casting-studio-skill",
-      "tier": "standard",
-      "tier_label": "常规",
+      "tier": "watch",
+      "tier_label": "观察",
       "featured": false,
       "related": [],
       "aliases": [
@@ -3369,7 +3013,7 @@
       ],
       "risk_notes": "上游仓库未包含 LICENSE 文件（GitHub 识别为 null），许可证 UNKNOWN，商用/再分发前请确认授权范围；示例图库（examples/）为原创视觉示例，使用人脸/肖像参考素材须确保已获授权。",
       "added_at": "2026-08-26",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 172,
@@ -3380,6 +3024,7 @@
     },
     {
       "id": "chengfeng-videocut-skills",
+      "scope": "main",
       "name_zh": "成峰视频剪辑 Codex 插件包",
       "name_en": "chengfeng-videocut-skills — Codex Plugin for Chinese Video Cutting",
       "summary_zh": "面向中文创作者的视频剪辑 Codex Plugin 公开安装入口：插件向 Agent 提供方法与确认工具，Runtime / Studio 负责工程操作与工作台，串起字幕、剪辑与短视频流程；安装 Plugin、准备 Runtime、完成视频被明确列为三件不同的事。",
@@ -3426,6 +3071,7 @@
     },
     {
       "id": "cinema-dna-21x9x3",
+      "scope": "main",
       "name_zh": "Cinema DNA 21:9×3 电影画面生成 Skill",
       "name_en": "Cinema DNA 21:9x3",
       "summary_zh": "面向 Codex 的电影感画面生成 Skill：把题材或一句剧情转译为真实电影镜头的 21:9 三联叙事画面，支持片名与主题海报。",
@@ -3452,8 +3098,8 @@
       "license_bucket": "unknown",
       "homepage": "https://github.com/dacnay816y62-hub/cinema-dna-21x9x3",
       "repo": "https://github.com/dacnay816y62-hub/cinema-dna-21x9x3",
-      "tier": "standard",
-      "tier_label": "常规",
+      "tier": "watch",
+      "tier_label": "观察",
       "featured": true,
       "related": [],
       "aliases": [
@@ -3462,7 +3108,7 @@
       ],
       "risk_notes": "上游仓库未包含 LICENSE 文件（GitHub 识别为 null），许可证 UNKNOWN，商用/再分发前请确认授权范围；示例图库为原创视觉示例，复制现成 IP 需注意。",
       "added_at": "2026-08-26",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 1857,
@@ -3473,6 +3119,7 @@
     },
     {
       "id": "cinetic",
+      "scope": "main",
       "name_zh": "Cinetic Studio 编码 Agent 电影级动态设计技能",
       "name_en": "Cinetic — Motion Design & Launch Films for Coding Agents",
       "summary_zh": "面向编码 Agent 的电影级动态设计技能：给一段 brief，它替你写脚本、绘动画、按音乐卡点并检查导出，产出可放映成片与可改源码；含 Studio 3.1（字内嵌视频、路径文字、按人声卡词）与 Cinetic 2 Remotion 套件。",
@@ -3532,6 +3179,7 @@
     },
     {
       "id": "comfyui-minimax-h3-studio",
+      "scope": "main",
       "name_zh": "MiniMax H3 Studio ComfyUI 图像工作流",
       "name_en": "ComfyUI MiniMax H3 Studio",
       "summary_zh": "把 MiniMax H3 封装成 ComfyUI 图像生产工作流：支持文生图、图生图、最多 9 张参考图、角色化提示词、LightX/PDD 加速路径、TAEH3 预览、Face Refine 与基准矩阵测试，免去手工搭建复杂图。",
@@ -3578,6 +3226,7 @@
     },
     {
       "id": "comfyui-vnccs-utils",
+      "scope": "main",
       "name_zh": "VNCCS Utils ComfyUI 创作工具箱",
       "name_en": "ComfyUI VNCCS Utils",
       "summary_zh": "为 ComfyUI 提供图生 3D 高斯场景、无限画布图像编辑、3D 姿态与关键帧生成、视觉相机控制和模型管理等节点，把图像生成、局部编辑、姿态控制与模型管理收进同一套工作流。",
@@ -3622,6 +3271,7 @@
     },
     {
       "id": "cowart",
+      "scope": "main",
       "name_zh": "Cowart Codex 无限画布",
       "name_en": "Cowart",
       "summary_zh": "面向 Codex 的原生无限画布 widget 插件（基于 tldraw）：在 Codex 内直接打开可视化画布用于构思、标注、AI 图片生成与迭代；AI 图片框按框位置和比例生成并替换、标注截图自动去痕生成修订图、AI HTML 框生成可运行单文件页面、AI Slides 组合为 16:9 演示文稿；画布数据持久化到项目目录。",
@@ -3670,6 +3320,7 @@
     },
     {
       "id": "dembrandt",
+      "scope": "main",
       "name_zh": "Dembrandt 网站设计系统提取器",
       "name_en": "Dembrandt",
       "summary_zh": "一条命令把任意网站的设计系统提取成设计 token：Logo、颜色、字体、间距、圆角、阴影、动效与组件样式，支持 W3C DTCG 导出、DESIGN.md、Tailwind v4 @theme 与 WCAG 对比度审计，内置 MCP 服务可被 Claude、Cursor 等直接调用。",
@@ -3713,6 +3364,7 @@
     },
     {
       "id": "depth-studio",
+      "scope": "main",
       "name_zh": "Depth Studio 深度视频生成",
       "name_en": "Depth Studio",
       "summary_zh": "把一段普通参考视频转换成时空一致的灰度深度视频，为 AI 视频工具提供角色姿态、动作、轮廓与相机距离的空间引导，辅助换角色、加角色或保持动作一致。",
@@ -3758,6 +3410,7 @@
     },
     {
       "id": "design-studio",
+      "scope": "main",
       "name_zh": "Design Studio 本地原型沙盒",
       "name_en": "Design Studio",
       "summary_zh": "面向设计师与产品经理的开源本地原型沙盒：把想法交给 Codex / Claude Code / Cursor 等编码 Agent，产出可交互的 React 原型、线框、Mermaid 图与 Excalidraw 画布；设计系统、产品上下文与决策文档同放一个自有文件夹，自带浏览器预览。",
@@ -3804,6 +3457,7 @@
     },
     {
       "id": "directors-console",
+      "scope": "main",
       "name_zh": "Director's Console AI 影视工作台",
       "name_en": "Director's Console",
       "summary_zh": "把电影化提示词工程、分镜画布、素材库和多 ComfyUI 渲染编排放进统一工作流：用真实相机、镜头、胶片与灯光约束生成提示词，在无限画布管理分镜，并并行调度本地或远程 ComfyUI。",
@@ -3854,6 +3508,7 @@
     },
     {
       "id": "emilkowalski-skills",
+      "scope": "main",
       "name_zh": "Emil Kowalski 设计与动效技能集",
       "name_en": "Emil Kowalski Skills",
       "summary_zh": "面向设计师与工程师的 UI 与动效技能集，12 个技能覆盖动画实现与审查、动效机会挖掘、动画词汇、Apple 设计原则、Swift 编写、UI 库选型与原型切换，基于作者在 Vercel 与 Linear 的多年实战经验，一条 npx 命令即可装进 Agent。",
@@ -3899,6 +3554,7 @@
     },
     {
       "id": "fantasy-life-force-portrait-photography",
+      "scope": "main",
       "name_zh": "Fantasy 生命感人像摄影 Skill",
       "name_en": "Fantasy Life-Force Portrait Photography",
       "summary_zh": "面向 Codex 的生命感人像摄影 Skill：把普通照片/废片升级为鲜活高级人像，或从零生成原创生命感样片与摄影提示词，强调人物—事件—镜头—光色—质感的层级判断。",
@@ -3925,8 +3581,8 @@
       "license_bucket": "unknown",
       "homepage": "https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography",
       "repo": "https://github.com/dacnay816y62-hub/fantasy-life-force-portrait-photography",
-      "tier": "standard",
-      "tier_label": "常规",
+      "tier": "watch",
+      "tier_label": "观察",
       "featured": false,
       "related": [],
       "aliases": [
@@ -3935,7 +3591,7 @@
       ],
       "risk_notes": "上游仓库未包含 LICENSE 文件（GitHub 识别为 null），许可证 UNKNOWN，商用/再分发前请确认授权范围；含示例图（assets/），涉及人像美化需注意肖像权与油腻审美边界。",
       "added_at": "2026-08-26",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "needs-review",
       "health_score": 75,
       "stars": 510,
@@ -3946,6 +3602,7 @@
     },
     {
       "id": "gamefactory-3a",
+      "scope": "main",
       "name_zh": "3AGameFactory 3A 游戏生成技能与资产框架",
       "name_en": "3AGameFactory (GameFactory-3A)",
       "summary_zh": "把一句游戏需求变成可玩切片：Coding Agent 先做章节规划与白盒，再调用管线生成图片、3D 物体与场景、动作、音频、CG 视频、玩法与 UI，落地 UE5、Blender、Unity、Godot 4、three.js 工程；模型可走云 API（Tripo / Meshy / Seedance 等）或本地权重（TRELLIS 2 等，需 GPU）。",
@@ -3999,57 +3656,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/gamefactory-3a/ENTRY.md"
     },
     {
-      "id": "gsap",
-      "name_zh": "GSAP 动画平台",
-      "name_en": "GSAP — GreenSock Animation Platform",
-      "summary_zh": "高性能 JavaScript 动画库：统一驱动 CSS、SVG、Canvas、WebGL 与通用对象的时间轴动画，内置 ScrollTrigger、Flip、MotionPath 等插件，适合交互页面、数据可视化和产品演示的动效实现。",
-      "summary_en": "A high-performance JavaScript animation library for CSS, SVG, Canvas, WebGL and generic objects, with a timeline API and plugins such as ScrollTrigger, Flip and MotionPath.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "connect",
-      "mode_label": "接入 Agent",
-      "tags": [
-        "gsap",
-        "motion-design",
-        "animation",
-        "web-animation",
-        "frontend",
-        "framework"
-      ],
-      "languages": [
-        "javascript",
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "LicenseRef-GSAP-Standard-No-Charge",
-      "license_bucket": "commercial",
-      "homepage": "https://gsap.com",
-      "repo": "https://github.com/greensock/GSAP",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "remotion-skills"
-      ],
-      "aliases": [
-        "GreenSock Animation Platform",
-        "GreenSock"
-      ],
-      "risk_notes": "评级由 core 下调为 standard：核心评级要求「协议清晰可商用（非 UNKNOWN）」，而上游无根 LICENSE 文件、机器无法识别协议（GitHub 报 UNKNOWN）。package.json 标注 Standard 'no charge' license（https://gsap.com/standard-license），属自定义非 OSI 协议；使用或商用前需复核许可全文。安装会引入第三方运行时代码；官方文档以英文为主。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 75,
-      "stars": 33491,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npm install gsap",
-      "detail_url": "skills/gsap.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/gsap/ENTRY.md"
-    },
-    {
       "id": "guizang-ppt-skill",
+      "scope": "main",
       "name_zh": "Guizang PPT Skill 网页 PPT",
       "name_en": "Guizang PPT Skill",
       "summary_zh": "歸藏出品的 AI Agent 网页 PPT 技能：生成单文件 HTML 横向翻页 PPT，内置双视觉系统（Style A 电子杂志 × 电子墨水 / Style B 瑞士国际主义）、32 种锁定版式、PPT 配图（GPT-Image 2.0）、多平台封面（公众号 21:9 / 小红书 3:4）、演讲者模式与低性能静态模式。",
@@ -4101,6 +3709,7 @@
     },
     {
       "id": "hell-grind-aigc-skill",
+      "scope": "main",
       "name_zh": "Hell Grind AIGC Skill",
       "name_en": "Hell Grind AIGC Skill",
       "summary_zh": "模型无关的 AIGC 视频生产管理器（受 Higgsfield《Hell Grind》95 分钟 AI 故事片生产结构启发）：七层提示词架构、22 个按需加载方法模块、14 张 schema v2 项目表（资产 / 场次 / 镜头契约 / 提示词 / 生成 / 迭代 / 选片 / 豁免）、六大失败分类稳定错误码、本地确定性提示词审计器和只读项目校验器（0 网络请求 0 数据库操作）。",
@@ -4148,56 +3757,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/hell-grind-aigc-skill/ENTRY.md"
     },
     {
-      "id": "heroui",
-      "name_zh": "HeroUI React 组件库",
-      "name_en": "HeroUI",
-      "summary_zh": "前身 NextUI 的现代 React 组件库：可访问性走 React Aria、样式走 Tailwind CSS v4 纯 CSS，89 个组件以 npm 包发布，v3 去掉 Provider 包裹与运行时 CSS，配 CLI、MCP 与 Agent 技能。",
-      "summary_en": "The modern React UI library formerly known as NextUI: React Aria for accessibility, Tailwind CSS v4 for styles, 89 components as an npm package, with CLI, MCP server and agent skills.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "design-system",
-        "framework",
-        "react",
-        "tailwindcss",
-        "accessibility"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "Apache-2.0",
-      "license_bucket": "open",
-      "homepage": "https://heroui.com",
-      "repo": "https://github.com/heroui-inc/heroui",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "shadcn-ui",
-        "boardui"
-      ],
-      "aliases": [
-        "NextUI",
-        "HeroUI"
-      ],
-      "risk_notes": "硬约束 React 19+ 与 Tailwind CSS v4，Tailwind v3 / React 18 项目须先整体升级；v2 到 v3 破坏性变更大（移除 HeroUIProvider、部分 hooks 改名或废弃、集合项改用 id+textValue、Autocomplete 并入 ComboBox），官方明确 v2/v3 不可共存；npm 上残留 alpha/rc 标签易误装，应显式锁 ^3.2；旧资料仍以 NextUI 命名易踩错版本；CLI、MCP 与 heroui-native 分属独立仓库与包，版本不联动。",
-      "added_at": "2026-11-06",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 31509,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npm i @heroui/styles @heroui/react",
-      "detail_url": "skills/heroui.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/heroui/ENTRY.md"
-    },
-    {
       "id": "house-plan-designer",
+      "scope": "main",
       "name_zh": "House Plan Designer 户型图设计器技能",
       "name_en": "House Plan Designer",
       "summary_zh": "把一张户型图（图片 / 截图 / PDF / CAD 的 DXF）交给 Agent，自动量墙识图、补全门窗房间与家具水电，生成一个双击即开的单文件 HTML 装修设计器：2D 布置、3D 漫游、五类管线自动排布、光线追踪出图，还能导出国标 DXF 施工图，全程离线可用。",
@@ -4224,17 +3785,14 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "ai-agent",
-        "skill"
-      ],
+      "related": [],
       "aliases": [
         "户型图设计器",
         "house-plan-designer"
       ],
       "risk_notes": "识别与布置质量依赖上游对图纸的解析，复杂图纸可能误读，上游明确建议不要用豆包等弱工具型模型跑满血流程；算量报价仅供参考，正式施工以专业设计与现场复核为准。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 1392,
@@ -4245,6 +3803,7 @@
     },
     {
       "id": "huashu-art-motion",
+      "scope": "main",
       "name_zh": "花叔 Art in Motion 艺术动画 Skill",
       "name_en": "huashu-art-motion — Art in Motion",
       "summary_zh": "花叔开源的「用代码让画动起来」技能：36 种艺术风格、9 种解说动画语法、8 类参数化片段，把名画、壁画、像素场景做成会动的影片，附旁白影片的参考工程与全风格样片下载。",
@@ -4298,6 +3857,7 @@
     },
     {
       "id": "huashu-design",
+      "scope": "main",
       "name_zh": "花叔设计 HTML 原生设计系统",
       "name_en": "Huashu Design — HTML-Native Design Skill",
       "summary_zh": "在 Agent 里一句话拿回可交付设计的 HTML 原生设计技能：高保真原型、演讲幻灯片（导出可编辑 PPTX）、时间轴动画（导出 MP4/GIF）、印刷级信息图，内置三套逻辑设计顾问、60 种风格库、品牌资产协议与 5 维专家评审。",
@@ -4351,6 +3911,7 @@
     },
     {
       "id": "huobao-canvas",
+      "scope": "main",
       "name_zh": "AI Canvas 可视化创作画布",
       "name_en": "AI Canvas",
       "summary_zh": "基于 Vue Flow 的节点式 AI 创作画布：在无限画布中连接文本、文生图、图片、视频生成与视频节点，支持 AI 提示词润色、分镜自动编排、图生视频、撤销重做和本地多项目存储。",
@@ -4397,6 +3958,7 @@
     },
     {
       "id": "hyperframes",
+      "scope": "main",
       "name_zh": "HyperFrames HTML 视频渲染",
       "name_en": "HyperFrames",
       "summary_zh": "HeyGen 开源的 HTML → MP4 视频渲染框架：把 HTML、CSS、媒体和可 seek 动画变成确定性 MP4 视频——Agent 写 HTML、框架负责渲染；20 个内置 skill 按需加载（路由 /hyperframes 按请求分发创建工作流），支持产品发布视频、无脸解说、PR-to-video、deck 和组合移植等场景。",
@@ -4445,6 +4007,7 @@
     },
     {
       "id": "hypit",
+      "scope": "main",
       "name_zh": "Hypit 病毒视频克隆引擎",
       "name_en": "Hypit — Clone Any Viral Video with AI Agents",
       "summary_zh": "给 AI Agent 一套做视频的语言与系统：丢进一条爆款视频，Agent 把画面、字幕、B-roll 与特效整体复刻成可复用工作流（以词为锚而非时间码），一条命令产出上百变体；不接生成模型也能用代码渲字幕、动效与画面。",
@@ -4496,6 +4059,7 @@
     },
     {
       "id": "infinitetalk",
+      "scope": "main",
       "name_zh": "InfiniteTalk 无限长口播视频生成",
       "name_en": "InfiniteTalk",
       "summary_zh": "MeiGen-AI 的音频驱动无限长口播视频生成框架：给定输入视频和音频，合成唇形同步的新视频，同时对齐头部运动、肢体姿态与面部表情；支持 image-to-video 和 video-to-video 两种模式，提供 Gradio demo 与 ComfyUI 分支。",
@@ -4523,16 +4087,14 @@
       "tier": "watch",
       "tier_label": "观察",
       "featured": false,
-      "related": [
-        "seedance"
-      ],
+      "related": [],
       "aliases": [
         "InfiniteTalk",
         "MeiGen InfiniteTalk"
       ],
       "risk_notes": "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；推理需要 NVIDIA GPU（显存依赖模型规格，低显存模式可用但速度更慢）；社区已集成 Wan2GP（低显存优化）与 ComfyUI（kijai WanVideoWrapper）；项目已发布后续版本 LongCat-Video-Avatar（2026-05），InfiniteTalk 本体更新频率放缓，长期维护以 LongCat 系列为主；生成人物视频需注意肖像权与深度伪造合规。",
       "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 8648,
@@ -4542,58 +4104,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/infinitetalk/ENTRY.md"
     },
     {
-      "id": "libraries-dev",
-      "name_zh": "Libraries.dev AI 界面效果库",
-      "name_en": "Libraries.dev",
-      "summary_zh": "一组零运行时依赖的 React「AI 界面效果」小包（光束边框、思考球、机器人头像、液态模糊、语音波形等），配教 Agent 何时该用哪种效果的技能与 CLI，代码 MIT、模型文件另有许可。",
-      "summary_en": "Zero-dependency React packages for next-gen AI interface effects (border beams, thinking orbs, liquid gooey, voice glow), plus an agent skill and CLI that decide which effect fits which wait time.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "design-system",
-        "motion-design",
-        "react",
-        "ai-agent",
-        "agent-skills",
-        "mcp"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://libraries.dev",
-      "repo": "https://github.com/Jakubantalik/Libraries.dev",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "shadcn-ui",
-        "animate-ui",
-        "beui"
-      ],
-      "aliases": [
-        "Libraries.dev",
-        "libraries-dev"
-      ],
-      "risk_notes": "双层许可：代码 MIT，站点下载的 .mfxl 模型文件另按 LICENSE-MODEL（免费仅限开发/原型/非商业，商用发布需订阅），Studio 导出与 Pro 预设按订阅授权；Pro 技能、MCP 与调参后端 api.libraries.dev 在私有仓库、不可自托管，强依赖订阅 token；单人维护（675 次提交全为作者）、已关闭 Issue 为 0、13 个 PR 挂空，协作通道基本不开放；「按等待时长选效果」是作者主观约定而非客观基准；img-fx / metal-fx 走 WebGL，有体积与性能成本；README 部分文档链接已失效。",
-      "added_at": "2026-11-06",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 5710,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npm install border-beam\nnpm install thinking-orbs liquid-gooey",
-      "detail_url": "skills/libraries-dev.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/libraries-dev/ENTRY.md"
-    },
-    {
       "id": "manju-laoli-skill",
+      "scope": "main",
       "name_zh": "漫剧老李 AIGC 全流程 Skill",
       "name_en": "Manju Laoli Skill — Short-Drama Director Suite",
       "summary_zh": "面向抖音 & 红果爆款短剧/漫剧的工业化编剧与视听导演系统：五阶门控剧本、七维台词诊断、资产三视图锁、文武双模分镜、15 秒打戏 PREVIS、Seedance 三层解耦提示词与 P0~P2 质检门禁，一条龙贯穿小说分析到独立质检。",
@@ -4647,6 +4159,7 @@
     },
     {
       "id": "mediakit-cli",
+      "scope": "main",
       "name_zh": "AI MediaKit CLI",
       "name_en": "AI MediaKit CLI",
       "summary_zh": "火山引擎 MediaKit 官方 CLI：兼容 FFmpeg 命令面，本地跑裁剪/拼接/字幕等剪辑操作，一键切云端调用画质增强、字幕擦除、ASR、OCR、剧情线分析等 AI 能力，覆盖视频/图像/音频 80+ 原子能力和 5 个 Agent Skill。",
@@ -4699,6 +4212,7 @@
     },
     {
       "id": "mifblender",
+      "scope": "main",
       "name_zh": "MifBlender Blender 的 MCP 工具服务器",
       "name_en": "MifBlender — Blender MCP Server & Add-on",
       "summary_zh": "让 AI 助手在正在运行的 Blender 里干活：759 个带类型校验的 `bl_*` 工具，覆盖建模、材质与 UV、绑定动画、仿真、渲染合成与网格质量检查；每次调用先校验参数、后回读结果、一次调用一步撤销。uvx 一条命令配好插件与 Claude Code / Cursor / Codex 等客户端，全部本机 127.0.0.1 + 令牌通信。",
@@ -4750,6 +4264,7 @@
     },
     {
       "id": "money-printer-turbo",
+      "scope": "main",
       "name_zh": "MoneyPrinterTurbo 一站式 AI 短视频生成工具",
       "name_en": "MoneyPrinterTurbo — One-Stop AI Short Video Generator",
       "summary_zh": "一站式 AI 短视频生成工具：输入主题或关键词，自动生成脚本、匹配高清素材、合成字幕与背景音乐并输出 9:16/16:9 短视频；提供 Agent、WebUI、API、CLI、批量生成与多平台发布。",
@@ -4800,6 +4315,7 @@
     },
     {
       "id": "novel-to-game",
+      "scope": "main",
       "name_zh": "NovelToGame 小说改编游戏技能集",
       "name_en": "NovelToGame",
       "summary_zh": "把小说改编成可玩游戏的 AI 技能合集（5 个 skill）：整本阅读并做带章节引用的设定考据，比较并淘汰游戏方向，产出概念、世界、美术与玩法设计文档，按本机工具链适配构建，最后以首次玩家盲测 + 一次完整验收记录收尾；适配 Claude Code / Codex / Kimi Code。",
@@ -4847,6 +4363,7 @@
     },
     {
       "id": "onetake",
+      "scope": "main",
       "name_zh": "Onetake 一镜到底连贯动效视频技能",
       "name_en": "Onetake — One-Take Motion Film Skill",
       "summary_zh": "让 coding agent 拍「一镜到底」的产品发布影片：全程一个连续镜头，每一拍都从上一拍自然长出来，由连贯性 oracle 逐帧验收，解决 AI 生成视频切幻灯片式的跳变问题。",
@@ -4898,6 +4415,7 @@
     },
     {
       "id": "open-3d-skills",
+      "scope": "main",
       "name_zh": "Open 3D Skills 网页 3D 与动效技能集",
       "name_en": "Open 3D Skills — Nine Agent Skills for 3D & Animated Websites",
       "summary_zh": "九个给编码 Agent 的 3D 网页与动效技能：three.js 代码搭实时场景、滚动驱动短片、透明视频、跟随光标的角色绑定、机器爆炸图、产品快剪、AI 动图规划，以及无头浏览器自检与 60fps 帧级录屏；一条 npx 命令装入 Claude Code / Codex / Cursor / Gemini CLI 等宿主。",
@@ -4950,6 +4468,7 @@
     },
     {
       "id": "open-ai-canvas",
+      "scope": "main",
       "name_zh": "影策 Open AI Canvas 影视创作工作台",
       "name_en": "YingCe / Open AI Canvas",
       "summary_zh": "开源 AI 影视与短剧创作工作台：自由画布、结构化分镜、角色与风格资产、图片/视频/音频生成、异步任务与本地 Agent 放在同一条创作链路，支持自部署与 Codex MCP 插件协作。",
@@ -4999,6 +4518,7 @@
     },
     {
       "id": "open-storyboard-canvas",
+      "scope": "main",
       "name_zh": "Open Storyboard Canvas 开源画布",
       "name_en": "Open Storyboard Canvas",
       "summary_zh": "面向 AI 图片、视频与分镜创作的本地节点画布：把参考素材、提示词、AI 生图/生视频、分镜拆解、导演台与全景环境放进同一块可无限扩展的画布，支持画布 Agent 协作与多供应商统一管理。",
@@ -5047,56 +4567,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/open-storyboard-canvas/ENTRY.md"
     },
     {
-      "id": "opencut",
-      "name_zh": "OpenCut 开源视频剪辑器（CapCut 替代）",
-      "name_en": "OpenCut — The Open Source CapCut Alternative",
-      "summary_zh": "面向 web、桌面与移动端的免费开源视频剪辑器，定位 CapCut 替代品；主仓库正以 Rust 核心 + 插件优先架构重写，规划中的能力包括 Editor API、第三方插件一等公民、内置 MCP 服务、headless 批量渲染与编辑器内脚本标签页。",
-      "summary_en": "Open source video editor for web, desktop and mobile, pitched as a CapCut alternative. Main repo is being rewritten on a Rust core: plugin-first, Editor API, MCP server, headless rendering.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "video-production",
-        "short-video",
-        "motion-design",
-        "self-hosted",
-        "social-media"
-      ],
-      "languages": [
-        "typescript",
-        "rust"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://opencut.app",
-      "repo": "https://github.com/OpenCut-app/editor",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "capcut-mate",
-        "hyperframes"
-      ],
-      "aliases": [
-        "opencut-app"
-      ],
-      "risk_notes": "主仓库处于重写期：README 明确「架构设计阶段尚未准备好接收外部贡献」，重写版尚未成品。今天可用的产品是 opencut.app 上运行的 classic 版，其源码仓 opencut-app/opencut-classic 已于 2026-05-17 归档（251 star）。本地跑主仓库需要先安装 proto 与 moon 工具链，不是开箱即用的成品。MIT 可商用。",
-      "added_at": "2026-09-19",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 101444,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "https://opencut.app",
-      "detail_url": "skills/opencut.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/opencut/ENTRY.md"
-    },
-    {
       "id": "openmontage",
+      "scope": "main",
       "name_zh": "OpenMontage 开源智能体视频制作系统",
       "name_en": "OpenMontage — Agentic Video Production System",
       "summary_zh": "首个开源智能体视频制作系统：把你的 AI 编程助手变成完整视频制作工作室；12 条生产流水线、100+ 注册工具与 700+ 个 skill 知识文件，覆盖真实素材剪辑、AI 生成、Remotion/HyperFrames 合成、预算治理与质量门禁。",
@@ -5146,6 +4618,7 @@
     },
     {
       "id": "openpencil",
+      "scope": "main",
       "name_zh": "OP Studio（原 OpenPencil）AI 原生设计工具",
       "name_en": "OP Studio (formerly OpenPencil)",
       "summary_zh": "首个开源 AI 原生矢量设计工具：Prompt → Canvas、并发 Agent Teams 并行作画、Design-as-Code（.op 文件 JSON 可 diff）、MCP Server 一键接入 Claude Code / Codex、多模型智能适配、10+ 平台代码导出（React / Vue / SwiftUI / Flutter 等）。",
@@ -5209,64 +4682,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/openpencil/ENTRY.md"
     },
     {
-      "id": "openscreen",
-      "name_zh": "OpenScreen 开源录屏演示工具",
-      "name_en": "OpenScreen",
-      "summary_zh": "Screen Studio 的免费开源替代：录屏 + 自动缩放跟随光标 + 自定义光标主题 + 本地离线字幕 + 运动模糊 + 时间线标注，导出 MP4 / GIF 多比例多分辨率；100% 免费（个人和商用）、无订阅、无水印、无付费墙。上游已正式归档（GitHub Archived 只读），社区 fork 由核心贡献者继续维护。",
-      "summary_en": "Open-source alternative to Screen Studio: screen recording with auto-zoom, cursor themes, offline captions, motion blur, timeline annotations, and MP4/GIF export.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "video-production",
-        "product-video",
-        "short-video",
-        "social-media"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en",
-        "zh",
-        "ja",
-        "ko",
-        "ar",
-        "es",
-        "fr",
-        "it",
-        "pt",
-        "ru",
-        "tr",
-        "vi"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://github.com/siddharthvaddem/openscreen",
-      "repo": "https://github.com/siddharthvaddem/openscreen",
-      "tier": "watch",
-      "tier_label": "观察",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "openscreen",
-        "Open Screen",
-        "Screen Studio alternative"
-      ],
-      "risk_notes": "上游仓库已归档（原 README 顶部 WARNING 已兑现），社区 fork 由核心贡献者在 [EtienneLescot/openscreen](https://github.com/EtienneLescot/openscreen) 继续维护——长期使用建议改用 fork；不是 Screen Studio 1:1 克隆，覆盖核心功能但有 bug；macOS 需要 Screen Recording + Accessibility 权限，升级后需重置隐私权限。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
-      "verification_status": "needs-review",
-      "health_score": 30,
-      "stars": 40025,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "brew install --cask siddharthvaddem/openscreen/openscreen",
-      "detail_url": "skills/openscreen.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/openscreen/ENTRY.md"
-    },
-    {
       "id": "palmier-pro",
+      "scope": "main",
       "name_zh": "Palmier Pro AI 视频剪辑",
       "name_en": "Palmier Pro",
       "summary_zh": "为 AI 打造的 macOS 原生视频剪辑器（Swift 从零构建，北极星对标 Premiere Pro）：内置 SOTA 生成模型（Seedance / Kling / Nano Banana Pro）在时间线上直接生成视频和图片；通过 MCP 让 Claude / Codex / Cursor 直接在时间线上创建和编辑，或用内置 Agent 协作。",
@@ -5326,6 +4743,7 @@
     },
     {
       "id": "pixelle-video",
+      "scope": "main",
       "name_zh": "Pixelle-Video AI 全自动短视频引擎",
       "name_en": "Pixelle-Video — AI Fully Automated Short Video Engine",
       "summary_zh": "输入一个主题即可自动完成文案撰写、AI 配图/视频生成、语音解说合成、背景音乐添加与一键合成出片；Streamlit WebUI + Docker 部署，图像/视频/TTS 可按需替换为 ComfyUI、RunningHub 工作流或 DashScope、OpenAI、Seedream、Seedance、Kling 等直连 API。",
@@ -5379,6 +4797,7 @@
     },
     {
       "id": "promptcard-agentcanvas",
+      "scope": "main",
       "name_zh": "PMAgent-Canvas 本地创作画布",
       "name_en": "PMAgent-Canvas",
       "summary_zh": "面向 AIGC 创作者的本地桌面创作上下文环境：参考素材、Prompt、分镜、Agent 对话、生成结果和复盘经验以可携带的项目资产沉淀在同一画布；Seedream 5.0 Pro 图片生成与编辑、Doubao Seed 2.0 Agent 协作、全能参考式提示词编辑（一目标多参考 @ 节点）、Prompt 库与媒体库、分镜切割与标注。",
@@ -5425,6 +4844,7 @@
     },
     {
       "id": "remotion-skills",
+      "scope": "main",
       "name_zh": "Remotion 官方 Agent Skills",
       "name_en": "Remotion Agent Skills — Official Skills for Remotion Projects",
       "summary_zh": "Remotion 官方维护的 Agent Skills 合集：约 12 个技能覆盖用 React 写视频的最佳实践——建项目/合成、标记与动画、Studio 预览、渲染导出、地图动画、字幕、SaaS 架构、Studio 交互、文档检索、升级与 Mediabunny 多媒体处理。",
@@ -5471,53 +4891,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/remotion-skills/ENTRY.md"
     },
     {
-      "id": "sc-datav",
-      "name_zh": "sc-datav 3D 地图可视化大屏",
-      "name_en": "sc-datav",
-      "summary_zh": "基于 Three.js + React 19 + ECharts 的 3D 数据可视化大屏模板：精确呈现四川省地理轮廓，带动画飞线、侧边扫光、柱状 / 折线图联动与 Leva 实时调参；Vite 构建、autofit 自适应，可直接作为省市级 3D 大屏项目起点。",
-      "summary_en": "A 3D data-visualization dashboard template built with Three.js, React 19 and ECharts: accurate provincial map outlines, animated fly-lines, side sweep lighting and linked charts.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "threejs",
-        "data-visualization",
-        "dashboard",
-        "canvas"
-      ],
-      "languages": [
-        "typescript",
-        "javascript"
-      ],
-      "doc_languages": [
-        "zh"
-      ],
-      "license": "Apache-2.0",
-      "license_bucket": "open",
-      "homepage": "https://knight-l.github.io/sc-datav/",
-      "repo": "https://github.com/knight-L/sc-datav",
-      "tier": "watch",
-      "tier_label": "观察",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "sc-datav",
-        "SCDataV"
-      ],
-      "risk_notes": "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；内置地理数据只有四川省（sc.json / sc_outline.json 与轮廓贴图），换省市要替换 GeoJSON、轮廓与贴图，不是改标题即可，轮廓贴图可用配套 sat-hunter 工具生成；上游最后推送 2026-03（约 8 个月无更新，未归档），依赖用 React 19.1 / Three 0.181 / Vite Rolldown 版，自行升级需回归；大屏图表与数值为演示数据，接真实数据要改数据源与刷新逻辑；3D 地图 + 多 ECharts 实例对低端设备有压力；省份地理数据可能有来源与商用授权要求。",
-      "added_at": "2026-11-16",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 2645,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "git clone https://github.com/knight-L/sc-datav.git\ncd sc-datav\npnpm install\n\n# 开发（Vite 开发服务器）\npnpm dev\n\n# 构建与本地预览\npnpm build\npnpm preview",
-      "detail_url": "skills/sc-datav.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/sc-datav/ENTRY.md"
-    },
-    {
       "id": "seedance-20",
+      "scope": "main",
       "name_zh": "Seedance 2.0 Skill OS 视频执导技能包",
       "name_en": "Seedance 2.0 Skill OS",
       "summary_zh": "面向 Seedance 2.0 的模块化智能体技能包：先读场景、再写提示词，把抽象创意转成有镜头、光线、声音与参考素材的视频提示词，支持文生视频、图生视频、首尾帧、连续剧情与六语言流程，内置 33 个完整范例与安装器。",
@@ -5569,54 +4944,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/seedance-20/ENTRY.md"
     },
     {
-      "id": "shadcn-ui",
-      "name_zh": "shadcn/ui 组件库",
-      "name_en": "shadcn/ui",
-      "summary_zh": "把组件源码复制进你自己项目的前端组件库：基于 React + Tailwind CSS，可访问性默认值齐全，代码归你所有、可随意改，是 AI 编码时代事实上的 UI 底座，经 CLI 一条命令安装。",
-      "summary_en": "A component collection you copy into your project: React + Tailwind CSS, accessible defaults, code you own and customize. The de-facto UI base for AI-assisted coding, installed via CLI.",
-      "category_dir": "design-creative",
-      "category_name": "设计与创意",
-      "mode": "install",
-      "mode_label": "装进 Agent",
-      "tags": [
-        "design-system",
-        "framework",
-        "cli",
-        "react",
-        "tailwindcss",
-        "frontend"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://ui.shadcn.com",
-      "repo": "https://github.com/shadcn-ui/ui",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "shadcn",
-        "shadcn/ui"
-      ],
-      "risk_notes": "组件源码复制进项目后由使用者自行维护升级，上游更新不会自动同步；依赖 React 与 Tailwind CSS 技术栈，非 React 项目不适用；未收录测试快照，升级后需自行回归。",
-      "added_at": "2026-11-03",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 132146,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "npx shadcn@latest init        # 初始化：生成 components.json、写主题变量\nnpx shadcn@latest add button dialog   # 按需添加组件，源码落在 components/ui/",
-      "detail_url": "skills/shadcn-ui.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/design-creative/shadcn-ui/ENTRY.md"
-    },
-    {
       "id": "slate",
+      "scope": "main",
       "name_zh": "Slate（场记）短片制作与拉片工作台",
       "name_en": "Slate",
       "summary_zh": "面向短片制作与拉片分析的本地 Web 工作台：以分镜 JSON 为唯一制作数据，串起剧本工作区、角色与场景资产、分镜与镜头创作、三层视频（转场 / 分镜 / 成集）；拉片线提供影片解构、台词 OCR/ASR、逐帧提取与深度动作。接入本地 ComfyUI 与云端 API 生图生视频，数据全部存本机。",
@@ -5645,17 +4974,14 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "short-drama",
-        "video-production"
-      ],
+      "related": [],
       "aliases": [
         "场记",
         "Slate"
       ],
       "risk_notes": "目前主要支持 Windows 本机部署，macOS / Linux 与无桌面服务器的完整链路未验证；Python 必须用 uv 固定 3.12 并安装锁文件（勿用系统 Python 建 venv），前端需 Node 构建并装 FFmpeg；服务监听 0.0.0.0:8775，管理接口面向可信网络，不要直接映射公网；首次启动不启用任何 AI 厂商，需在环境检查中手动配置。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 53,
@@ -5666,6 +4992,7 @@
     },
     {
       "id": "toonflow",
+      "scope": "main",
       "name_zh": "Toonflow 一站式 AI 短剧创作工具",
       "name_en": "Toonflow — AI Short Drama Creation Workbench",
       "summary_zh": "开源一站式 AI 短剧创作工作台：把小说或剧本转化为动画短剧，覆盖 AI 编剧、无限画布分镜、角色/素材/视频节点编排、三层 Agent 协作与持久化记忆；支持 Windows/Linux/macOS 桌面端、Docker 自部署与可编程供应商系统。",
@@ -5720,6 +5047,7 @@
     },
     {
       "id": "vibe-knowledge",
+      "scope": "main",
       "name_zh": "Vibe 知识大赏知识短片管线（44 套风格）",
       "name_en": "vibe-knowledge — Knowledge Short-Film Pipeline",
       "summary_zh": "把「一个知识点」做成有旁白、每句有出处的精品知识短片的 Claude Code 技能：选题 → 查证 facts.md → 写旁白 → 配音 → three.js 逐帧成片 → 1080p60 质检 → 发布包，内置 44 套风格、6 种母版与基础 / 增强两档制作。",
@@ -5772,6 +5100,7 @@
     },
     {
       "id": "vibe-knowledge-film",
+      "scope": "main",
       "name_zh": "Vibe 知识大赏短片 Skill（夜曲 / 寓言双画风）",
       "name_en": "vibe-knowledge-film — Knowledge Short-Film Skill",
       "summary_zh": "把抖音式「Vibe 知识大赏」短片用代码逐帧画出来的 Agent 技能：拆解两条爆款画风（夜曲 C 深色空间连续缩放 / 寓言 B 三层视差插画舞台），给选题或文案即排分镜，先出 30 秒样片再出全片，Canvas + 无头浏览器逐帧截帧 + FFmpeg 合成，音效按画面事件自动配。",
@@ -5823,6 +5152,7 @@
     },
     {
       "id": "video-shotcraft",
+      "scope": "main",
       "name_zh": "Video Shotcraft 产品视频动态设计技能",
       "name_en": "Video Shotcraft — Cinematic Product Video Skill",
       "summary_zh": "面向 Claude Code 与 Codex 的 AI 产品视频动态设计 skill：152 张镜头配方卡、209 种动态预览、一套可投产的 Remotion 模板，把 Agent 变成动态设计工作室，一键生成电影级产品宣传片。",
@@ -5874,6 +5204,7 @@
     },
     {
       "id": "video-talkcraft",
+      "scope": "main",
       "name_zh": "口播视频动效工作室",
       "name_en": "video-talkcraft — Voiceover-Driven Explainer Video Skill",
       "summary_zh": "把 Claude Code / Codex 变成口播视频动效工作室的 agent skill：字级配音同步、78 张动效配方卡、七层反 PPT 镜头系统、三重验收，用 Remotion 渲出动态字卡、证据截图、运镜与音效全部锁在人声上的解说成片。",
@@ -5926,6 +5257,7 @@
     },
     {
       "id": "video-use",
+      "scope": "main",
       "name_zh": "video-use 用编码 Agent 剪视频",
       "name_en": "video-use — Edit Videos with Coding Agents",
       "summary_zh": "把原始素材丢进文件夹、跟 Claude Code 说一句话就拿到 final.mp4 的 Agent 技能：自动去掉口水词与废片段、逐段调色、切点处 30ms 音频淡变防爆音、按自定义样式烧字幕、并行子 Agent 生成动画叠加层，并在展示预览前对每个切点做渲染自检。",
@@ -5974,6 +5306,7 @@
     },
     {
       "id": "vimax",
+      "scope": "main",
       "name_zh": "ViMax 智能体视频生成框架",
       "name_en": "ViMax — Agentic Video Generation",
       "summary_zh": "HKU Data Science 团队开源的智能体视频创作框架：输入一个概念，即可自动完成剧本、分镜、角色创建、图像/视频生成与最终合成；内置 Idea2Video、Script2Video、Novel2Video、AutoCameo 工作流，并支持 Agent Loop、TUI 与 Web UI。",
@@ -6021,6 +5354,7 @@
     },
     {
       "id": "visual-skills",
+      "scope": "main",
       "name_zh": "Visual Skills AI 影像导演技能集",
       "name_en": "Visual Skills — AI Film Director Skills",
       "summary_zh": "面向 Agent 的电影级 AI 影像导演技能集：`video` 子技能先定场景欲望、障碍、镜头几何与剪辑节奏，再生成 Seedance / Kling / Veo 提示词；`image` 子技能负责 Nano Banana 与 GPT Image 的分镜与关键帧。",
@@ -6072,6 +5406,7 @@
     },
     {
       "id": "voicebox",
+      "scope": "main",
       "name_zh": "Voicebox 本地 AI 语音工作室",
       "name_en": "Voicebox",
       "summary_zh": "开源本地 AI 语音工作室（ElevenLabs + WisprFlow 替代）：零样本声音克隆、7 个 TTS 引擎 23 语言、全局热键听写、Stories 多轨编辑；内置 MCP server 让任何 Agent 一行调用开口说话；Tauri (Rust) 原生、100% 本地。",
@@ -6120,6 +5455,7 @@
     },
     {
       "id": "voxcpm",
+      "scope": "main",
       "name_zh": "VoxCPM2 无 Tokenizer TTS",
       "name_en": "VoxCPM2",
       "summary_zh": "OpenBMB 出品的 2B 参数 tokenizer-free TTS：扩散自回归架构直接生成连续语音表征，支持 30 语言（含 9 种中文方言）、自然语言 voice design、可控声音克隆与终极克隆（参考音频+转写续写）、48kHz 工作室级输出，RTF 低至 0.3（4090）或 0.13（vLLM-Omni 加速），Apache 2.0 商用可用。",
@@ -6166,6 +5502,7 @@
     },
     {
       "id": "andrej-karpathy-skills",
+      "scope": "main",
       "name_zh": "Karpathy 编码指南",
       "name_en": "Karpathy-Inspired Claude Code Guidelines",
       "summary_zh": "把 Andrej Karpathy 关于 LLM 编码通病的观察提炼成一份行为指南，用「先思考、简洁优先、外科手术式改动、目标驱动执行」四条原则改善 Agent 编码行为，支持注入 CLAUDE.md、Claude Code 插件与 Cursor 规则。",
@@ -6214,6 +5551,7 @@
     },
     {
       "id": "awesome-reverse-engineered",
+      "scope": "main",
       "name_zh": "awesome-reverse-engineered 逆向工程开源工具索引",
       "name_en": "awesome-reverse-engineered",
       "summary_zh": "17,000+ 个把闭源应用、API、设备、协议、文件格式和游戏逆向出来的开源工具索引，带搜索站、Agent 技能与 MCP 服务端，每晚自动刷新——动手逆向前先查这里，别重复造轮子。",
@@ -6265,6 +5603,7 @@
     },
     {
       "id": "claude-code-game-studios",
+      "scope": "main",
       "name_zh": "Claude Code Game Studios 游戏工坊模板",
       "name_en": "Claude Code Game Studios",
       "summary_zh": "把 Claude Code 变成一支完整游戏开发团队：克隆模板即得 49 个角色 Agent（制作人、设计、程序、美术、QA 等）与近百个流程技能，从提问、一页需求简报到可玩的浏览器游戏，再到逐步迭代、分享与发行收尾，全程有检查与回滚点。",
@@ -6313,6 +5652,7 @@
     },
     {
       "id": "gitnexus",
+      "scope": "main",
       "name_zh": "GitNexus 代码知识图谱",
       "name_en": "GitNexus — Zero-Server Code Intelligence Engine",
       "summary_zh": "把代码库索引成符号、调用、依赖与执行流的知识图谱，让编码 Agent 回答「谁调用这个函数」「这个改动影响什么」时有真实代码依据；npx 一条命令建索引，通过 MCP 工具、CLI 或网页图浏览器使用，支持 Claude Code、Cursor、Codex、Qoder 等编辑器。",
@@ -6342,17 +5682,14 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "mcp",
-        "ai-agent"
-      ],
+      "related": [],
       "aliases": [
         "GitNexus",
         "gitnexus"
       ],
       "risk_notes": "PolyForm Noncommercial 1.0.0 仅限非商业用途，商用需另行取得授权。analyze 默认会改写仓库内的 AGENTS.md / CLAUDE.md 并注册 Claude Code hooks，接入他人仓库前先确认这些集成文件的影响（--index-only 可只建索引）。图谱查询结果依赖语言支持与索引新鲜度，存在覆盖与歧义限制，重要重构决策仍需人工核对。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 75,
       "stars": 49363,
@@ -6363,6 +5700,7 @@
     },
     {
       "id": "guard-skills",
+      "scope": "main",
       "name_zh": "Guard Skills 编码 Agent 二次把关技能集",
       "name_en": "guard-skills — Second-Pass Quality Gates for Coding Agents",
       "summary_zh": "五个给编码 Agent 的二次把关技能，在交付前按清单复查产物：clean-code-guard 抓 AI 代码坏味道与过度抽象、test-guard 抓无效与滥用 Mock 的测试、docs-guard 逐条核对文档与代码、wp-guard 查 WordPress 安全、woo-guard 查 WooCommerce 与 HPOS。",
@@ -6416,6 +5754,7 @@
     },
     {
       "id": "open-code-review",
+      "scope": "main",
       "name_zh": "OpenCodeReview AI 代码审查 CLI",
       "name_en": "OpenCodeReview",
       "summary_zh": "阿里巴巴开源的 AI 代码审查 CLI（内部验证两年后开源）：确定性流水线负责文件选取、打包与规则匹配等硬约束，LLM Agent 负责动态决策与上下文检索，产出行级精准评论；内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，兼容 OpenAI / Anthropic 接口。",
@@ -6444,10 +5783,7 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "ai-agent",
-        "cli"
-      ],
+      "related": [],
       "aliases": [
         "OpenCodeReview",
         "Open Code Review",
@@ -6456,7 +5792,7 @@
       ],
       "risk_notes": "评审召回率低于通用 Agent（官方有意以精度换低噪音），不宜作为唯一质量防线；diff 与相关文件内容会发送到所配置的 LLM 服务商（delegation 模式则交给宿主编码 Agent 执行），涉密仓库先做合规评估；token 与精度对比数据来自官方 AACR-Bench 自测基准。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 62432,
@@ -6467,6 +5803,7 @@
     },
     {
       "id": "pentagi",
+      "scope": "main",
       "name_zh": "PentAGI 自主渗透测试 Agent 系统",
       "name_en": "PentAGI",
       "summary_zh": "自托管的全自主渗透测试多 Agent 系统：自然语言描述目标与意图，专业 Agent 团队即在隔离 Docker 沙箱内规划并执行 nmap / Metasploit / sqlmap 等 20+ 工具，支持 10+ LLM 供应商与本地模型（Ollama / vLLM），pgvector 长期记忆、可选 Neo4j 知识图谱、REST / GraphQL API 与漏洞报告。",
@@ -6515,53 +5852,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/pentagi/ENTRY.md"
     },
     {
-      "id": "public-apis",
-      "name_zh": "Public APIs 免费 API 合集",
-      "name_en": "Public APIs",
-      "summary_zh": "GitHub 星标最高的免费 API 合集：50+ 分类、约 2400 条公开 API 索引，每条标注是否需要认证、HTTPS 与 CORS；附带可搜索官网、免 Key 列表、实时状态页与给 Agent 用的 MCP 服务列表，找外部数据源先从这里查。",
-      "summary_en": "One of GitHub's most-starred free API directories: ~2,400 public APIs in 50+ categories with Auth, HTTPS and CORS tags, plus a searchable site, no-key list, live status and MCP servers for agents.",
-      "category_dir": "dev-engineering",
-      "category_name": "研发与代码",
-      "mode": "read",
-      "mode_label": "阅读参考",
-      "tags": [
-        "awesome-list",
-        "api",
-        "mcp"
-      ],
-      "languages": [
-        "markdown",
-        "python"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://publicapis.lol",
-      "repo": "https://github.com/public-apis/public-apis",
-      "tier": "core",
-      "tier_label": "主推",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "public-apis",
-        "Public APIs",
-        "PublicAPIs"
-      ],
-      "risk_notes": "这是索引不是运行时：条目由社区手工维护，可能过期、下线、收费化或缩减免费额度，Auth / HTTPS / CORS 标注也未必准确（常见 Unknown）；接入前务必读官方文档与条款，免费不等于无限制（限流、注册、署名要求都可能存在）；MIT 只覆盖清单本身，不覆盖各 API 的数据与使用条款；README 顶部有赞助商内容，部分条目是付费服务的免费档。",
-      "added_at": "2026-11-16",
-      "updated_at": "2026-12-31",
-      "verification_status": "needs-review",
-      "health_score": 100,
-      "stars": 507541,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 拉取最新清单（README 即完整列表）\ncurl -fsSL https://raw.githubusercontent.com/public-apis/public-apis/master/README.md -o public-apis.md\n\n# 列出所有分类\ngrep '^### ' public-apis.md\n\n# 只找无需认证的条目（Auth 列为 No，且支持 HTTPS）\ngrep '| No | Yes |' public-apis.md | head -20\n\n# 或只克隆清单与校验脚本（不带历史）\ngit clone --depth 1 https://github.com/public-apis/public-apis.git",
-      "detail_url": "skills/public-apis.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/public-apis/ENTRY.md"
-    },
-    {
       "id": "rea",
+      "scope": "main",
       "name_zh": "REA Agent 逆向工程工具链",
       "name_en": "REA — Reverse Engineer Anything",
       "summary_zh": "让 Agent 逆向万物的统一 MCP + CLI 工具链：`npx rea-agents setup` 一键接入 Claude Code / Codex / Cursor 等，本地分析原生二进制、JS/Electron 应用、.NET、APK、固件、GPU 代码与模型文件等 30+ 类目标，结论带证据与局限；原生深度分析可接 Ghidra / IDA / Hopper / Kuna。",
@@ -6611,6 +5903,7 @@
     },
     {
       "id": "reverse-skill",
+      "scope": "main",
       "name_zh": "reverse-skill 安全技能路由包",
       "name_en": "reverse-skill — Cybersecurity Skills Router",
       "summary_zh": "装给 AI 代码客户端的安全技能路由包：遇到 APK / 二进制 / 前端 JS 加密 / CTF / 渗透目标时，按 44 条规则路由到正确方法论与工具链（jadx、Frida、IDA、BurpSuite 等），带 175 例回归基准、按需自举工具链与自动进化经验库，支持 Claude Code / Codex / Cursor / Cline 等。",
@@ -6659,108 +5952,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/reverse-skill/ENTRY.md"
     },
     {
-      "id": "rscode",
-      "name_zh": "RSCode 用 Rust 重写的 VS Code",
-      "name_en": "RSCode — Visual Studio Code, Rebuilt in Rust",
-      "summary_zh": "用 Rust + GPUI 重写 Visual Studio Code 1.151.0 的桌面编辑器：沿用 VS Code 设置、快捷键与扩展（扩展原样跑在 Bun 扩展宿主，默认 Open VSX 画廊），内置 17 套语言包，有意去掉 AI 功能、微软服务与遥测；覆盖 macOS / Linux / Windows。",
-      "summary_en": "VS Code 1.151.0 rebuilt in Rust with GPUI: keep your settings, shortcuts and extensions on a Bun extension host, with 17 language packs and no AI, Microsoft services or telemetry.",
-      "category_dir": "dev-engineering",
-      "category_name": "研发与代码",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "software-engineering",
-        "developer-tools",
-        "rust",
-        "vscode",
-        "desktop-app",
-        "cli"
-      ],
-      "languages": [
-        "rust",
-        "typescript",
-        "javascript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "Apache-2.0",
-      "license_bucket": "open",
-      "homepage": "https://rscode.app",
-      "repo": "https://github.com/rokartur/rscode",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "orca",
-        "openworker"
-      ],
-      "aliases": [
-        "RSCode",
-        "rscode",
-        "rokartur-rscode"
-      ],
-      "risk_notes": "许可：Apache-2.0（本仓移植部分），源自 Microsoft VS Code（MIT，NOTICE.txt 保留），第三方声明随包分发；与 Microsoft 无关联，Visual Studio Code 为 Microsoft 商标。下载渠道：仅 GitHub Releases 与 `rscode.app`；`rscode.dev` 与 `rscode.org` 与本项目无关（上游明确警告）。安装脚本 `https://rscode.app/install` 由 Python 3.10+ 执行并经 `curl` 下发，属远端脚本，运行前先阅读。平台能力边界：覆盖率账本记录 442 个部分，419 个与 VS Code 1.151.0 对齐、23 个仍有缺口（webview、editor/browser 等）、156 个有意不做（AI 功能、Microsoft 服务、遥测、远程与隧道）；扩展在 Bun 扩展宿主运行，兼容性以账本为准。构建差异：Linux 预览版无内置更新器，AppImage / tar.gz 需 WebKitGTK 4.1、GTK3、OpenSSL 3 且 WebView 依赖 X11；Windows 构建 workflow 当前暂停、由维护者手动运行，早期安装包未签名，SmartScreen 可能提示；macOS 应用与 Windows User Setup 自动更新，便携 ZIP 指向最新下载。性能、成本与翻译覆盖数字均为上游自测。项目 2026-11-25 创建，当前 v1.151.0.5（2026-12-21），活跃但年轻。",
-      "added_at": "2026-12-22",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 17252,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 路线一：交互式安装脚本（自动识别系统与架构；需 curl 与 Python 3.10+，先读脚本再执行）\n# macOS / Linux\ncurl -fsSL https://rscode.app/install | python3 -I -\n\n# Windows PowerShell\ncurl.exe -fsSL https://rscode.app/install | py -3 -I -\n\n# 路线二：包管理器\nbrew install --cask rscode            # macOS（Homebrew）\nscoop bucket add extras               # Windows（Scoop）\nscoop install extras/rscode\nnix run github:rokartur/rscode        # Linux（Nix）",
-      "detail_url": "skills/rscode.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/rscode/ENTRY.md"
-    },
-    {
-      "id": "ruoyi-vue-pro",
-      "name_zh": "芋道 ruoyi-vue-pro 快速开发平台",
-      "name_en": "ruoyi-vue-pro (yudao)",
-      "summary_zh": "芋道出品的 Spring Boot 快速开发平台（RuoYi-Vue 全新 Pro 版，★40k+）：RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、AI 大模型、IoT 等模块开箱即用；提供 JDK8 / 17 / 25 三条分支与代码生成器，支持 MySQL、Oracle、PostgreSQL 及达梦等国产数据库。",
-      "summary_en": "A Spring Boot rapid development platform with RBAC, SaaS multi-tenancy, Flowable workflows, pay, mall, CRM/ERP, AI and IoT modules, a code generator, and three JDK branches (8/17/25).",
-      "category_dir": "dev-engineering",
-      "category_name": "研发与代码",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "framework",
-        "software-engineering",
-        "cn-localization"
-      ],
-      "languages": [
-        "java"
-      ],
-      "doc_languages": [
-        "zh"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://doc.iocoder.cn/",
-      "repo": "https://github.com/YunaiV/ruoyi-vue-pro",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "framework",
-        "software-engineering"
-      ],
-      "aliases": [
-        "yudao",
-        "芋道",
-        "RuoYi-Vue-Pro"
-      ],
-      "risk_notes": "完整版模块庞大（商城、ERP、工作流等全量内置），上手建议按官方《迁移文档》裁剪到精简版 yudao-boot-mini；JDK8 / 17-21 / 25 对应 master / master-jdk17 / master-jdk25 三条分支，选型前先对齐团队技术栈；信创与国产数据库支持依赖官方持续适配，关键项目升级前先看兼容性说明。",
-      "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 41250,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "git clone -b master-jdk17 https://github.com/YunaiV/ruoyi-vue-pro.git\n# 1) 导入 sql/mysql/ 目录的初始化脚本（Oracle / PostgreSQL / 达梦等见 sql/ 各对应目录）\n# 2) 修改 yudao-server/src/main/resources/application-local.yaml 的 MySQL / Redis 连接\n# 3) IDE 运行 yudao-server 模块的 YudaoServerApplication（Maven 构建可先 -DskipTests）",
-      "detail_url": "skills/ruoyi-vue-pro.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/dev-engineering/ruoyi-vue-pro/ENTRY.md"
-    },
-    {
       "id": "skillspector",
+      "scope": "main",
       "name_zh": "SkillSpector AI Agent 技能安全扫描器",
       "name_en": "SkillSpector — Security Scanner for AI Agent Skills",
       "summary_zh": "NVIDIA 开源的 Agent 技能安全扫描器：安装前查提示注入、数据外泄、提权、供应链、过度代理、MCP 工具投毒等 17 类 71 种漏洞模式；静态 + 可选 LLM 两阶段分析，0–100 风险分，输出 Terminal / JSON / Markdown / SARIF，可 CLI、Docker、MCP 接入。",
@@ -6812,6 +6005,7 @@
     },
     {
       "id": "wshobson-agents",
+      "scope": "main",
       "name_zh": "工程 Agent 与插件集合",
       "name_en": "Engineering Agents and Plugins",
       "summary_zh": "大型工程 Agent、插件与技能集合，按研发阶段覆盖架构、测试、调试、安全和交付协作。",
@@ -6856,6 +6050,7 @@
     },
     {
       "id": "cangjie-skill",
+      "scope": "main",
       "name_zh": "Cangjie Skill 内容蒸馏为 Agent Skill",
       "name_en": "Cangjie Skill",
       "summary_zh": "把书、长视频、播客、课程等高价值内容蒸馏成可独立调用的 Agent Skills：RIA-TV++ 七阶段流水线（Adler 分析阅读 → 5 专项提取器并行 → 三重验证 + 晋级门 → RIA++ 能力卡 → Zettelkasten 链接 → 压力测试 → 确定性编译），支持 OpenClaw / Claude Code / DeepSeek Harness 三平台，附 20+ 已蒸馏示例。",
@@ -6909,6 +6104,7 @@
     },
     {
       "id": "skill-recorder",
+      "scope": "main",
       "name_zh": "Skill Recorder 屏幕工作录制转技能",
       "name_en": "Skill Recorder",
       "summary_zh": "微软开源的桌面应用：录制屏幕工作过程，用 GitHub Copilot CLI 重建为意图与有序步骤，再生成可复用 Skill 或定时 Automation，供 Scout / Copilot Cowork / Copilot Studio 使用。",
@@ -6957,318 +6153,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/meta-skillcraft/skill-recorder/ENTRY.md"
     },
     {
-      "id": "argus",
-      "name_zh": "Argus Windows 现代任务管理器",
-      "name_en": "Argus — A Modern Windows Task Manager in Rust & GPUI",
-      "summary_zh": "Rust + GPUI Kit 重写的 Windows 任务管理器：直调原生接口，页面切换 28–52 ms、冷启动 739 ms；按应用 / 进程树 / 分布查看，CPU 温度与功耗、磁盘 SMART、30 天历史回溯、文件占用与端口排查，另带只读本机 MCP。",
-      "summary_en": "A fast, modern Windows task manager built with Rust and GPUI: process trees, CPU temperature and power, SMART, 30-day history, file and port inspection, plus opt-in read-only local MCP access.",
-      "category_dir": "ops-automation",
-      "category_name": "运维与自动化",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "monitoring",
-        "windows",
-        "rust",
-        "task-manager",
-        "mcp",
-        "desktop-app"
-      ],
-      "languages": [
-        "rust",
-        "typescript",
-        "javascript"
-      ],
-      "doc_languages": [
-        "zh",
-        "en"
-      ],
-      "license": "AGPL-3.0",
-      "license_bucket": "copyleft",
-      "homepage": "https://argustask.com",
-      "repo": "https://github.com/Ray-lea/Argus",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "xiaotang-daozai",
-        "arke"
-      ],
-      "aliases": [
-        "Argus",
-        "argustask",
-        "Ray-lea-Argus"
-      ],
-      "risk_notes": "许可：AGPL-3.0-or-later（GitHub API 返回 AGPL-3.0；README 与 LICENSE 声明或更高版本），个人与内部使用无额外义务，修改后对外提供网络服务须开放修改版源码。平台：Windows 10 22H2（19045）及以上 / Windows 11，x64 与 ARM64，需支持 DirectX 11 的显卡与驱动。权限分层：常规权限即可查看全部进程；特权服务、管理员运行与 AI 访问按需开启。CPU 温度与功耗依赖可选内核传感器（官方 PawnIO 签名驱动），开启会安装驱动并扩大系统面，不需要时保持关闭。AI 访问（本机 MCP）默认关闭，开启后本机 AI 客户端可只读查询进程、性能、历史、服务与启动项——注意模型会把查询结果带出本机。破坏性操作（结束进程 / 服务、禁用启动项、调整优先级）可能影响系统稳定，操作前确认。隐私：README 声明无使用遥测、广告追踪与自动崩溃上报，设置、历史（默认保留 30 天）与诊断日志留本机；自动更新、驱动下载与外部服务按隐私策略联网。数据：性能对比（页面切换 28–52 ms、冷启动 739 ms 等）为上游自测，硬件与系统版本不同结果会变。版本：2026-10-12 创建，当前 v0.9.2（2026-12-21），迭代快。",
-      "added_at": "2026-12-22",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 46295,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 路线一：安装版或免安装版（Windows 10 22H2+ / Windows 11，x64 与 ARM64）\n#   从 GitHub Releases 或官网下载页获取最新版\n#   https://github.com/Ray-lea/Argus/releases/latest\n#   https://argustask.com/download/\n\n# 路线二：从源码构建（仓库根目录，PowerShell）\n#   前置：Rust stable MSVC 工具链（1.100+）、Node.js 26.15+（或 24.24+ LTS）与 pnpm 12.30.1、\n#        Visual Studio Build Tools（含“使用 C++ 的桌面开发”）\n.\\start.bat           # 开发模式：Rust 与资源修改后自动编译重启\n.\\start.bat build     # 发布构建：生成 target\\release\\argus.exe",
-      "detail_url": "skills/argus.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/argus/ENTRY.md"
-    },
-    {
-      "id": "clickstack",
-      "name_zh": "ClickStack 开源可观测性平台（原 HyperDX）",
-      "name_en": "ClickStack — Open-Source Observability Platform (formerly HyperDX)",
-      "summary_zh": "ClickHouse 官方开源的统一可观测性平台（原 HyperDX）：在任意 ClickHouse 集群上把日志、指标、链路追踪、会话回放与错误收进一处，内置 OpenTelemetry 采集、全文与属性检索、告警与仪表盘，另带终端 TUI/CLI。",
-      "summary_en": "ClickHouse's open-source observability platform (formerly HyperDX): logs, metrics, traces, session replays and errors on any ClickHouse cluster, with OTel ingest, search, alerts and dashboards.",
-      "category_dir": "ops-automation",
-      "category_name": "运维与自动化",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "self-hosted",
-        "monitoring",
-        "observability",
-        "opentelemetry",
-        "docker",
-        "clickhouse"
-      ],
-      "languages": [
-        "typescript",
-        "go",
-        "javascript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://clickhouse.com/clickstack",
-      "repo": "https://github.com/ClickHouse/ClickStack",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "plane",
-        "kaneo"
-      ],
-      "aliases": [
-        "ClickStack",
-        "HyperDX",
-        "clickhouse-clickstack"
-      ],
-      "risk_notes": "MIT 许可（仓库 LICENSE），可商用，第三方依赖与素材以各自许可为准。一体化镜像 `clickstack-all-in-one` 打包 ClickHouse、ClickStack UI、OpenTelemetry Collector 与 MongoDB，上游定位为快速试用 / 单容器本地验证（建议至少 4 GB 内存、2 核）；生产部署需按官方文档选择 Docker Compose / Kubernetes / 已有 ClickHouse 集群 / ClickHouse Cloud（托管为付费选项），并自行配置鉴权、TLS 与持久化。开源部署默认收集匿名使用数据，可设 `USAGE_STATS_ENABLED=false` 关闭。数据敏感：日志、trace、metrics 与会话回放可能包含用户隐私、凭据与业务数据，自托管须限制 UI（8080）、API（8000）与 OTLP（4317 / 4318）暴露面，开启会话回放前确认脱敏与录音 / 录制授权。代码贡献采用 Vouch 机制（首次 PR 需维护者背书后才审），属治理流程而非使用限制。当前最新 Release 为 CLI `@hyperdx/cli` v0.9.3（2026-12-14），UI 与后端随 monorepo 发版；仓库 2023-09 创建、前身 HyperDX，现由 ClickHouse 官方维护。",
-      "added_at": "2026-12-22",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 10201,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 最快起法：一体化镜像（内置 ClickHouse、ClickStack UI、OpenTelemetry Collector、MongoDB）\ndocker run -p 8080:8080 -p 4317:4317 -p 4318:4318 docker.clickhouse.com/clickhouse/clickstack-all-in-one\n\n# 打开 http://localhost:8080 进入 ClickStack UI\n# 应用侧将 OpenTelemetry SDK 的 OTLP 端点指向 http://localhost:4318\n\n# 终端路线：安装 CLI（含 hdx TUI）\nnpm install -g @hyperdx/cli\nhdx auth login\nhdx tui",
-      "detail_url": "skills/clickstack.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/clickstack/ENTRY.md"
-    },
-    {
-      "id": "meetily",
-      "name_zh": "Meetily 隐私优先 AI 会议助手",
-      "name_en": "Meetily",
-      "summary_zh": "隐私优先的 AI 会议助手：完全本地运行——Parakeet / Whisper 实时转写（4 倍速）、说话人分离、Ollama 本地摘要，零云端依赖；支持自定义 OpenAI 兼容端点、多会议平台、导入已有音频并重转写；macOS / Windows 桌面应用，数据 100% 不离开本机。",
-      "summary_en": "Privacy-first AI meeting assistant running entirely locally: Parakeet/Whisper real-time transcription, speaker diarization, Ollama summarization, zero cloud dependency.",
-      "category_dir": "ops-automation",
-      "category_name": "运维与自动化",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "self-hosted",
-        "ai-agent",
-        "meeting",
-        "privacy",
-        "docker"
-      ],
-      "languages": [
-        "rust",
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://meetily.ai",
-      "repo": "https://github.com/Zackriya-Solutions/meetily",
-      "tier": "core",
-      "tier_label": "主推",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "meetily",
-        "meeting-minutes",
-        "Meetily AI"
-      ],
-      "risk_notes": "100% 本地处理，但本地 LLM（Ollama）摘要质量取决于设备算力；转写模型首次需下载（Parakeet / Whisper），断网可用但首次配置需网络；PRO 版（付费）提供增强精度、高级导出和团队功能，社区版为 MIT。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 33886,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "git clone https://github.com/Zackriya-Solutions/meetily.git\ncd meetily/frontend\npnpm install\n./build-gpu.sh",
-      "detail_url": "skills/meetily.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/meetily/ENTRY.md"
-    },
-    {
-      "id": "smooth",
-      "name_zh": "Smooth Windows 11 桌面壳层",
-      "name_en": "Smooth — A Rust Shell for Windows 11",
-      "summary_zh": "Rust 编写的 Windows 11 桌面壳层：玻璃岛栏 + 中央胶囊面板，一个程序替换任务栏、开始菜单、Alt+Tab 与快速设置——窗口预览拖拽、剪贴板与截图暂存、待办 / 日历 / 天气、AI 额度与 Agent 提醒，崩溃后自动恢复任务栏。",
-      "summary_en": "Rust shell for Windows 11 replacing taskbar, Start, Alt+Tab and quick settings with glass islands and a pill: clipboard, screenshots, to-dos, calendar, AI limits, auto taskbar restore.",
-      "category_dir": "ops-automation",
-      "category_name": "运维与自动化",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "windows",
-        "rust",
-        "desktop-app",
-        "monitoring",
-        "clipboard",
-        "launcher"
-      ],
-      "languages": [
-        "rust",
-        "python",
-        "html",
-        "shell"
-      ],
-      "doc_languages": [
-        "en",
-        "pl"
-      ],
-      "license": "GPL-3.0",
-      "license_bucket": "copyleft",
-      "homepage": "https://github.com/fursonek/smooth",
-      "repo": "https://github.com/fursonek/smooth",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "argus",
-        "arke"
-      ],
-      "aliases": [
-        "Smooth",
-        "fursonek-smooth",
-        "smooth-shell"
-      ],
-      "risk_notes": "许可：主程序 GPL-3.0（分发修改版需按 GPL 开源）；随仓的 motion / shapes / compose 三个 crate 另行以 MIT 或 Apache-2.0 授权；天气数据来自 Open-Meteo（CC BY 4.0）。授权范围：项目为独立开源项目，与 Microsoft 无关联。平台与成熟度：仅 Windows 11 x64，上游自述只在一个 Windows build（26300）上跑过，版本 0.5、明确标注早期（expect rough edges）；触屏、输入法、独占全屏游戏与 ARM64 完全未测试，电池 / 笔记本亮度 / 加入 Wi-Fi 等部分只用虚构数据验证。系统接管面：正式模式会隐藏任务栏并接管 Win / Win+A / Win+V / Alt+Tab 等按键，单项可在设置中交还 Windows；不修改系统文件、不向其他程序注入、无需管理员权限；有独立守护进程，Smooth 退出 / 崩溃 / 被杀（含进程树被杀）后恢复任务栏，运行不足一分钟的崩溃不自动重启；兜底命令 `smooth --restore`；`--try` 可与系统任务栏并排运行且不改任何设置。更新与联网：内置自更新，仅在点击 Update now 后安装，可在 Settings → About 关闭检查；默认每天数次向 GitHub 查询新版本（可关闭）；开启后才会联网的功能：天气（输入地名与坐标发往 Open-Meteo）、GitHub 活跃度（输入的公开用户名）、日历（添加的 .ics 地址）、AI 额度（自行添加的 https 地址）。无遥测、无账号；设置、待办、剪贴板历史与截图存本机 `%LOCALAPPDATA%\\Smooth`，密码管理器标记为私密的内容不进入剪贴板列表，剪贴板记录可整体关闭。AI 额度与 Agent 提醒：只读本机 T3 Code、Claude Code 状态行、Codex 等已有文件，Smooth 不登录任何服务；T3 Code 的 Agent 通知默认关闭，需手动开启。分发风险：smooth.exe 未签名，Windows SmartScreen 首次运行会告警；只从 GitHub Releases 或自建源码构建获取。性能数字（3.6 MB 程序、120–150 ms 启动、25–36 MB 私有内存、空闲 0.4–0.9% 单核）为上游在 Ryzen 7 9800X3D / Windows 11 26300 上的自测口径。已知限制：虚拟桌面与 Win+Tab 仍留给 Windows；夜间模式与投屏无公开接口，磁贴只打开系统页面；管理员程序在前台时 Windows 会拦截 Win 键与 Alt+Tab；通知区域图标经快速设置间接操作。迭代节奏：2026-12-24 创建，当前 v0.5.0（2026-12-25），发版非常频繁。",
-      "added_at": "2026-12-26",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 14018,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 路线一：单文件发行版（Windows 11 x64，当前 v0.5.0）\n#   从 GitHub Releases 下载 smooth.exe：\n#   https://github.com/fursonek/smooth/releases/latest\n.\\smooth.exe --try       # 与系统任务栏并排试用：不接管按键、不改任何设置\n.\\smooth.exe             # 正式接管任务栏 / 开始 / Alt+Tab / 快速设置\n.\\smooth.exe --install   # 复制到程序目录并创建快捷方式（可在「已安装的应用」卸载）\n\n# 路线二：从源码构建（需 Rust 工具链 + Visual Studio C++ 生成工具）\ngit clone https://github.com/fursonek/smooth.git\ncd smooth\ncargo build --release    # 产物在 target\\release\\smooth.exe\n\n# 常用开关\n.\\smooth.exe --restore   # 兜底：恢复系统任务栏\n.\\smooth.exe --quit      # 退出\n.\\smooth.exe --uninstall # 卸载（或 Windows「已安装的应用」）",
-      "detail_url": "skills/smooth.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/smooth/ENTRY.md"
-    },
-    {
-      "id": "tailremote",
-      "name_zh": "TailRemote 0.5 MB 原生远程桌面（Tailscale / 局域网）",
-      "name_en": "TailRemote — 0.5 MB Native Remote Desktop over Tailscale & LAN",
-      "summary_zh": "以约 0.5 MB 原生宿主替代上百 MB 的 Electron 远程桌面：macOS / Windows / Linux Wayland 采集并硬件编码 HEVC，经 WebRTC P2P 走 Tailscale 或局域网，任意浏览器打开链接或扫码即可最高 120fps 操控；自带虚拟显示器与远程解锁。",
-      "summary_en": "A ~0.5 MB native remote-desktop host for macOS, Windows and Linux Wayland: hardware HEVC over P2P WebRTC across Tailscale or LAN, viewed from any browser at up to 120fps, with virtual displays.",
-      "category_dir": "ops-automation",
-      "category_name": "运维与自动化",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "self-hosted",
-        "remote-desktop",
-        "webrtc",
-        "tailscale",
-        "p2p",
-        "cli"
-      ],
-      "languages": [
-        "c",
-        "c++",
-        "swift",
-        "python"
-      ],
-      "doc_languages": [
-        "en",
-        "zh"
-      ],
-      "license": "AGPL-3.0",
-      "license_bucket": "copyleft",
-      "homepage": "https://tailremote.com",
-      "repo": "https://github.com/LewisOrton/tailremote",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [
-        "argus",
-        "arke"
-      ],
-      "aliases": [
-        "TailRemote",
-        "tailremote",
-        "LewisOrton-tailremote"
-      ],
-      "risk_notes": "AGPL-3.0：个人与内部使用无额外义务，修改后向他人提供网络服务须开源修改版；项目为 opinionated 开源（外部 PR 自动关闭，问题走 Issue）。远程控制属高危能力：被控端一旦启动，访问到 7443 端口且持有 Tailnet 访问权的设备即可操控桌面，务必用 Tailscale ACL / 防火墙限制来源；受限 ACL 下需同时放行 `tcp:7443`（Web UI）与临时 UDP（WebRTC 媒体），否则 ICE 会卡在 checking。macOS 13+ 仅 Apple Silicon（Intel 不支持），首次使用必须授予「屏幕录制」与「辅助功能」；Windows 10/11 x64；Linux 仅 Wayland（Arch x86_64、Ubuntu / Debian amd64 / arm64，完整矩阵见 `linux/README.md`）。Virtual display / 远程解锁依赖本机后台 helper（Linux 另需虚拟显示支持），能绕过锁屏与 UAC 提示，仅在可信设备上启用。体积、延迟与吞吐对比（如 TailRTC vs libwebrtc、TailHTTP vs 第三方库）均为上游自测并托管在自有基准仓库，需按自己的网络与设备复测；项目 2026-12-02 创建、当前 v2.4.0（2026-12-21），更新频繁。",
-      "added_at": "2026-12-22",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 20789,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 路线一：交给 Agent 安装（读取官方 SKILL.md 后在本机安装）\n#   Read https://tailremote.com/SKILL.md and install TailRemote on this machine.\n\n# 路线二：macOS 13+（Apple Silicon）下载 dmg（约 0.57 MB）\ncurl -fL -o TailRemote-arm64.dmg https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg\nopen TailRemote-arm64.dmg          # 将 TailRemote.app 拖入 /Applications，再授予“屏幕录制”与“辅助功能”\n\n# 路线三：Windows 10/11 x64 单文件安装器（约 0.53 MB）\ncurl -fL -o TailRemote-windows-x64-setup.exe https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64-setup.exe\n# 运行安装器；另有便携 zip（TailRemote-windows-x64.zip）\n\n# 路线四：Linux（Wayland）从 Releases 取 Arch .pkg.tar.zst 或 Ubuntu/Debian .deb 安装后启用服务\nsystemctl --user enable --now tailremote-host.service\n\n# 启动 / 查看状态（macOS、Windows、Linux）\ntailremote start        # Linux 用：tailremote up\ntailremote status       # 输出 URL、显示器、权限、活动会话与对端",
-      "detail_url": "skills/tailremote.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/tailremote/ENTRY.md"
-    },
-    {
-      "id": "trek",
-      "name_zh": "TREK 自托管旅行规划",
-      "name_en": "TREK Travel Planner",
-      "summary_zh": "自托管实时协作旅行规划器：日计划拖拽排线（OSRM 路由 + 2-opt 优化）、Leaflet/Mapbox/MapLibre 地图、16 种预订类型（航班/火车多段 + 4,045 内置机场时区）、费用分摊与多币种、打包清单、旅行日志、GPX/KML 导入导出、PWA 支持、SSO/Passkey/TOTP MFA，内置 AI 解析与 MCP addon。",
-      "summary_en": "Self-hosted collaborative travel planner: day-plan drag with OSRM routing, maps, 16 booking types, cost splitting, packing lists, journal, GPX/ICS export, PWA, SSO, and an MCP addon.",
-      "category_dir": "ops-automation",
-      "category_name": "运维与自动化",
-      "mode": "deploy",
-      "mode_label": "部署运行",
-      "tags": [
-        "travel",
-        "self-hosted",
-        "docker",
-        "collaboration",
-        "mcp"
-      ],
-      "languages": [
-        "typescript"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "AGPL-3.0",
-      "license_bucket": "copyleft",
-      "homepage": "https://demo.liketrek.com",
-      "repo": "https://github.com/liketrek/TREK",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "TREK Planner",
-        "liketrek"
-      ],
-      "risk_notes": "AGPL-3.0 为强 Copyleft：本地自用无额外义务，对外提供网络服务时需以 AGPL 开源衍生；自托管需自行维护备份、TLS 证书和 WebSocket 反向代理配置；地图服务默认 OpenStreetMap/OpenFreeMap（无 key），配 Google Places / Mapbox key 时费用与条款自担；booking 导入需 Docker 镜像内置的 kitinerary-extractor。",
-      "added_at": "2026-09-05",
-      "updated_at": "2026-12-31",
-      "verification_status": "verified",
-      "health_score": 100,
-      "stars": 16699,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "docker run -d -p 3000:3000 \\\n  -e ENCRYPTION_KEY=$ENCRYPTION_KEY \\\n  -v ./data:/app/data -v ./uploads:/app/uploads \\\n  mauriceboe/trek",
-      "detail_url": "skills/trek.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/ops-automation/trek/ENTRY.md"
-    },
-    {
       "id": "assafelovic-gpt-researcher",
+      "scope": "main",
       "name_zh": "GPT Researcher 深度研究框架",
       "name_en": "GPT Researcher",
       "summary_zh": "自动规划检索、汇总来源并生成带引用研究报告的开源深度研究 Agent 框架。",
@@ -7313,6 +6199,7 @@
     },
     {
       "id": "crawl4ai",
+      "scope": "main",
       "name_zh": "Crawl4AI LLM 友好爬虫",
       "name_en": "Crawl4AI",
       "summary_zh": "GitHub star 最多的开源 LLM 友好爬虫：网页 → 干净的 LLM-ready Markdown（Fit Markdown 启发式去噪），异步浏览器池、深度爬取 + 崩溃恢复 + prefetch；本仓是 Apache-2.0 的核心爬虫（Crawl4AI Cloud 托管服务即由它驱动），可自托管跑 CLI / Docker，也能改用官方托管 API（每月 1000 免费额度）。",
@@ -7360,6 +6247,7 @@
     },
     {
       "id": "creatorhub",
+      "scope": "main",
       "name_zh": "CreatorHub 11 平台 AI 创作与矩阵运营工作台",
       "name_en": "CreatorHub — Local-First Multi-Platform AI Creation & Matrix Workbench",
       "summary_zh": "本地优先的 11 平台 AI 创作与矩阵运营工作台：覆盖抖音 / 小红书 / RedNote / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X / Facebook / YouTube，打通推荐流采集、增长预警、三层文案提取与 AI 拆解、节点式生图生视频无限画布、跨平台错峰矩阵群发，内置流式 AI 助手与只读 MCP Server，数据全留本机。",
@@ -7410,6 +6298,7 @@
     },
     {
       "id": "deeptutor",
+      "scope": "main",
       "name_zh": "DeepTutor 终身个性化 AI 学习工作台",
       "name_en": "DeepTutor — Lifelong Personalized Tutoring Workspace",
       "summary_zh": "港大 HKUDS 开源的 Agent 原生学习工作台：把苏格拉底式辅导、深度研究、多引擎 RAG 知识库、交互式活书、掌握路径、沉浸阅读与题库练习收进一处，带可审计 L1/L2/L3 记忆、IM 伙伴、CLI/SDK 与桌面端，可自托管并接入任意模型。",
@@ -7466,6 +6355,7 @@
     },
     {
       "id": "future-house-paper-qa",
+      "scope": "main",
       "name_zh": "PaperQA 文献问答",
       "name_en": "PaperQA",
       "summary_zh": "面向科学论文的检索增强问答与文献综述工具，强调来源定位、证据引用和研究可追溯性。",
@@ -7509,6 +6399,7 @@
     },
     {
       "id": "jiangshan-map",
+      "scope": "main",
       "name_zh": "江山时序 中国历史交互地图",
       "name_en": "Chronicles of the Realm (jiangshan-map)",
       "summary_zh": "交互式中国历史地图集：从战国（前 403 年）到当代，18 个历史时期、198 幅疆域快照，拖时间轴看疆域、都城、山川与政区演变；点城市看 2400 年地名沿革，点人物看生平轨迹，支持诗词路线、地图猜城与可嵌入深链；另带 MCP server、Agent Skill 与 GeoJSON 导出。",
@@ -7560,6 +6451,7 @@
     },
     {
       "id": "k-dense-ai-scientific-agent-skills",
+      "scope": "main",
       "name_zh": "科学研究 Agent Skills",
       "name_en": "Scientific Agent Skills",
       "summary_zh": "覆盖生物、化学、医学和科研数据库的科学 Agent 技能库，用于文献、分析与研究工作流。",
@@ -7604,6 +6496,7 @@
     },
     {
       "id": "microsoft-rd-agent",
+      "scope": "main",
       "name_zh": "RD-Agent 研发自动化",
       "name_en": "RD-Agent",
       "summary_zh": "微软开源的研究与开发自动化 Agent 框架，支持数据驱动实验、模型迭代与研究流程编排。",
@@ -7646,52 +6539,8 @@
       "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/microsoft-rd-agent/ENTRY.md"
     },
     {
-      "id": "sherlock",
-      "name_zh": "Sherlock 用户名跨平台检索",
-      "name_en": "Sherlock",
-      "summary_zh": "开源 OSINT 用户名检索 CLI：输入一个用户名，批量核查 400+ 社交网站是否存在同名账号，无需登录、无需 API Key；支持 CSV / XLSX / JSON 输出、站点白名单、代理与超时控制，是账号足迹排查的事实标准工具。",
-      "summary_en": "Open-source OSINT CLI that hunts down social media accounts by username across 400+ networks, with CSV/XLSX/JSON output, site filters, proxy and timeout controls — no login or API key required.",
-      "category_dir": "research-intel",
-      "category_name": "研究与信息获取",
-      "mode": "connect",
-      "mode_label": "接入 Agent",
-      "tags": [
-        "social-media",
-        "security",
-        "cli",
-        "osint"
-      ],
-      "languages": [
-        "python"
-      ],
-      "doc_languages": [
-        "en"
-      ],
-      "license": "MIT",
-      "license_bucket": "open",
-      "homepage": "https://sherlockproject.xyz",
-      "repo": "https://github.com/sherlock-project/sherlock",
-      "tier": "standard",
-      "tier_label": "常规",
-      "featured": false,
-      "related": [],
-      "aliases": [
-        "sherlock",
-        "Sherlock"
-      ],
-      "risk_notes": "OSINT 双用途工具：只应查询公开信息并用于合法授权场景（自查账号足迹、渗透测试授权范围、反诈溯源），不得用于骚扰、跟踪或人肉；结果存在误报 / 漏报，站点规则持续变化；一次查询会向数百个站点发请求，可能被限流或封 IP，必要时配代理与超时；--nsfw 会纳入成人站点，默认关闭；上游提示 ParrotOS 与 Ubuntu 24.04 的第三方包已损坏，请用 pipx / uv / pip 或 Docker 安装。",
-      "added_at": "2026-11-16",
-      "updated_at": "2026-12-31",
-      "verification_status": "needs-review",
-      "health_score": 100,
-      "stars": 124845,
-      "checked_at": "2026-12-31T15:49:08Z",
-      "quickstart": "# 推荐：pipx 隔离安装（也可用 uv tool install sherlock-project）\npipx install sherlock-project\n\n# 或 Docker\ndocker run -it --rm sherlock/sherlock\n\n# 或用 venv + pip\npython -m venv .venv && . .venv/bin/activate\npip install sherlock-project\n\n# 验证\nsherlock --version",
-      "detail_url": "skills/sherlock.html",
-      "source_url": "https://raw.githubusercontent.com/AvalonLee/AstraCraft-Program/main/entries/research-intel/sherlock/ENTRY.md"
-    },
-    {
       "id": "stanford-oval-storm",
+      "scope": "main",
       "name_zh": "STORM 知识研究系统",
       "name_en": "STORM",
       "summary_zh": "斯坦福开源的主题研究与长篇知识文章生成系统，通过多视角检索组织有引用的内容。",
@@ -7735,6 +6584,7 @@
     },
     {
       "id": "dashi-ppt-skill",
+      "scope": "main",
       "name_zh": "Dashi PPT Skill 大师 PPT",
       "name_en": "Dashi PPT Skill",
       "summary_zh": "面向职场的可编辑 PPT 生成 Skill：把文档丢给 AI Agent，一键生成自带浏览器编辑控制台的演示文稿，支持 12 套视觉主题、1020 个版式，并可导出 HTML / PDF / 真实可编辑的 PPTX。",
@@ -7785,6 +6635,7 @@
     },
     {
       "id": "drama-skills",
+      "scope": "main",
       "name_zh": "Drama Skills AI 短剧创作技能合集",
       "name_en": "Drama Skills",
       "summary_zh": "面向 Claude Code 与 Codex 的 AI 短剧/漫剧创作 skill 合集：覆盖剧本、资产、分镜、图片/视频提示词到独立审查全链路，10 个技能协作，适配编剧与漫剧工作室。",
@@ -7833,6 +6684,7 @@
     },
     {
       "id": "huashu-skills",
+      "scope": "main",
       "name_zh": "花叔开源 Skills 总目录",
       "name_en": "huashu-skills — Huashu's Open-Source Agent Skills Master Index",
       "summary_zh": "花叔全部开源 Agent Skills 的总目录：16 个旗舰 + 14 个人物视角 + 22 个内置共 52 个标准 SKILL.md 技能，覆盖公众号/短视频/小红书从选题、写作、审校、配图到分发的创作流水线，附 AI Agent 安装协议与机器可读 skills.json。",
@@ -7888,6 +6740,7 @@
     },
     {
       "id": "humanizer-zh",
+      "scope": "main",
       "name_zh": "Humanizer-zh AI 写作去痕",
       "name_en": "Humanizer-zh",
       "summary_zh": "Humanizer 的中文汉化版 Claude Code Skill：识别并修复 24 种 AI 写作痕迹（内容 / 语言语法 / 风格 / 交流填充词四大类），把 AI 生成文本改写得更自然、更像人写的；附 AI 高频词汇警示列表和改写前后对比示例。",
@@ -7935,6 +6788,7 @@
     },
     {
       "id": "learn-from-materials",
+      "scope": "main",
       "name_zh": "Learn from Materials 学习材料转学习网页与知识库技能",
       "name_en": "Learn from Materials — Books & Papers to Learning Pages",
       "summary_zh": "把 PDF、EPUB、MOBI、DOCX、PPT、网页与 Markdown 变成可追溯知识库、交互学习网页与同源 Markdown 的 Agent 技能：速览 / 系统精读两档、框架关系图、累积方法库、出题自测与本地笔记，中英双语、页面离线可用。",
@@ -7988,6 +6842,7 @@
     },
     {
       "id": "mythpen",
+      "scope": "main",
       "name_zh": "Mythpen AI 小说写作台",
       "name_en": "Mythpen",
       "summary_zh": "本地优先的 AI 辅助小说写作桌面应用（Tauri 2）：角色 / 关系 / 伏笔 / 爽点 / 世界观 / 时间线一体管理；AI 写作分六步引导与协作共写两种模式，TXT/EPUB 导书自动拆卷章并反向构建设定，爽点看板规划打脸反转节奏；8 语言界面，数据存本机 SQLite，需自备 OpenAI / Claude API Key。",
@@ -8036,6 +6891,7 @@
     },
     {
       "id": "oh-story-claudecode",
+      "scope": "main",
       "name_zh": "OH-Story 网文/小说写作 Skill 包",
       "name_en": "OH-Story Claude Code Skill Pack",
       "summary_zh": "面向 Claude Code 的网文/小说写作 skill 包：覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程，内置 13 个 skill，适配多 Agent 环境。",
@@ -8083,6 +6939,7 @@
     },
     {
       "id": "shuohao-skills",
+      "scope": "main",
       "name_zh": "shuohao-skills AI 短剧制作技能合集",
       "name_en": "shuohao-skills — AI Short-Drama Production Skill Suite",
       "summary_zh": "面向 Claude Code 与 Codex 的 AI 短剧制作 skill 合集：从一本小说到直接喂生成管线的制作素材——拆角色、排大纲、出场景与道具设定、写剧本、切分镜。5 个技能线性协作，每段自带质量门脚本检查。",
@@ -8138,6 +6995,7 @@
     },
     {
       "id": "we-article",
+      "scope": "main",
       "name_zh": "We-Article 公众号文章生成工作台",
       "name_en": "We-Article",
       "summary_zh": "微信公众号文章生成工作台：材料解读 → 选题与方向 → 写作大纲 → 文章正文四阶段 Agent 工作流（当前接入 DeepSeek），带风格学习引擎沉淀个人文风，成稿一键排版推送公众号草稿箱，并支持文章数据统计反哺风格；Node 自托管 Web 工作台，需自备 API Key。",
@@ -8183,6 +7041,7 @@
     },
     {
       "id": "wedraft",
+      "scope": "main",
       "name_zh": "WeDraft 公众号排版技能",
       "name_en": "WeDraft",
       "summary_zh": "小哈公社出品的微信公众号文章 Markdown 排版工具：网页版、macOS 桌面版、CLI、MCP 与 Skill 共用同一排版核心。七款阅读模板一键换风格、双向实时预览、复制前问题检查；让 AI 一句话把 Markdown 排成适合微信阅读的富文本，只管排版、不自动发布。",
@@ -8211,17 +7070,14 @@
       "tier": "standard",
       "tier_label": "常规",
       "featured": false,
-      "related": [
-        "writing",
-        "ai-agent"
-      ],
+      "related": [],
       "aliases": [
         "小哈公众号排版",
         "WeDraft"
       ],
       "risk_notes": "公开网页版为测试版，源码当前准备 0.2.0，实际部署以官网 release.json 为准；安装器当前支持 macOS / Linux，其他本地 stdio MCP 客户端见上游接入指南；工具只负责排版，不操作微信、不自动发布，发布前仍需人工检查。",
       "added_at": "2026-10-29",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 51,
@@ -8232,6 +7088,7 @@
     },
     {
       "id": "zenstory",
+      "scope": "main",
       "name_zh": "ZenStory AI 小说写作工作台",
       "name_en": "ZenStory",
       "summary_zh": "AI Agent 驱动的商业级小说写作工作台（React 前端 + FastAPI 后端 Monorepo）：对话即创作，多 Agent 协作、素材库拆解、13 个内置写作技能与 Agent API，支持长篇/短篇/短剧。",

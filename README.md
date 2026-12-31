@@ -7,7 +7,8 @@
 一个轻量、中文为主的 AI 开源项目索引：每个条目只存一份 `ENTRY.md`（介绍 + 上手指令），
 按「装进 Agent / 接入 Agent / 部署运行 / 阅读参考」四种消费方式组织。不收录上游源码快照。
 
-[![entries](https://img.shields.io/badge/entries-165-blue.svg)](site/index.html)
+[![main-entries](https://img.shields.io/badge/main_entries-140-blue.svg)](site/index.html)
+[![ecosystem](https://img.shields.io/badge/ecosystem-25-teal.svg)](docs/ecosystem.md)
 [![license](https://img.shields.io/badge/docs-CC%20BY%204.0-blue.svg)](LICENSE)
 [![code license](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 [![CI: index-check](https://github.com/AvalonLee/AstraCraft-Program/actions/workflows/index-check.yml/badge.svg)](https://github.com/AvalonLee/AstraCraft-Program/actions/workflows/index-check.yml)
@@ -19,8 +20,9 @@
 
 ## 快速入口
 
-- **在线预览**：[avalonlee.github.io/AstraCraft-Program](https://avalonlee.github.io/AstraCraft-Program/) —— 搜索 / 分类 / 消费方式筛选 / 点开看每个项目的上手命令
-- **机器读取**：[site/data/skills.json](https://avalonlee.github.io/AstraCraft-Program/data/skills.json) —— 全量条目元数据，`schema_version: 1`，harness 可直接索引
+- **在线预览**：[avalonlee.github.io/AstraCraft-Program](https://avalonlee.github.io/AstraCraft-Program/) —— 搜索 / 分类 / 消费方式筛选 / 点开看每个项目的上手命令（下方另有「周边好物」副清单专区）
+- **机器读取（主库）**：[site/data/skills.json](https://avalonlee.github.io/AstraCraft-Program/data/skills.json) —— 主库（`scope: main`）AI / Agent 精选元数据，`schema_version: 1`，harness 可直接索引
+- **周边副清单**：[docs/ecosystem.md](docs/ecosystem.md) / [data/ecosystem.json](https://avalonlee.github.io/AstraCraft-Program/data/ecosystem.json) —— 25 个非 AI 核心的系统工具、开发周边与前端组件（保留导读不删除，不进推荐器）
 - **推荐收录**：[建议收录新条目](https://github.com/AvalonLee/AstraCraft-Program/issues/new?template=new-entry.yml) —— 发现优质 AI 开源项目？一键提交
 - 更新日志：[docs/CHANGELOG.md](docs/CHANGELOG.md)
 
@@ -88,7 +90,8 @@ frontmatter 关键字段：
 | `tags` | 便于检索的标签 |
 | `license` | SPDX 标识符或 UNKNOWN，供判断是否可商用 |
 | `repo` / `homepage` | 上游仓库与主页链接 |
-| `tier` | 评级：`core` 主推 / `standard` 常规 / `watch` 观察 |
+| `tier` | 主库评级：`core` 主推 / `standard` 常规 / `watch` 观察（副清单不展示评级） |
+| `scope` | 分层（可选，默认 `main`）：`main` 主库 AI/Agent 精选 / `ecosystem` 周边好物副清单（副清单需另填 `ecosystem_group`） |
 
 ## 如何使用
 
@@ -109,7 +112,12 @@ frontmatter 关键字段：
 
 ## 收录内容
 
-当前收录 **165** 个条目，按 8 个分类组织（目录名 → 定位）：
+自 2027-01-01 起实行**主库 + 周边副清单分层**（frontmatter `scope` 字段区分）：
+
+- **主库（`scope: main`，默认）**：**140** 个 AI / Agent 精选条目，进入主库索引、`skills.json` 与推荐器；按下列分类组织（`ops-automation` 当前暂空，保留目录待补 AI 运维工具，首页筛选中隐藏空分类）。
+- **周边副清单（`scope: ecosystem`）**：**25** 个非 AI 核心的优质周边（系统桌面工具、开发运维周边、前端 UI 与动效库、通用 API 资源），见 **[docs/ecosystem.md](docs/ecosystem.md)** 或在线站「周边好物」区——保留导读、协议与风险提示供参考，不参与主库计数与推荐。
+
+全目录物理条目合计 165 个，原文件与链接保持不变。8 个一级分类目录（目录名 → 定位）：
 
 | 目录 | 定位 |
 |---|---|
@@ -128,12 +136,13 @@ frontmatter 关键字段：
 
 完整门槛见 [docs/admission-criteria.md](docs/admission-criteria.md)：
 
-- **A1 可获取** —— 项目公开可达，`repo` / `homepage` 是有效链接
+- **主库准入** —— AI 原生项目，或以官方 MCP / Agent 技能 / 专为 Agent 设计的工具接口为核心的项目；周边非 AI 软件进副清单（`scope: ecosystem`）
+- **A1 可获取** —— 项目公开可达且有可用的开源免费版本
 - **A2 文档可用** —— 有能让人上手的说明（README 或等价文档）
-- **A3 上手可循** —— 按 `mode` 能写出一条明确指令：安装 / 接入 / 部署 / 阅读
-- **A4 协议标注** —— frontmatter 填 `license`（SPDX 或 UNKNOWN），供判断是否可商用
+- **A3 上手可循** —— 按 `mode` 能写出一条明确指令（`install` 专指装进 Agent 技能/插件目录）
+- **A4 协议标注** —— frontmatter 填 `license`（SPDX / `LicenseRef-` / `UNKNOWN`），主库 `UNKNOWN` 一律放 `watch`
 
-**不收：** 模型权重、数据集、纯训练算法库、无使用路径的论文 / benchmark 仓库。闭源或需付费才能使用的项目由 A1 排除。
+**不收：** 纯模型权重托管仓库（带标准推理包的开源模型可收）、数据集、纯训练算法库、无使用路径的论文 / benchmark、无任何可用开源免费版的纯付费闭源项目。
 
 **评级三档：** `core`（主推）/ `standard`（常规）/ `watch`（观察期）。
 

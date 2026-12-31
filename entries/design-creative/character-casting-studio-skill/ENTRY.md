@@ -13,7 +13,7 @@ doc_languages: [zh]
 license: UNKNOWN
 homepage: https://github.com/dacnay816y62-hub/character-casting-studio-skill
 repo: https://github.com/dacnay816y62-hub/character-casting-studio-skill
-tier: standard
+tier: watch
 metrics:
   stars: 172
   pushed_at: "2026-11-20T14:35:02Z"
@@ -23,7 +23,7 @@ related: []
 aliases: [角色 casting, 人物角色生成]
 risk_notes: 上游仓库未包含 LICENSE 文件（GitHub 识别为 null），许可证 UNKNOWN，商用/再分发前请确认授权范围；示例图库（examples/）为原创视觉示例，使用人脸/肖像参考素材须确保已获授权。
 added_at: "2026-08-26"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # 人物角色 Casting 工作室 Skill

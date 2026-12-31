@@ -20,11 +20,11 @@ metrics:
   pushed_at: "2026-12-31T15:39:05Z"
   checked_at: "2026-12-31"
   archived: false
-related: [mcp, ai-agent]
+related: []
 aliases: [GitNexus, gitnexus]
 risk_notes: "PolyForm Noncommercial 1.0.0 仅限非商业用途，商用需另行取得授权。analyze 默认会改写仓库内的 AGENTS.md / CLAUDE.md 并注册 Claude Code hooks，接入他人仓库前先确认这些集成文件的影响（--index-only 可只建索引）。图谱查询结果依赖语言支持与索引新鲜度，存在覆盖与歧义限制，重要重构决策仍需人工核对。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # GitNexus 代码知识图谱

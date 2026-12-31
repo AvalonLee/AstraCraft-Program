@@ -19,7 +19,7 @@ related: [anthropics-office-skills]
 aliases: [AstraCraft Recommender, 天工精选]
 risk_notes: 推荐基于 LLM 对条目元数据的语义推理，非确定性召回；默认先联网核对最终候选的上游状态（只读 GitHub 公开元数据，不 clone、不写入、不安装），网络失败时回退本地数据并明确提示；库数据按需拉取 skills.json 到独立缓存目录（非 skills 目录）；不自动安装任何项目；只推荐 verified 且非观察期条目；推荐新项目仅限 GitHub 公开开源，经 Issue 模板提交、由维护者人工核验。
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2027-01-01"
 ---
 
 # 天工精选（AstraCraft Recommender）
@@ -51,7 +51,7 @@ updated_at: "2026-12-13"
 
 本技能就是仓库根目录这一份 `SKILL.md`。**安装 = 只把这一份文件放进你的 skills 目录**，不需要克隆整个仓库。
 
-> `entries/` 下的 96 份文件叫 `ENTRY.md`，是条目数据，不是技能；多数 Agent 不会把它们识别成技能。
+> `entries/` 下的条目文件（含主库与周边副清单）都叫 `ENTRY.md`，是条目数据，不是技能；多数 Agent 不会把它们识别成技能。
 
 ```bash
 # 以 WorkBuddy 为例；其他 agent 换成 ~/.claude/skills、~/.codex/skills、<项目>/.cursor/skills
@@ -155,12 +155,12 @@ python scripts/recommender.py --catalog skills.json --profile profile.json --lim
 用户问“有哪些……”“列一下……”时，直接检索 `skills.json`，不要打分：
 
 - 支持条件：`category_dir`、`mode`、`tags`、`tier`、`license` / `license_bucket`、`doc_languages`、关键词。
-- 默认只列 `verification_status: verified` 的条目；观察期（`tier: watch`）条目在清单里照常列出并标注，但不会出现在推荐里。
+- 默认只列主库（`skills.json`）中 `verification_status: verified` 的条目；观察期（`tier: watch`）条目在清单里照常列出并标注，但不会出现在推荐里。用户明确要求查周边好物 / 非 AI 系统工具时，才另查 `https://avalonlee.github.io/AstraCraft-Program/data/ecosystem.json` 并标注「周边副清单（非 AI 核心）」。
 - 输出表：`名称 | 分类 | 消费方式 | 评级 | 协议 | 一句话 | 上手入口`（入口用 `detail_url` 或 `source_url`）。
 
 ### 数据更新（在线优先）
 
-- **数据源**：`https://avalonlee.github.io/AstraCraft-Program/data/skills.json`（单文件，含全部元数据与 `quickstart`）。
+- **数据源**：`https://avalonlee.github.io/AstraCraft-Program/data/skills.json`（单文件，含**主库 `scope: main` 条目**元数据与 `quickstart`；周边副清单在独立的 `data/ecosystem.json`，**不参与推荐**，仅在用户明确问周边/系统工具/前端组件库时按需参考）。
 - **优先联网**：每轮先 `curl -fsSL -m 20 <数据源> -o <缓存路径>` 拉最新版；超时或失败按「联网失败」处理，再退回缓存。缓存只是回退副本，不是主数据源。
 - **缓存**：`~/.cache/astracraft-catalog/skills.json`（Windows：`%LOCALAPPDATA%/astracraft-catalog/skills.json`）。**这不是 skills 目录**，不会被注册成技能。
 - **回退顺序**：拉取失败 → 用已有缓存 → 没有缓存再用仓库内 `site/data/skills.json`；两种情况都要按「联网失败」的要求说明原因与数据日期。
@@ -172,7 +172,8 @@ python scripts/recommender.py --catalog skills.json --profile profile.json --lim
 
 | 字段 | 用途 |
 |---|---|
-| `schema_version` / `dataset_version` / `generated_at` | 契约版本与新鲜度 |
+| `schema_version` / `dataset_version` / `generated_at` | 契约版本与新鲜度（`skills.json` 仅含 `scope: main` 主库条目） |
+| `scope` | 分层标记，主库契约内恒为 `main`；`ecosystem` 副清单条目在 `ecosystem.json` |
 | `category_dir` / `category_name` | 分类筛选 |
 | `mode` / `mode_label` | 消费方式与代价 |
 | `tags` / `languages` / `doc_languages` | 检索与可用性 |

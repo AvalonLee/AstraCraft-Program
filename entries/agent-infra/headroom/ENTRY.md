@@ -118,4 +118,4 @@ headroom learn
 - **收益是上游自测**：4 个场景省 21–57% 输入 token、重复 JSON / 日志 90%+、散文几乎不省；准确率基准「无显著差异」（TruthfulQA +0.03 也不能说明提升），未独立复现。
 - **压缩有损但可逆**：原文缓存在本机 CCR（按 TTL），需注意本地存储占用与可检索性；敏感数据取回时模型仍能看到原文。
 - **安装坑**：Python 3.11+；`[all]` 不含框架适配器；Intel macOS 无预编译 ONNX Runtime，需按 README 用系统 onnxruntime；x86 无 AVX2 会回退非 ONNX 路径；SSL 中间人网络可能需先装 Rust 或配 `HEADROOM_CA_BUNDLE`。
-- **商业分层**：开源版是框架，团队级省 token / 本地部署 / 归因能力属付费的 Headroom Enterprise；2026-01 创建、82k star、迭代快。
+- **商业分层**：开源版是框架，团队级省 token / 本地部署 / 归因能力属付费的 Headroom Enterprise；2026-01 创建、迭代快。

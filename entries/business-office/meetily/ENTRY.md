@@ -5,7 +5,7 @@ name_zh: "Meetily 隐私优先 AI 会议助手"
 name_en: "Meetily"
 summary_zh: "隐私优先的 AI 会议助手：完全本地运行——Parakeet / Whisper 实时转写（4 倍速）、说话人分离、Ollama 本地摘要，零云端依赖；支持自定义 OpenAI 兼容端点、多会议平台、导入已有音频并重转写；macOS / Windows 桌面应用，数据 100% 不离开本机。"
 summary_en: "Privacy-first AI meeting assistant running entirely locally: Parakeet/Whisper real-time transcription, speaker diarization, Ollama summarization, zero cloud dependency."
-category: ops-automation
+category: business-office
 mode: deploy
 tags: [self-hosted, ai-agent, meeting, privacy, docker]
 languages: [rust, typescript]
@@ -22,7 +22,7 @@ metrics:
 aliases: [meetily, meeting-minutes, Meetily AI]
 risk_notes: "100% 本地处理，但本地 LLM（Ollama）摘要质量取决于设备算力；转写模型首次需下载（Parakeet / Whisper），断网可用但首次配置需网络；PRO 版（付费）提供增强精度、高级导出和团队功能，社区版为 MIT。"
 added_at: "2026-09-05"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Meetily 隐私优先 AI 会议助手

@@ -14,6 +14,8 @@ license: MIT
 homepage: https://www.boardui.com
 repo: https://github.com/BoardUI/boardui
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
   stars: 1756
   pushed_at: "2026-12-15T17:38:58Z"
@@ -23,7 +25,7 @@ aliases: ["BoardUI"]
 related: [shadcn-ui, animate-ui]
 risk_notes: "仓库由 BoardUI 源自动生成、明确不接受 PR，组件更新只能靠 CLI 重装；本仓库为免费层 69 项，付费组件不在此；自带聊天首页对任何拿到 URL 的人开放，模型 Key 虽只在服务端读取，仍须给 Key 设花费上限；MCP 与 Agent 技能会向项目写入组件源码文件，安装前确认工作区状态。"
 added_at: "2026-11-06"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # BoardUI 智能体界面设计系统
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一套**面向 Agent 产品**的 React 设计系统（★1.0k）：聊天界面、思考态指示、Agent 日志、输入框与侧边栏，配上表格、卡片、表单、图表这些仪表盘必备件，共 69 个免费组件全部以源码形式进项目（不是 npm 依赖，装完随便改）。底层用 React Aria Components 保证可访问性，Tailwind CSS v4 承载 400+ 语义化令牌，明暗同套类名，支持 RTL。仓库首页就是一个可直接跑的 AI 聊天应用（自带 `/api/chat` 流式服务端，Key 只在服务端读取），部署即能用；同时提供 MCP 服务端、Agent 技能、`AGENTS.md` 规则与 `llms.txt`，让编码 Agent 按这套系统的令牌和字阶来搭建界面。
+一套**面向 Agent 产品**的 React 设计系统：聊天界面、思考态指示、Agent 日志、输入框与侧边栏，配上表格、卡片、表单、图表这些仪表盘必备件，共 69 个免费组件全部以源码形式进项目（不是 npm 依赖，装完随便改）。底层用 React Aria Components 保证可访问性，Tailwind CSS v4 承载 400+ 语义化令牌，明暗同套类名，支持 RTL。仓库首页就是一个可直接跑的 AI 聊天应用（自带 `/api/chat` 流式服务端，Key 只在服务端读取），部署即能用；同时提供 MCP 服务端、Agent 技能、`AGENTS.md` 规则与 `llms.txt`，让编码 Agent 按这套系统的令牌和字阶来搭建界面。
 
 ## 怎么安装
 

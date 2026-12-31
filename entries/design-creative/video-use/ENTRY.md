@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-video-use（25.1k star，browser-use 团队出品）是一个真正的 Agent 技能包：仓库根目录有 `SKILL.md`、`install.md`，剪辑脚本都在 `helpers/` 里。用法是「素材丢进文件夹 → 跟 Agent 说一句话 → 拿回 `edit/final.mp4`」，适用于口播、混剪、教程、旅行、采访等任意内容，无需预设或菜单。
+video-use（browser-use 团队出品）是一个真正的 Agent 技能包：仓库根目录有 `SKILL.md`、`install.md`，剪辑脚本都在 `helpers/` 里。用法是「素材丢进文件夹 → 跟 Agent 说一句话 → 拿回 `edit/final.mp4`」，适用于口播、混剪、教程、旅行、采访等任意内容，无需预设或菜单。
 
 它解决的核心问题是 **LLM 看不了视频**。做法是给 Agent 两层结构化输入，而不是抽帧：
 

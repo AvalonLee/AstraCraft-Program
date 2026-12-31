@@ -14,6 +14,8 @@ license: Apache-2.0
 homepage: https://rscode.app
 repo: https://github.com/rokartur/rscode
 tier: standard
+scope: ecosystem
+ecosystem_group: dev-tools
 metrics:
   stars: 17252
   pushed_at: "2026-12-31T15:48:03Z"
@@ -22,7 +24,7 @@ metrics:
 related: [orca, openworker]
 aliases: [RSCode, rscode, rokartur-rscode]
 added_at: "2026-12-22"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 risk_notes: "许可：Apache-2.0（本仓移植部分），源自 Microsoft VS Code（MIT，NOTICE.txt 保留），第三方声明随包分发；与 Microsoft 无关联，Visual Studio Code 为 Microsoft 商标。下载渠道：仅 GitHub Releases 与 `rscode.app`；`rscode.dev` 与 `rscode.org` 与本项目无关（上游明确警告）。安装脚本 `https://rscode.app/install` 由 Python 3.10+ 执行并经 `curl` 下发，属远端脚本，运行前先阅读。平台能力边界：覆盖率账本记录 442 个部分，419 个与 VS Code 1.151.0 对齐、23 个仍有缺口（webview、editor/browser 等）、156 个有意不做（AI 功能、Microsoft 服务、遥测、远程与隧道）；扩展在 Bun 扩展宿主运行，兼容性以账本为准。构建差异：Linux 预览版无内置更新器，AppImage / tar.gz 需 WebKitGTK 4.1、GTK3、OpenSSL 3 且 WebView 依赖 X11；Windows 构建 workflow 当前暂停、由维护者手动运行，早期安装包未签名，SmartScreen 可能提示；macOS 应用与 Windows User Setup 自动更新，便携 ZIP 指向最新下载。性能、成本与翻译覆盖数字均为上游自测。项目 2026-11-25 创建，当前 v1.151.0.5（2026-12-21），活跃但年轻。"
 ---
 

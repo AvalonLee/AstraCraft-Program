@@ -96,7 +96,9 @@
     "image-editing",
     "image-matting",
     "security",
-    "reverse-engineering"
+    "reverse-engineering",
+    "theorem-proving",
+    "formal-verification"
   ],
   "aliases": {
     "claude": "claude-code",

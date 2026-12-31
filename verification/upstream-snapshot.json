@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:29:15Z",
+  "generated_at": "2026-12-31T13:48:19Z",
   "entries": {
     "0xsline-awesome-deepseek-harness": {
       "repo": "https://github.com/0xsline/awesome-deepseek-harness",
@@ -2075,6 +2075,30 @@
       "license": "MIT",
       "pushed_at": "2026-12-26T18:28:23Z",
       "stars": 15600
+    },
+    "agenterm": {
+      "repo": "https://github.com/heming9/agenterm",
+      "head_sha": "d2209546c57eff5bc92369e152ee4dc8d459f8ac",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-29T16:55:38Z",
+      "stars": 109
+    },
+    "theorem-os": {
+      "repo": "https://github.com/huggingmath/theorem-os-harness",
+      "head_sha": "eda6954c230244b50ac172a90ca044722599cdf1",
+      "status": "verified",
+      "health_score": 100,
+      "max_tier": "core",
+      "issues": [],
+      "archived": false,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-30T13:27:10Z",
+      "stars": 8
     }
   }
 }

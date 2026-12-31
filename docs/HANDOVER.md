@@ -54,7 +54,9 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 - **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。
 - **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（`sync_upstream_metrics.py` 在有变更时自动递增 YYMMDD+字母后缀，同日连刷递增字母）。
 
-## 6. 最近发生了什么（2026-10 → 2026-12）
+## 6. 最近发生了什么（2026-10 → 2027-01）
+
+- **2027-01-01 主库 + 周边副清单双层定位落地与发版（`270101a`，全目录 165 条不变）**：25 条非 AI 核心条目加 `scope: ecosystem` 原地转副清单（4 子类，不进 skills.json/推荐器），4 条 UNKNOWN 主库条目降 watch，`meetily` 迁 `business-office`（ops-automation 暂空隐藏）；主库 140 条。`validate.py` 新增 scope/UNKNOWN/related 硬校验并清理 21 处假引用与 37 处硬编码星数。PR #139 → `dev`、PR #140 → `main`（`37bce29`），`deploy.yml` run 53000948996 成功，`gh-pages` `a79513e`，线上主库 140 / 副清单 25 抽验生效。
 
 - **12 月 31 日全量上游刷新 + 自动刷新闭环发版（165 条不变，`261231a` → `261231c`）**：全量刷新 metrics（checked_at 统一 2026-12-31，0 删库、2 归档补说明），同步 8 处上游改名、9 处协议原文更正（anthropics-office-skills 转 Apache-2.0 升 standard）、5 条长期停维条目降 `watch`；核验 `152 verified / 13 needs-review / 0 blocked`。`upstream-refresh.yml` 升级为自动回写 metrics 并向 `dev` 提 PR 的闭环，新增 `scripts/sync_upstream_metrics.py`。PR #131 → `dev`、PR #132 → `main`（`df052ca`），`deploy.yml` 成功，`gh-pages` 至 `8030bc3`，线上 `261231c` 已抽验生效。
 - **12 月 31 日 Issue #100/#101 收录 + 发版（163 → 165 条，`261231a`）**：收录 `agent-infra/agenterm`（Apache-2.0，Heming9 的远程电脑 Agent 协助，MCP + Rust CLI，mode deploy，tier standard）与 `agent-infra/theorem-os`（AGPL-3.0-only，西湖大学 WestlakeNLP 的 Lean 4 定理证明工作台与 Agent 运行时，mode deploy，tier watch；repo 指向更名后的 `HuggingMath/theorem-os-harness`）；2 条上游核验全部 `verified`（health 100）；`tag_vocabulary.json` primary 增补 `theorem-proving`、`formal-verification`。PR #128 合入 `dev`，PR #129 → `main`（`fe9d3ba`），`deploy.yml` 成功（`gh-pages 335d003`，`generated_at 2026-12-31T13:54:10Z`），线上 165 条 / `261231a` 已核验（2 条新详情页均 200）；回流 PR #130 归位。

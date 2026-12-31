@@ -15,7 +15,7 @@ homepage: https://github.com/wshobson/agents
 repo: https://github.com/wshobson/agents
 tier: standard
 metrics:
-  stars: 44304
+  stars: 44305
   pushed_at: "2026-12-28T01:06:30Z"
   checked_at: "2026-12-31"
   archived: false

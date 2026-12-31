@@ -16,7 +16,7 @@ repo: https://github.com/morluto/rea
 docs_url: https://rea.tools/guides/
 tier: standard
 metrics:
-  stars: 517985
+  stars: 518020
   pushed_at: "2026-12-30T17:27:47Z"
   checked_at: "2026-12-31"
   archived: false

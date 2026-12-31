@@ -15,7 +15,7 @@ homepage: https://docs.caveman.so/docs/quickstart
 repo: https://github.com/JuliusBrussee/caveman
 tier: standard
 metrics:
-  stars: 129700
+  stars: 129708
   pushed_at: "2026-12-29T21:35:16Z"
   checked_at: "2026-12-31"
   archived: false

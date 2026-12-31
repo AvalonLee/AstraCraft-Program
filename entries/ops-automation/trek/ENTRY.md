@@ -15,7 +15,7 @@ homepage: https://demo.liketrek.com
 repo: https://github.com/liketrek/TREK
 tier: standard
 metrics:
-  stars: 16698
+  stars: 16699
   pushed_at: "2026-12-29T13:31:19Z"
   checked_at: "2026-12-31"
   archived: false

@@ -15,7 +15,7 @@ homepage: https://tailremote.com
 repo: https://github.com/LewisOrton/tailremote
 tier: standard
 metrics:
-  stars: 20760
+  stars: 20775
   pushed_at: "2026-12-31T10:38:18Z"
   checked_at: "2026-12-31"
   archived: false

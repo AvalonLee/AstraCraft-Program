@@ -15,7 +15,7 @@ homepage: https://toonflow.net
 repo: https://github.com/HBAI-Ltd/Toonflow-app
 tier: standard
 metrics:
-  stars: 26005
+  stars: 26007
   pushed_at: "2026-12-31T12:46:20Z"
   checked_at: "2026-12-31"
   archived: false

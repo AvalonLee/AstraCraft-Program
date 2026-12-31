@@ -15,7 +15,7 @@ homepage: https://publicapis.lol
 repo: https://github.com/public-apis/public-apis
 tier: core
 metrics:
-  stars: 507531
+  stars: 507533
   pushed_at: "2026-12-27T07:32:06Z"
   checked_at: "2026-12-31"
   archived: false

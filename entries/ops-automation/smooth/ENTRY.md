@@ -15,7 +15,7 @@ homepage: https://github.com/fursonek/smooth
 repo: https://github.com/fursonek/smooth
 tier: standard
 metrics:
-  stars: 13932
+  stars: 13956
   pushed_at: "2026-12-29T15:32:21Z"
   checked_at: "2026-12-31"
   archived: false

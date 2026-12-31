@@ -16,7 +16,7 @@ repo: https://github.com/zhaoxuya520/reverse-skill
 docs_url: https://reverse.apivix.com/docs/
 tier: standard
 metrics:
-  stars: 47072
+  stars: 47071
   pushed_at: "2026-12-20T03:20:13Z"
   checked_at: "2026-12-31"
   archived: false

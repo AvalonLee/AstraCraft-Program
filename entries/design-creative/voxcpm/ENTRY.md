@@ -16,7 +16,7 @@ repo: https://github.com/OpenBMB/VoxCPM
 docs_url: https://voxcpm.readthedocs.io/en/latest/
 tier: core
 metrics:
-  stars: 47084
+  stars: 47091
   pushed_at: "2026-11-09T07:36:59Z"
   checked_at: "2026-12-31"
   archived: false

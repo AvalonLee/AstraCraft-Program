@@ -16,8 +16,8 @@ repo: https://github.com/paperclipai/paperclip
 docs_url: https://docs.paperclip.ing
 tier: standard
 metrics:
-  stars: 125857
-  pushed_at: "2026-12-31T13:58:45Z"
+  stars: 125864
+  pushed_at: "2026-12-31T14:38:51Z"
   checked_at: "2026-12-31"
   archived: false
 related: [orca, openworker, openbot, kaneo]

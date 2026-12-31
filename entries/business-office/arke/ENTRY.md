@@ -16,7 +16,7 @@ repo: https://github.com/Koimsurai/Arke
 docs_url: https://github.com/Koimsurai/Arke/blob/main/docs/README.md
 tier: standard
 metrics:
-  stars: 33538
+  stars: 33568
   pushed_at: "2026-12-31T04:33:49Z"
   checked_at: "2026-12-31"
   archived: false

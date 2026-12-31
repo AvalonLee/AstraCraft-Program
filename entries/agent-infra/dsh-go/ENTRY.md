@@ -15,7 +15,7 @@ homepage: https://github.com/ccch1mneyyy/dsh-Go
 repo: https://github.com/ccch1mneyyy/dsh-Go
 tier: standard
 metrics:
-  stars: 86915
+  stars: 86962
   pushed_at: "2026-12-31T13:21:41Z"
   checked_at: "2026-12-31"
   archived: false

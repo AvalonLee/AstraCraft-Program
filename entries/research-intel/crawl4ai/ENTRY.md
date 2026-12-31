@@ -15,7 +15,7 @@ homepage: https://crawl4ai.com
 repo: https://github.com/unclecode/crawl4ai
 tier: core
 metrics:
-  stars: 89629
+  stars: 89631
   pushed_at: "2026-12-25T15:59:14Z"
   checked_at: "2026-12-31"
   archived: false

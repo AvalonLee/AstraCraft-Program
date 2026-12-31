@@ -15,7 +15,7 @@ homepage: https://github.com/op7418/Humanizer-zh
 repo: https://github.com/op7418/Humanizer-zh
 tier: standard
 metrics:
-  stars: 26011
+  stars: 26012
   pushed_at: "2026-09-23T02:24:28Z"
   checked_at: "2026-12-31"
   archived: false

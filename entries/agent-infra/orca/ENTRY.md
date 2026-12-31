@@ -15,8 +15,8 @@ homepage: https://orca.dev
 repo: https://github.com/stablyai/orca
 tier: core
 metrics:
-  stars: 227722
-  pushed_at: "2026-12-31T14:01:25Z"
+  stars: 227774
+  pushed_at: "2026-12-31T14:38:44Z"
   checked_at: "2026-12-31"
   archived: false
 related: [openbot, pilotdeck, openmausbot]

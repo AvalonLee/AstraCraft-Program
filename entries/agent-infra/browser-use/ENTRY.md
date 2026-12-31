@@ -16,7 +16,7 @@ repo: https://github.com/browser-use/browser-use
 docs_url: https://docs.browser-use.com
 tier: core
 metrics:
-  stars: 124752
+  stars: 124753
   pushed_at: "2026-12-28T19:28:53Z"
   checked_at: "2026-12-31"
   archived: false

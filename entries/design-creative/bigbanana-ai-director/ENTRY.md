@@ -15,7 +15,7 @@ homepage: https://director.tree456.com/
 repo: https://github.com/shuyu-labs/BigBanana-AI-Director
 tier: standard
 metrics:
-  stars: 2527
+  stars: 2528
   pushed_at: "2026-12-25T06:53:57Z"
   checked_at: "2026-12-31"
   archived: false

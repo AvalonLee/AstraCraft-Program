@@ -16,7 +16,7 @@ repo: https://github.com/zenstory-ai/drama-skills
 tier: standard
 featured: true
 metrics:
-  stars: 6533
+  stars: 6534
   pushed_at: "2026-12-31T05:48:06Z"
   checked_at: "2026-12-31"
   archived: false

@@ -16,8 +16,8 @@ repo: https://github.com/meta/astryx
 docs_url: https://astryx.atmeta.com
 tier: core
 metrics:
-  stars: 38388
-  pushed_at: "2026-12-31T13:28:42Z"
+  stars: 38390
+  pushed_at: "2026-12-31T14:13:10Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: [astryx-design, Astryx DS]

@@ -15,7 +15,7 @@ homepage: https://github.com/Donchitos/Claude-Code-Game-Studios
 repo: https://github.com/Donchitos/Claude-Code-Game-Studios
 tier: standard
 metrics:
-  stars: 45283
+  stars: 45286
   pushed_at: "2026-11-09T23:33:14Z"
   checked_at: "2026-12-31"
   archived: false

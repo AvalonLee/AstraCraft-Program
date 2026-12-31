@@ -9,7 +9,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: write
 
 concurrency:
   group: upstream-refresh
@@ -85,14 +84,6 @@ jobs:
             INDEX.md
             site/data/skills.json
             data-version.json
-
-      - name: 触发分支必需检查（兼容默认 GITHUB_TOKEN 不触发 pull_request 事件的限制）
-        if: steps.cpr.outputs.pull-request-number != '' && steps.cpr.outputs.pull-request-operation != 'none'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh workflow run index-check.yml --ref chore/auto-upstream-refresh
-          gh workflow run link-check.yml --ref chore/auto-upstream-refresh
 
       - name: 上传上游快照备份（artifact 留档）
         if: always()

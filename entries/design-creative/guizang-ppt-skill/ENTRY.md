@@ -15,7 +15,7 @@ homepage: https://github.com/op7418/guizang-ppt-skill
 repo: https://github.com/op7418/guizang-ppt-skill
 tier: core
 metrics:
-  stars: 31920
+  stars: 31921
   pushed_at: "2026-10-30T12:45:28Z"
   checked_at: "2026-12-31"
   archived: false

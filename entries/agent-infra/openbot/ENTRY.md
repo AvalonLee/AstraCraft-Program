@@ -15,8 +15,8 @@ homepage: https://openbot.run/
 repo: https://github.com/openbot-hub/openbot
 tier: standard
 metrics:
-  stars: 20767
-  pushed_at: "2026-12-31T14:03:03Z"
+  stars: 20776
+  pushed_at: "2026-12-31T14:38:21Z"
   checked_at: "2026-12-31"
   archived: false
 related: [openmausbot, pilotdeck, orca]

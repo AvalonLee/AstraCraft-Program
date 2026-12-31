@@ -15,7 +15,7 @@ homepage: https://cowart.jiqiren.ai
 repo: https://github.com/zhongerxin/Cowart
 tier: standard
 metrics:
-  stars: 6120
+  stars: 6121
   pushed_at: "2026-12-09T02:50:59Z"
   checked_at: "2026-12-31"
   archived: false

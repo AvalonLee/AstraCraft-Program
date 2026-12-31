@@ -14,15 +14,17 @@ license: MIT
 homepage: https://sherlockproject.xyz
 repo: https://github.com/sherlock-project/sherlock
 tier: standard
+scope: ecosystem
+ecosystem_group: dev-tools
 metrics:
-  stars: 124839
+  stars: 124845
   pushed_at: "2026-12-31T11:13:03Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: [sherlock, Sherlock]
 risk_notes: "OSINT 双用途工具：只应查询公开信息并用于合法授权场景（自查账号足迹、渗透测试授权范围、反诈溯源），不得用于骚扰、跟踪或人肉；结果存在误报 / 漏报，站点规则持续变化；一次查询会向数百个站点发请求，可能被限流或封 IP，必要时配代理与超时；--nsfw 会纳入成人站点，默认关闭；上游提示 ParrotOS 与 Ubuntu 24.04 的第三方包已损坏，请用 pipx / uv / pip 或 Docker 安装。"
 added_at: "2026-11-16"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Sherlock 用户名跨平台检索
@@ -31,7 +33,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-Sherlock 是一个用 Python 编写的用户名检索 CLI：给一个用户名，它按上游维护的站点清单逐站请求公开主页，判断该用户名在 400+ 社交网络、论坛与开发平台上是否存在同名账号。不需要登录、不需要 API Key，是 OSINT 与账号足迹排查领域使用最广的开源工具（★112k）。
+Sherlock 是一个用 Python 编写的用户名检索 CLI：给一个用户名，它按上游维护的站点清单逐站请求公开主页，判断该用户名在 400+ 社交网络、论坛与开发平台上是否存在同名账号。不需要登录、不需要 API Key，是 OSINT 与账号足迹排查领域使用最广的开源工具。
 
 主要能力：
 

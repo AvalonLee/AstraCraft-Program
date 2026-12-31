@@ -15,8 +15,8 @@ homepage: https://ccswitch.io
 repo: https://github.com/farion1231/cc-switch
 tier: core
 metrics:
-  stars: 165502
-  pushed_at: "2026-12-31T14:26:02Z"
+  stars: 165513
+  pushed_at: "2026-12-31T14:44:45Z"
   checked_at: "2026-12-31"
   archived: false
 related: [codexplusplus]

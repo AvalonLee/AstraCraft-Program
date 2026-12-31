@@ -15,15 +15,17 @@ homepage: https://ui.shadcn.com
 repo: https://github.com/shadcn-ui/ui
 docs_url: https://ui.shadcn.com/docs
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
-  stars: 132139
+  stars: 132146
   pushed_at: "2026-12-31T08:01:22Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: ["shadcn", "shadcn/ui"]
 risk_notes: "组件源码复制进项目后由使用者自行维护升级，上游更新不会自动同步；依赖 React 与 Tailwind CSS 技术栈，非 React 项目不适用；未收录测试快照，升级后需自行回归。"
 added_at: "2026-11-03"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # shadcn/ui 组件库
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一套可直接复制进项目的高质量 React + Tailwind CSS 组件（★127k+）：按钮、表单、对话框、数据表等数十类，可访问性默认值齐全，主题经 CSS 变量定制。与传统组件库最大的区别是**没有 npm 包**——组件源码经 CLI 拷进你的仓库，归你所有、可任意修改扩展，官方定位就是"用它搭你自己的组件库"。社区注册表生态庞大，也是 AI 编码工具生成前端时的事实标准底座。
+一套可直接复制进项目的高质量 React + Tailwind CSS 组件：按钮、表单、对话框、数据表等数十类，可访问性默认值齐全，主题经 CSS 变量定制。与传统组件库最大的区别是**没有 npm 包**——组件源码经 CLI 拷进你的仓库，归你所有、可任意修改扩展，官方定位就是"用它搭你自己的组件库"。社区注册表生态庞大，也是 AI 编码工具生成前端时的事实标准底座。
 
 ## 怎么安装
 

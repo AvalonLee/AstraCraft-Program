@@ -15,15 +15,17 @@ homepage: https://github.com/Renly1994/xiaotang-daozai
 repo: https://github.com/Renly1994/xiaotang-daozai
 docs_url: https://github.com/Renly1994/xiaotang-daozai/blob/main/docs/USAGE.md
 tier: standard
+scope: ecosystem
+ecosystem_group: desktop-system
 metrics:
-  stars: 3037
+  stars: 3038
   pushed_at: "2026-12-31T02:28:00Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: ["岛仔", "Daozai", "xiaotang-daozai"]
 risk_notes: "当前程序未做商业代码签名，Windows 可能提示未知发布者，安装前用 Release 附带的 SHA256SUMS.txt 核对校验值；邮箱/日历/AI 额度需提供授权码或本机登录凭据，密码存 Windows 凭据管理器，勿上传到 Issue；Windows 11 已实测，Win10、不同显卡与多显示器组合兼容性待更多反馈；钉钉/企业微信日历接入尚未完成真实账号验收；仅提供 Windows 10/11 x64 成品包。"
 added_at: "2026-11-04"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # 岛仔 Daozai 桌面信息岛
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一个 Windows 桌面「信息岛」应用（★138，Rust + egui，不依赖 Electron）：贴在屏幕顶部，收起时是一条小刘海，鼠标靠近展开、离开收起。功能覆盖桌面伙伴（会眨眼打盹、跟音乐唱）、媒体控制与单行歌词、专注/饮水计时、文件置物架（临时收集、拖出复用）、待办提醒、多账号邮件收信与**验证码识别一键复制**、工作日历（飞书/钉钉/企业微信 CalDAV）与邮件日程合并、AI 额度圆环（Codex / Claude / Kimi / Grok Bot / Gemini 多账号）、电源音量等系统状态。数据留在本机（`%APPDATA%\Daozai`），密码走 Windows 凭据管理器。
+一个 Windows 桌面「信息岛」应用（Rust + egui，不依赖 Electron）：贴在屏幕顶部，收起时是一条小刘海，鼠标靠近展开、离开收起。功能覆盖桌面伙伴（会眨眼打盹、跟音乐唱）、媒体控制与单行歌词、专注/饮水计时、文件置物架（临时收集、拖出复用）、待办提醒、多账号邮件收信与**验证码识别一键复制**、工作日历（飞书/钉钉/企业微信 CalDAV）与邮件日程合并、AI 额度圆环（Codex / Claude / Kimi / Grok Bot / Gemini 多账号）、电源音量等系统状态。数据留在本机（`%APPDATA%\Daozai`），密码走 Windows 凭据管理器。
 
 ## 怎么部署运行
 

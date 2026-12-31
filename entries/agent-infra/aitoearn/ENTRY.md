@@ -15,7 +15,7 @@ homepage: https://aitoearn.ai/
 repo: https://github.com/yikart/AiToEarn
 tier: standard
 metrics:
-  stars: 31456
+  stars: 31458
   pushed_at: "2026-12-31T06:30:43Z"
   checked_at: "2026-12-31"
   archived: false

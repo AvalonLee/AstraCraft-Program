@@ -82,7 +82,9 @@ jobs:
             entries/**/ENTRY.md
             verification/upstream-snapshot.json
             INDEX.md
+            docs/ecosystem.md
             site/data/skills.json
+            site/data/ecosystem.json
             data-version.json
 
       - name: 上传上游快照备份（artifact 留档）

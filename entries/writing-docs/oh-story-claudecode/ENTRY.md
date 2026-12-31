@@ -15,8 +15,8 @@ homepage: https://github.com/zenstory-ai/oh-story
 repo: https://github.com/zenstory-ai/oh-story
 tier: standard
 metrics:
-  stars: 10095
-  pushed_at: "2026-12-31T13:10:48Z"
+  stars: 10097
+  pushed_at: "2026-12-31T15:29:16Z"
   checked_at: "2026-12-31"
   archived: false
 related: []

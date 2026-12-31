@@ -16,7 +16,7 @@ repo: https://github.com/ATH-MaaS/Pixelle-Video
 docs_url: https://ath-maas.github.io/Pixelle-Video/zh
 tier: watch
 metrics:
-  stars: 31203
+  stars: 31204
   pushed_at: "2026-06-14T12:40:58Z"
   checked_at: "2026-12-31"
   archived: false
@@ -33,7 +33,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-Pixelle-Video（28.2k star）是「全自动短视频」路线的代表项目：只给一个主题，它自动完成文案撰写 → AI 配图/视频 → 语音解说 → 背景音乐 → 合成出片，主打零剪辑经验可用。
+Pixelle-Video 是「全自动短视频」路线的代表项目：只给一个主题，它自动完成文案撰写 → AI 配图/视频 → 语音解说 → 背景音乐 → 合成出片，主打零剪辑经验可用。
 
 模块化流水线（文案生成 → 配图规划 → 逐帧处理 → 视频合成）的每个环节都能替换实现：
 

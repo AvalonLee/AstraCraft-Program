@@ -1,7 +1,9 @@
 {
-  "version": "261231d",
-  "updated_at": "2026-12-31",
+  "version": "270101a",
+  "updated_at": "2027-01-01",
   "entry_count": 165,
   "source": "https://github.com/AvalonLee/AstraCraft-Program",
-  "note": "项目数据库版本号（YYMMDD）。每次维护者刷新 entries/ 后递增，并与 data-version.json 一并提交。"
+  "note": "项目数据库版本号（YYMMDD+字母）。entry_count 为全目录物理条目总数（主库 + 副清单），main_count 为进入 skills.json 与推荐器的主库条目数，ecosystem_count 为周边副清单条目数。",
+  "main_count": 140,
+  "ecosystem_count": 25
 }

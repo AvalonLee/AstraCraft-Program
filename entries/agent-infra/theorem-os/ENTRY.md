@@ -17,7 +17,7 @@ repo: https://github.com/HuggingMath/theorem-os-harness
 tier: watch
 metrics:
   stars: 8
-  pushed_at: "2026-12-30T13:27:10Z"
+  pushed_at: "2026-12-31T15:29:33Z"
   checked_at: "2026-12-31"
   archived: false
 related: []

@@ -15,7 +15,7 @@ homepage: https://github.com/Leonxlnx/cinetic
 repo: https://github.com/Leonxlnx/cinetic
 tier: standard
 metrics:
-  stars: 16722
+  stars: 16760
   pushed_at: "2026-12-26T18:28:23Z"
   checked_at: "2026-12-31"
   archived: false

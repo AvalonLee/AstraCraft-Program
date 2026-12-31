@@ -3,7 +3,7 @@ record_type: entry-record
 id: ruoyi-vue-pro
 name_zh: "芋道 ruoyi-vue-pro 快速开发平台"
 name_en: "ruoyi-vue-pro (yudao)"
-summary_zh: "芋道出品的 Spring Boot 快速开发平台（RuoYi-Vue 全新 Pro 版，★40k+）：RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、AI 大模型、IoT 等模块开箱即用；提供 JDK8 / 17 / 25 三条分支与代码生成器，支持 MySQL、Oracle、PostgreSQL 及达梦等国产数据库。"
+summary_zh: "芋道出品的 Spring Boot 快速开发平台（RuoYi-Vue 全新 Pro 版）：RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、AI 大模型、IoT 等模块开箱即用；提供 JDK8 / 17 / 25 三条分支与代码生成器，支持 MySQL、Oracle、PostgreSQL 及达梦等国产数据库。"
 summary_en: "A Spring Boot rapid development platform with RBAC, SaaS multi-tenancy, Flowable workflows, pay, mall, CRM/ERP, AI and IoT modules, a code generator, and three JDK branches (8/17/25)."
 category: dev-engineering
 mode: deploy
@@ -14,16 +14,18 @@ license: MIT
 homepage: https://doc.iocoder.cn/
 repo: https://github.com/YunaiV/ruoyi-vue-pro
 tier: standard
+scope: ecosystem
+ecosystem_group: dev-tools
 metrics:
-  stars: 41249
+  stars: 41250
   pushed_at: "2026-12-31T01:14:38Z"
   checked_at: "2026-12-31"
   archived: false
-related: [framework, software-engineering]
+related: []
 aliases: ["yudao", "芋道", "RuoYi-Vue-Pro"]
 risk_notes: "完整版模块庞大（商城、ERP、工作流等全量内置），上手建议按官方《迁移文档》裁剪到精简版 yudao-boot-mini；JDK8 / 17-21 / 25 对应 master / master-jdk17 / master-jdk25 三条分支，选型前先对齐团队技术栈；信创与国产数据库支持依赖官方持续适配，关键项目升级前先看兼容性说明。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # 芋道 ruoyi-vue-pro 快速开发平台
@@ -32,7 +34,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-芋道（yudao）出品的后台管理系统 + 快速开发平台，RuoYi-Vue 的全新重构 Pro 版（★40k+，中文文档完善）：后端 Spring Boot 多模块 + MyBatis Plus + Redis/Redisson，管理台 Vue3（element-plus / vben 两版）+ uni-app 移动端一套代码多端适配。
+芋道（yudao）出品的后台管理系统 + 快速开发平台，RuoYi-Vue 的全新重构 Pro 版（中文文档完善）：后端 Spring Boot 多模块 + MyBatis Plus + Redis/Redisson，管理台 Vue3（element-plus / vben 两版）+ uni-app 移动端一套代码多端适配。
 
 功能覆盖：RBAC 动态权限与按钮级控制、数据权限、SaaS 多租户、Flowable 工作流（在线设计流程、会签或签）、三方登录、支付、短信、商城、会员、CRM、ERP、MES、HRM、IM、AI 大模型、IoT 等；代码生成器一键生成 Java / Vue 前后端代码与 SQL。支持 MySQL、Oracle、PostgreSQL、SQL Server 及达梦、人大金仓、openGauss 等国产数据库（信创适配）。另有只含系统与基础设施功能的精简版 [yudao-boot-mini](https://github.com/yudaocode/yudao-boot-mini)。
 

@@ -104,4 +104,4 @@ Use $wp-guard while implementing this REST endpoint, then self-check before deli
 - **不要当通用规则书用**：五个守卫分工很窄，`wp-guard` / `woo-guard` 仅适用于 WordPress / WooCommerce 栈。
 - **纯文档内容**：无脚本、无网络、无依赖；引用来源见各 `references/sources.md`。
 - **更新需手动**：技能以复制方式安装，`npx skills update` 或重跑 `add` 才能拿到新版；仓库默认分支是 `master`。
-- **维护状态**：2026-06-06 创建、最后推送 2026-11-24，1.3k star，单作者维护。
+- **维护状态**：2026-06-06 创建、最后推送 2026-11-24，单作者维护。

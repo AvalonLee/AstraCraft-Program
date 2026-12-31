@@ -14,15 +14,17 @@ license: AGPL-3.0
 homepage: https://tailremote.com
 repo: https://github.com/LewisOrton/tailremote
 tier: standard
+scope: ecosystem
+ecosystem_group: desktop-system
 metrics:
-  stars: 20775
+  stars: 20789
   pushed_at: "2026-12-31T10:38:18Z"
   checked_at: "2026-12-31"
   archived: false
 related: [argus, arke]
 aliases: [TailRemote, tailremote, LewisOrton-tailremote]
 added_at: "2026-12-22"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 risk_notes: "AGPL-3.0：个人与内部使用无额外义务，修改后向他人提供网络服务须开源修改版；项目为 opinionated 开源（外部 PR 自动关闭，问题走 Issue）。远程控制属高危能力：被控端一旦启动，访问到 7443 端口且持有 Tailnet 访问权的设备即可操控桌面，务必用 Tailscale ACL / 防火墙限制来源；受限 ACL 下需同时放行 `tcp:7443`（Web UI）与临时 UDP（WebRTC 媒体），否则 ICE 会卡在 checking。macOS 13+ 仅 Apple Silicon（Intel 不支持），首次使用必须授予「屏幕录制」与「辅助功能」；Windows 10/11 x64；Linux 仅 Wayland（Arch x86_64、Ubuntu / Debian amd64 / arm64，完整矩阵见 `linux/README.md`）。Virtual display / 远程解锁依赖本机后台 helper（Linux 另需虚拟显示支持），能绕过锁屏与 UAC 提示，仅在可信设备上启用。体积、延迟与吞吐对比（如 TailRTC vs libwebrtc、TailHTTP vs 第三方库）均为上游自测并托管在自有基准仓库，需按自己的网络与设备复测；项目 2026-12-02 创建、当前 v2.4.0（2026-12-21），更新频繁。"
 ---
 

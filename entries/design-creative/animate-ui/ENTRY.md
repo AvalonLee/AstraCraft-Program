@@ -15,8 +15,10 @@ homepage: https://animate-ui.com
 repo: https://github.com/imskyleen/animate-ui
 docs_url: https://animate-ui.com/docs
 tier: standard
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
-  stars: 5744
+  stars: 5746
   pushed_at: "2026-12-21T11:41:26Z"
   checked_at: "2026-12-31"
   archived: false
@@ -24,7 +26,7 @@ aliases: ["Animate UI", "animate-ui"]
 related: [shadcn-ui]
 risk_notes: "协议为 MIT + Commons Clause：可用于任何应用/网站/产品（含商用），但不得单独或打包出售、再分发组件本体；复制进项目后自行维护升级，上游更新不自动同步；CLI codemod 会原地改写组件文件，建议先提交工作区或用 --dry-run 预览。"
 added_at: "2026-11-03"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Animate UI 动效组件库
@@ -33,7 +35,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一套「即插即用」的动画基元库（★4.9k，Vercel OSS 计划项目）：为 Radix UI、Base UI、React Aria（Vue 侧为 reka-ui）的每个基元提供 **API 完全一致**的 Motion 动画版——组件代码不用改，只换 import 源，弹窗、下拉、手风琴等就带上统一的弹簧动效。动效体系成体系：几乎全部走弹簧、每种运动角色一个令牌、入场离场 ease-out、按压反馈与轻模糊过渡（借鉴 Emil Kowalski 的实践规则）。配套三条上手路径：官方 CLI 对已装的 shadcn/ui 组件整体做 codemod；shadcn 注册表直接加装图标、背景、特效按钮等成品；仓库还随附一份 Agent 技能（`skills/animate-ui`），让 AI 编码助手按规则给任意组件加动效、审计卡顿动画、把任意图标变成动效图标。
+一套「即插即用」的动画基元库（Vercel OSS 计划项目）：为 Radix UI、Base UI、React Aria（Vue 侧为 reka-ui）的每个基元提供 **API 完全一致**的 Motion 动画版——组件代码不用改，只换 import 源，弹窗、下拉、手风琴等就带上统一的弹簧动效。动效体系成体系：几乎全部走弹簧、每种运动角色一个令牌、入场离场 ease-out、按压反馈与轻模糊过渡（借鉴 Emil Kowalski 的实践规则）。配套三条上手路径：官方 CLI 对已装的 shadcn/ui 组件整体做 codemod；shadcn 注册表直接加装图标、背景、特效按钮等成品；仓库还随附一份 Agent 技能（`skills/animate-ui`），让 AI 编码助手按规则给任意组件加动效、审计卡顿动画、把任意图标变成动效图标。
 
 ## 怎么安装
 

@@ -2,8 +2,9 @@
 """AstraCraft Program（天工计划）静态预览站生成器。
 
 扫描 entries/**/ENTRY.md，生成纯静态、零依赖的在线预览站素材：
-  - site/data/skills.json      全量条目元数据（首页筛选 + 对外机器契约）
-  - site/skills/<id>.html      每个条目详情页（正文预渲染为 HTML，无需 JS 即可读）
+  - site/data/skills.json      主库（scope=main）条目元数据（首页筛选 + 对外机器契约）
+  - site/data/ecosystem.json   周边好物副清单（scope=ecosystem）元数据（不进推荐器）
+  - site/skills/<id>.html      每个条目详情页（主库与副清单详情页都生成，URL 保持稳定）
 
 index.html / assets/style.css / assets/app.js 为静态文件，由仓库直接提供，
 本脚本只负责数据 + 详情页，与现有 scripts/gen_index.py 思路一致。
@@ -26,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from _common import (  # noqa: E402
     CATEGORIES,
+    ECOSYSTEM_GROUPS,
     ENTRY_FILE,
     MODE_HEADINGS,
     MODE_LABELS,
@@ -446,7 +448,7 @@ def build_detail(
         "name_zh": html.escape(str(meta.get("name_zh", entry.id))),
         "name_en": html.escape(str(meta.get("name_en", ""))),
         "cat_name": html.escape(cat_name),
-        "tier_label": html.escape(TIER_LABELS.get(entry.tier, entry.tier)),
+        "tier_label": html.escape("周边副清单" if entry.scope == "ecosystem" else TIER_LABELS.get(entry.tier, entry.tier)),
         "license": html.escape(str(meta.get("license", "未知"))),
         "license_bucket": license_bucket(meta.get("license")),
         "license_bucket_label": BUCKET_LABELS[license_bucket(meta.get("license"))],
@@ -468,9 +470,9 @@ def build_detail(
     return out
 
 
-def outputs_match(payload: dict, data_dir: Path) -> bool:
-    """详情页不再入库（部署时生成），漂移检查只比 skills.json。"""
-    data_file = data_dir / "skills.json"
+def outputs_match(payload: dict, data_dir: Path, filename: str = "skills.json") -> bool:
+    """详情页不再入库（部署时生成），漂移检查比对 JSON 数据产物（默认 skills.json）。"""
+    data_file = data_dir / filename
     if not data_file.exists():
         return False
     try:
@@ -495,6 +497,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"发现 {len(entries)} 个条目，核验快照 {len(verification)} 条")
 
     skills: list[dict] = []
+    eco_items: list[dict] = []
     details: dict[str, str] = {}
 
     for entry in entries:
@@ -520,9 +523,37 @@ def main(argv: list[str] | None = None) -> int:
         )
         details[f"{entry.id}.html"] = detail_html
 
+        if entry.scope == "ecosystem":
+            grp = entry.ecosystem_group
+            eco_items.append(
+                {
+                    "id": entry.id,
+                    "name_zh": meta.get("name_zh", entry.id),
+                    "name_en": meta.get("name_en", ""),
+                    "summary_zh": meta.get("summary_zh", ""),
+                    "group": grp,
+                    "group_label": ECOSYSTEM_GROUPS.get(grp, grp),
+                    "mode": mode,
+                    "mode_label": MODE_LABELS.get(mode, mode),
+                    "license": meta.get("license", "未知"),
+                    "license_bucket": license_bucket(meta.get("license")),
+                    "repo": meta.get("repo", ""),
+                    "homepage": meta.get("homepage", ""),
+                    "stars": upstream.get("stars") if upstream else entry.stars(),
+                    "archived": bool(upstream.get("archived")) if upstream else False,
+                    "pushed_at": upstream.get("pushed_at") if upstream else "",
+                    "verification_status": upstream.get("status") if upstream else "unverified",
+                    "risk_notes": meta.get("risk_notes") or "",
+                    "detail_url": f"skills/{entry.id}.html",
+                    "source_url": f"{RAW_BASE}/{entry.rel_path}/{ENTRY_FILE}",
+                }
+            )
+            continue
+
         skills.append(
             {
                 "id": entry.id,
+                "scope": entry.scope,
                 "name_zh": meta.get("name_zh", entry.id),
                 "name_en": meta.get("name_en", ""),
                 "summary_zh": meta.get("summary_zh", ""),
@@ -558,8 +589,11 @@ def main(argv: list[str] | None = None) -> int:
         if not quiet:
             print(f"  -> {entry.id}")
 
+    # 主库为空的分类（如暂空的 ops-automation）不出现在首页分类筛选 chip 中
     categories = [
-        {"dir": d, "name": n, "desc": desc} for d, (n, desc) in CATEGORIES.items()
+        {"dir": d, "name": n, "desc": desc}
+        for d, (n, desc) in CATEGORIES.items()
+        if any(s["category_dir"] == d for s in skills)
     ]
     payload = {
         "schema_version": SCHEMA_VERSION,
@@ -573,9 +607,15 @@ def main(argv: list[str] | None = None) -> int:
         "categories": categories,
         "skills": skills,
     }
+    eco_payload = {
+        "generated_at": GEN_AT,
+        "groups": [{"key": k, "label": v} for k, v in ECOSYSTEM_GROUPS.items()],
+        "count": len(eco_items),
+        "items": eco_items,
+    }
     if args.check:
-        if outputs_match(payload, DATA_DIR):
-            print(f"√ 站点产物与 {len(skills)} 个条目一致")
+        if outputs_match(payload, DATA_DIR) and outputs_match(eco_payload, DATA_DIR, filename="ecosystem.json"):
+            print(f"√ 站点产物与主库 {len(skills)} 条 + 副清单 {len(eco_items)} 条一致")
             return 0
         print("x 站点产物与条目数据已脱节。请执行 python scripts/gen_site.py")
         return 1
@@ -590,9 +630,12 @@ def main(argv: list[str] | None = None) -> int:
     (DATA_DIR / "skills.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
     )
+    (DATA_DIR / "ecosystem.json").write_text(
+        json.dumps(eco_payload, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
+    )
 
     if not quiet:
-        print(f"\n生成完成：{len(skills)} 个条目 -> site/data/skills.json + site/skills/*.html")
+        print(f"\n生成完成：主库 {len(skills)} 条 + 副清单 {len(eco_items)} 条 -> site/data/ + site/skills/*.html")
     return 0
 
 

@@ -15,7 +15,7 @@ homepage: https://github.com/TencentCloud/TencentDB-Agent-Memory
 repo: https://github.com/TencentCloud/TencentDB-Agent-Memory
 tier: standard
 metrics:
-  stars: 31765
+  stars: 31767
   pushed_at: "2026-12-31T14:07:36Z"
   checked_at: "2026-12-31"
   archived: false

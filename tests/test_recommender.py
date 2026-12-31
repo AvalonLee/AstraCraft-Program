@@ -153,3 +153,19 @@ def test_load_entries_accepts_published_contract(tmp_path: Path) -> None:
     path.write_text(json.dumps({"schema_version": 1, "skills": [{"id": "a"}]}), encoding="utf-8")
 
     assert load_entries(path) == [{"id": "a"}]
+
+
+def test_recommender_excludes_ecosystem_scope_entries() -> None:
+    entries = [
+        {
+            "id": "main-tool", "scope": "main", "category": "dev-engineering",
+            "verification_status": "verified", "tier": "standard", "tags": ["mcp"],
+        },
+        {
+            "id": "eco-tool", "scope": "ecosystem", "category": "dev-engineering",
+            "verification_status": "verified", "tier": "standard", "tags": ["mcp"],
+        },
+    ]
+    profile = ProjectProfile.from_dict({"tags": ["mcp"]})
+    results = recommend(entries, profile, limit=5)
+    assert [r.id for r in results] == ["main-tool"]

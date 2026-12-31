@@ -15,7 +15,7 @@ homepage: https://github.com/Future-House/paper-qa
 repo: https://github.com/Future-House/paper-qa
 tier: standard
 metrics:
-  stars: 9855
+  stars: 9856
   pushed_at: "2026-12-14T21:44:07Z"
   checked_at: "2026-12-31"
   archived: false

@@ -15,7 +15,7 @@ homepage: https://kaneo.app/
 repo: https://github.com/usekaneo/kaneo
 tier: standard
 metrics:
-  stars: 10211
+  stars: 10212
   pushed_at: "2026-12-31T12:47:16Z"
   checked_at: "2026-12-31"
   archived: false

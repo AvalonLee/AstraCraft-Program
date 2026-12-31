@@ -15,15 +15,17 @@ homepage: https://astryx.atmeta.com
 repo: https://github.com/meta/astryx
 docs_url: https://astryx.atmeta.com
 tier: core
+scope: ecosystem
+ecosystem_group: frontend-ui
 metrics:
-  stars: 38390
-  pushed_at: "2026-12-31T14:13:10Z"
+  stars: 38394
+  pushed_at: "2026-12-31T15:31:14Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: [astryx-design, Astryx DS]
 risk_notes: "Beta 状态，API 可能变动；需要 React 19+（peer dependency）；StyleX 为内部实现但消费者不可见，覆盖样式用 className 即可；agent 覆盖面依赖 init 写入的 AGENTS.md 块，新组件需重新运行 init 或手动更新。"
 added_at: "2026-09-05"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Astryx 设计系统

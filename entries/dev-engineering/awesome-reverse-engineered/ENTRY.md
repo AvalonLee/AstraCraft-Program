@@ -16,8 +16,8 @@ repo: https://github.com/alexgaoth/awesome-reverse-engineered
 docs_url: https://alexgaoth.github.io/awesome-reverse-engineered/
 tier: standard
 metrics:
-  stars: 2039
-  pushed_at: "2026-12-30T15:10:53Z"
+  stars: 2040
+  pushed_at: "2026-12-31T14:46:26Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: ["awesome-reverse-engineered", "逆向工程索引"]
@@ -33,7 +33,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一份持续维护的逆向工程开源工具索引（★1.1k+，每晚自动刷新）：17,726 个项目，覆盖游戏反编译（6,100+）、设备/IoT/硬件（3,100+）、非官方 API 客户端（990+）、中文平台工具（770+）、文件格式、固件、车机、网络协议、RE 工具链等 20 个分类，合计 1,230 万 star；另有 129 个「被官方砍掉、被开源续命」的产品案例。它不收录源码，只做索引与检索：可上[搜索站](https://alexgaoth.github.io/awesome-reverse-engineered/)按分类、语言、健康度筛选，也可装成 Agent 技能或 MCP 服务端，让 Agent 遇到"要跟没有官方 API 的东西打交道"的任务时先查这里。
+一份持续维护的逆向工程开源工具索引（每晚自动刷新）：17,726 个项目，覆盖游戏反编译（6,100+）、设备/IoT/硬件（3,100+）、非官方 API 客户端（990+）、中文平台工具（770+）、文件格式、固件、车机、网络协议、RE 工具链等 20 个分类，合计星标超千万；另有 129 个「被官方砍掉、被开源续命」的产品案例。它不收录源码，只做索引与检索：可上[搜索站](https://alexgaoth.github.io/awesome-reverse-engineered/)按分类、语言、健康度筛选，也可装成 Agent 技能或 MCP 服务端，让 Agent 遇到"要跟没有官方 API 的东西打交道"的任务时先查这里。
 
 ## 怎么安装
 

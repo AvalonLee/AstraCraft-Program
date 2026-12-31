@@ -15,7 +15,7 @@ homepage: https://github.com/wrong-nebula/sculta
 repo: https://github.com/wrong-nebula/sculta
 tier: watch
 metrics:
-  stars: 42942
+  stars: 42970
   pushed_at: "2026-12-29T09:22:53Z"
   checked_at: "2026-12-31"
   archived: false
@@ -102,7 +102,7 @@ const png = await renderPng(`flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))`, 512);
 ## 注意事项
 
 - **许可证 MIT**：上游早前曾从 Apache 改为 GPL-3.0，现已改回标准 MIT（2026-12-31 核对 LICENSE 原文），可自由商用与修改分发。
-- **非常新**：2026-12-02 创建、11 天即 22k star、v0.4.6、pre-1.0，接口与格式矩阵仍在快速变动，锁定版本使用。
+- **非常新**：2026-12-02 创建、v0.4.6、pre-1.0，接口与格式矩阵仍在快速变动，锁定版本使用。
 - **性能数据是上游自测**：77–89 倍加速、token 少 3.49 倍、通过率 95.5–100%、内存省 16–36 倍均未独立复现，接入前用自己的一两个零件对照 Blender 跑一遍。
 - **平台差异**：release 页只提供 Linux x86_64 / aarch64 的静态 musl 二进制与 sandbox zip；macOS / Windows 需自行 `cargo build --release` 或走 npm WASM。
 - **改名遗留**：仓库从 Forma 改名为 Sculta，release 资产仍叫 `forma-*`，README 提到的 `sculta-sandbox-linux-x86_64.zip` 实际资产名不符——找下载件时按 `forma` 检索。

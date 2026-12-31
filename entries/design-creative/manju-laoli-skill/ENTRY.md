@@ -15,7 +15,7 @@ homepage: https://github.com/lixiaoxiao9888-create/manju-laoli-skill
 repo: https://github.com/lixiaoxiao9888-create/manju-laoli-skill
 tier: watch
 metrics:
-  stars: 4293
+  stars: 4294
   pushed_at: "2026-12-29T11:38:46Z"
   checked_at: "2026-12-31"
   archived: false

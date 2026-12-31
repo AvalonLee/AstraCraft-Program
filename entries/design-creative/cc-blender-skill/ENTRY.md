@@ -15,7 +15,7 @@ homepage: https://github.com/RobLe3/cc-blender-skill
 repo: https://github.com/RobLe3/cc-blender-skill
 tier: standard
 metrics:
-  stars: 286
+  stars: 287
   pushed_at: "2026-10-12T15:39:04Z"
   checked_at: "2026-12-31"
   archived: false
@@ -92,4 +92,4 @@ $wireframe-to-3d ./glasses_front.png
 - **数字不一致**：仓库描述称 10 个技能，README 与 `plugin/skills/` 为 30 个（v1.4.0）；以目录为准。
 - **需要外部后端**：没有可用 MCP 后端或 Blender 版本不满足时，技能无法执行；官方 MCP 与旧版插件不通用，按 `mcp-backends.md` 选一个并全程不切换。
 - **安装是手动软链**：克隆后自建链接；升级时先删旧链接再重链。
-- **维护状态**：2026-04-27 创建、最后推送 2026-10-12（v1.4.0），之后约两个月无提交，Issue 区为空；255 star，属小团队/个人维护。
+- **维护状态**：2026-04-27 创建、最后推送 2026-10-12（v1.4.0），之后约两个月无提交，Issue 区为空；社区规模较小，属小团队/个人维护。

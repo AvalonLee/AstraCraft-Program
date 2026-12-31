@@ -15,7 +15,7 @@ homepage: https://www.remotion.dev/docs/ai/skills
 repo: https://github.com/remotion-dev/skills
 tier: standard
 metrics:
-  stars: 10689
+  stars: 10691
   pushed_at: "2026-12-30T18:03:10Z"
   checked_at: "2026-12-31"
   archived: false

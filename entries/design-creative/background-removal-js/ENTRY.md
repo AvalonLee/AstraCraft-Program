@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-IMG.LY（商用创意 SDK 厂商）开源的图像背景移除库（★7.4k），提供两个 npm 包：`@imgly/background-removal`（浏览器端）与 `@imgly/background-removal-node`（Node.js）。推理基于 ONNX Runtime（WASM / WebGPU）与 ISNet 图像分割模型，全程在本地设备完成，不需要部署后端，也没有云 API 的按张计费。模型与 WASM 资产默认由 IMG.LY 静态 CDN 托管，支持切换成自托管；库本体亦可与 IMG.LY 的 CreativeEditor SDK 配合，但无强制依赖。
+IMG.LY（商用创意 SDK 厂商）开源的图像背景移除库，提供两个 npm 包：`@imgly/background-removal`（浏览器端）与 `@imgly/background-removal-node`（Node.js）。推理基于 ONNX Runtime（WASM / WebGPU）与 ISNet 图像分割模型，全程在本地设备完成，不需要部署后端，也没有云 API 的按张计费。模型与 WASM 资产默认由 IMG.LY 静态 CDN 托管，支持切换成自托管；库本体亦可与 IMG.LY 的 CreativeEditor SDK 配合，但无强制依赖。
 
 ## 怎么接入
 

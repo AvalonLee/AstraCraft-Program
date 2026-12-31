@@ -4,15 +4,16 @@
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **165 个条目**，数据版本 `261231c`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引（**主库 + 周边副清单双层**），**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（主库人读）+ `docs/ecosystem.md`（副清单）+ `site/`（在线预览站 + `data/skills.json` 主库契约 + `data/ecosystem.json` 副清单），发布到 GitHub Pages。当前全目录 **165 条**（主库 `scope: main` **140 条**、周边副清单 `scope: ecosystem` **25 条**），数据版本 `270101a`。
 
 ## 2. 仓库结构速览
 
 | 路径 | 是什么 |
 |---|---|
 | `entries/<分类>/<id>/ENTRY.md` | 条目数据（frontmatter + 四节正文），唯一手工维护的数据源 |
-| `INDEX.md` | 生成物（人读索引，七视图），**要提交** |
-| `site/data/skills.json` | 生成物（机器契约），**要提交**；离线兜底也靠它 |
+| `INDEX.md` | 生成物（主库七视图，`scope=main`），**要提交** |
+| `docs/ecosystem.md` | 生成物（周边副清单四子类清单，`gen_index.py` 一并生成与校验），**要提交** |
+| `site/data/skills.json` / `site/data/ecosystem.json` | 生成物（主库契约 / 副清单数据），**都要提交**；主库离线兜底靠 `skills.json` |
 | `site/skills/*.html`、`site/index.html`、`site/assets/` | 预览站；详情页由部署时生成，**不提交**（已进 .gitignore）；`index.html`/`assets` 是手写静态文件 |
 | `scripts/` | validate / gen_index / gen_site / verify_upstreams / recommender 等 |
 | `verification/` | `upstream-snapshot.json`（核验快照）、`manual-review.json`（人工复核清单） |
@@ -80,7 +81,7 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | gh-pages / 线上站 | ✅ 已核对（2026-12-31 第二次发版：`gh-pages 335d003` / 165 条 / `261231a`；线上 `data/skills.json` 与 2 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
 | `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #130：`origin/main` fe9d3ba 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
-当前无阻塞未了项；周一 `upstream-refresh.yml` 会自动向 `dev` 提交/更新上游刷新 PR（需合并进 `dev` 并按需发版到 `main` 后，线上指标才会更新；本次 `261231c` 改动若尚未合入 `main` 亦按 §4 发版）。
+当前无阻塞未了项；周一 `upstream-refresh.yml` 会自动向 `dev` 提交/更新上游刷新 PR（已配置 `UPSTREAM_REFRESH_TOKEN` 自动跑 5 项必需检查免审批；需合并进 `dev` 并按需发版到 `main` 后，线上指标才会更新）。注意主副分层后自动刷新只回写**主库** `metrics`，但快照覆盖全部 165 条（含副清单）；副清单星数由快照直接驱动。
 
 ## 8. 文档地图
 

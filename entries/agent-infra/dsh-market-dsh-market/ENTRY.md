@@ -15,7 +15,7 @@ homepage: https://github.com/dsh-market/dsh-market
 repo: https://github.com/dsh-market/dsh-market
 tier: standard
 metrics:
-  stars: 15825
+  stars: 15831
   pushed_at: "2026-12-30T18:17:00Z"
   checked_at: "2026-12-31"
   archived: false

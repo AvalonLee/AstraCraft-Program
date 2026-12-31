@@ -32,7 +32,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-DooTask（5.6k star，2021 年至今持续维护）是一套 PHP（Laravel）+ Vue 的开源任务管理系统，把**任务/项目/看板**与**团队即时通讯（IM）**放在同一个自托管实例里，配套文件、流程与在线绘图（内嵌 drawio）。服务端同一套代码支撑网页端、桌面端（`electron/`）与移动端（`resources/mobile` 子模块指向 [kuaifan/dootask-app](https://github.com/kuaifan/dootask-app)）。
+DooTask（2021 年至今持续维护）是一套 PHP（Laravel）+ Vue 的开源任务管理系统，把**任务/项目/看板**与**团队即时通讯（IM）**放在同一个自托管实例里，配套文件、流程与在线绘图（内嵌 drawio）。服务端同一套代码支撑网页端、桌面端（`electron/`）与移动端（`resources/mobile` 子模块指向 [kuaifan/dootask-app](https://github.com/kuaifan/dootask-app)）。
 
 它对本目录特别相关的一点是：**上游自己就把 Agent 接口做进了仓库**。默认分支 `pro` 上带有：
 

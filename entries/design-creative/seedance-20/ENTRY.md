@@ -15,7 +15,7 @@ homepage: https://github.com/Emily2040/seedance-2.0
 repo: https://github.com/Emily2040/seedance-2.0
 tier: standard
 metrics:
-  stars: 8782
+  stars: 8784
   pushed_at: "2026-10-03T01:39:10Z"
   checked_at: "2026-12-31"
   archived: false

@@ -15,7 +15,7 @@ homepage: https://www.flashml.ai/
 repo: https://github.com/FlashML-org/FreeToken
 tier: standard
 metrics:
-  stars: 18165
+  stars: 18166
   pushed_at: "2026-12-28T11:17:39Z"
   checked_at: "2026-12-31"
   archived: false

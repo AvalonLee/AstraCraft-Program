@@ -14,6 +14,8 @@ license: AGPL-3.0
 homepage: https://demo.liketrek.com
 repo: https://github.com/liketrek/TREK
 tier: standard
+scope: ecosystem
+ecosystem_group: dev-tools
 metrics:
   stars: 16699
   pushed_at: "2026-12-29T13:31:19Z"
@@ -22,7 +24,7 @@ metrics:
 aliases: [TREK Planner, liketrek]
 risk_notes: "AGPL-3.0 为强 Copyleft：本地自用无额外义务，对外提供网络服务时需以 AGPL 开源衍生；自托管需自行维护备份、TLS 证书和 WebSocket 反向代理配置；地图服务默认 OpenStreetMap/OpenFreeMap（无 key），配 Google Places / Mapbox key 时费用与条款自担；booking 导入需 Docker 镜像内置的 kitinerary-extractor。"
 added_at: "2026-09-05"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # TREK 自托管旅行规划

@@ -16,7 +16,7 @@ repo: https://github.com/jamiepine/voicebox
 docs_url: https://docs.voicebox.sh
 tier: core
 metrics:
-  stars: 64194
+  stars: 64197
   pushed_at: "2026-12-16T05:30:15Z"
   checked_at: "2026-12-31"
   archived: false

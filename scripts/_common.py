@@ -66,6 +66,14 @@ TIER_LABELS: dict[str, str] = {
     "watch": "观察",
 }
 
+# 周边好物副清单（scope=ecosystem）子类分组：副清单不进主库计数与推荐器，也不展示 tier
+ECOSYSTEM_GROUPS: dict[str, str] = {
+    "desktop-system": "桌面与系统工具",
+    "dev-tools": "通用开发与运维工具",
+    "frontend-ui": "前端 UI 与动效基建",
+    "general-resources": "通用资源与索引",
+}
+
 # 每个条目的入口文件：唯一一个给 Agent 读的「介绍 + 上手指令」文档
 ENTRY_FILE = "ENTRY.md"
 
@@ -124,6 +132,14 @@ class Entry:
     @property
     def tier(self) -> str:
         return str(self.meta.get("tier", ""))
+
+    @property
+    def scope(self) -> str:
+        return str(self.meta.get("scope") or "main")
+
+    @property
+    def ecosystem_group(self) -> str:
+        return str(self.meta.get("ecosystem_group") or "")
 
     @property
     def has_risk(self) -> bool:

@@ -15,7 +15,7 @@ homepage: https://github.com/palmier-io/palmier-pro
 repo: https://github.com/palmier-io/palmier-pro
 tier: standard
 metrics:
-  stars: 14964
+  stars: 14963
   pushed_at: "2026-12-22T06:33:09Z"
   checked_at: "2026-12-31"
   archived: false

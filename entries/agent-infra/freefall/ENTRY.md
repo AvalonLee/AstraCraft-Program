@@ -15,7 +15,7 @@ homepage: https://freefall.run
 repo: https://github.com/walidboulanouar/freefall
 tier: standard
 metrics:
-  stars: 48105
+  stars: 48140
   pushed_at: "2026-12-30T17:25:09Z"
   checked_at: "2026-12-31"
   archived: false
@@ -112,4 +112,4 @@ freefall mcp --http 127.0.0.1:8766
 - **隐私边界由你选**：默认看整块屏幕并把帧、语音、辅助功能文本发给所选模型供应商；密码字段值永不被读取。要收敛改 Private mode（只选一个应用）或本地模型，此时没有任何遥测。
 - **Live mode 是 preview**：持续上传语音与约每秒一帧的屏幕；对 OpenAI Realtime 的实际 API 尚未验证，先在非敏感任务上试。
 - **MCP 权限等同本机操作权**：HTTP 模式绑定 127.0.0.1 且需要 bearer token；拿到 token 的客户端可以看屏图并下达动作，按最小范围共享。
-- **项目极新**：2026-12-15 创建、两天内冲到 20k star 与 3.7k fork、v0.2.0；路线图列有签名公证、更多 MCP 工具与基准测试，接口和默认值仍可能变。
+- **项目极新**：2026-12-15 创建、早期增长快、v0.2.0；路线图列有签名公证、更多 MCP 工具与基准测试，接口和默认值仍可能变。

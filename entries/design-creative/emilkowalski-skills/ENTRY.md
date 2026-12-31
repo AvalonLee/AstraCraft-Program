@@ -15,7 +15,7 @@ homepage: https://emilkowal.ski/skill
 repo: https://github.com/emilkowalski/skills
 tier: standard
 metrics:
-  stars: 69607
+  stars: 69622
   pushed_at: "2026-12-28T05:56:09Z"
   checked_at: "2026-12-31"
   archived: false

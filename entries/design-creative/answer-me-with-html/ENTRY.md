@@ -16,15 +16,15 @@ repo: https://github.com/QingYunA/answer-me-with-html
 docs_url: https://github.com/QingYunA/answer-me-with-html/blob/main/docs/reference.md
 tier: standard
 metrics:
-  stars: 7237
+  stars: 7238
   pushed_at: "2026-12-30T19:53:58Z"
   checked_at: "2026-12-31"
   archived: false
-related: [ai-agent, claude-code]
+related: []
 aliases: ["Answer me with HTML", "answer-me-with-html"]
 risk_notes: "上游 2026-10-02 创建、迭代很快，安装方式与行为可能随版本变化；生成的页面落盘在 ~/.answer-me-with-html/pages/，内容含提问与相关代码片段，注意隐私；token 与耗时节省为上游小样本自测基准（Claude Sonnet 5.5），随模型与问题而异。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Answer me with HTML 网页讲解技能
@@ -33,7 +33,7 @@ updated_at: "2026-12-31"
 
 ## 这是什么
 
-一个装进 Agent 技能目录的 skill（MIT，2026-10 新星，★4.6k）：安装后照常提问，Agent 先写一份简短 Markdown 草稿，再交给技能自带的 CLI，约 50ms 渲染成一页单文件 HTML——时序图、状态图、对比表格、目录树、时间线等由 CLI 生成，浏览器直接打开，离线可用。
+一个装进 Agent 技能目录的 skill（MIT）：安装后照常提问，Agent 先写一份简短 Markdown 草稿，再交给技能自带的 CLI，约 50ms 渲染成一页单文件 HTML——时序图、状态图、对比表格、目录树、时间线等由 CLI 生成，浏览器直接打开，离线可用。
 
 省的是 token 与时间：让模型直接手写 HTML 时，大部分 token 花在 SVG 坐标、CSS 与标签上；本技能让模型只写内容，上游基准约为手写 HTML 的 1/8 token、2.6 倍速。它会自己判断「值不值得开一页」——一行能答的小问题仍返回一行回答；另有 3Blue1Brown 风格讲解视频功能（口播、动画、字幕一体）。
 

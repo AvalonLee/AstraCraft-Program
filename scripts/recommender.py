@@ -100,7 +100,9 @@ def recommend(entries: list[dict], profile: ProjectProfile, limit: int = 3) -> l
     # 观察期条目（watch）只进清单，不进推荐
     eligible = [
         entry for entry in entries
-        if entry.get("verification_status") == "verified" and entry.get("tier") != "watch"
+        if entry.get("scope", "main") == "main"
+        and entry.get("verification_status") == "verified"
+        and entry.get("tier") != "watch"
     ]
     scored = [score_entry(entry, profile) for entry in eligible]
     return sorted(scored, key=lambda item: (-item.score, -item.health_score, item.id))[:limit]

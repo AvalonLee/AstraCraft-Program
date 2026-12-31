@@ -12,11 +12,31 @@
 
 ---
 
+## 2027-01
+
+### 结构
+
+- **主库 + 周边副清单双层定位落地（2027-01-01，数据版本 `270101a`，全目录 165 条物理条目不变）**：解决「AI 开源项目索引」名义与实际混入非 AI 系统工具/前端组件库之间的定位漂移。新增 frontmatter 字段 `scope`（`main` 默认 / `ecosystem`）与副清单必填子类字段 `ecosystem_group`（`desktop-system` / `dev-tools` / `frontend-ui` / `general-resources`）。**原文件路径不移动**（25 个转副清单条目原地保留，老链接与 `related` 零失效）：`scope: main` 主库条目进入 `site/data/skills.json`（140 条）、`INDEX.md` 七视图与推荐器；`scope: ecosystem` 副清单进入新生成的 `docs/ecosystem.md` 与 `site/data/ecosystem.json`（25 条）以及首页底部「周边好物」区块（按 4 个子类分组、支持搜索与筛选、不显示 `core/standard/watch` 评级）。详情页仍生成全部 165 个 `site/skills/<id>.html`（副清单详情页标签显示「周边副清单」）。`recommender.py` 增加 `scope == "main"` 防御过滤；`sync_upstream_metrics.py` 每周自动刷新只回写主库 `metrics`（副清单星数/归档由快照直接驱动详情页与 `docs/ecosystem.md`），快照仍覆盖全部 165 条以监测副清单上游健康；`upstream-refresh.yml` 的 `add-paths` 补 `docs/ecosystem.md` 与 `site/data/ecosystem.json` 防止每周漂移卡 CI。
+- **校验规则收紧（`validate.py` + `meta.schema.json`）**：① `scope=ecosystem` 必填合法 `ecosystem_group`，`scope=main` 禁止填写；② **主库 `license: UNKNOWN` 强制 `tier: watch`**（固化「协议不明默认观察档」，消除同案不同判）；③ **`related` 只能填库内真实存在的条目 id**（主库或副清单均可），禁止填标签词或自指。新增对应单测。
+- **规则文档口径修订（`docs/admission-criteria.md` / `catalog-format.md` / `README.md` / `SKILL.md`）**：明确主库准入为「AI 原生，或以官方 MCP / 内置 Agent 技能 / 专为 Agent 设计的 CLI 接口为核心」，仅带可选插件/规划中 MCP/界面小组件的非 AI 软件归副清单；`install` mode 明确不含装进 Web 项目 `src` 的 npm/React 组件库；「模型权重不收」精确化为「纯权重托管仓不收，提供标准推理包/SDK 的开源模型可收」（对齐 `voxcpm` 既有收录）；「付费排除」明确为「须有可用开源免费层，付费边界写 `risk_notes`」。`SKILL.md` 清除写死的「96 份文件」旧计数，并写明 `skills.json` 只含主库、用户明确问周边时才查 `ecosystem.json`。`data-version.json` 保留 `entry_count` 为全目录总数 165（兼容既有契约），新增 `main_count: 140` 与 `ecosystem_count: 25`。
+
+### 更新
+
+- **25 条非 AI 核心条目转入周边副清单（`scope: ecosystem`）**：
+  - 桌面与系统工具（7）：`arke`（文件管理器）、`argus`（任务管理器）、`tailremote`（远程桌面）、`smooth`（桌面壳，AI 卡片仅挂件）、`xiaotang-daozai`（灵动岛，AI 圆环仅挂件）、`openscreen`（录屏工具，上游已归档保留警示）、`opencut`（剪辑器，MCP 未落地且停推 3 月+）。
+  - 通用开发与运维工具（6）：`rscode`（编辑器明确去掉 AI 功能）、`clickstack`（通用可观测平台）、`plane`（通用 Jira 替代无原生 MCP）、`sherlock`（OSINT 检索）、`ruoyi-vue-pro`（企业脚手架 AI 仅模块之一）、`trek`（旅行规划 AI 仅 addon）。
+  - 前端 UI 与动效基建（11）：`shadcn-ui`、`heroui`、`beui`、`bencho`、`animate-ui`、`boardui`、`libraries-dev`、`animejs`（原 `core`）、`gsap`、`sc-datav`、`astryx`（原 `core`）。原标 `install` 的 Web 组件库随出主库不再污染 `install` 统计。
+  - 通用资源与索引（1）：`public-apis`（原 `core` 通用 API 黄页，附 MCP 说明保留在副清单卡片）。
+- **5 条主库条目字段调整**：`awesome-design-md-cn`、`character-casting-studio-skill`、`cinema-dna-21x9x3`、`fantasy-life-force-portrait-photography` 共 4 条因 `license: UNKNOWN` 由 `standard` 降为 **`watch`**（它们本已 `needs-review` 不进推荐，现评级与推荐资格一致）；`meetily` 分类由 `ops-automation` 迁目录至 `business-office`（避免 `ops-automation` 仅剩 1 条；`entries/ops-automation/` 以 `.gitkeep` 保留目录，`ops-automation` 暂空并在首页分类筛选中隐藏）。调整后主库 **140** 条：`core` 14 / `standard` 103 / `watch` 23；`install` 47 / `deploy` 69 / `connect` 19 / `read` 5（主库剩余 `deploy` 均为 AI 原生工作台/平台）。
+- **关联字段与硬编码星数清理**：清理 11 个条目中 21 处误填为标签词的 `related`（如 `browser-use` 的 `mcp`/`ai-agent`、`plane` 的 `office`），现全库 `related` 引用 100% 指向真实条目 id（允许主库指向副清单条目的跨层引用）；清除摘要与正文里 37 处手写星数（含 `plane`、`ruoyi-vue-pro` 摘要中的 `★61k+`/`★40k+` 等），统一由快照单一来源渲染。分层后核验快照仍为 165 条 `152 verified / 13 needs-review / 0 blocked`（副清单条目继续受上游状态监测）。本地门禁 `validate.py` / `gen_index.py --check` / `gen_site.py --check --quiet` 全部通过，全套 pytest 87 项通过。
+
+---
+
 ## 2026-12
 
 ### 发布
 
-- **发布（2026-12-31，第四次）**：自动刷新手动实测产物 PR #134（由 `upstream-refresh` 自动生成的 71 条上游最新星数/推送指标更新与自动核验报告，版本 `261231d`）经人工批准检查全绿后合入 `dev`（合并提交 `4ccaf7c`），连同 `upstream-refresh` 清理补丁与 `UPSTREAM_REFRESH_TOKEN` 配置随发版 PR 发往 `main`。
+- **发布（2026-12-31，第四次）**：自动刷新手动实测产物 PR #134（由 `upstream-refresh` 自动生成的 71 条上游最新星数/推送指标更新与自动核验报告，版本 `261231d`）经人工批准检查全绿后合入 `dev`（合并提交 `4ccaf7c`），连同 `upstream-refresh` 清理补丁与 `UPSTREAM_REFRESH_TOKEN` 配置经 PR #135 合入 `dev` 后，由发版 PR #136 发往 `main`（合并提交 `79d6a18`）；`deploy.yml`（run 52993429419）成功，`gh-pages` 已更新，线上 `261231d` 抽验生效，随后按 §4.3 回流 `main` 到 `dev`。
 - **发布（2026-12-31，第三次）**：上游全量指标刷新、协议/改名校正、5 条停维降观察与定期自动刷新闭环（`261231c`，165 条）——PR #131 合入 `dev`（合并提交 `16c6d52`），发版 PR #132 发往 `main`（合并提交 `df052ca`）。`deploy.yml` 运行成功（run 52981947459），`gh-pages` 强推至 `8030bc3`；线上抽验 `data/skills.json` 为 165 条 / `261231c`，`openpencil`、`anthropics-office-skills`、`openscreen` 详情页均 200 且含更新内容。发版后按 §4.3 回流 `main` 到 `dev`。
 - **发布（2026-12-31，第二次）**：`dev` 上 Issue #100/#101 两则投稿收录——`261231a`（agenterm，163 → 164；theorem-os，164 → **165**，并把 `theorem-proving`、`formal-verification` 增补进 `tag_vocabulary.json` primary）——经 PR #128 合入 `dev`、PR #129 发往 `main`（合并提交 `fe9d3ba`）。`deploy.yml` 运行成功，`gh-pages` 强推至 `335d003`（`generated_at 2026-12-31T13:54:10Z`）；线上抽验 `data/skills.json` 为 165 条 / `261231a`，2 条新条目详情页均 200（初次探测遇 CDN 传播窗口仍为旧版 / 404，约 20 秒后重试恢复）。发版后按 §4.3 回流 `main` 到 `dev`（PR #130）。
 - **发布（2026-12-31）**：`dev` 上两批收录——`261228a`（deeptutor，161 → 162，同批把 `education` 增补进 `tag_vocabulary.json` primary）、`261229a`（cinetic，162 → **163**）——经 PR #125 合入 `dev`、PR #126 发往 `main`（合并提交 `17003db`）。`deploy.yml` 运行成功，`gh-pages` 强推至 `40e5cd0`（`generated_at 2026-12-31T13:37:02Z`）；线上抽验 `data/skills.json` 为 163 条 / `261229a`，2 条新条目详情页均 200（初次探测遇 CDN 传播窗口返回旧版 / 404，稍后重试恢复）。发版后按 §4.3 回流 `main` 到 `dev`（PR #127）。

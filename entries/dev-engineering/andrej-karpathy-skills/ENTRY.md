@@ -15,7 +15,7 @@ homepage: https://github.com/multica-ai/andrej-karpathy-skills
 repo: https://github.com/multica-ai/andrej-karpathy-skills
 tier: watch
 metrics:
-  stars: 244257
+  stars: 244271
   pushed_at: "2026-04-20T10:05:04Z"
   checked_at: "2026-12-31"
   archived: false

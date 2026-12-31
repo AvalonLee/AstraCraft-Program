@@ -15,7 +15,7 @@ homepage: https://github.com/Moh4696/open-3d-skills
 repo: https://github.com/Moh4696/open-3d-skills
 tier: standard
 metrics:
-  stars: 957
+  stars: 959
   pushed_at: "2026-11-30T17:25:54Z"
   checked_at: "2026-12-31"
   archived: false
@@ -118,4 +118,4 @@ ffmpeg -version                # 需在 PATH 中
 - **环境偏重**：Node 22.20+、Playwright 双内核浏览器、FFmpeg 三样缺一不可；Windows 上 shell 安装器请加 `--copy` 或改用 `npx skills`。
 - **远端安装脚本**：`curl ... | bash` 会克隆到 `~/.open-3d-skills` 并写入多个 Agent 的技能目录，先读脚本内容再执行；`--uninstall` 可清理。
 - **素材与版权**：生成或复刻的素材来自第三方模型与你的自有素材，最终成片的版权与商用合规需自行确认。
-- **维护状态**：2026-10-31 创建、最后推送 2026-11-30（约 2 周无更新），774 star；单人作者维护，`npx skills` 首次使用后建议记下版本。
+- **维护状态**：2026-10-31 创建、最后推送 2026-11-30；单人作者维护，`npx skills` 首次使用后建议记下版本。

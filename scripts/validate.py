@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _common import (  # noqa: E402
     CATEGORIES,
     CHANGELOG_PATH,
+    ECOSYSTEM_GROUPS,
     ENTRY_FILE,
     MODE_HEADINGS,
     REPO_ROOT,
@@ -109,6 +110,42 @@ def check_categories_exist(rep: Reporter) -> None:
     for category in CATEGORIES:
         if not (REPO_ROOT / "entries" / category).is_dir():
             rep.error("全局", f"缺少分类目录：entries/{category}/")
+
+
+def check_scope_rules(entry: Entry, rep: Reporter) -> None:
+    """主副分层规则：副清单必须有合法子类分组；主库 UNKNOWN 协议只能放 watch。"""
+    scope = entry.scope
+    group = entry.meta.get("ecosystem_group")
+    if scope == "ecosystem":
+        if group not in ECOSYSTEM_GROUPS:
+            rep.error(
+                entry.rel_path,
+                f"scope=ecosystem 的条目必须填写合法的 ecosystem_group（可选：{', '.join(ECOSYSTEM_GROUPS)}），当前为 {group!r}",
+            )
+    elif group:
+        rep.error(
+            entry.rel_path,
+            f"scope=main 的主库条目不应填写 ecosystem_group（当前为 {group!r}）",
+        )
+
+    if scope == "main" and entry.meta.get("license") == "UNKNOWN" and entry.tier != "watch":
+        rep.error(
+            entry.rel_path,
+            f"主库 license=UNKNOWN（无明确协议）的条目只能放在 watch 观察档（当前 tier={entry.tier!r}）",
+        )
+
+
+def check_related(entry: Entry, valid_ids: set[str], rep: Reporter) -> None:
+    """related 只能引用库内真实存在的条目 id（主库或副清单），不能填标签词或自指。"""
+    for target in entry.meta.get("related") or []:
+        t = str(target)
+        if t == entry.id:
+            rep.error(entry.rel_path, f"related 不能引用自身：{t!r}")
+        elif t not in valid_ids:
+            rep.error(
+                entry.rel_path,
+                f"related 引用了不存在的条目 id：{t!r}（标签词请放 tags，related 只放条目 id）",
+            )
 
 
 def check_tags(entry: Entry, vocab: dict, rep: Reporter) -> None:
@@ -196,6 +233,7 @@ def main() -> int:
     vocab = load_tag_vocab()
 
     entries = discover_entries()
+    valid_ids = {e.id for e in entries}
     check_format_boundary(REPO_ROOT / "SKILL.md", rep)
     if not args.quiet:
         print(f"发现 {len(entries)} 个条目")
@@ -206,6 +244,8 @@ def main() -> int:
         check_format_boundary(entry.entry_file, rep)
         check_identity(entry, rep)
         check_entry_doc(entry, rep)
+        check_scope_rules(entry, rep)
+        check_related(entry, valid_ids, rep)
         check_tags(entry, vocab, rep)
 
     check_duplicates(entries, rep)

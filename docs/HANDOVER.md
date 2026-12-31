@@ -4,7 +4,7 @@
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **163 个条目**，数据版本 `261229a`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引，**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（人读）+ `site/`（在线预览站 + `data/skills.json` 机器契约），发布到 GitHub Pages。当前 **165 个条目**，数据版本 `261231a`。
 
 ## 2. 仓库结构速览
 
@@ -54,6 +54,7 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 
 ## 6. 最近发生了什么（2026-10 → 2026-12）
 
+- **12 月 31 日 Issue #100/#101 收录 + 发版（163 → 165 条，`261231a`）**：收录 `agent-infra/agenterm`（Apache-2.0，Heming9 的远程电脑 Agent 协助，MCP + Rust CLI，mode deploy，tier standard）与 `agent-infra/theorem-os`（AGPL-3.0-only，西湖大学 WestlakeNLP 的 Lean 4 定理证明工作台与 Agent 运行时，mode deploy，tier watch；repo 指向更名后的 `HuggingMath/theorem-os-harness`）；2 条上游核验全部 `verified`（health 100）；`tag_vocabulary.json` primary 增补 `theorem-proving`、`formal-verification`。PR #128 合入 `dev`，PR #129 → `main`（`fe9d3ba`），`deploy.yml` 成功（`gh-pages 335d003`，`generated_at 2026-12-31T13:54:10Z`），线上 165 条 / `261231a` 已核验（2 条新详情页均 200）；回流 PR #130 归位。
 - **12 月 28–31 日两批收录 + 发版（161 → 163 条，`261228a` → `261229a`）**：`261228a` 收录 `research-intel/deeptutor`（Apache-2.0，港大 HKUDS 的 Agent 原生终身学习工作台，deploy 自托管，并把 `education` 增补进 `tag_vocabulary.json` primary）；`261229a` 收录 `design-creative/cinetic`（MIT，Leonxlnx 的编码 Agent 电影级动态设计技能，install）。2 条上游核验全部 `verified`。PR #125 合入 `dev`，PR #126 → `main`（`17003db`），`deploy.yml` 成功（`gh-pages 40e5cd0`，`generated_at 2026-12-31T13:37:02Z`），线上 163 条 / `261229a` 已核验；回流 PR #127 归位。
 - **12 月 23–26 日三批收录 + 脚本修复 + 发版（158 → 161 条，`261223a` → `261226a`）**：`261223a` 收录 `agent-infra/paperclip`（MIT，Paperclip Labs 开源 Agent 团队编排平台）；`261224a` 收录 `agent-infra/agent-hud`（Apache-2.0，Tauri 2 多 Agent 统一工作台与屏幕 HUD，覆盖 28 个编码 Agent）；`261226a` 收录 `ops-automation/smooth`（GPL-3.0，Rust + Windows 合成器的 Windows 11 桌面壳层：玻璃岛栏 + 胶囊面板，`--try` 可并排试用），并把 `monitoring` 增补进 `tag_vocabulary.json` primary。同期 `gen_site.py`（skills.json / 详情页）与 `verify_upstreams.py`（`write_snapshot_atomic`）补 `newline="\n"`，消除 Windows 下写出 CRLF 与 `eol=lf` 的偏差。3 条上游核验全部 `verified`（health 100）。PR #122 合入 `dev`，PR #123 → `main`（`5ac6194`），`deploy.yml` 成功（`gh-pages 7ceb4a1`，`generated_at 2026-12-26T14:23:58Z`），线上 161 条 / `261226a` 已核验；回流 PR #124 归位。
 - **12 月 17 日第三批与 12 月 22 日批次收录 + 发版（150 → 158 条，`261217c` + `261222a`）**：`261217c` 收录 `agent-infra/openworker`（MIT，吴恩达团队桌面 AI 协作工作台 + Harness SDK）、`business-office/harness-anything`（MIT，Windows 闭源软件 COM CLI 操控集）；`261222a` 收录 `agent-infra/dsh-go`（AGPL-3.0，DeepSeek Harness 五端社区客户端）、`ops-automation/clickstack`（MIT，ClickHouse 官方可观测性平台，原 HyperDX）、`ops-automation/tailremote`（AGPL-3.0，0.5 MB 原生远程桌面宿主）、`ops-automation/argus`（AGPL-3.0-or-later，Rust + GPUI Windows 任务管理器）、`dev-engineering/rscode`（Apache-2.0，Rust 重写 VS Code 1.151.0）、`business-office/arke`（AGPL-3.0，Rust + GPUI Windows 文件资源管理器）。8 条上游核验全部 `verified`（health 100）。PR #119 合入 `dev`，PR #120 → `main`（`e7ae475`），`deploy.yml` 成功（`gh-pages 4fe5793`，`generated_at 2026-12-22T03:30:00Z`），线上 158 条 / `261222a` 已核验；回流 PR #121 归位。
@@ -74,8 +75,8 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | 事项 | 状态 | 下一步 |
 |---|---|---|
 | PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
-| gh-pages / 线上站 | ✅ 已核对（2026-12-31：`gh-pages 40e5cd0` / 163 条 / `261229a`；线上 `data/skills.json` 与 2 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
-| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #127：`origin/main` 17003db 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+| gh-pages / 线上站 | ✅ 已核对（2026-12-31 第二次发版：`gh-pages 335d003` / 165 条 / `261231a`；线上 `data/skills.json` 与 2 条新详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
+| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #130：`origin/main` fe9d3ba 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
 当前无阻塞未了项；下次定期动作是周一 `upstream-refresh.yml` 的自动快照（如需人工比对参考 §5）。
 

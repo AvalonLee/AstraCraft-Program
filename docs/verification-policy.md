@@ -23,7 +23,27 @@ python scripts/verify_upstreams.py --refresh --entries --snapshot verification/u
 - 只提升状态，不改写上游数据；快照里保留原始 `issues` 便于审计。
 - 上游确实没有许可声明（`UNKNOWN`）的条目不得写入该清单。
 
-`site/data/skills.json` 会为每个条目带上 `verification_status` / `health_score` / `checked_at`；未出现在快照中的条目标为 `unverified`，不参与推荐。核验快照由定时工作流生成并上传，维护者确认后提交。
+`site/data/skills.json` 会为每个条目带上 `verification_status` / `health_score` / `checked_at`；未出现在快照中的条目标为 `unverified`，不参与推荐。
+
+### 指标回写与定期自动刷新（GitHub Actions）
+
+快照生成后，用同步脚本把 `stars` / `pushed_at` / `checked_at` / `archived` 回写到各条目 frontmatter 的 `metrics` 块（单一事实源为快照，详情页与 `INDEX.md` Star 榜由此保持一致），并输出漂移报告：
+
+```bash
+python scripts/verify_upstreams.py --refresh --entries --snapshot verification/upstream-snapshot.json
+python scripts/sync_upstream_metrics.py --report /tmp/upstream-report.md
+python scripts/validate.py && python scripts/gen_index.py && python scripts/gen_site.py
+```
+
+同步规则：
+- **归档**：`archived: true` 时自动把 `tier` 降为 `watch`，并在 `risk_notes` 与正文「注意事项」补「上游已归档（只读）」说明；条目保留不删。
+- **疑似删库（HTTP 404）**：记 `E_REPO_NOT_FOUND` 与 `status: blocked`，正文补显著不可达说明，**不自动删除条目**（由维护者按 `admission-criteria.md` 移除机制确认下架）；`sync` 报告单独列出。
+- **瞬时网络失败（非 404）**：记 `E_UPSTREAM_UNREACHABLE` / `needs-review`，**保留上次 stars / pushed_at / archived**，不再错误清零（`stars: 0` 占位已修复）。
+- **改名/转移**：快照记录 `canonical_repo`（上游当前真实地址），报告列出未同步的改名；条目 `repo` 变更须同步改安装代码块内的仓库 URL，否则会触发 `E_INSTALL_SOURCE_MISMATCH`。
+
+`.github/workflows/upstream-refresh.yml` 每周一 `06:30 UTC`（北京时间 14:30）及手动 `workflow_dispatch` 自动执行：刷新快照 → 回写 metrics / 重建 `INDEX.md` 与 `site/data/skills.json` / 递增 `data-version.json` → 跑校验与离线测试 → 用 `peter-evans/create-pull-request` 向受保护的 `dev` 分支创建或更新固定 PR（`chore/auto-upstream-refresh`），不会直推 `dev` / `main`，也不会自动发版到 `main`。若需立即上线，合并到 `dev` 后仍按 `dev` → `main` 发版流程走。
+
+> GitHub 限制说明：默认 `GITHUB_TOKEN` 创建的 PR 不会自动触发 `pull_request` 检查，工作流因此额外用 `workflow_dispatch` 在刷新分支上触发 `index-check.yml` 与 `link-check.yml` 产生必需检查；配置仓库 Secret `UPSTREAM_REFRESH_TOKEN`（fine-grained PAT，授 contents / pull-requests / actions 权限）后可获得原生 PR 检查触发。另外，仓库连续 60 天无活动时 GitHub 会自动停用定时工作流，需到 Actions 页手动重新启用。
 
 人工检查只用于 `needs-review` 及贡献者申诉，不再要求所有条目逐项人工批准。
 

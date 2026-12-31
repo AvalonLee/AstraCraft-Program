@@ -15,14 +15,14 @@ homepage: https://github.com/RobLe3/cc-blender-skill
 repo: https://github.com/RobLe3/cc-blender-skill
 tier: standard
 metrics:
-  stars: 255
+  stars: 286
   pushed_at: "2026-10-12T15:39:04Z"
-  checked_at: "2026-12-17"
+  checked_at: "2026-12-31"
   archived: false
 related: [mifblender, sculta, gamefactory-3a]
 aliases: [cc-blender-skill, cc-blender, Blender Skill Plugin]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "不只是装技能：必须先自备可用的 Blender 与一个 MCP 后端——官方 Blender Lab MCP（需 Blender ≥5.1、其插件与独立 MCP 进程）或 ahujasid blender-mcp（Blender ≥4.0）；仅启用插件不够。图像辅助脚本需 Python 3.9+ 及 opencv-python / numpy / scipy / Pillow。上游实测与覆盖有限：v1.4.0 在 Blender 5.1.1 上以 Codex 原生跑通 30 个技能、6 项宿主检查、12 项 Blender 导出检查与 35 项核心配方检查；Claude Code 的原生发现 / 自动路由 / 显式调用、225 条触发查询集、Unreal 碰撞 FBX 导入与烘焙笼法线、Blender 4.x 均未验证（作者在 README 邀测），4.x 兼容代码存在但未实测。质量边界作者自述：产出的是几何与功能正确的模型，造型审美（椅背弧度、腿型轮廓等）仍靠人；图元拼的「人脸」只是抽象头像，真人脸需雕刻或外部资产；薄金属高光易出现侧光条纹；数值校验通过不等于画面好看。仓库描述写「10 chain-loadable skills」，README 与 `plugin/skills/` 实际为 30 个技能，以目录为准。安装是 clone 后手动建软链（脚本拒绝覆盖同名目录），Windows 需 Git Bash / WSL 或手拷目录。2026-04-27 创建、最后推送 2026-10-12（v1.4.0），已约两个月无新提交，Issue 区为空。"
 ---
 

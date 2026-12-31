@@ -15,14 +15,14 @@ homepage: https://github.com/HeyChengC/vibe-knowledge-film
 repo: https://github.com/HeyChengC/vibe-knowledge-film
 tier: standard
 metrics:
-  stars: 1968
+  stars: 2182
   pushed_at: "2026-12-02T16:08:13Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: [vibe-knowledge, huashu-art-motion]
 aliases: [vibe-knowledge-film, 夜曲, 寓言]
 added_at: "2026-12-13"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 risk_notes: "MIT，但 LICENSE 末尾明确「参考片内容不在上述许可之内」——用于复刻的参考视频版权不随 MIT 授予，二次分发成片时自行确认素材来源。本地依赖较重：需已安装 Google Chrome 与 ffmpeg，另需 Python 依赖与 playwright 浏览器；字体为 SIL OFL，仓库不附带，首次必须联网跑 get_fonts.py 下载才能出字。只内置两条画风（C 夜曲 / B 寓言），选题按模板套，超出这两类的题材会明显吃力。工程目录必须建在用户自己的项目目录，不要建在 skill 目录内。2026-10-06 创建、2026-12-02 最后推送，脚本与引擎仍在演进。"
 ---
 

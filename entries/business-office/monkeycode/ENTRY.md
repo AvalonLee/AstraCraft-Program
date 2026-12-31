@@ -12,27 +12,27 @@ languages: [typescript, go, rust, python]
 doc_languages: [zh]
 license: AGPL-3.0
 homepage: https://work.baizhi.cloud/
-repo: https://github.com/chaitin/MonkeyCode
+repo: https://github.com/chaitin/MonkeyAI
 docs_url: https://work.docs.baizhi.cloud/
 tier: standard
 metrics:
-  stars: 5532
-  pushed_at: "2026-12-13T13:19:35Z"
-  checked_at: "2026-12-13"
+  stars: 5613
+  pushed_at: "2026-12-31T12:02:14Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [MonkeyCode, monkeyai, MonkeyAI, 百智办公]
 risk_notes: "AGPL-3.0：修改后对外提供网络服务须开源修改版本；一键安装脚本是官方域名下的 curl | bash，执行前先审阅或改用源码 Docker Compose；首次启动才创建初始管理员，之后务必移除 .env 中的初始账号密码并修改数据库密码，生产环境用 HTTPS；数据存自有服务器，但使用外部模型 / 工具时相关内容仍会发送到所配置服务；远程执行中转默认开启，需设备本机授权，runtime 卷保存控制面标识与签名私钥，备份时一并保存（down -v 会删除）；云电脑、更丰富内置内容与技术支持属付费版，免费版最多 10 席；云端执行环境上游仍标注待统一人工验收。"
 added_at: "2026-11-16"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # 百智办公 MonkeyAI 团队 AI 工作台
 
-> 开源的企业级团队 AI 办公工作台（原 MonkeyCode）。上游：[chaitin/MonkeyCode](https://github.com/chaitin/MonkeyCode) · 许可证：AGPL-3.0 · 文档：[work.docs.baizhi.cloud](https://work.docs.baizhi.cloud/)
+> 开源的企业级团队 AI 办公工作台（原 MonkeyCode）。上游：[chaitin/MonkeyCode](https://github.com/chaitin/MonkeyAI) · 许可证：AGPL-3.0 · 文档：[work.docs.baizhi.cloud](https://work.docs.baizhi.cloud/)
 
 ## 这是什么
 
-百智办公（MonkeyAI，仓库仍名 MonkeyCode）是长亭科技开源的团队级 AI 办公工作台：成员用自然语言提出需求，AI 直接交付办公、编程与设计成果——做汇报 PPT、写文档、处理表格、整理文件，也能按需求实现功能、补测试、修问题，或制作海报与页面设计。
+百智办公（MonkeyAI，上游仓库已由 `MonkeyCode` 更名为 `MonkeyAI`）是长亭科技开源的团队级 AI 办公工作台：成员用自然语言提出需求，AI 直接交付办公、编程与设计成果——做汇报 PPT、写文档、处理表格、整理文件，也能按需求实现功能、补测试、修问题，或制作海报与页面设计。
 
 它不只是单体 Agent，而是一套带企业管理面板的私有化平台：
 
@@ -52,8 +52,8 @@ updated_at: "2026-12-13"
 bash -c "$(curl -kfsSL https://release.monkeycode-ai.com/public/monkeyai-install.sh)"
 
 # 方式二：源码 Docker Compose（需要 Docker 与 Compose，仓库内置 PostgreSQL）
-git clone https://github.com/chaitin/MonkeyCode.git
-cd MonkeyCode/monkeyai
+git clone https://github.com/chaitin/MonkeyAI.git
+cd MonkeyAI/monkeyai
 cp .env.example .env
 # 至少修改数据库密码、初始管理员邮箱 / 密码与 MONKEYAI_PUBLIC_URL
 docker compose up --build
@@ -73,6 +73,7 @@ docker compose up --build
 
 ## 注意事项
 
+- **仓库更名**：上游仓库已由 `chaitin/MonkeyCode` 更名为 `chaitin/MonkeyAI`（产品名百智办公 MonkeyAI），源码克隆目录相应为 `MonkeyAI/monkeyai`。
 - **AGPL-3.0**：可自由使用、修改与二次开发，但修改后对外提供网络服务须按协议开源修改版本。
 - **部署安全**：一键安装脚本是 `curl | bash`，执行前先阅读脚本或改用源码 Compose；必须在 `.env` 中改掉数据库密码与初始管理员密码，生产环境配 HTTPS 与可信代理网段（`MONKEYAI_TRUSTED_PROXY_CIDRS`），否则来源 IP 与 OAuth 回调可能不可靠。
 - **数据边界**：团队数据存在自有服务器，但调用外部模型、MCP 工具或对象存储时，相关内容会发送到所配置的服务，接入前做数据合规评估。

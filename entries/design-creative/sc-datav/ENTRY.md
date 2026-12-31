@@ -13,16 +13,16 @@ doc_languages: [zh]
 license: Apache-2.0
 homepage: https://knight-l.github.io/sc-datav/
 repo: https://github.com/knight-L/sc-datav
-tier: standard
+tier: watch
 metrics:
-  stars: 2626
+  stars: 2644
   pushed_at: "2026-03-13T09:06:47Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [sc-datav, SCDataV]
-risk_notes: "内置地理数据只有四川省（sc.json / sc_outline.json 与轮廓贴图），换省市要替换 GeoJSON、轮廓与贴图，不是改标题即可，轮廓贴图可用配套 sat-hunter 工具生成；上游最后推送 2026-03（约 8 个月无更新，未归档），依赖用 React 19.1 / Three 0.181 / Vite Rolldown 版，自行升级需回归；大屏图表与数值为演示数据，接真实数据要改数据源与刷新逻辑；3D 地图 + 多 ECharts 实例对低端设备有压力；省份地理数据可能有来源与商用授权要求。"
+risk_notes: "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；内置地理数据只有四川省（sc.json / sc_outline.json 与轮廓贴图），换省市要替换 GeoJSON、轮廓与贴图，不是改标题即可，轮廓贴图可用配套 sat-hunter 工具生成；上游最后推送 2026-03（约 8 个月无更新，未归档），依赖用 React 19.1 / Three 0.181 / Vite Rolldown 版，自行升级需回归；大屏图表与数值为演示数据，接真实数据要改数据源与刷新逻辑；3D 地图 + 多 ECharts 实例对低端设备有压力；省份地理数据可能有来源与商用授权要求。"
 added_at: "2026-11-16"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # sc-datav 3D 地图可视化大屏
@@ -74,6 +74,7 @@ pnpm preview
 
 ## 注意事项
 
+- **上游超 6 个月未更新**：默认分支最后推送为 2026-03-13，已超 9 个月无新提交；上游未归档，接口与大屏依赖版本请注意锁定。
 - **只内置四川省**：换省市不是改标题，而是替换地理数据、轮廓与贴图三件套；没有对应数据时飞线与地图轮廓会对不上。
 - **维护状态**：上游最后推送 2026-03-13（约 8 个月无更新，仓库未归档），项目已具备完整可运行示例，但新 issue 与依赖升级响应可能变慢；React 19.1 / Three 0.181 / Vite Rolldown 均较新，升级前先回归。
 - **演示数据**：图表数值、地名与飞线均为示例，接真实数据要改数据源、刷新节奏与空态 / 异常态处理。

@@ -10,25 +10,25 @@ mode: connect
 tags: [3d-modeling, cad, mcp, cli, ai-agent]
 languages: [rust, javascript]
 doc_languages: [en]
-license: GPL-3.0
+license: MIT
 homepage: https://github.com/wrong-nebula/sculta
 repo: https://github.com/wrong-nebula/sculta
 tier: watch
 metrics:
-  stars: 22310
-  pushed_at: "2026-12-13T12:46:48Z"
-  checked_at: "2026-12-13"
+  stars: 42931
+  pushed_at: "2026-12-29T09:22:53Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [gamefactory-3a, lightpanda]
 aliases: [Sculta, sculta-3d, forma, Forma]
 added_at: "2026-12-13"
-updated_at: "2026-12-13"
-risk_notes: "GPL-3.0-or-later（v0.4.2 起从 Apache 改为 GPL）：修改后分发须开源；以 GPL 而非 AGPL 授权，纯网络调用不触发额外义务，但把改动版嵌进闭源分发前须先看协议。项目 2026-12-02 才创建（收录时约 11 天）、当前 v0.4.6、pre-1.0 且发版频繁，语言特性与格式矩阵仍会变。README 的性能主张（冷启动 GLB 导出快 77–89 倍、完成 token 少 3.49 倍、通过率 95.5–100%、内存省 16–36 倍）均为上游自测、未独立复现，建议以小样件先对照自己的流水线。预编译原生二进制目前只见 Linux x86_64 / aarch64 musl 与 sandbox zip，macOS / Windows 需自行 cargo 构建或改走 npm WASM。仓库近期由 Forma 改名 Sculta：release 资产仍名 forma-*、README 写的 sculta-sandbox-linux-x86_64.zip 与实际资产名不符，检索时按 forma 一并找。WASM 版能力小于原生：不支持本地文件系统 load() 与 sculta inspect。内建 strict 模式下布尔运算若依赖工具位移会以 SCULTA_BOOLEAN_APPROXIMATE 退出（exit 3）且不写产物，需 --no-strict 检查后回滚或换干净快照。.blend 导出依赖可选本地 Blender bridge。上游 docs/agent-setup.md 会指导改写 ~/.claude.json、~/.cursor/mcp.json、~/.codex/config.toml 等客户端配置，执行前须逐条确认。"
+updated_at: "2026-12-31"
+risk_notes: "协议已由 GPL-3.0 改回 MIT（2026-12-31 核对上游 LICENSE 原文），商用与二次分发自由。项目 2026-12-02 才创建（收录时约 11 天）、当前 v0.4.6、pre-1.0 且发版频繁，语言特性与格式矩阵仍会变。README 的性能主张（冷启动 GLB 导出快 77–89 倍、完成 token 少 3.49 倍、通过率 95.5–100%、内存省 16–36 倍）均为上游自测、未独立复现，建议以小样件先对照自己的流水线。预编译原生二进制目前只见 Linux x86_64 / aarch64 musl 与 sandbox zip，macOS / Windows 需自行 cargo 构建或改走 npm WASM。仓库近期由 Forma 改名 Sculta：release 资产仍名 forma-*、README 写的 sculta-sandbox-linux-x86_64.zip 与实际资产名不符，检索时按 forma 一并找。WASM 版能力小于原生：不支持本地文件系统 load() 与 sculta inspect。内建 strict 模式下布尔运算若依赖工具位移会以 SCULTA_BOOLEAN_APPROXIMATE 退出（exit 3）且不写产物，需 --no-strict 检查后回滚或换干净快照。.blend 导出依赖可选本地 Blender bridge。上游 docs/agent-setup.md 会指导改写 ~/.claude.json、~/.cursor/mcp.json、~/.codex/config.toml 等客户端配置，执行前须逐条确认。"
 ---
 
 # Sculta 面向 Agent 的纯 Rust 无头 3D 建模引擎
 
-> 用约 1.7 MB 的单二进制替掉 953 MB 的 headless Blender + bpy 脚本。上游：[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) · 许可证：GPL-3.0
+> 用约 1.7 MB 的单二进制替掉 953 MB 的 headless Blender + bpy 脚本。上游：[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) · 许可证：MIT
 
 ## 这是什么
 
@@ -101,7 +101,7 @@ const png = await renderPng(`flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))`, 512);
 
 ## 注意事项
 
-- **协议是 GPL-3.0**（v0.4.2 起从 Apache 改过来）：修改后分发需开源；网络调用本身不触发 AGPL 式义务，但闭源嵌入前先评估。
+- **许可证 MIT**：上游早前曾从 Apache 改为 GPL-3.0，现已改回标准 MIT（2026-12-31 核对 LICENSE 原文），可自由商用与修改分发。
 - **非常新**：2026-12-02 创建、11 天即 22k star、v0.4.6、pre-1.0，接口与格式矩阵仍在快速变动，锁定版本使用。
 - **性能数据是上游自测**：77–89 倍加速、token 少 3.49 倍、通过率 95.5–100%、内存省 16–36 倍均未独立复现，接入前用自己的一两个零件对照 Blender 跑一遍。
 - **平台差异**：release 页只提供 Linux x86_64 / aarch64 的静态 musl 二进制与 sandbox zip；macOS / Windows 需自行 `cargo build --release` 或走 npm WASM。

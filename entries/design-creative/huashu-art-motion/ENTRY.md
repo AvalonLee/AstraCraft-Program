@@ -15,14 +15,14 @@ homepage: https://www.huasheng.ai/skills/huashu-art-motion/
 repo: https://github.com/alchaincyf/huashu-art-motion
 tier: standard
 metrics:
-  stars: 8654
-  pushed_at: "2026-12-11T09:10:16Z"
-  checked_at: "2026-12-13"
+  stars: 9349
+  pushed_at: "2026-12-27T09:20:34Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [huashu-design, huashu-skills, vibe-knowledge-film]
 aliases: [huashu-art-motion, Art in Motion, 艺术动画, 花叔动画]
 added_at: "2026-12-13"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 risk_notes: "MIT。技能正文与多数参考文档是中文：README 提供英 / 印尼 / 日文导读，但装进 Agent 的技能本体不做翻译，非中文 Agent 需先说明语言偏好。出片仍要编码 Agent + 无头浏览器 + ffmpeg，具体依赖与命令以技能内文档为准，本仓库不复述。示例片中的名画取自 The Met Open Access 的 CC0 原件，逐帧重绘由代码生成；若替换为自有或第三方素材，版权与商用授权需自行确认。9 号语法「presenter-led finance explainers」只给语法卡与代码快照，需自带人物素材才能跑通。2026-10-06 创建、2026-12-11 更新至 v1.3.2，发版活跃（6 个 release）。"
 ---
 

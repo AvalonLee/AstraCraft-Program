@@ -10,25 +10,25 @@ mode: deploy
 tags: [office, project-management, mcp, ai-agent]
 languages: [typescript]
 doc_languages: [zh]
-license: LicenseRef-FishBone-Non-Commercial-1.0
+license: MIT
 homepage: https://github.com/taokoplay/FishBone
 repo: https://github.com/taokoplay/FishBone
 tier: watch
 metrics:
-  stars: 24
-  pushed_at: "2026-12-13T08:31:01Z"
-  checked_at: "2026-12-13"
+  stars: 31
+  pushed_at: "2026-12-30T04:45:44Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [codex-taskboard, plane]
 aliases: [FishBone, fishbone, 鱼骨头]
 added_at: "2026-12-13"
-updated_at: "2026-12-13"
-risk_notes: "非商业许可（FishBone Non-Commercial License v1.0，源码可见但非 OSI 开源）：个人学习 / 研究 / 教学与非商业项目可免费使用、修改与分发，须完整保留协议与版权声明；在公司团队日常经营、生产交付、收费产品或服务、SaaS / 托管 / 外包交付、商业衍生产品中使用，均须事先取得作者书面授权（83125654@qq.com），协议不授予商标与专利许可（FishBone 名称与标识不在授权范围）。平台完整性未对齐：macOS 安装包未签名，首次打开需右键或 xattr -dr com.apple.quarantine；Linux AppImage 上游标注「已配置目标，未在本仓库验证」。MCP 侧需注意权限收紧：端点只监听 127.0.0.1 且要 Bearer 令牌，「允许写入」默认关闭，收录提议先走右上角确认浮窗（默认 5 秒倒计时自动确认，可调或关闭），删除类操作移入 Vault 的 .trash，知识库权限可按文件 / 文件夹加禁止读写锁；双击开启自动确认前先确认信任来源。项目 2026-11-27 创建、★24，社区极小、属早期项目，接口与目录结构仍会变。"
+updated_at: "2026-12-31"
+risk_notes: "协议已由自定义 FishBone 非商业许可改为标准 MIT（2026-12-31 核对 LICENSE 原文），个人与商业使用均免费。平台完整性未对齐：macOS 安装包未签名，首次打开需右键或 xattr -dr com.apple.quarantine；Linux AppImage 上游标注「已配置目标，未在本仓库验证」。MCP 侧需注意权限收紧：端点只监听 127.0.0.1 且要 Bearer 令牌，「允许写入」默认关闭，收录提议先走右上角确认浮窗（默认 5 秒倒计时自动确认，可调或关闭），删除类操作移入 Vault 的 .trash，知识库权限可按文件 / 文件夹加禁止读写锁；双击开启自动确认前先确认信任来源。项目 2026-11-27 创建，社区极小、属早期项目，接口与目录结构仍会变。"
 ---
 
 # FishBone 个人开发者多项目管理工作台
 
-> 把项目、需求、BUG、灵感、版本与 Obsidian 知识库收进一个窗口，并留一个 MCP 入口给 Agent。上游：[taokoplay/FishBone](https://github.com/taokoplay/FishBone) · 许可证：FishBone 非商业许可
+> 把项目、需求、BUG、灵感、版本与 Obsidian 知识库收进一个窗口，并留一个 MCP 入口给 Agent。上游：[taokoplay/FishBone](https://github.com/taokoplay/FishBone) · 许可证：MIT
 
 ## 这是什么
 
@@ -80,8 +80,8 @@ xattr -dr com.apple.quarantine /Applications/FishBone.app
 
 ## 注意事项
 
-- **非商业许可**：个人与非商业项目免费，公司 / 团队经营、生产交付、收费服务、SaaS 或外包交付都要先拿书面授权；协议不授予商标与专利许可。
+- **许可证 MIT**：上游已放弃原 FishBone 非商业协议，改用标准 MIT（已核对 LICENSE 原文），允许公司商用与二次开发；品牌商标仍归原作者。
 - **平台完整度不一致**：macOS 包未签名需手动去 quarantine；Linux AppImage 上游自述「未在本仓库验证」，生产用别押在 Linux 上。
 - **MCP 写入与自动确认要收紧**：「允许写入」默认关；收录提议的确认浮窗默认 5 秒倒计时自动确认，建议按需延长或关掉自动确认，避免 Agent 未经复核就落库。
-- **社区极小**：2026-11-27 创建、★24，属早期项目，遇到问题基本只能自己看源码或提 Issue。
+- **社区极小**：2026-11-27 创建，属早期项目，遇到问题基本只能自己看源码或提 Issue。
 - **数据归属清楚**：SQLite 与 Vault 都在本机，卸载前自行备份；知识库只读不搬，不会复制你的笔记。

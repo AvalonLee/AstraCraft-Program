@@ -16,14 +16,14 @@ docs_url: https://docs.deeptutor.info
 repo: https://github.com/HKUDS/DeepTutor
 tier: standard
 metrics:
-  stars: 69527
-  pushed_at: "2026-12-28T03:31:53Z"
-  checked_at: "2026-12-28"
+  stars: 70140
+  pushed_at: "2026-12-31T13:51:39Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [weknora, learn-from-materials, assafelovic-gpt-researcher]
 aliases: [DeepTutor, HKUDS/DeepTutor, deeptutor]
 added_at: "2026-12-28"
-updated_at: "2026-12-28"
+updated_at: "2026-12-31"
 risk_notes: "许可：Apache-2.0（仓库另含 THIRD_PARTY_NOTICES，再分发须留意第三方组件声明）。费用与联网：模型、嵌入、检索、语音与生图生视频均使用自备供应商密钥并按供应商计费；对话、附件、知识库内容会发给所选模型/搜索/解析服务，YouTube/Bilibili 字幕、GitHub 仓库、文档站抓取等在启用对应功能时联网。凭证与数据：运行时配置（含供应商凭据）在 data/user/settings/，对话、记忆、知识库与上传材料同在运行时目录，整份 data/ 属敏感数据，备份或迁移前须停机并妥善保管；默认单用户、认证关闭，启用多用户后首注册用户为管理员，Learner 账号带监护人控制。执行面：内置 exec 工具、CLI Apps（CLI-Anything 目录）、MCP Services、插件与 Partners 可执行真实命令或调用外部工具，需按最小权限配置；EduHub / ClawHub 社区技能虽经安全门（安全裁定、解压校验、去除强制常驻标记），仍应审阅后再装。客户端：桌面端为 Preview，Windows 构建未签名会触发 SmartScreen；容器部署默认只绑定 127.0.0.1:3782。维护节奏：2025-12-28 创建，当前 v1.7.7（2026-12-13），更新非常频繁，仓库开放 issue 约 640 个；官方声明不提供付费在线产品。"
 ---
 

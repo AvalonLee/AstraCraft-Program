@@ -16,15 +16,15 @@ repo: https://github.com/andrewyng/openworker
 docs_url: https://github.com/andrewyng/openworker/tree/main/docs
 tier: standard
 metrics:
-  stars: 23741
-  pushed_at: "2026-12-17T05:43:48Z"
-  checked_at: "2026-12-17"
+  stars: 24311
+  pushed_at: "2026-12-28T15:52:18Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [orca, openbot, freehand]
 aliases: [OpenWorker, OpenWorker Desktop, WorkerBots, openworker-harness-sdk]
 risk_notes: "桌面端处 open beta（最新 release v0.3.1，2026-10-05），SDK 处 0.1.0-beta.7 活跃开发期，API 仍在变且官方明确暂不接受 SDK PR；Windows 安装包尚未代码签名（SmartScreen 会告警），macOS 已签名公证并自动更新。本地优先但不等于离线：提示词、文件与工具结果会发给你选择的模型供应商（可用 Ollama / LM Studio / llama.cpp / vLLM 本地模型）；连接器 OAuth 握手由官方小型云服务代理，可免登录改用自建凭据。Agent 默认以你的用户权限执行命令与文件操作，OpenShell 沙箱需手动开启、并非默认强制；自动批准模式依赖 reviewer 模型判断，属判断而非保证，高风险 / 不可逆操作才强制人工确认，仍建议先用低权限与测试目录；Slack @OpenWorker 与定时任务会自动跑任务，注意最小授权；终端 Agent 团队 WorkerBots 的本地 Agent 同样以你的权限运行，仅在你信任的文件夹使用，并先提交要让 worker 看到的文件。桌面端依赖 Python 3.10+ / Node 20+ / Rust（从源码构建）；不含模型额度，费用按自备 API Key 或订阅计。"
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 ---
 
 # OpenWorker 桌面 AI 协作工作台与 Harness SDK

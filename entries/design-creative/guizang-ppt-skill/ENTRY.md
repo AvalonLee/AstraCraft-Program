@@ -15,14 +15,14 @@ homepage: https://github.com/op7418/guizang-ppt-skill
 repo: https://github.com/op7418/guizang-ppt-skill
 tier: core
 metrics:
-  stars: 31275
+  stars: 31920
   pushed_at: "2026-10-30T12:45:28Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [guizang-ppt, 歸藏 PPT, web-ppt-skill]
 risk_notes: "AGPL-3.0 为强 Copyleft：对外提供网络服务需以 AGPL 开源衍生；单文件 HTML 适合演讲和展示，不适合多人协作编辑或大量表格数据；配图流程依赖 GPT-Image 2.0 / GPT-M 2.0（Codex 环境），其他 Agent 可用 Playwright 后验替代。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Guizang PPT Skill 网页 PPT

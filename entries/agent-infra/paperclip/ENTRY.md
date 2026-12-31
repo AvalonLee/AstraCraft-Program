@@ -16,14 +16,14 @@ repo: https://github.com/paperclipai/paperclip
 docs_url: https://docs.paperclip.ing
 tier: standard
 metrics:
-  stars: 123798
-  pushed_at: "2026-12-23T05:12:53Z"
-  checked_at: "2026-12-23"
+  stars: 125857
+  pushed_at: "2026-12-31T13:58:45Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [orca, openworker, openbot, kaneo]
 aliases: [Paperclip, paperclipai, paperclipai-paperclip]
 added_at: "2026-12-23"
-updated_at: "2026-12-23"
+updated_at: "2026-12-31"
 risk_notes: "MIT 许可（Paperclip Labs, Inc.），可商用。默认遥测开启：收集匿名使用数据，声明不含个人信息、issue 内容、提示词、文件路径与密钥，私有仓库引用会加每安装盐值哈希；可用 `PAPERCLIP_TELEMETRY_DISABLED=1`、`DO_NOT_TRACK=1`、`CI=true` 或配置 `telemetry.enabled: false` 关闭。OpenTelemetry 服务端追踪与 Sentry 错误监控均为可选开启（分别由 `OTEL_EXPORTER_OTLP_ENDPOINT`、`SENTRY_DSN_FRONTEND` / `SENTRY_DSN_BACKEND` 启用），Sentry 有默认采集范围，启用前先读 `doc/observability.md`。部署暴露面：Quickstart 默认 trusted local 回环模式；对局域网 / Tailnet 开放须显式选择 `--bind lan` / `--bind tailnet`（认证 / 私有模式），生产建议自有 Postgres 或 Docker 并自行配置 TLS / SSO / RBAC，不要无认证直接暴露。Agent 会真实执行：替你跑 Claude Code / Codex 等 Agent，可执行命令、改代码、访问工作区并调用已连接服务与公司密钥——连接网关动作分 Allowed / Ask first / Off，托管 GitHub 操作可用责任人身份，务必按最小权限配置连接、密钥范围、审批关口与预算。预算硬停基于已记录花费，用量上报与在途任务可能延迟暂停。公司导出包会省略被引用的密钥值，但普通环境变量明文与本地路径可能残留，分享前审查。依赖与平台：Node.js 24.11+、pnpm 9.15+；本地 Claude / Codex 订阅登录需 Python 3 与对应 CLI（Docker 镜像已含）；源码开发默认构建 Rust 原生 Runner（可设 `PAPERCLIP_RUNNER_BINARY` 用预编译版）。Agent Chat、Databases & Records 与聊天 / 邮件连接器等标记 experimental；云托管与桌面端仍在路线图。项目 2026-03-02 创建，当前 v2026.1221.0（2026-12-22），迭代频繁。"
 ---
 

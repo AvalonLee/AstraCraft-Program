@@ -18,12 +18,12 @@
       "evidence": "https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md"
     },
     "anthropics-office-skills": {
-      "license": "LicenseRef-Anthropic-Source-Available",
-      "head_sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "license": "Apache-2.0",
+      "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "evidence_path": "skills/docx/LICENSE.txt",
-      "evidence_sha": "c55ab42224874608473643de0a85736b7fec0730",
-      "reviewed_at": "2026-10-28",
-      "evidence": "https://github.com/anthropics/skills/blob/dbd4588f9e1033efb41dad4bef2f7947c8993d44/skills/docx/LICENSE.txt"
+      "evidence_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/docx/LICENSE.txt"
     },
     "beeftv": {
       "license": "LicenseRef-BeefTV-Source-Available-1.0",
@@ -34,20 +34,20 @@
       "evidence": "https://github.com/glanderness/BeefTV/blob/bdaa37fb9ceed6f3e67338ac02aa592c883b0e6e/LICENSE"
     },
     "bigbanana-ai-director": {
-      "license": "LicenseRef-BigBanana-Community-1.0",
-      "head_sha": "ead7a5ca0513d7c225f72197ac78712a825a9ae9",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "head_sha": "1df5b3dff20b155ee4f35ebbe613ed1ce56738b4",
       "evidence_path": "LICENSE",
-      "evidence_sha": "77917868157bea233727f8e794dcc2eb49d1db22",
-      "reviewed_at": "2026-10-28",
-      "evidence": "https://github.com/shuyu-labs/bigbanana-ai-director/blob/ead7a5ca0513d7c225f72197ac78712a825a9ae9/LICENSE"
+      "evidence_sha": "b5130abe646d9f20b38f689f1929f1b665deb05b",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/shuyu-labs/bigbanana-ai-director/blob/1df5b3dff20b155ee4f35ebbe613ed1ce56738b4/LICENSE"
     },
     "cc-haha": {
-      "license": "LicenseRef-cc-haha-Community-Source-1.0",
-      "head_sha": "6d9d10f086ec772a9108b541407ea2f67b029c38",
+      "license": "LicenseRef-cc-haha-Community-Source-1.1",
+      "head_sha": "69e5ea751dd589154f06b943449e364c99a132ca",
       "evidence_path": "LICENSE",
-      "evidence_sha": "911fdae7fbbee635160e198d18d4a43402a01ca2",
-      "reviewed_at": "2026-10-28",
-      "evidence": "https://github.com/nanmicoder/cc-haha/blob/6d9d10f086ec772a9108b541407ea2f67b029c38/LICENSE"
+      "evidence_sha": "8124a3de030b82990c41c45921da818da50ffa25",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/nanmicoder/cc-haha/blob/69e5ea751dd589154f06b943449e364c99a132ca/LICENSE"
     },
     "gitnexus": {
       "license": "PolyForm-Noncommercial-1.0.0",
@@ -59,11 +59,11 @@
     },
     "gsap": {
       "license": "LicenseRef-GSAP-Standard-No-Charge",
-      "head_sha": "13e2b790546426a1a2e0e9b409f3f8dc6d6611f2",
+      "head_sha": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
       "evidence_path": "README.md",
-      "evidence_sha": "291cd9ced95fd5be5c9d4e982b6eed130e8ff926",
-      "reviewed_at": "2026-10-28",
-      "evidence": "https://github.com/greensock/gsap/blob/13e2b790546426a1a2e0e9b409f3f8dc6d6611f2/README.md"
+      "evidence_sha": "9e79ffa4d9f19b38030f161c96c1a5f8b08acbc5",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/greensock/GSAP/blob/5e6c35ff8eedea12d4f229129def635277d8b0f2/README.md"
     },
     "huobao-canvas": {
       "license": "CC-BY-NC-SA-4.0",
@@ -72,14 +72,6 @@
       "evidence_sha": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
       "reviewed_at": "2026-10-28",
       "evidence": "https://github.com/chatfire-ai/huobao-canvas/blob/e9e6cf69960573e5d578b906f8a4bd7031ae629d/LICENSE"
-    },
-    "mediacrawler": {
-      "license": "LicenseRef-NC-Learning",
-      "head_sha": "68d9ef1c1da22eab75940dfd7cec259907006538",
-      "evidence_path": "LICENSE",
-      "evidence_sha": "78408f6201d46f746850c039ae5754b8fcc4b6c1",
-      "reviewed_at": "2026-10-28",
-      "evidence": "https://github.com/nanmicoder/mediacrawler/blob/68d9ef1c1da22eab75940dfd7cec259907006538/LICENSE"
     },
     "onetake": {
       "license": "PolyForm-Noncommercial-1.0.0",
@@ -131,11 +123,75 @@
     },
     "mifblender": {
       "license": "LicenseRef-MifBlender-Source-Available-1.0",
-      "head_sha": "3c96a6b52fff2f8da6a90965b7cae5c03872654f",
+      "head_sha": "900bbd6118adeea56aad1c6db1b58cb016f67ef6",
       "evidence_path": "LICENSE.txt",
-      "evidence_sha": "978960274c0673dbd6384d19d83759519377e73e",
-      "reviewed_at": "2026-12-17",
-      "evidence": "https://github.com/mifsopo1/MifBlender/blob/3c96a6b52fff2f8da6a90965b7cae5c03872654f/LICENSE.txt"
+      "evidence_sha": "454e43e316a4af8e55219eb0a28eb06106710fb8",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/mifsopo1/mifblender/blob/900bbd6118adeea56aad1c6db1b58cb016f67ef6/LICENSE.txt"
+    },
+    "remotion-skills": {
+      "license": "LicenseRef-Remotion-License",
+      "head_sha": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "b0ad889f2b3eaee020de507ca6e98f1f1b664c9d",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/remotion-dev/skills/blob/82b4a2d87e24bab5384976b91a8aa2ed3da4162a/LICENSE"
+    },
+    "open-ai-canvas": {
+      "license": "LicenseRef-MITNC-1.1",
+      "head_sha": "0b344faab485e3b8982f7cb29d243951db630933",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "e299b1adda45a4ff8bef30375a31d5fb3a730029",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/ddcat-ai/open-ai-canvas/blob/0b344faab485e3b8982f7cb29d243951db630933/LICENSE"
+    },
+    "vibe-knowledge-film": {
+      "license": "MIT",
+      "head_sha": "f3e65d397fb7b2d43af7cf809f9befb1b4148f10",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "94046ad4856bb89023c9cd3a0ed2bb44782448fe",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/HeyChengC/vibe-knowledge-film/blob/f3e65d397fb7b2d43af7cf809f9befb1b4148f10/LICENSE"
+    },
+    "openbot": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "head_sha": "ff224c45daceb8d4ee568d8083416f2241181108",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "424bbe3cadbd960f5ddad1b87f21279c9be575e2",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/openbot-hub/openbot/blob/ff224c45daceb8d4ee568d8083416f2241181108/LICENSE"
+    },
+    "animate-ui": {
+      "license": "LicenseRef-MIT-Commons-Clause",
+      "head_sha": "43ac1f4d356eb0c2fd162a45d0b4e735a948a5fb",
+      "evidence_path": "LICENSE.md",
+      "evidence_sha": "4c99063f507027c06af430d54c5b3cf167be51d7",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/imskyleen/animate-ui/blob/43ac1f4d356eb0c2fd162a45d0b4e735a948a5fb/LICENSE.md"
+    },
+    "hypit": {
+      "license": "LicenseRef-Hypit-Modified-Apache-2.0",
+      "head_sha": "11ddf34c5a5f20cc17e82e9277fc879d2c371fd3",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "65d9981230b9c6668784f80a3d2830ab0a148788",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/hypit-ai/hypit/blob/11ddf34c5a5f20cc17e82e9277fc879d2c371fd3/LICENSE"
+    },
+    "creatorhub": {
+      "license": "LicenseRef-CreatorHub-Source-Available-NC",
+      "head_sha": "9702e52d8167ea8bad71084b05ad2297ed7ee03b",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "a39080f89ea1fb195485d699e3b19f78b7b8cd0b",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/3441293738/creatorhub/blob/9702e52d8167ea8bad71084b05ad2297ed7ee03b/LICENSE"
+    },
+    "bencho": {
+      "license": "MIT",
+      "head_sha": "53e336cf19234bfd145efec7172b885182e14640",
+      "evidence_path": "LICENSE",
+      "evidence_sha": "01852dfec9e48b34f06289cb583385c586d882bc",
+      "reviewed_at": "2026-12-31",
+      "evidence": "https://github.com/cabralorenzo/bencho/blob/53e336cf19234bfd145efec7172b885182e14640/LICENSE"
     }
   }
 }

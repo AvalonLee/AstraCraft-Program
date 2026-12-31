@@ -15,14 +15,14 @@ homepage: https://freefall.run
 repo: https://github.com/walidboulanouar/freefall
 tier: standard
 metrics:
-  stars: 20690
-  pushed_at: "2026-12-16T21:40:52Z"
-  checked_at: "2026-12-17"
+  stars: 48098
+  pushed_at: "2026-12-30T17:25:09Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [browser-use, openbot, orca]
 aliases: [Freefall, freefall-run]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "平台范围要先看清：主路线是 macOS 14+ 的 Apple Silicon，Intel Mac 明确不支持（v0.2.0 的 DMG 仅 Apple silicon）；Windows（未签名 MSI）与 Linux（X11 / Wayland 的 AppImage）只是 preview，官方自述仍需真机打磨。DMG 未用 Apple Developer ID 签名，首次打开要在 System Settings > 隐私与安全性点 Open Anyway；一键脚本 `curl ... | sh` 属远端脚本，执行前先读脚本与仓库。隐私面：运行期间会把屏幕帧、按住说话键时的语音与目标应用的辅助功能文本发给所选的模型供应商（无遥测，计时日志只落本机 runs/）；不想外传就设 Private mode（只读所选应用、其余涂黑）或改用本地模型（Ollama / LM Studio / vLLM）。代打风险：默认 Background 模式不动鼠标、可在别的应用里同时干活，Drive 模式须在设置中显式开启；发送邮件 / 删除 / 付款 / 输入凭据前会先询问，其余操作不逐条确认（可在 Settings > Safety 关闭全部确认，不建议）；按 Esc 两次（一秒内）随时停止，移动鼠标或打字可抢占，但 Background 模式下由用户自己判断。Live mode 是 preview，会持续把语音与约每秒一帧的屏幕流给实时模型，且 OpenAI Realtime 后端尚未对真实 API 验证；`freefall mcp` 的 HTTP 模式绑 127.0.0.1 并要求 bearer token，拿到令牌的客户端即可看屏与代操作，勿外泄。2026-12-15 才创建、两天即 20k star，当前 v0.2.0，接口与能力仍在快速变化。"
 ---
 

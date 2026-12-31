@@ -14,17 +14,17 @@ license: Apache-2.0
 homepage: https://meigen-ai.github.io/InfiniteTalk/
 repo: https://github.com/MeiGen-AI/InfiniteTalk
 docs_url: https://arxiv.org/abs/2508.14033
-tier: standard
+tier: watch
 metrics:
-  stars: 8549
+  stars: 8648
   pushed_at: "2026-05-22T02:35:51Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: [seedance]
 aliases: [InfiniteTalk, MeiGen InfiniteTalk]
-risk_notes: "推理需要 NVIDIA GPU（显存依赖模型规格，低显存模式可用但速度更慢）；社区已集成 Wan2GP（低显存优化）与 ComfyUI（kijai WanVideoWrapper）；项目已发布后续版本 LongCat-Video-Avatar（2026-05），InfiniteTalk 本体更新频率放缓，长期维护以 LongCat 系列为主；生成人物视频需注意肖像权与深度伪造合规。"
+risk_notes: "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；推理需要 NVIDIA GPU（显存依赖模型规格，低显存模式可用但速度更慢）；社区已集成 Wan2GP（低显存优化）与 ComfyUI（kijai WanVideoWrapper）；项目已发布后续版本 LongCat-Video-Avatar（2026-05），InfiniteTalk 本体更新频率放缓，长期维护以 LongCat 系列为主；生成人物视频需注意肖像权与深度伪造合规。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # InfiniteTalk 无限长口播视频生成
@@ -90,6 +90,7 @@ python generate.py \
 
 ## 注意事项
 
+- **上游超 6 个月未更新**：最后推送为 2026-05-22，已超 7 个月无新提交；采用前注意与当前 PyTorch / CUDA / ComfyUI 版本的兼容性。
 - **许可证 Apache 2.0**：可商用，但生成人物视频需自行承担肖像权与深度伪造合规责任。
 - **显存需求**：长视频生成显存消耗大，社区提供 Wan2GP 低显存方案；TeaCache 和 int8 量化可进一步加速。
 - **项目演进**：InfiniteTalk 本体（2025-08 发布）更新频率已放缓，最新能力（多流音频、风格化、8 步加速）在 LongCat-Video-Avatar-1.5；如需前沿效果建议关注 LongCat 系列。

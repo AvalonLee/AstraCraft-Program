@@ -10,24 +10,24 @@ mode: install
 tags: [remotion, video-production, motion-design, product-video, skill-pack, agent-skills]
 languages: [typescript]
 doc_languages: [en]
-license: UNKNOWN
+license: LicenseRef-Remotion-License
 homepage: https://www.remotion.dev/docs/ai/skills
 repo: https://github.com/remotion-dev/skills
 tier: standard
 metrics:
-  stars: 9249
-  pushed_at: "2026-12-07T10:56:44Z"
-  checked_at: "2026-12-13"
+  stars: 10689
+  pushed_at: "2026-12-30T18:03:10Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [Remotion Skills, Remotion Agent Skills]
-risk_notes: 评级由 core 下调为 standard：核心评级要求「协议清晰可商用（非 UNKNOWN）」，而 skills 仓库未附 LICENSE、package.json 未声明协议（2026-12-13 复核仍为 UNKNOWN）。商用前需确认；依赖 Remotion 生态——Remotion 框架本体采用 Remotion License（个人与小团队免费，达规模的公司需购买公司许可），商用渲染前需自查；渲染消耗本地或云端算力；技能内容为英文。
+risk_notes: "上游已补充 Remotion License（2026-12-31 核对 LICENSE 原文，GitHub 报 NOASSERTION）：个人、≤3 人营利组织、非营利组织与评估试用可免费商用；超过 3 人的营利组织须购买 Company License；禁止为出售/再许可目的复制修改 Remotion 代码。技能内容依赖 Remotion 生态，渲染消耗本地或云端算力，内容为英文。"
 added_at: "2026-08-29"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Remotion 官方 Agent Skills
 
-> Remotion 官方维护的 Agent Skills 合集，定义在 Remotion 项目中工作的最佳实践。上游：[remotion-dev/skills](https://github.com/remotion-dev/skills) · 许可证：未标注（UNKNOWN）
+> Remotion 官方维护的 Agent Skills 合集，定义在 Remotion 项目中工作的最佳实践。上游：[remotion-dev/skills](https://github.com/remotion-dev/skills) · 许可证：Remotion License（个人与 ≤3 人公司免费，规模公司需授权）
 
 ## 这是什么
 
@@ -64,7 +64,7 @@ npx skills add remotion-dev/skills
 
 ## 注意事项
 
-- **协议不明**：skills 仓库未附 LICENSE 文件，frontmatter 标注 `UNKNOWN`；另注意 Remotion **框架本体**采用 Remotion License（个人与小团队免费，达到规模的公司渲染需购买公司许可），把产出商用前请自查上游条款。
+- **许可证 Remotion License**：上游已新增 LICENSE（非 UNKNOWN）：个人、≤3 人的营利组织、非营利机构与评估期可免费商用；**超过 3 人的营利组织须购买 Company License**。禁止将其代码复制改造成竞品出售或再许可。商用渲染前先核对上游条款。
 - **生态依赖**：技能只提供知识与实践规则，实际渲染依赖 Remotion 框架与 Node/bun 工具链；渲染（尤其 Lambda 云渲染）消耗算力与费用。
 - **语言**：技能内容与文档为英文。
 - **更新**：上游随 Remotion 版本快速迭代，可用 `/remotion-upgrade` 或重跑安装命令保持最新。

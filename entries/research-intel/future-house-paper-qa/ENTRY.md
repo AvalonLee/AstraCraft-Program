@@ -14,11 +14,16 @@ license: Apache-2.0
 homepage: https://github.com/Future-House/paper-qa
 repo: https://github.com/Future-House/paper-qa
 tier: standard
+metrics:
+  stars: 9855
+  pushed_at: "2026-12-14T21:44:07Z"
+  checked_at: "2026-12-31"
+  archived: false
 related: []
 aliases: []
 risk_notes: "本条目只提供导航；安装会下载并运行第三方代码，执行前应复核上游 README、依赖、权限与许可证全文。"
 added_at: "2026-08-27"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # PaperQA 文献问答（PaperQA）

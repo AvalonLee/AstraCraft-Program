@@ -12,22 +12,22 @@ languages: [python, typescript]
 doc_languages: [en, zh]
 license: AGPL-3.0
 homepage: https://www.openmontage.video/
-repo: https://github.com/calesthio/OpenMontage
+repo: https://github.com/OpenMontageInc/OpenMontage
 tier: standard
 metrics:
-  stars: 87334
-  pushed_at: "2026-12-11T17:44:34Z"
-  checked_at: "2026-12-13"
+  stars: 92206
+  pushed_at: "2026-12-28T19:48:41Z"
+  checked_at: "2026-12-31"
   archived: false
 aliases: [open-montage]
 risk_notes: "AGPL-3.0 为强 Copyleft：本地自用无额外义务，对外提供网络服务时需以 AGPL 开源衍生，具体以上游 LICENSE 为准；零 API key 可通过 Piper 本地 TTS、开放档案素材与 Remotion/HyperFrames 出片，云生成能力随 FAL/Kling/Veo/OpenAI/ElevenLabs 等密钥增加且费用自担；默认总预算上限 $10、单笔超 $0.50 需审批。"
 added_at: "2026-08-26"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # OpenMontage 开源智能体视频制作系统
 
-> 首个开源智能体视频制作系统。上游：[calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) · 许可证：AGPL-3.0 · 官网：[openmontage.video](https://www.openmontage.video/)
+> 首个开源智能体视频制作系统。上游：[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · 许可证：AGPL-3.0 · 官网：[openmontage.video](https://www.openmontage.video/)
 
 ## 这是什么
 
@@ -38,7 +38,7 @@ OpenMontage 是首个开源、agent-first 的视频制作系统：没有代码�
 前置条件：Python 3.10+、FFmpeg、Node.js 18+。先克隆并初始化：
 
 ```bash
-git clone https://github.com/calesthio/OpenMontage.git
+git clone https://github.com/OpenMontageInc/OpenMontage.git
 cd OpenMontage
 make setup
 ```
@@ -70,6 +70,7 @@ Make a 60-second animated explainer about how neural networks learn
 
 ## 注意事项
 
+- **上游组织迁移**：原仓库 `calesthio/OpenMontage` 已迁移至组织 `OpenMontageInc/OpenMontage`（GitHub 旧链接自动跳转，clone 目录仍名 `OpenMontage`）。
 - **许可证 AGPL-3.0**：可免费使用、修改与自托管；强 Copyleft，向网络用户提供服务时需开源衍生，具体以上游 LICENSE 为准。
 - **零 key 可用**：Piper 本地 TTS、开放档案素材、Remotion/HyperFrames 本地合成与 FFmpeg 后期即可出片；配置 FAL、Kling、Veo、Seedance、Runway、OpenAI、ElevenLabs、Suno 等密钥后能力增强，费用自担。
 - **预算与门禁**：默认总预算上限 $10，单笔超过 $0.50 暂停审批；渲染前有 slideshow 风险评估，渲染后自动跑 ffprobe/抽帧/音频检查，失败不会交付。

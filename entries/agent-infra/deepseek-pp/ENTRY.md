@@ -15,15 +15,15 @@ homepage: https://github.com/zhu1090093659/deepseek-pp
 repo: https://github.com/zhu1090093659/deepseek-pp
 tier: watch
 metrics:
-  stars: 1828
+  stars: 1814
   pushed_at: "2026-08-13T17:19:34Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: true
 related: [officecli]
 aliases: [DeepSeek++, deepseek-pp]
 risk_notes: "上游仓库已归档（2026-12-13 复核仍为 archived，最后推送 2026-08-13），不再接受更新，仅作参考；Apache-2.0 可商用；依赖 DeepSeek 网页版界面，上游 DOM 或站点策略变化可能影响扩展功能；MCP/浏览器控制/Shell 能力需按需授权，Shell MCP 会获得本机命令执行能力，安装前应确认来源并限制权限；多模态 API Key 与配置保存在浏览器本地。"
 added_at: "2026-09-11"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # DeepSeek++ 浏览器 Agent 工作台
@@ -62,6 +62,8 @@ npm run build
 4. 使用 `/skill` 快速切换任务模板，或导入/创建自定义 Skill。
 
 ## 注意事项
+
+- **上游已归档（只读）**：上游 GitHub 仓库已设为 Archived（只读归档，最后推送 2026-08-13），官方不再维护；本条目仅作参考保留，不建议新项目采用。
 
 - **许可证 Apache-2.0**：宽松可商用。
 - **浏览器支持**：当前面向桌面端 Chrome、Edge 和 Firefox，不提供移动端安装包。

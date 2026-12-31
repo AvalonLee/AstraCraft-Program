@@ -15,14 +15,14 @@ homepage: https://github.com/Leonxlnx/cinetic
 repo: https://github.com/Leonxlnx/cinetic
 tier: standard
 metrics:
-  stars: 15600
+  stars: 16712
   pushed_at: "2026-12-26T18:28:23Z"
-  checked_at: "2026-12-29"
+  checked_at: "2026-12-31"
   archived: false
 related: [remotion-skills, video-shotcraft, huashu-art-motion]
 aliases: [Cinetic, Cinetic Studio, Cinetic 2, cinetic-studio, Leonxlnx/cinetic]
 added_at: "2026-12-29"
-updated_at: "2026-12-29"
+updated_at: "2026-12-31"
 risk_notes: "许可：仓库与技能包为 MIT；Studio 音效目录链接到各自条款的录音，背景音乐、音效、字体与第三方素材须逐项核对授权并在成片中按需署名，上游明确成片及其第三方素材不在技能包许可内。依赖：Studio 本地工具需 Python 3.10+ 与 FFmpeg（libx264 + ffprobe），绘图 / 音频 / 审片工具另装 numpy、scipy、skia-python、uharfbuzz、opencv-python-headless；Canvas 逐帧导出可选 Python Playwright + 本地 Chromium；旧 Cinetic 2 Remotion 套件需 Node 22+、ffmpeg 6+，首次渲染自动下载 Remotion 无头 Chromium，且 Remotion 本体对达到规模的公司需购买公司许可。联网与数据：安装经 npx / 插件市场联网拉取 GitHub，Remotion 套件装后可离线但获取音效、音乐与 Logo 需联网；brief、参考片与私有素材会交给所选编码 Agent 与模型，避免把账号、个人信息与未授权素材剪进成片。质量与成熟度：成片质量取决于 Agent 与模型，上游 field tests 为编辑评审而非胜率或基准；2026-09-28 创建，当前 v3.1.0（2026-12-26），开放 issue 约 81 个，渲染 1080p60 成片需较强的本地 CPU / GPU 资源。"
 ---
 

@@ -15,14 +15,14 @@ homepage: https://github.com/andyhuo520/vibe-knowledge
 repo: https://github.com/andyhuo520/vibe-knowledge
 tier: watch
 metrics:
-  stars: 1173
+  stars: 1313
   pushed_at: "2026-10-28T15:30:54Z"
-  checked_at: "2026-12-13"
+  checked_at: "2026-12-31"
   archived: false
 related: [vibe-knowledge-film, huashu-art-motion]
 aliases: [vibe-knowledge, Vibe 知识大赏, 知识大赏]
 added_at: "2026-12-13"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 risk_notes: "MIT。必须同时装两个技能目录（vibe-knowledge 本体 + ai-teardown 渲染引擎），只装一个跑不起来。渲染环境需自建 venv（numpy / scipy / pillow / playwright 与 chromium-headless-shell）并设 CINE_PY 指向它，另需 ffmpeg；OCR 质检走 macOS 自带 Vision、依赖 swiftc，跨平台能力上游未声明，Windows / Linux 需自行评估。配音用小米 MiMo，密钥只放 MIMO_API_KEY 环境变量或 ~/.config/ai-teardown/mimo.env，不要写进项目文件；默认音色是仓库自带的 AI 合成声（非真人），克隆音色仅限本人或已获授权的声音。增强档依赖第三方 Renoise MCP（约 8 积分 / 段，付费服务），基础档为 0 积分代码生成。内置 BGM 是强制项：混音时会按片长自动裁剪补齐，别的整段配乐会被停用。2026-10-28 创建后同日最后推送，此后无更新，维护状态待观察。"
 ---
 

@@ -13,11 +13,16 @@ doc_languages: [zh, en]
 license: MIT
 homepage: https://github.com/multica-ai/andrej-karpathy-skills
 repo: https://github.com/multica-ai/andrej-karpathy-skills
-tier: standard
+tier: watch
+metrics:
+  stars: 244245
+  pushed_at: "2026-04-20T10:05:04Z"
+  checked_at: "2026-12-31"
+  archived: false
 aliases: [karpathy-guidelines, Karpathy 编码规范]
-risk_notes: 仅注入 Agent 的行为规则，不改动任何代码仓库；默认面向 Claude Code 与 Cursor（含 .cursor/rules），其他 Agent 需手动适配；规则偏向「谨慎优于速度」，简单任务可能略显繁琐；CLAUDE.md 会与项目既有规范叠加，建议合并而非直接覆盖。
+risk_notes: "停维降级观察：上游超过 180 天未推送（已降为 watch，不进推荐）；仅注入 Agent 的行为规则，不改动任何代码仓库；默认面向 Claude Code 与 Cursor（含 .cursor/rules），其他 Agent 需手动适配；规则偏向「谨慎优于速度」，简单任务可能略显繁琐；CLAUDE.md 会与项目既有规范叠加，建议合并而非直接覆盖。"
 added_at: "2026-08-28"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # Karpathy 编码指南
@@ -76,6 +81,7 @@ curl https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/CL
 
 ## 注意事项
 
+- **上游超 6 个月未更新**：最后推送为 2026-04-20，已超 8 个月无新提交；内容型技能仓库稳定性尚可，但模型相关建议请对照当前模型版本甄别。
 - **只改行为、不改代码**：本技能不触达仓库源码，安装后需确认你的 Agent 正确加载了对应规则文件。
 - **Agent 适配**：规则文本以 Claude Code / Cursor 为主，其他 Agent 需将规则内容放入其对应的项目上下文文件。
 - **与项目规范共存**：`CLAUDE.md` 会与项目既有说明叠加，推荐合并追加而非覆盖，避免冲突。

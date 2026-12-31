@@ -15,15 +15,15 @@ homepage: https://github.com/eternityspring/shuohao-skills
 repo: https://github.com/eternityspring/shuohao-skills
 tier: standard
 metrics:
-  stars: 7683
-  pushed_at: "2026-12-09T09:57:24Z"
-  checked_at: "2026-12-13"
+  stars: 8159
+  pushed_at: "2026-12-29T13:10:27Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: [短剧制作, 烁皓短剧, novel-outline, novel-characters, novel-art, novel-script, novel-storyboard]
 risk_notes: Apache-2.0 可商用；需 Node ≥ 18（脚本只用标准库，无 npm 依赖）；出图依赖 Codex CLI 内置 $imagegen；模型额度用当前会话的额度，无需额外 API key。
 added_at: "2026-08-26"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # shuohao-skills AI 短剧制作技能合集

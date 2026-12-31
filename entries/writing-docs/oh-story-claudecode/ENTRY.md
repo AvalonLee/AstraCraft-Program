@@ -11,24 +11,24 @@ tags: [novel-writing, web-fiction, claude-code, skill-pack, de-slop, cover-gener
 languages: [javascript]
 doc_languages: [zh]
 license: MIT
-homepage: https://github.com/zenstory-ai/oh-story-claudecode
-repo: https://github.com/zenstory-ai/oh-story-claudecode
+homepage: https://github.com/zenstory-ai/oh-story
+repo: https://github.com/zenstory-ai/oh-story
 tier: standard
 metrics:
-  stars: 9381
-  pushed_at: "2026-12-06T05:53:29Z"
-  checked_at: "2026-12-13"
+  stars: 10094
+  pushed_at: "2026-12-31T13:10:48Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: [网文写作, 去AI味]
 risk_notes: GitHub 识别为 MIT，但仓库 README 未显式附 LICENSE 文件，商用前确认；需 Claude Code 环境与 Node/npx；依赖外部大模型 API，封面图生成依赖图像模型。
 added_at: "2026-08-26"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # OH-Story 网文/小说写作 Skill 包
 
-> 面向 Claude Code 的网文/小说写作 skill 包。上游：[zenstory-ai/oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) · 许可证：MIT（GitHub 识别）
+> 面向 Claude Code 的网文/小说写作 skill 包。上游：[zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) · 许可证：MIT（GitHub 识别）
 
 ## 这是什么
 
@@ -38,10 +38,10 @@ updated_at: "2026-12-13"
 
 ```bash
 # 方式一：对话安装（在 Claude Code 中）
-# 告诉 Claude Code：安装这个 skill https://github.com/zenstory-ai/oh-story-claudecode
+# 告诉 Claude Code：安装这个 skill https://github.com/zenstory-ai/oh-story
 
 # 方式二：命令行（npx skills，-g 全局装到 ~/.claude/skills/；去掉 -g 装当前目录）
-npx skills add zenstory-ai/oh-story-claudecode -y -g
+npx skills add zenstory-ai/oh-story -y -g
 ```
 
 ## 怎么用
@@ -49,6 +49,8 @@ npx skills add zenstory-ai/oh-story-claudecode -y -g
 安装后在 Claude Code 中以自然语言调用，例如「用 story-long-write 写第 3 章」「用 story-deslop 给这段去 AI 味」「用 story-cover 生成封面图」。各 skill 职责分明：扫榜 / 拆文负责 inputs，写作 / 去味负责 production，review / cover 负责质检与视觉。
 
 ## 注意事项
+
+- **上游仓库更名**：原仓库 `zenstory-ai/oh-story-claudecode` 已更名为 `zenstory-ai/oh-story`，现同时适配 Claude Code、Codex 等 Agent；旧用户升级请参考上游 `skills/story-setup/UPGRADING.md` 与 `docs/hosts.md` 清理旧目录残留。
 
 - **许可证**：GitHub 识别为 MIT，但仓库 README 未显式附 LICENSE 文件，商用或再分发前请确认授权范围。
 - **运行环境**：需 Claude Code 与 Node.js（npx）；依赖外部大模型 API，封面图生成依赖图像模型。

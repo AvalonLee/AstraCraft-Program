@@ -15,15 +15,15 @@ homepage: https://github.com/AHEKOT/ComfyUI_VNCCS_Utils
 repo: https://github.com/AHEKOT/ComfyUI_VNCCS_Utils
 tier: standard
 metrics:
-  stars: 1254
-  pushed_at: "2026-12-12T15:53:56Z"
-  checked_at: "2026-12-13"
+  stars: 1272
+  pushed_at: "2026-12-26T17:43:18Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: []
 risk_notes: "VNCCS 3D Factory 依赖本地 TripoSplat 推理与模型权重下载，实际效果受 GPU/显存和模型选择影响；新增节点或依赖后需重启 ComfyUI。"
 added_at: "2026-09-10"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # VNCCS Utils ComfyUI 创作工具箱

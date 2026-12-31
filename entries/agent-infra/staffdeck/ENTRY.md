@@ -15,15 +15,15 @@ homepage: https://staffdeck.openbmb.cn/
 repo: https://github.com/OpenBMB/StaffDeck
 tier: standard
 metrics:
-  stars: 2473
-  pushed_at: "2026-12-09T03:18:54Z"
-  checked_at: "2026-12-13"
+  stars: 2545
+  pushed_at: "2026-12-21T01:20:27Z"
+  checked_at: "2026-12-31"
   archived: false
 related: []
 aliases: [staffdeck, digital-employee-platform]
 risk_notes: "协议以上游 LICENSE 原文为准，现为 Apache-2.0（许可含专利授权与署名要求；此前条目按 AGPL-3.0 标注系上游变更前口径）。平台可执行 HTTP/MCP/定时任务等真实操作，应配置最小权限凭证与高风险操作审批；源码部署默认管理员 admin/admin，首次登录必须改密；法律、医疗、金融、安全等受监管场景不得替代专业审查。"
 added_at: "2026-09-05"
-updated_at: "2026-12-13"
+updated_at: "2026-12-31"
 ---
 
 # StaffDeck 企业数字员工平台

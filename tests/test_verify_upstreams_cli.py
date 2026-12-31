@@ -364,3 +364,45 @@ def test_build_snapshot_isolates_fetch_failures() -> None:
     entry = snapshot["entries"]["tool"]
     assert entry["status"] == "needs-review"
     assert entry["issues"] == ["E_UPSTREAM_UNREACHABLE"]
+
+
+def test_build_snapshot_preserves_previous_metrics_on_transient_failure() -> None:
+    def fetch(_repo: str) -> dict:
+        raise TimeoutError("handshake timeout")
+
+    previous = {
+        "tool": {
+            "repo": "https://github.com/example/tool",
+            "stars": 4321,
+            "pushed_at": "2026-12-20T00:00:00Z",
+            "archived": True,
+            "license": "MIT",
+            "has_readme": True,
+        }
+    }
+    snapshot, exit_code = build_snapshot(
+        [catalog_entry()], fetch, "2026-12-31T00:00:00Z", previous=previous
+    )
+    assert exit_code == 0
+    entry = snapshot["entries"]["tool"]
+    assert entry["status"] == "needs-review"
+    assert entry["issues"] == ["E_UPSTREAM_UNREACHABLE"]
+    assert entry["stars"] == 4321  # 不被错误清零
+    assert entry["pushed_at"] == "2026-12-20T00:00:00Z"
+    assert entry["archived"] is True  # 不因超时把归档标志改回 false
+
+
+def test_build_snapshot_flags_404_as_not_found_blocked() -> None:
+    import io
+    import urllib.error
+
+    def fetch(_repo: str) -> dict:
+        raise urllib.error.HTTPError(
+            "https://api.github.com/repos/example/tool", 404, "Not Found", {}, io.BytesIO(b"{}")
+        )
+
+    snapshot, exit_code = build_snapshot([catalog_entry()], fetch, "2026-12-31T00:00:00Z")
+    assert exit_code == 1
+    entry = snapshot["entries"]["tool"]
+    assert entry["status"] == "blocked"
+    assert entry["issues"] == ["E_REPO_NOT_FOUND"]

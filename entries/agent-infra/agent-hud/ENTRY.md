@@ -16,14 +16,14 @@ repo: https://github.com/jazzenchen/agent-hud-open
 docs_url: https://github.com/jazzenchen/agent-hud-open/tree/main/docs
 tier: standard
 metrics:
-  stars: 1734
-  pushed_at: "2026-12-23T19:24:11Z"
-  checked_at: "2026-12-24"
+  stars: 2465
+  pushed_at: "2026-12-31T11:18:32Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [paperclip, openworker, orca, dsh-go, pilotdeck]
 aliases: [Agent HUD, agent-hud-open, agenthud, agent-hud-native-open]
 added_at: "2026-12-24"
-updated_at: "2026-12-24"
+updated_at: "2026-12-31"
 risk_notes: "许可：主体 Apache-2.0（可商用），但界面组件、各家 Agent 的供应商标识与 Clawd 像素形象保留各自声明，见 `docs/third-party.md`；仓库只开源桌面端，iPhone / Apple Watch App 走 App Store，Agent HUD Remote 为订阅功能。数据与网络：官方称从源码构建的版本不上传任何数据，使用记录存本机 SQLite；配额 / 余额使用各家 Agent 既有登录态或你自己填入的 API Key（存于本机仅当前用户可读的文件）；Release 版可把配对手机 / 手表所需数据经本机局域网 HTTPS（自签证书 + 配对时固定证书指纹）或经你自己的 iCloud（端到端加密，密钥在 iCloud Keychain）同步；Live Activities 经官方中继转发到 Apple 推送，中继只保留转发所需内容、不含账号身份，30 天无心跳即删除。本机共享默认关闭，需在 Settings → Local Network 手动打开，配对邀请 5 分钟过期且一次性，打开后在局域网监听端口。客户端 Hook：开启后会把调用 Agent HUD 的命令写入各 Agent 自己的设置（如 `~/.claude/settings.json`、`~/.codex/hooks.json`），关闭即移除；从源码构建默认不装 Hook、也不把 MCP 工具写入 Agent，需要自行在 `main.rs` 指定 `canonical_executable` 并把构建产物固定到 `target/` 之外的目录，且只保留一份安装 Hook 的副本，否则多个副本会互相改写设置（Codex 会因 hook 变更而跳过直到重新信任）。权限与能力：HUD 与浏览器工作台可直接批准 / 拒绝工具调用、回答问题、回复与发起新会话，等于把 Agent 的审批入口暴露在屏幕上与局域网浏览器中，共享给局域网或配对手机前确认网络与设备可信；Agent 消息只传 Agent 写出的文字，不传整个会话。Antigravity：审批 / 提问 / 回复等属 Opt-in，默认关闭；推荐路由 `agy` 命令行（Google 条款允许），但在 1.5.17+ 存在新启动的 `agy` 抢占其他 `agy` 会话的已知缺陷；不要选 Antigravity 本地 Language Server 路由——Google 表态第三方不应调用该内部接口且可能导致账号被停用（可申诉）。平台与构建：macOS 14+ 为主发布（签名公证、自动更新）；Windows x64 安装器未做发布者签名、SmartScreen 会告警且需手动更新，Windows / Linux 多数能力上游标注 Not verified；Linux 为未签名测试构建（AppImage / deb，手动更新，Wayland 需 wlr-layer-shell），WSL 可映射安卓 / 局域网使用经 WSL2 网络。源码构建需 Node.js 24+、pnpm、Rust 1.90+ 与 Tauri 2 系统依赖；macOS 构建依赖一个打过补丁的 Tao 公开 fork（Cargo 首次构建从 GitHub 拉取）；产物仅供当前系统；示例数据用 `--demo` 启动。功能状态：项目 2026-10-22 创建、迭代很快（当前 v0.7.16 / 2026-12-22），部分 Agent 的能力为 Limited（仅在一轮结束时才收消息、空闲会话收不到），各 Agent 能力矩阵以 README 为准。"
 ---
 

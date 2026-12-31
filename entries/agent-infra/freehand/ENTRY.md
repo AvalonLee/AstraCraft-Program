@@ -15,14 +15,14 @@ homepage: https://microsoft.github.io/FreeHand/
 repo: https://github.com/microsoft/FreeHand
 tier: standard
 metrics:
-  stars: 12675
-  pushed_at: "2026-12-17T02:05:02Z"
-  checked_at: "2026-12-17"
+  stars: 15504
+  pushed_at: "2026-12-31T12:38:28Z"
+  checked_at: "2026-12-31"
   archived: false
 related: [orca, deepseek-ai-deepseek-harness, openbot]
 aliases: [Freehand, FreeHand, microsoft-freehand]
 added_at: "2026-12-17"
-updated_at: "2026-12-17"
+updated_at: "2026-12-31"
 risk_notes: "Alpha 阶段：2026-11-17 创建、两周冲到 12.7k star，接口与配置仍在变。安全模型必须先看清——**没有沙箱，也没有逐动作确认**：模型发出的命令以你的用户权限运行，可读写你的文件、网络、环境变量与凭据；上游建议对不信任代码用容器或 VM（docs/container.md）。数据面：无遥测，仅连接你选的模型服务与配置的 MCP（Web / 桌面端回复里公开网页链接会向 Google favicon 服务加载站点图标）；仓库内容视为不可信输入，AGENTS.md 与项目技能只在受信任目录加载。平台：仅 macOS 与 Linux（WSL2 可跑 CLI 与 Web），原生 Windows「coming soon」；桌面端为 beta，macOS / Linux 预览安装包未签名（macOS 需 `xattr -cr` 清隔离属性），Linux 桌面端仅 x64。基准均为上游自测（五基准 × GPT-6-astra / Claude Opus 5.5 / Gemini 4 Carbon 共 11 组配置，称比一线 harness 高 5.1 分、成本低 45%），论文 arXiv:2612.02442 与代码未独立复现；作者明确只对前沿模型有优势——弱模型（GPT-6 Sol、Sonnet 5.5、DeepSeek V4.1 Flash）下 Codex / Claude Code / DeepSeek Harness 反而更高分。模型需自备：ChatGPT Plus/Pro 订阅登录，或 API Key 接 OpenAI / Anthropic / Bedrock / Azure / Vertex / GitHub Copilot（实验）/ 任意 OpenAI 兼容网关，费用自负。自动压缩默认关闭（由模型自管上下文，可选开启），实现改编自 pi；`freehand acp` 经 ACP 暴露给编辑器，另有桌面端与 Web UI。"
 ---
 

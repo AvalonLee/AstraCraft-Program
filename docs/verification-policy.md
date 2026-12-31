@@ -43,7 +43,11 @@ python scripts/validate.py && python scripts/gen_index.py && python scripts/gen_
 
 `.github/workflows/upstream-refresh.yml` 每周一 `06:30 UTC`（北京时间 14:30）及手动 `workflow_dispatch` 自动执行：刷新快照 → 回写 metrics / 重建 `INDEX.md` 与 `site/data/skills.json` / 递增 `data-version.json` → 跑校验与离线测试 → 用 `peter-evans/create-pull-request` 向受保护的 `dev` 分支创建或更新固定 PR（`chore/auto-upstream-refresh`），不会直推 `dev` / `main`，也不会自动发版到 `main`。若需立即上线，合并到 `dev` 后仍按 `dev` → `main` 发版流程走。
 
-> GitHub 限制说明：默认 `GITHUB_TOKEN` 创建的 PR 不会自动触发 `pull_request` 检查，工作流因此额外用 `workflow_dispatch` 在刷新分支上触发 `index-check.yml` 与 `link-check.yml` 产生必需检查；配置仓库 Secret `UPSTREAM_REFRESH_TOKEN`（fine-grained PAT，授 contents / pull-requests / actions 权限）后可获得原生 PR 检查触发。另外，仓库连续 60 天无活动时 GitHub 会自动停用定时工作流，需到 Actions 页手动重新启用。
+> GitHub 实测限制（2026-12-31 手动触发 run 52982451959 验证）：
+> - 仓库设置需开启 **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests**（对应 API `actions/permissions/workflow` 的 `can_approve_pull_request_reviews: true`），否则 `GITHUB_TOKEN` 推完分支后建 PR 报 `GitHub Actions is not permitted to create or approve pull requests`；`default_workflow_permissions` 保持 `read` 即可。
+> - 默认 `GITHUB_TOKEN` 创建的机器人 PR，其关联的 `pull_request` 工作流会停在 **`action_required`**（待批准）：规则集认的是 PR `statusCheckRollup` 里的检查，而额外跑 `workflow_dispatch` 产生的检查不会计入 PR 必需检查。
+> - 两种处理方式：**(A) 无人值守**：配置仓库 Secret `UPSTREAM_REFRESH_TOKEN`（PAT 或具备 `repo` 权限的 OAuth token），工作流里 `token: ${{ secrets.UPSTREAM_REFRESH_TOKEN || secrets.GITHUB_TOKEN }}` 会让 PR 以用户身份创建，常规 `pull_request` 检查自动运行无需审批；**(B) 不配 Secret**：每周机器人建好 PR 后，由维护者在 GitHub PR 页面点一次「Approve and run」（或调用 `POST /actions/runs/{run_id}/approve`）批准那两个 `action_required` 运行，约 30 秒后即可满足 5 项必需检查合并。
+> - 另外，仓库连续 60 天无活动时 GitHub 会自动停用定时工作流，需到 Actions 页手动重新启用。
 
 人工检查只用于 `needs-review` 及贡献者申诉，不再要求所有条目逐项人工批准。
 

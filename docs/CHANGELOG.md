@@ -14,6 +14,10 @@
 
 ## 2027-01
 
+### 发布
+
+- **发布（2027-01-01）**：主库与周边副清单双层定位（数据版本 `270101a`，主库 140 + 副清单 25）经 PR #139 合入 `dev`（合并提交 `47e646f`）、发版 PR #140 发往 `main`（合并提交 `37bce29`）。`deploy.yml` 运行成功（run 53000948996），`gh-pages` 更新至 `a79513e`；线上抽验 `data/skills.json` 为 140 条 / `270101a`（7 个非空分类、全部 `scope: main`），`data/ecosystem.json` 为 25 条，首页含「周边好物」区块与更新后的 `app.js`，`arke`/`animejs`/`public-apis`/`meetily` 详情页均 200 且含预期标签。发版后按 §4.3 回流 `main` 到 `dev`。
+
 ### 结构
 
 - **主库 + 周边副清单双层定位落地（2027-01-01，数据版本 `270101a`，全目录 165 条物理条目不变）**：解决「AI 开源项目索引」名义与实际混入非 AI 系统工具/前端组件库之间的定位漂移。新增 frontmatter 字段 `scope`（`main` 默认 / `ecosystem`）与副清单必填子类字段 `ecosystem_group`（`desktop-system` / `dev-tools` / `frontend-ui` / `general-resources`）。**原文件路径不移动**（25 个转副清单条目原地保留，老链接与 `related` 零失效）：`scope: main` 主库条目进入 `site/data/skills.json`（140 条）、`INDEX.md` 七视图与推荐器；`scope: ecosystem` 副清单进入新生成的 `docs/ecosystem.md` 与 `site/data/ecosystem.json`（25 条）以及首页底部「周边好物」区块（按 4 个子类分组、支持搜索与筛选、不显示 `core/standard/watch` 评级）。详情页仍生成全部 165 个 `site/skills/<id>.html`（副清单详情页标签显示「周边副清单」）。`recommender.py` 增加 `scope == "main"` 防御过滤；`sync_upstream_metrics.py` 每周自动刷新只回写主库 `metrics`（副清单星数/归档由快照直接驱动详情页与 `docs/ecosystem.md`），快照仍覆盖全部 165 条以监测副清单上游健康；`upstream-refresh.yml` 的 `add-paths` 补 `docs/ecosystem.md` 与 `site/data/ecosystem.json` 防止每周漂移卡 CI。

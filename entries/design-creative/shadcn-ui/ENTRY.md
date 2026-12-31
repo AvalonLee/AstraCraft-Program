@@ -16,7 +16,7 @@ repo: https://github.com/shadcn-ui/ui
 docs_url: https://ui.shadcn.com/docs
 tier: standard
 metrics:
-  stars: 132139
+  stars: 132146
   pushed_at: "2026-12-31T08:01:22Z"
   checked_at: "2026-12-31"
   archived: false

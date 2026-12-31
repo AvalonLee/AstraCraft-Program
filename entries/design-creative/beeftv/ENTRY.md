@@ -16,7 +16,7 @@ repo: https://github.com/glanderness/BeefTV
 tier: standard
 metrics:
   stars: 3124
-  pushed_at: "2026-12-31T14:38:11Z"
+  pushed_at: "2026-12-31T15:35:59Z"
   checked_at: "2026-12-31"
   archived: false
 related: [canvas, video-production]

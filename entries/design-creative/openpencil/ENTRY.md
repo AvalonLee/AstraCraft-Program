@@ -16,7 +16,7 @@ repo: https://github.com/ZSeven-W/op-studio
 tier: core
 metrics:
   stars: 8179
-  pushed_at: "2026-12-30T06:15:50Z"
+  pushed_at: "2026-12-31T15:16:19Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: [open-pencil, OpenPencil, OP Studio, op-studio]

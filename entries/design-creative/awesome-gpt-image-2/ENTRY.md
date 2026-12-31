@@ -15,7 +15,7 @@ homepage: https://gpt-image2.canghe.ai
 repo: https://github.com/freestylefly/awesome-gpt-image-2
 tier: standard
 metrics:
-  stars: 37051
+  stars: 37053
   pushed_at: "2026-12-17T00:26:42Z"
   checked_at: "2026-12-31"
   archived: false

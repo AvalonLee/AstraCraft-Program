@@ -16,8 +16,8 @@ repo: https://github.com/jazzenchen/agent-hud-open
 docs_url: https://github.com/jazzenchen/agent-hud-open/tree/main/docs
 tier: standard
 metrics:
-  stars: 2471
-  pushed_at: "2026-12-31T11:18:32Z"
+  stars: 2486
+  pushed_at: "2026-12-31T15:42:35Z"
   checked_at: "2026-12-31"
   archived: false
 related: [paperclip, openworker, orca, dsh-go, pilotdeck]

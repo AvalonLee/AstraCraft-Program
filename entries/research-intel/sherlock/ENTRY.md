@@ -15,7 +15,7 @@ homepage: https://sherlockproject.xyz
 repo: https://github.com/sherlock-project/sherlock
 tier: standard
 metrics:
-  stars: 124839
+  stars: 124845
   pushed_at: "2026-12-31T11:13:03Z"
   checked_at: "2026-12-31"
   archived: false

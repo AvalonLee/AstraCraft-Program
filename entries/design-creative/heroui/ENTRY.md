@@ -17,7 +17,7 @@ docs_url: https://heroui.com/docs
 tier: standard
 metrics:
   stars: 31509
-  pushed_at: "2026-12-31T13:35:12Z"
+  pushed_at: "2026-12-31T15:20:49Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: ["NextUI", "HeroUI"]

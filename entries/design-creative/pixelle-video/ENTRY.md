@@ -16,7 +16,7 @@ repo: https://github.com/ATH-MaaS/Pixelle-Video
 docs_url: https://ath-maas.github.io/Pixelle-Video/zh
 tier: watch
 metrics:
-  stars: 31203
+  stars: 31204
   pushed_at: "2026-06-14T12:40:58Z"
   checked_at: "2026-12-31"
   archived: false

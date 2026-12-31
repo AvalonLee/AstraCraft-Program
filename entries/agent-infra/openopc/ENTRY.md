@@ -15,7 +15,7 @@ homepage: https://github.com/HKUDS/AutoSwarm
 repo: https://github.com/HKUDS/AutoSwarm
 tier: standard
 metrics:
-  stars: 2802
+  stars: 2803
   pushed_at: "2026-12-30T03:10:58Z"
   checked_at: "2026-12-31"
   archived: false

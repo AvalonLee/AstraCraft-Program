@@ -15,7 +15,7 @@ homepage: https://pilotdeck.openbmb.cn
 repo: https://github.com/OpenBMB/PilotDeck
 tier: standard
 metrics:
-  stars: 5028
+  stars: 5029
   pushed_at: "2026-12-31T03:31:47Z"
   checked_at: "2026-12-31"
   archived: false

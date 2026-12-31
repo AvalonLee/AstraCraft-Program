@@ -15,7 +15,7 @@ homepage: https://knight-l.github.io/sc-datav/
 repo: https://github.com/knight-L/sc-datav
 tier: watch
 metrics:
-  stars: 2644
+  stars: 2645
   pushed_at: "2026-03-13T09:06:47Z"
   checked_at: "2026-12-31"
   archived: false

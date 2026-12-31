@@ -15,7 +15,7 @@ homepage: https://github.com/wrong-nebula/sculta
 repo: https://github.com/wrong-nebula/sculta
 tier: watch
 metrics:
-  stars: 42942
+  stars: 42970
   pushed_at: "2026-12-29T09:22:53Z"
   checked_at: "2026-12-31"
   archived: false

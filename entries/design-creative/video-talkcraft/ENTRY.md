@@ -15,7 +15,7 @@ homepage: https://github.com/Vincentwei1021/video-talkcraft
 repo: https://github.com/Vincentwei1021/video-talkcraft
 tier: standard
 metrics:
-  stars: 3031
+  stars: 3032
   pushed_at: "2026-12-23T07:36:20Z"
   checked_at: "2026-12-31"
   archived: false

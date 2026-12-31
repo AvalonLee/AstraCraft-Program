@@ -16,7 +16,7 @@ repo: https://github.com/imskyleen/animate-ui
 docs_url: https://animate-ui.com/docs
 tier: standard
 metrics:
-  stars: 5744
+  stars: 5746
   pushed_at: "2026-12-21T11:41:26Z"
   checked_at: "2026-12-31"
   archived: false

@@ -16,7 +16,7 @@ repo: https://github.com/yb2460/harness-anything
 docs_url: https://github.com/yb2460/harness-anything/blob/master/README_CN.md
 tier: standard
 metrics:
-  stars: 3804
+  stars: 3805
   pushed_at: "2026-10-09T17:59:28Z"
   checked_at: "2026-12-31"
   archived: false

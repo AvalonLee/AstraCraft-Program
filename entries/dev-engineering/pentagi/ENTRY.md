@@ -16,7 +16,7 @@ repo: https://github.com/vxcontrol/pentagi
 docs_url: https://pentagi.com/downloads/
 tier: standard
 metrics:
-  stars: 37321
+  stars: 37323
   pushed_at: "2026-12-08T04:02:16Z"
   checked_at: "2026-12-31"
   archived: false

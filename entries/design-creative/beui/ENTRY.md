@@ -15,7 +15,7 @@ homepage: https://beui.dev
 repo: https://github.com/starc007/ui-components
 tier: standard
 metrics:
-  stars: 2339
+  stars: 2340
   pushed_at: "2026-12-31T07:44:22Z"
   checked_at: "2026-12-31"
   archived: false

@@ -16,7 +16,7 @@ repo: https://github.com/greensock/GSAP
 docs_url: https://gsap.com/docs/v3/
 tier: standard
 metrics:
-  stars: 33488
+  stars: 33491
   pushed_at: "2026-11-04T00:56:41Z"
   checked_at: "2026-12-31"
   archived: false

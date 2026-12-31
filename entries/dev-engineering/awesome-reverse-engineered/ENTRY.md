@@ -16,8 +16,8 @@ repo: https://github.com/alexgaoth/awesome-reverse-engineered
 docs_url: https://alexgaoth.github.io/awesome-reverse-engineered/
 tier: standard
 metrics:
-  stars: 2039
-  pushed_at: "2026-12-30T15:10:53Z"
+  stars: 2040
+  pushed_at: "2026-12-31T14:46:26Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: ["awesome-reverse-engineered", "逆向工程索引"]

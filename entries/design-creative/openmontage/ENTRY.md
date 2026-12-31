@@ -15,7 +15,7 @@ homepage: https://www.openmontage.video/
 repo: https://github.com/OpenMontageInc/OpenMontage
 tier: standard
 metrics:
-  stars: 92214
+  stars: 92224
   pushed_at: "2026-12-28T19:48:41Z"
   checked_at: "2026-12-31"
   archived: false

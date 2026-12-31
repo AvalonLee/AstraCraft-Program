@@ -16,7 +16,7 @@ repo: https://github.com/iOfficeAI/OfficeCLI
 docs_url: https://github.com/iOfficeAI/OfficeCLI/wiki
 tier: core
 metrics:
-  stars: 34414
+  stars: 34415
   pushed_at: "2026-12-29T09:09:53Z"
   checked_at: "2026-12-31"
   archived: false

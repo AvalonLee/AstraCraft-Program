@@ -15,7 +15,7 @@ homepage: https://github.com/andyhuo520/vibe-knowledge
 repo: https://github.com/andyhuo520/vibe-knowledge
 tier: watch
 metrics:
-  stars: 1313
+  stars: 1315
   pushed_at: "2026-10-28T15:30:54Z"
   checked_at: "2026-12-31"
   archived: false

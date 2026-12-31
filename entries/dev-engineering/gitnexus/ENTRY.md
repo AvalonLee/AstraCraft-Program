@@ -17,7 +17,7 @@ docs_url: https://github.com/abhigyanpatwari/GitNexus/tree/main/docs
 tier: standard
 metrics:
   stars: 49363
-  pushed_at: "2026-12-31T13:49:14Z"
+  pushed_at: "2026-12-31T15:39:05Z"
   checked_at: "2026-12-31"
   archived: false
 related: [mcp, ai-agent]

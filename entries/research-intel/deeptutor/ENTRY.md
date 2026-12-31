@@ -16,7 +16,7 @@ docs_url: https://docs.deeptutor.info
 repo: https://github.com/HKUDS/DeepTutor
 tier: standard
 metrics:
-  stars: 70143
+  stars: 70149
   pushed_at: "2026-12-31T14:24:06Z"
   checked_at: "2026-12-31"
   archived: false

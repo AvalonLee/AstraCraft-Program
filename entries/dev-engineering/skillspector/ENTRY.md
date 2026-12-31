@@ -15,7 +15,7 @@ homepage: https://docs.nvidia.com/skills/scanning-agent-skills
 repo: https://github.com/NVIDIA/SkillSpector
 tier: standard
 metrics:
-  stars: 31340
+  stars: 31347
   pushed_at: "2026-12-31T05:20:12Z"
   checked_at: "2026-12-31"
   archived: false

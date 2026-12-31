@@ -16,8 +16,8 @@ repo: https://github.com/alibaba/open-code-review
 docs_url: https://open-codereview.ai/docs
 tier: standard
 metrics:
-  stars: 62429
-  pushed_at: "2026-12-31T08:24:27Z"
+  stars: 62431
+  pushed_at: "2026-12-31T14:10:29Z"
   checked_at: "2026-12-31"
   archived: false
 related: [ai-agent, cli]

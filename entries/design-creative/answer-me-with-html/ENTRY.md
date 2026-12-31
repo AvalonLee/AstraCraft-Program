@@ -16,7 +16,7 @@ repo: https://github.com/QingYunA/answer-me-with-html
 docs_url: https://github.com/QingYunA/answer-me-with-html/blob/main/docs/reference.md
 tier: standard
 metrics:
-  stars: 7236
+  stars: 7237
   pushed_at: "2026-12-30T19:53:58Z"
   checked_at: "2026-12-31"
   archived: false

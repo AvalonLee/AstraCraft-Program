@@ -15,7 +15,7 @@ homepage: https://argustask.com
 repo: https://github.com/Ray-lea/Argus
 tier: standard
 metrics:
-  stars: 46200
+  stars: 46231
   pushed_at: "2026-12-31T13:23:21Z"
   checked_at: "2026-12-31"
   archived: false

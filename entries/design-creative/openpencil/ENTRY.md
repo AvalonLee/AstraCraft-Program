@@ -15,7 +15,7 @@ homepage: https://github.com/ZSeven-W/op-studio
 repo: https://github.com/ZSeven-W/op-studio
 tier: core
 metrics:
-  stars: 8178
+  stars: 8179
   pushed_at: "2026-12-30T06:15:50Z"
   checked_at: "2026-12-31"
   archived: false

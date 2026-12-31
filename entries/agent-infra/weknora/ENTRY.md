@@ -15,7 +15,7 @@ homepage: https://weknora.weixin.qq.com
 repo: https://github.com/Tencent/WeKnora
 tier: standard
 metrics:
-  stars: 40361
+  stars: 40370
   pushed_at: "2026-12-31T10:39:47Z"
   checked_at: "2026-12-31"
   archived: false

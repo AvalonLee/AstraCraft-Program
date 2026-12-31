@@ -16,8 +16,8 @@ docs_url: https://docs.deeptutor.info
 repo: https://github.com/HKUDS/DeepTutor
 tier: standard
 metrics:
-  stars: 70140
-  pushed_at: "2026-12-31T13:51:39Z"
+  stars: 70143
+  pushed_at: "2026-12-31T14:24:06Z"
   checked_at: "2026-12-31"
   archived: false
 related: [weknora, learn-from-materials, assafelovic-gpt-researcher]

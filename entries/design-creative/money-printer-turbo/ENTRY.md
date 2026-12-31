@@ -15,7 +15,7 @@ homepage: https://github.com/harry0703/MoneyPrinterTurbo
 repo: https://github.com/harry0703/MoneyPrinterTurbo
 tier: standard
 metrics:
-  stars: 151610
+  stars: 151612
   pushed_at: "2026-12-30T03:45:48Z"
   checked_at: "2026-12-31"
   archived: false

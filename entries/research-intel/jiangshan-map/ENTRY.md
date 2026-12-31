@@ -15,7 +15,7 @@ homepage: https://deanchen.me/jiangshan-map/
 repo: https://github.com/DeanChensj/jiangshan-map
 tier: standard
 metrics:
-  stars: 11459
+  stars: 11460
   pushed_at: "2026-12-31T07:50:02Z"
   checked_at: "2026-12-31"
   archived: false

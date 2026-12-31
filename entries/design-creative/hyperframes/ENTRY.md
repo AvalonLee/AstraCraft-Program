@@ -16,8 +16,8 @@ repo: https://github.com/heygen-com/hyperframes
 docs_url: https://hyperframes.heygen.com/introduction
 tier: core
 metrics:
-  stars: 117452
-  pushed_at: "2026-12-31T09:15:55Z"
+  stars: 117467
+  pushed_at: "2026-12-31T14:31:27Z"
   checked_at: "2026-12-31"
   archived: false
 aliases: [hyperframes, HeyGen HyperFrames]

@@ -719,36 +719,36 @@ star 数不参与收录判断，仅作为排序维度。`—` 表示尚未采集
 
 | # | 条目 | star | 最近提交 |
 |---|---|---|---|
-| 1 | [REA Agent 逆向工程工具链](entries/dev-engineering/rea/ENTRY.md) | 517985 | 2026-12-30T17:27:47Z |
-| 2 | [Public APIs 免费 API 合集](entries/dev-engineering/public-apis/ENTRY.md) | 507531 | 2026-12-27T07:32:06Z |
-| 3 | [DeepSeek Harness](entries/agent-infra/deepseek-ai-deepseek-harness/ENTRY.md) | 303268 | 2026-12-29T13:05:22Z |
-| 4 | [Karpathy 编码指南](entries/dev-engineering/andrej-karpathy-skills/ENTRY.md) | 244245 | 2026-04-20T10:05:04Z |
-| 5 | [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | 227722 | 2026-12-31T14:01:25Z |
-| 6 | [Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范）](entries/business-office/anthropics-office-skills/ENTRY.md) | 213951 | 2026-12-22T19:50:01Z |
-| 7 | [CC Switch 多 Agent 供应商切换器](entries/agent-infra/cc-switch/ENTRY.md) | 165495 | 2026-12-31T11:26:01Z |
-| 8 | [MoneyPrinterTurbo 一站式 AI 短视频生成工具](entries/design-creative/money-printer-turbo/ENTRY.md) | 151610 | 2026-12-30T03:45:48Z |
-| 9 | [shadcn/ui 组件库](entries/design-creative/shadcn-ui/ENTRY.md) | 132138 | 2026-12-31T08:01:22Z |
-| 10 | [Caveman Agent 省 Token 工具集](entries/agent-infra/caveman/ENTRY.md) | 129700 | 2026-12-29T21:35:16Z |
-| 11 | [Paperclip 管理 AI Agent 团队的开源公司控制台](entries/agent-infra/paperclip/ENTRY.md) | 125857 | 2026-12-31T13:58:45Z |
-| 12 | [Sherlock 用户名跨平台检索](entries/research-intel/sherlock/ENTRY.md) | 124837 | 2026-12-31T11:13:03Z |
-| 13 | [Browser Use 浏览器 Agent](entries/agent-infra/browser-use/ENTRY.md) | 124752 | 2026-12-28T19:28:53Z |
-| 14 | [HyperFrames HTML 视频渲染](entries/design-creative/hyperframes/ENTRY.md) | 117452 | 2026-12-31T09:15:55Z |
-| 15 | [OpenCut 开源视频剪辑器（CapCut 替代）](entries/design-creative/opencut/ENTRY.md) | 101439 | 2026-09-24T09:24:44Z |
-| 16 | [OpenMontage 开源智能体视频制作系统](entries/design-creative/openmontage/ENTRY.md) | 92206 | 2026-12-28T19:48:41Z |
-| 17 | [Crawl4AI LLM 友好爬虫](entries/research-intel/crawl4ai/ENTRY.md) | 89629 | 2026-12-25T15:59:14Z |
-| 18 | [DSH Go 口袋 Agent 客户端（Android / iOS / 鸿蒙 / 桌面）](entries/agent-infra/dsh-go/ENTRY.md) | 86915 | 2026-12-31T13:21:41Z |
-| 19 | [Headroom Agent 上下文压缩层（库 / 代理 / MCP）](entries/agent-infra/headroom/ENTRY.md) | 82848 | 2026-12-31T13:52:58Z |
-| 20 | [AI Job Search 求职申请框架](entries/business-office/ai-job-search/ENTRY.md) | 77474 | 2026-12-31T08:35:36Z |
-| 21 | [Anime.js 动画引擎](entries/design-creative/animejs/ENTRY.md) | 76794 | 2026-12-16T11:14:29Z |
-| 22 | [DeepTutor 终身个性化 AI 学习工作台](entries/research-intel/deeptutor/ENTRY.md) | 70140 | 2026-12-31T13:51:39Z |
-| 23 | [Emil Kowalski 设计与动效技能集](entries/design-creative/emilkowalski-skills/ENTRY.md) | 69600 | 2026-12-28T05:56:09Z |
+| 1 | [REA Agent 逆向工程工具链](entries/dev-engineering/rea/ENTRY.md) | 518020 | 2026-12-30T17:27:47Z |
+| 2 | [Public APIs 免费 API 合集](entries/dev-engineering/public-apis/ENTRY.md) | 507533 | 2026-12-27T07:32:06Z |
+| 3 | [DeepSeek Harness](entries/agent-infra/deepseek-ai-deepseek-harness/ENTRY.md) | 303283 | 2026-12-29T13:05:22Z |
+| 4 | [Karpathy 编码指南](entries/dev-engineering/andrej-karpathy-skills/ENTRY.md) | 244257 | 2026-04-20T10:05:04Z |
+| 5 | [Orca 多 Bot Agent 编排 IDE](entries/agent-infra/orca/ENTRY.md) | 227774 | 2026-12-31T14:38:44Z |
+| 6 | [Anthropic 官方 Agent Skills 仓库（文档技能 + 技能规范）](entries/business-office/anthropics-office-skills/ENTRY.md) | 213962 | 2026-12-22T19:50:01Z |
+| 7 | [CC Switch 多 Agent 供应商切换器](entries/agent-infra/cc-switch/ENTRY.md) | 165502 | 2026-12-31T14:26:02Z |
+| 8 | [MoneyPrinterTurbo 一站式 AI 短视频生成工具](entries/design-creative/money-printer-turbo/ENTRY.md) | 151612 | 2026-12-30T03:45:48Z |
+| 9 | [shadcn/ui 组件库](entries/design-creative/shadcn-ui/ENTRY.md) | 132139 | 2026-12-31T08:01:22Z |
+| 10 | [Caveman Agent 省 Token 工具集](entries/agent-infra/caveman/ENTRY.md) | 129708 | 2026-12-29T21:35:16Z |
+| 11 | [Paperclip 管理 AI Agent 团队的开源公司控制台](entries/agent-infra/paperclip/ENTRY.md) | 125864 | 2026-12-31T14:38:51Z |
+| 12 | [Sherlock 用户名跨平台检索](entries/research-intel/sherlock/ENTRY.md) | 124839 | 2026-12-31T11:13:03Z |
+| 13 | [Browser Use 浏览器 Agent](entries/agent-infra/browser-use/ENTRY.md) | 124753 | 2026-12-28T19:28:53Z |
+| 14 | [HyperFrames HTML 视频渲染](entries/design-creative/hyperframes/ENTRY.md) | 117467 | 2026-12-31T14:31:27Z |
+| 15 | [OpenCut 开源视频剪辑器（CapCut 替代）](entries/design-creative/opencut/ENTRY.md) | 101440 | 2026-09-24T09:24:44Z |
+| 16 | [OpenMontage 开源智能体视频制作系统](entries/design-creative/openmontage/ENTRY.md) | 92214 | 2026-12-28T19:48:41Z |
+| 17 | [Crawl4AI LLM 友好爬虫](entries/research-intel/crawl4ai/ENTRY.md) | 89631 | 2026-12-25T15:59:14Z |
+| 18 | [DSH Go 口袋 Agent 客户端（Android / iOS / 鸿蒙 / 桌面）](entries/agent-infra/dsh-go/ENTRY.md) | 86962 | 2026-12-31T13:21:41Z |
+| 19 | [Headroom Agent 上下文压缩层（库 / 代理 / MCP）](entries/agent-infra/headroom/ENTRY.md) | 82849 | 2026-12-31T14:29:04Z |
+| 20 | [AI Job Search 求职申请框架](entries/business-office/ai-job-search/ENTRY.md) | 77476 | 2026-12-31T08:35:36Z |
+| 21 | [Anime.js 动画引擎](entries/design-creative/animejs/ENTRY.md) | 76795 | 2026-12-16T11:14:29Z |
+| 22 | [DeepTutor 终身个性化 AI 学习工作台](entries/research-intel/deeptutor/ENTRY.md) | 70143 | 2026-12-31T14:24:06Z |
+| 23 | [Emil Kowalski 设计与动效技能集](entries/design-creative/emilkowalski-skills/ENTRY.md) | 69607 | 2026-12-28T05:56:09Z |
 | 24 | [Plane 开源项目管理平台](entries/business-office/plane/ENTRY.md) | 64882 | 2026-12-31T08:39:38Z |
-| 25 | [Voicebox 本地 AI 语音工作室](entries/design-creative/voicebox/ENTRY.md) | 64191 | 2026-12-16T05:30:15Z |
-| 26 | [OpenCodeReview AI 代码审查 CLI](entries/dev-engineering/open-code-review/ENTRY.md) | 62429 | 2026-12-31T08:24:27Z |
-| 27 | [科学研究 Agent Skills](entries/research-intel/k-dense-ai-scientific-agent-skills/ENTRY.md) | 62286 | 2026-12-28T09:16:40Z |
+| 25 | [Voicebox 本地 AI 语音工作室](entries/design-creative/voicebox/ENTRY.md) | 64194 | 2026-12-16T05:30:15Z |
+| 26 | [OpenCodeReview AI 代码审查 CLI](entries/dev-engineering/open-code-review/ENTRY.md) | 62431 | 2026-12-31T14:10:29Z |
+| 27 | [科学研究 Agent Skills](entries/research-intel/k-dense-ai-scientific-agent-skills/ENTRY.md) | 62287 | 2026-12-28T09:16:40Z |
 | 28 | [GitNexus 代码知识图谱](entries/dev-engineering/gitnexus/ENTRY.md) | 49363 | 2026-12-31T13:49:14Z |
-| 29 | [Freefall 语音与屏幕 Agent（macOS）](entries/agent-infra/freefall/ENTRY.md) | 48098 | 2026-12-30T17:25:09Z |
-| 30 | [VoxCPM2 无 Tokenizer TTS](entries/design-creative/voxcpm/ENTRY.md) | 47084 | 2026-11-09T07:36:59Z |
+| 29 | [Freefall 语音与屏幕 Agent（macOS）](entries/agent-infra/freefall/ENTRY.md) | 48105 | 2026-12-30T17:25:09Z |
+| 30 | [VoxCPM2 无 Tokenizer TTS](entries/design-creative/voxcpm/ENTRY.md) | 47091 | 2026-11-09T07:36:59Z |
 
 ### 最近加入
 

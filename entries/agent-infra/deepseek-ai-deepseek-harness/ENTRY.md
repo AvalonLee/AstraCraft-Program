@@ -15,7 +15,7 @@ homepage: https://github.com/deepseek-ai/deepseek-harness
 repo: https://github.com/deepseek-ai/deepseek-harness
 tier: standard
 metrics:
-  stars: 303268
+  stars: 303283
   pushed_at: "2026-12-29T13:05:22Z"
   checked_at: "2026-12-31"
   archived: false

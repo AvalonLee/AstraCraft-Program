@@ -15,8 +15,8 @@ homepage: https://rscode.app
 repo: https://github.com/rokartur/rscode
 tier: standard
 metrics:
-  stars: 17241
-  pushed_at: "2026-12-31T11:31:19Z"
+  stars: 17248
+  pushed_at: "2026-12-31T14:39:47Z"
   checked_at: "2026-12-31"
   archived: false
 related: [orca, openworker]

@@ -15,7 +15,7 @@ homepage: https://github.com/eternityspring/shuohao-skills
 repo: https://github.com/eternityspring/shuohao-skills
 tier: standard
 metrics:
-  stars: 8159
+  stars: 8160
   pushed_at: "2026-12-29T13:10:27Z"
   checked_at: "2026-12-31"
   archived: false

@@ -15,7 +15,7 @@ homepage: https://github.com/feitangyuan/onetake
 repo: https://github.com/feitangyuan/onetake
 tier: standard
 metrics:
-  stars: 5455
+  stars: 5456
   pushed_at: "2026-12-03T13:36:00Z"
   checked_at: "2026-12-31"
   archived: false

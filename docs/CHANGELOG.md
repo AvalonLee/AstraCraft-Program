@@ -27,6 +27,7 @@
 
 ### 更新
 
+- **清理 `toolknit-desktop` 孤儿复核记录（2027-01-01）**：该条目上游已改为 MIT，条目 `license` 早已同步为 `MIT`，`manual-review.json` 中残留的 `PolyForm-Noncommercial-1.0.0` 复核记录因 `license` 不匹配从未生效（无覆盖作用，也不影响核验快照：`verified` 状态来自上游实际 LICENSE 检测）。移除该记录（人工复核记录 24 → 23 条），`verify_upstreams.py --check` 无差异，数据版本 `270101c`。
 - **人工复核证据路径与哈希修复（2027-01-01）**：修正 `remotion-skills` 复核证据路径 `LICENSE` → 实际的 **`LICENSE.md`**（原路径在上游下次推送提交后因 404 会失效），哈希不变；`beeftv` 上游 `LICENSE`（路径正确）文本已更新，核对新 Part A 条款与条目 `risk_notes` 一致后更新 `evidence_sha` 与复核日期为 `2027-01-01`。两条目核验快照恢复 `verified`（保留原始 `issues` 供审计），`skills.json` 重新生成（主库 140 条不变），数据版本 `270101b`。
 - **25 条非 AI 核心条目转入周边副清单（`scope: ecosystem`）**：
   - 桌面与系统工具（7）：`arke`（文件管理器）、`argus`（任务管理器）、`tailremote`（远程桌面）、`smooth`（桌面壳，AI 卡片仅挂件）、`xiaotang-daozai`（灵动岛，AI 圆环仅挂件）、`openscreen`（录屏工具，上游已归档保留警示）、`opencut`（剪辑器，MCP 未落地且停推 3 月+）。

@@ -1,10 +1,10 @@
-# 交接快照（2026-10-29 初版 / 2026-12-22 更新）
+# 交接快照（2026-10-29 初版 / 2027-01-01 更新）
 
 给下一位维护者的项目速览：现状、日常操作、发布链路、定期任务、未了项。细节文档见文末「文档地图」。
 
 ## 1. 项目现状一句话
 
-AstraCraft Program（天工计划）= AI 开源项目中文索引（**主库 + 周边副清单双层**），**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（主库人读）+ `docs/ecosystem.md`（副清单）+ `site/`（在线预览站 + `data/skills.json` 主库契约 + `data/ecosystem.json` 副清单），发布到 GitHub Pages。当前全目录 **165 条**（主库 `scope: main` **140 条**、周边副清单 `scope: ecosystem` **25 条**），数据版本 `270101a`。
+AstraCraft Program（天工计划）= AI 开源项目中文索引（**主库 + 周边副清单双层**），**纯静态、零运行时**：Python 脚本扫 `entries/**/ENTRY.md`，生成 `INDEX.md`（主库人读）+ `docs/ecosystem.md`（副清单）+ `site/`（在线预览站 + `data/skills.json` 主库契约 + `data/ecosystem.json` 副清单），发布到 GitHub Pages。当前全目录 **165 条**（主库 `scope: main` **140 条**、周边副清单 `scope: ecosystem` **25 条**），数据版本 `270101e`。
 
 ## 2. 仓库结构速览
 
@@ -42,7 +42,7 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 1. **特性分支 PR → `dev`**（dev 受保护，直推被拒）。
 2. **发布 = PR `dev` → `main`**；合并后 `deploy.yml` 自动跑 gen_site 并 force_orphan 强推 `gh-pages`。**没有手动同步 pages 这一步**——等 workflow success，再抽验 gh-pages 上的 `data/skills.json` 即可。
 3. **main 的合并提交必须回流 dev**：每次发完版检查 `git merge-base --is-ancestor origin/main origin/dev`，不是就补一个「main 基 + 惰性改动」的 PR 回 dev（见下条）。
-4. **零路径差异的 PR 会永久卡死**：index-check 系列必需检查按路径触发，纯历史归位类 PR 不触发就一直停在 expected。对策：在 `.github/workflows/index-check.yml` 加一行注释作为触发锚点（PR #61 是现成例子）。
+4. ~~零路径差异的 PR 会永久卡死~~（2027-01-01 已根治）：`index-check.yml` 去掉 `paths` 过滤，所有 PR 都会完整跑 4 项必需检查，不再需要「注释锚点」绕过；若日后恢复路径过滤，要记得这个坑（任何未触发 workflow 的 PR 都会卡在 expected）。
 5. 并行的收录/刷新 PR 会在 `data-version.json` / `docs/CHANGELOG.md` / `README.md`（entries 徽标）三处冲突，后合并方负责把版本号与条目计数归位。
 
 ## 5. 定期任务：上游指标刷新（每周一自动 + 本地手动）
@@ -51,11 +51,15 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 - **本地手动刷新务必带认证**：`GITHUB_TOKEN="$(gh auth token)" python scripts/verify_upstreams.py --refresh --entries` → `python scripts/sync_upstream_metrics.py --report /tmp/upstream-report.md` → `gen_index.py` + `gen_site.py`。脚本读 `GITHUB_TOKEN` 环境变量而非 gh 登录态，匿名只有 60 次/小时限额，全量 165 条 × 3 请求会被限流卡死（2026-10-29 踩过）；代理环境下 REST 串行刷新较慢，也可 GraphQL 批量取数后经 `build_snapshot` 生成。瞬时非 404 失败现在会保留上次指标，不再写成 `stars: 0`。
 - **改哪**：条目 frontmatter 的 `metrics` 块 + `verification/upstream-snapshot.json`；详情页「上游状态」行与 `skills.json` 的 `stars` 读快照，`INDEX.md` Star 榜读 `metrics`，`sync_upstream_metrics.py` 保证两边同源。
 - **许可证判读**：一切以上游 **LICENSE 文件原文**为准（README 徽章可能过时）；GitHub API 返回 `NOASSERTION` = 有 LICENSE 但机器读不出（去人工复核清单登记），`UNKNOWN` 才是真没有。
-- **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。
+- **人工复核清单**：`verification/manual-review.json` 按「证据文件 blob SHA」失效——证据内容变了才退回 needs-review，上游推新提交不失效。`evidence_path` 必须写上游真实相对路径（含扩展名/子目录）；`tests/test_repo_consistency.py` 守护清单无孤儿记录、记录协议与条目一致，以及快照与目录全覆盖。
 - **收尾**：重建 + 门禁四件套 + `data-version.json` 升版本（`sync_upstream_metrics.py` 在有变更时自动递增 YYMMDD+字母后缀，同日连刷递增字母）。
 
 ## 6. 最近发生了什么（2026-10 → 2027-01）
 
+- **2027-01-01 一致性补漏（`270101e`）**：新增 `tests/test_repo_consistency.py` 守护人工复核记录无孤儿/协议一致与快照全覆盖；`index-check.yml` 去掉 `paths` 过滤（任何 PR 都完整报告必需检查，消除零差异 PR 卡死）；PR 模板旧称「SKILL.md」与命令清单更新；`arcreel` 条目的 `support@arc-reel.com` 与 `CODE_OF_CONDUCT` 裸邮箱改 `mailto:` 链接；HANDOVER / verification-policy 同步。
+- **2027-01-01 推荐器契约修复与死链检查收紧（`270101d`）**：`recommender.py` 的 `CATEGORY_MATCH` 字段失配修复（旧实现读 `category` 而发布契约是 `category_dir`，主库命中 0），新增 3 项契约回归测试；按全量基线清理 12 处 lychee 报错（裸邮箱、贴标点 URL、上游迁移链接、爬虫 403 忽略），`link-check.yml` 改为 `fail: true` 真正阻断 PR。PR #148 → `dev`（`a24447b`）、PR #149 → `main`（`c201c51`），`deploy.yml` run 53077307745 成功，`gh-pages` `5a6e357`。
+- **2027-01-01 人工复核证据修复与孤儿记录清理（`270101b` / `270101c`）**：`remotion-skills` 证据路径 `LICENSE` → 实际 `LICENSE.md`、`beeftv` 证据哈希更新为上游新版（`270101b`，PR #142 → `dev` / PR #143 → `main`，deploy run 53001813910）；删除 `toolknit-desktop` 的 PolyForm 孤儿复核记录（条目协议已是 MIT，覆盖从未生效；`270101c`，PR #145 → `dev` / PR #146 → `main`，`gh-pages` `2369462`）。
+- **2027-01-01 死链检查调优（数据版本不变，`270101d`）**：`link-check.yml` 两个 job 的 lychee 参数加 `--max-retries 3`；`weekly-full` 恢复非阻断告警（`continue-on-error: true` + `fail: true`，死链标红但不使工作流失败）；PR 必需检查仍严格阻断。PR #151 → `dev` / PR #152 → `main`（`fdaa765`），deploy run 53148805933 成功。
 - **2027-01-01 主库 + 周边副清单双层定位落地与发版（`270101a`，全目录 165 条不变）**：25 条非 AI 核心条目加 `scope: ecosystem` 原地转副清单（4 子类，不进 skills.json/推荐器），4 条 UNKNOWN 主库条目降 watch，`meetily` 迁 `business-office`（ops-automation 暂空隐藏）；主库 140 条。`validate.py` 新增 scope/UNKNOWN/related 硬校验并清理 21 处假引用与 37 处硬编码星数。PR #139 → `dev`、PR #140 → `main`（`37bce29`），`deploy.yml` run 53000948996 成功，`gh-pages` `a79513e`，线上主库 140 / 副清单 25 抽验生效。
 
 - **12 月 31 日全量上游刷新 + 自动刷新闭环发版（165 条不变，`261231a` → `261231c`）**：全量刷新 metrics（checked_at 统一 2026-12-31，0 删库、2 归档补说明），同步 8 处上游改名、9 处协议原文更正（anthropics-office-skills 转 Apache-2.0 升 standard）、5 条长期停维条目降 `watch`；核验 `152 verified / 13 needs-review / 0 blocked`。`upstream-refresh.yml` 升级为自动回写 metrics 并向 `dev` 提 PR 的闭环，新增 `scripts/sync_upstream_metrics.py`。PR #131 → `dev`、PR #132 → `main`（`df052ca`），`deploy.yml` 成功，`gh-pages` 至 `8030bc3`，线上 `261231c` 已抽验生效。
@@ -92,4 +96,4 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 - [catalog-format.md](catalog-format.md)：ENTRY.md frontmatter 必填字段与 mode 判定
 - [writing-skill-md.md](writing-skill-md.md)：正文写作指南
 - [CHANGELOG.md](CHANGELOG.md)：所有条目增减与结构变更（变更前先读「结构」节能省很多考古）
-- `.github/workflows/`：index-check（PR 门禁）、deploy（发站）、upstream-refresh（每周快照）、link-check（死链：PR 上失败即阻断，每周全量同样失败告警）
+- `.github/workflows/`：index-check（所有 PR 必跑的 4 项门禁）、deploy（发站）、upstream-refresh（每周快照）、link-check（PR 上失败即阻断；每周全量加 `--max-retries 3` 仅标红告警不阻断）

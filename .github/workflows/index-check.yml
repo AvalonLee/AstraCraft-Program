@@ -1,29 +1,13 @@
 name: index-check
-# 注意：本 workflow 按路径触发（SKILL.md / scripts / site / INDEX.md 等），
-# 纯历史归位类 PR 不触发这些检查，会让必需检查一直停在 expected 而无法合并。
-# 2026-10-28 回流说明：PR #60 已把批次1+2 发往 main（261028d）。
-# 2026-10-29 回流说明：PR #65 已把三个新条目发往 main（261029c）。
-# 2026-10-29 回流说明：PR #69 已把六条目批次与核验快照发往 main（261029e）。
-# 2026-10-29 回流说明：PR #73 已把收录与陈旧文件清理发往 main（261029g）。
-# 2026-10-29 回流说明：PR #79 已把五条目批次发往 main（261029k）。
+# 所有 PR 无条件触发 4 项必需检查：历史上按 paths 过滤会让不命中路径的 PR
+# 一直停在 expected 而无法合并（零差异回流 PR 曾需靠注释锚点绕过）。
+# 2027-01-01 起取消路径过滤，任何 PR 都完整报告必需检查。
 
 on:
   workflow_dispatch:
   push:
     branches: [main]
   pull_request:
-    paths:
-      - '**/ENTRY.md'
-      - 'SKILL.md'
-      - 'docs/**'
-      - 'scripts/**'
-      - 'site/**'
-      - 'tests/**'
-      - 'verification/**'
-      - 'INDEX.md'
-      - 'README.md'
-      - '.github/workflows/index-check.yml'
-      - '.github/workflows/upstream-refresh.yml'
 
 permissions:
   contents: read

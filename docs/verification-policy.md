@@ -22,6 +22,7 @@ python scripts/verify_upstreams.py --refresh --entries --snapshot verification/u
 - 判定按**证据文件内容**校验：条目声明与上游 HEAD 都未变直接通过；上游有新提交时，重新取证据文件（LICENSE / README）的 blob SHA，内容没变就继续有效，变了才退回 `needs-review` 等待重看。
 - 只提升状态，不改写上游数据；快照里保留原始 `issues` 便于审计。
 - 上游确实没有许可声明（`UNKNOWN`）的条目不得写入该清单。
+- `evidence_path` 必须是上游仓库中真实存在的相对路径（含正确扩展名与子目录，如 `LICENSE.md`、`skills/docx/LICENSE.txt`），写错路径在下次上游推送后会静默失效；条目协议变更后也要同步清理旧记录。`tests/test_repo_consistency.py` 会校验清单无孤儿记录、记录协议与条目一致，以及快照与条目目录一一覆盖。
 
 `site/data/skills.json` 会为每个条目带上 `verification_status` / `health_score` / `checked_at`；未出现在快照中的条目标为 `unverified`，不参与推荐。
 

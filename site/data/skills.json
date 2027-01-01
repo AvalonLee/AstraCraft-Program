@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "dataset_version": "270101d",
-  "generated_at": "2027-01-01T02:37:40Z",
+  "dataset_version": "270101e",
+  "generated_at": "2027-01-01T14:26:57Z",
   "count": 140,
   "modes": [
     {
@@ -2617,7 +2617,7 @@
       "aliases": [],
       "risk_notes": "",
       "added_at": "2026-08-26",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "verification_status": "verified",
       "health_score": 100,
       "stars": 7902,

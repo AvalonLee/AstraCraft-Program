@@ -21,7 +21,7 @@ metrics:
   checked_at: "2026-12-31"
   archived: false
 added_at: "2026-08-26"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # ArcReel AI 视频生产工作台
@@ -58,7 +58,7 @@ docker compose up -d
 
 ## 注意事项
 
-- **许可证 AGPL-3.0**：用于网络服务需开源衍生代码；无法接受 AGPL 的组织可联系 support@arc-reel.com 获取商业授权。
+- **许可证 AGPL-3.0**：用于网络服务需开源衍生代码；无法接受 AGPL 的组织可联系 [support@arc-reel.com](mailto:support@arc-reel.com) 获取商业授权。
 - **运行环境**：需 Docker 与 Docker Compose；默认将 1241 端口发布到宿主机所有网络接口，请勿直接暴露到公网。
 - **剪映导出**：面向中国大陆版剪映，CapCut 兼容性尚未验证。
 - **维护活跃**：2026 年持续更新，有完整文档站和飞书社区。

@@ -16,6 +16,7 @@
 
 ### 发布
 
+- **发布（2027-01-01，第五次）**：死链检查调优——lychee 增加 `--max-retries 3`、每周全量恢复非阻断告警（数据版本不变，仍 `270101d`）经 PR #151 合入 `dev`（`e60b387`）、发版 PR #152 发往 `main`（`fdaa765`）；`deploy.yml`（run 53148805933）成功，`main` 上的 `link-check.yml` 已含新参数（定时任务读取默认分支，此次发版使其生效）；线上 `skills.json` 仍为 `270101d`；按 §4.3 回流 `main` 到 `dev`。
 - **发布（2027-01-01，第四次）**：推荐器分类字段修复与死链检查收紧（`270101d`）经 PR #148 合入 `dev`（`a24447b`）、发版 PR #149 发往 `main`（`c201c51`）；`deploy.yml`（run 53077307745）成功，`gh-pages` 更新至 `5a6e357`。线上抽验 `skills.json` 为 `270101d` / 140 条、`ecosystem.json` 25 条，`huobao-canvas` 主页为 `https://firemux.cn/#opensource`、`gsap` 风险说明已去除裸 URL，`astryx` / `huobao-canvas` / `open-code-review` 详情页均 200 且含替换后链接；按 §4.3 回流 `main` 到 `dev`。
 - **发布（2027-01-01，第三次）**：清理 `toolknit-desktop` 孤儿复核记录（`270101c`）经 PR #145 合入 `dev`（`9dbed50`）、发版 PR #146 发往 `main`（`d15ffa5`）；`deploy.yml`（run 53071676064）成功，`gh-pages` 更新至 `2369462`。线上抽验 `skills.json` 为 `270101c` / 140 条，`toolknit-desktop` 为 `MIT` / `verified`；按 §4.3 回流 `main` 到 `dev`。
 - **发布（2027-01-01，第二次）**：人工复核证据修复（`270101b`）经 PR #142 合入 `dev`（`df26d12`）、发版 PR #143 发往 `main`（`67b9f8c`）；`deploy.yml`（run 53001813910）成功，`gh-pages` 更新。线上抽验 `skills.json` 为 `270101b` / 140 条，`remotion-skills` 与 `beeftv` 均为 `verified`；按 §4.3 回流 `main` 到 `dev`。

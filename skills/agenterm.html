@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Agenterm 远程电脑 Agent 协助 · AstraCraft Program</title>
+<link rel="stylesheet" href="../assets/style.css" />
+<style>
+  /* 详情正文排版：复用设计令牌，与首页视觉保持一致 */
+  .detail-body { color: var(--text); font-size: 15px; line-height: 1.8; letter-spacing: -0.01em; }
+  .detail-body h2 { font-size: 22px; font-weight: 680; letter-spacing: -0.03em; margin: 28px 0 12px; }
+  .detail-body h3 { font-size: 18px; font-weight: 640; letter-spacing: -0.02em; margin: 22px 0 10px; }
+  .detail-body p { margin: 0 0 14px; color: rgba(15, 23, 42, 0.78); }
+  .detail-body ul, .detail-body ol { margin: 0 0 14px; padding-left: 22px; }
+  .detail-body li { margin: 4px 0; }
+  .detail-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .detail-body strong { font-weight: 680; }
+  .detail-body blockquote { margin: 0 0 14px; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface-muted); border-radius: 0 10px 10px 0; color: var(--muted); }
+  .detail-body hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+  .detail-body pre { margin: 0 0 16px; padding: 16px 18px; background: #0b1220; border-radius: 12px; overflow: auto; }
+  .detail-body pre code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 13px; line-height: 1.7; color: #e8edf7; }
+  .detail-body code { font-family: "SF Mono", "IBM Plex Mono", "Menlo", monospace; font-size: 0.92em; background: rgba(15, 23, 42, 0.06); padding: 1px 6px; border-radius: 6px; color: #1d3fd8; }
+  .detail-meta { margin-top: 10px; }
+</style>
+</head>
+<body class="page-home">
+<main class="page-shell">
+  <header class="topbar">
+    <div class="brand-lockup">
+    <div class="brand-name">AstraCraft Program</div>
+    <div class="brand-sub">天工计划 · AI 开源项目中文索引</div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-link" href="../index.html">浏览条目</a>
+      <a class="nav-link" href="https://github.com/AvalonLee/AstraCraft-Program" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <section class="hero-shell">
+    <div class="eyebrow">Agent 基础设施</div>
+    <div class="hero-copy-block">
+      <h1 class="hero-title">Agenterm 远程电脑 Agent 协助</h1>
+      <p class="hero-subtitle">Agenterm — Remote Computer Assistance for AI Agents</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#body">阅读说明</a>
+    </div>
+  </section>
+
+  <div class="card" style="margin-top:24px;">
+    <div class="mini-tags">
+      <span>Agent 基础设施</span><span>常规</span><span class="lic-badge lic-open" title="Apache-2.0">完全开源</span><span>部署运行</span>
+    </div>
+    <p class="muted detail-meta">通过 MCP 与轻量 Rust CLI 让 AI Agent 协助操作远程电脑的 Apache-2.0 自托管服务：Agent 发邀请、目标机授权、经 WebSocket 中继终端会话，支持多设备与 P2P 文件传输，无需目标机配 SSH 或第二套模型账号。</p>
+    <p class="detail-upstream">上游状态：109 stars · 2026-12-31 核验</p>
+    
+    <div class="link-row" style="margin-top:14px;">
+      <a class="button button-secondary" href="https://github.com/Heming9/agenterm" target="_blank" rel="noopener">查看仓库 / 源码</a>
+      <a class="button button-ghost" href="https://agenterm.net" target="_blank" rel="noopener">项目主页</a>
+    </div>
+    <div class="detail-quick"><p class="panel-label">上手命令</p><div class="detail-quick-row"><pre id="detail-quickstart-cmd"><code># 路线一：Docker Compose 自托管（Linux / macOS，需 Docker、Docker Compose 与 OpenSSL）
+git clone https://github.com/Heming9/agenterm.git
+cd agenterm
+install -m 600 .env.example .env        # 必填：把 AGENTERM_PUBLIC_URL 改为 Agent 与目标电脑都能访问的地址
+install -d -m 700 .secrets
+(umask 077 &amp;&amp; openssl rand -hex 24 &gt; .secrets/management-key)
+chmod 444 .secrets/management-key
+docker compose up -d --build
+docker compose logs -f server            # 日志会打印 MCP URL；管理密钥即 .secrets/management-key 的内容
+curl -f http://127.0.0.1:8080/healthz    # 健康检查
+
+# 路线二：直接运行发布二进制（在 GitHub Releases 下载对应平台的 agenterm-server）
+# chmod +x agenterm-server &amp;&amp; ./agenterm-server -listen 0.0.0.0:8080 -public-url http://SERVER_IP:8080
+# 首次启动会在终端显示 MCP URL 与管理密钥；单设备邀请短链需加 -enable-short-code
+
+# 路线三：systemd 常驻（Linux），步骤见上游 docs/deployment.md</code></pre><button class="install-copy" type="button" data-copy-target="detail-quickstart-cmd">复制</button></div></div>
+  </div>
+
+  <article id="body" class="content-panel detail-body" style="margin-top:24px;">
+<h1>Agenterm 远程电脑 Agent 协助</h1>
+<blockquote>通过一条授权命令，让 AI Agent 经 MCP 协助操作远程电脑终端。上游：<a href="https://github.com/Heming9/agenterm" target="_blank" rel="noopener">Heming9/agenterm</a> · 许可证：Apache-2.0 · 托管服务：<a href="https://agenterm.net" target="_blank" rel="noopener">agenterm.net</a></blockquote>
+<h2>这是什么</h2>
+<p>Agenterm 是面向 AI Agent 的开源远程协助工具（服务端 Go + 目标机 Rust CLI，另有 Python 构建脚本与嵌入式组件），由 Heming9 维护。它要解决的是「Agent 想帮另一台电脑排障，但那台电脑没有 SSH，也没配置 Agent 与模型账号」：Agent 通过 MCP（Streamable HTTP）连接 Agenterm 服务端并创建邀请；目标电脑的用户打开邀请短链或运行连接命令，启动约 1 MB 的 Rust CLI 并核对授权；授权后目标机主动外连服务端，服务端经 WebSocket 在 Agent 与目标机 shell 之间中继命令与输出。目标端支持 macOS / Linux / Windows，可选 P2P 文件传输（服务端只做信令），官方另提供托管服务 <code>https://agenterm.net/mcp</code>。它提供的是<strong>终端协助</strong>，不是远程桌面。</p>
+<h2>怎么部署运行</h2>
+<pre><code class="lang-bash"># 路线一：Docker Compose 自托管（Linux / macOS，需 Docker、Docker Compose 与 OpenSSL）
+git clone https://github.com/Heming9/agenterm.git
+cd agenterm
+install -m 600 .env.example .env        # 必填：把 AGENTERM_PUBLIC_URL 改为 Agent 与目标电脑都能访问的地址
+install -d -m 700 .secrets
+(umask 077 &amp;&amp; openssl rand -hex 24 &gt; .secrets/management-key)
+chmod 444 .secrets/management-key
+docker compose up -d --build
+docker compose logs -f server            # 日志会打印 MCP URL；管理密钥即 .secrets/management-key 的内容
+curl -f http://127.0.0.1:8080/healthz    # 健康检查
+
+# 路线二：直接运行发布二进制（在 GitHub Releases 下载对应平台的 agenterm-server）
+# chmod +x agenterm-server &amp;&amp; ./agenterm-server -listen 0.0.0.0:8080 -public-url http://SERVER_IP:8080
+# 首次启动会在终端显示 MCP URL 与管理密钥；单设备邀请短链需加 -enable-short-code
+
+# 路线三：systemd 常驻（Linux），步骤见上游 docs/deployment.md</code></pre>
+<p>Compose 部署默认监听 <code>127.0.0.1:8080</code>，由宿主机反向代理终止 TLS（需同时转发 HTTP 与 WebSocket 并保留前缀）；在同一可信局域网直连可把 <code>.env</code> 的 <code>AGENTERM_BIND_ADDRESS</code> 改为 <code>0.0.0.0</code>。健康检查在容器启动后的 90 秒内处于 <code>start_period</code>，期间未通过属正常现象。</p>
+<h2>怎么用</h2>
+<p>1. <strong>把 MCP 接入 Agent</strong>：自托管使用日志打印的 MCP 地址，并把管理密钥作为 HTTP Bearer 凭据；托管服务可直接添加 <code>https://agenterm.net/mcp</code>：</p>
+<pre><code class="lang-bash">codex mcp add agenterm --url https://agenterm.net/mcp
+claude mcp add --transport http --scope user agenterm https://agenterm.net/mcp</code></pre>
+<p>2. <strong>让 Agent 发邀请</strong>：告诉 Agent 要协助哪台电脑，让它创建邀请；把邀请短链（形如 <code>https://agenterm.net/c/xxxxxx</code>）或目标系统对应的连接命令私下发给对方，不要连管理密钥一起发。 3. <strong>目标机授权</strong>：对方打开链接，按页面指引运行或下载 Rust CLI，核对服务地址后在 CLI 中批准临时或持久连接；对方可随时查看命令与输出，并按 <code>Ctrl+C</code> 断开。 4. <strong>执行与收尾</strong>：保持 Agent 对话活跃（设备上线不会唤醒已结束的会话），直接交代任务；需要传文件时让 Agent 调用 <code>p2p_transfer_start</code> 发起点对点传输（一次一个文件）；结束后关闭或断开客户端。完整工具列表见上游 <code>docs/mcp-tools.zh-CN.md</code>。</p>
+<h2>注意事项</h2>
+<ul><li><strong>许可</strong>：Apache-2.0，可商用，再分发须保留许可与署名声明。</li><li><strong>权限与隐私</strong>：连接即授予目标机当前用户的完整终端权限，只对信任的人授权；Agent、服务端与目标客户端都能看到命令与输出，勿在会话中暴露密码与密钥；断开无法撤销已执行的操作。</li><li><strong>托管服务</strong>：README 明示管理访问当前无需认证、按邀请创建者 IP 限制在线设备数；试用或敏感环境建议自托管并置于 TLS 之后。</li><li><strong>自托管细节</strong>：Compose 必须提供 <code>AGENTERM_PUBLIC_URL</code> 与 <code>.secrets/management-key</code> 文件，否则起不来；默认绑定 <code>127.0.0.1:8080</code>，容器 <code>read_only</code> + <code>cap_drop: ALL</code>；重启或重建容器会断连并清空内存会话。</li><li><strong>客户端行为</strong>：临时连接空闲 5 分钟断开（执行命令期间不计时），持久连接保留缓存凭据直到主动断开；断线后 10 分钟内可用恢复凭据重连且不重放命令；Windows 仅支持简单交互输入，全屏终端程序可能不可用；Linux CLI 需兼容 glibc 与 OpenSSL（Ubuntu 24.04 构建）。</li><li><strong>版本与维护</strong>：2026-10-30 创建，当前 v0.22.8（2026-12-29），所有 Release 均标为预发布；2 位贡献者；投稿人仅核验了托管端点能返回工具列表，未跑完整远程会话；本条目也尚未做端到端实测。</li></ul>
+  </article>
+
+  <p class="footer">收录于 2026-12-31 · 更新于 2026-12-31 · AstraCraft Program 轻量索引</p>
+</main>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

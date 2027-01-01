@@ -16,6 +16,7 @@
 
 ### 发布
 
+- **发布（2027-01-01，第三次）**：清理 `toolknit-desktop` 孤儿复核记录（`270101c`）经 PR #145 合入 `dev`（`9dbed50`）、发版 PR #146 发往 `main`（`d15ffa5`）；`deploy.yml`（run 53071676064）成功，`gh-pages` 更新至 `2369462`。线上抽验 `skills.json` 为 `270101c` / 140 条，`toolknit-desktop` 为 `MIT` / `verified`；按 §4.3 回流 `main` 到 `dev`。
 - **发布（2027-01-01，第二次）**：人工复核证据修复（`270101b`）经 PR #142 合入 `dev`（`df26d12`）、发版 PR #143 发往 `main`（`67b9f8c`）；`deploy.yml`（run 53001813910）成功，`gh-pages` 更新。线上抽验 `skills.json` 为 `270101b` / 140 条，`remotion-skills` 与 `beeftv` 均为 `verified`；按 §4.3 回流 `main` 到 `dev`。
 - **发布（2027-01-01）**：主库与周边副清单双层定位（数据版本 `270101a`，主库 140 + 副清单 25）经 PR #139 合入 `dev`（合并提交 `47e646f`）、发版 PR #140 发往 `main`（合并提交 `37bce29`）。`deploy.yml` 运行成功（run 53000948996），`gh-pages` 更新至 `a79513e`；线上抽验 `data/skills.json` 为 140 条 / `270101a`（7 个非空分类、全部 `scope: main`），`data/ecosystem.json` 为 25 条，首页含「周边好物」区块与更新后的 `app.js`，`arke`/`animejs`/`public-apis`/`meetily` 详情页均 200 且含预期标签。发版后按 §4.3 回流 `main` 到 `dev`。
 

@@ -34,7 +34,7 @@ AstraCraft Program（天工计划）是**轻量索引库**：每个条目只保�
 [「报告问题」模板](https://github.com/AvalonLee/AstraCraft-Program/issues/new?template=report-issue.yml)。
 
 **权利人下架请求**：如果你是某个被收录项目的著作权人，希望本仓库移除相关内容，
-请开 Issue 或发邮件至 avalonli@qq.com。我们承诺 **7 日内处理**，无需法律文书，一句话说明即可。
+请开 Issue 或发邮件至 [avalonli@qq.com](mailto:avalonli@qq.com)。我们承诺 **7 日内处理**，无需法律文书，一句话说明即可。
 
 ---
 

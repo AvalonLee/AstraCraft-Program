@@ -42,7 +42,7 @@
 如遇违反本准则的行为，可通过以下方式举报：
 
 - 在本仓库开 Issue（涉及个人隐私的请勿公开描述细节）
-- 发送邮件至 avalonli@qq.com
+- 发送邮件至 [avalonli@qq.com](mailto:avalonli@qq.com)
 
 所有举报都会被认真对待并及时回应，举报人的隐私与安全将得到保护。
 

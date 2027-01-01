@@ -48,10 +48,15 @@ class ScoredEntry:
         return {"id": self.id, "score": self.score, "health_score": self.health_score, "reasons": list(self.reasons)}
 
 
+def entry_category(entry: dict) -> str:
+    """发布契约（skills.json）以 category_dir 为分类字段；兼容夹具/历史输入中的 category。"""
+    return str(entry.get("category_dir") or entry.get("category") or "")
+
+
 def score_entry(entry: dict, profile: ProjectProfile) -> ScoredEntry:
     score = 0
     reasons: list[str] = []
-    if entry.get("category") in profile.categories:
+    if entry_category(entry) in profile.categories:
         score += 3
         reasons.append("CATEGORY_MATCH:+3")
     for tag in sorted(set(entry.get("tags") or []) & set(profile.tags)):

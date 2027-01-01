@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 jobs:
-  # PR 增量：检查 Markdown 死链（基于 lychee，同全量扫描工具，减少误报）
+  # PR 全量：必需检查，发现死链即失败（lychee 已按 .lycheeignore 剔除爬虫 403 与占位地址）
   pr-links:
     # workflow_dispatch 同时跑本 job：供 upstream-refresh 自动 PR 触发「PR Markdown 死链检查」必需检查名
     if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
@@ -23,18 +23,17 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --exclude-file .lycheeignore --timeout 20 './**/*.md'
-          fail: false
+          fail: true
 
-  # 每周全量：基于 lychee 扫描全部 Markdown
+  # 每周全量：独立调度补充监测（日常 PR 已在全量扫描），发现死链同样失败以便告警
   weekly-full:
     if: github.event_name == 'schedule'
     name: 每周全量死链扫描
     runs-on: ubuntu-latest
-    continue-on-error: true   # 全量扫描对瞬断网络容忍，结果仅供参考
     steps:
       - uses: actions/checkout@v5
       - name: Lychee link checker
         uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --exclude-file .lycheeignore --timeout 20 './**/*.md'
-          fail: false
+          fail: true

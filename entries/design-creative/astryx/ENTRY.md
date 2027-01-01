@@ -30,7 +30,7 @@ updated_at: "2027-01-01"
 
 # Astryx 设计系统
 
-> Meta 内部打磨八年、13,000+ apps 在用的设计系统，现在开源了。上游：[meta/astryx](https://github.com/meta/astryx) · 许可证：MIT · [文档](https://astryx.atmeta.com) · [Storybook](https://facebook.github.io/astryx/storybook/)
+> Meta 内部打磨八年、13,000+ apps 在用的设计系统，现在开源了。上游：[meta/astryx](https://github.com/meta/astryx) · 许可证：MIT · [文档](https://astryx.atmeta.com) · [Storybook](https://astryx.atmeta.com/storybook/)
 
 ## 这是什么
 

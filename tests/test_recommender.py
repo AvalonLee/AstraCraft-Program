@@ -8,6 +8,15 @@ from scripts.recommender import ProjectProfile, load_entries, recommend, score_e
 
 
 FIXTURES = Path(__file__).parent / "fixtures"
+ROOT = Path(__file__).resolve().parents[1]
+PUBLISHED_CATALOG = ROOT / "site/data/skills.json"
+
+# 推荐器从发布产物读取的字段（与 gen_site.py 的 skills.json 契约对应）
+RECOMMENDER_INPUT_FIELDS = {
+    "id", "scope", "category_dir", "tags", "mode", "tier", "license",
+    "license_bucket", "doc_languages", "stars", "risk_notes", "health_score",
+    "verification_status",
+}
 
 
 def load_catalog() -> list[dict]:
@@ -169,3 +178,44 @@ def test_recommender_excludes_ecosystem_scope_entries() -> None:
     profile = ProjectProfile.from_dict({"tags": ["mcp"]})
     results = recommend(entries, profile, limit=5)
     assert [r.id for r in results] == ["main-tool"]
+
+
+def test_category_signal_accepts_published_category_dir_and_legacy_key() -> None:
+    """发布契约的字段名是 category_dir；旧夹具/输入里的 category 仍需兼容。"""
+    profile = ProjectProfile.from_dict({"categories": ["dev-engineering"]})
+    base = {"id": "x", "tags": [], "mode": "read", "tier": "standard", "license": "MIT", "doc_languages": []}
+
+    published = score_entry({**base, "category_dir": "dev-engineering"}, profile)
+    legacy = score_entry({**base, "category": "dev-engineering"}, profile)
+
+    assert "CATEGORY_MATCH:+3" in published.reasons
+    assert "CATEGORY_MATCH:+3" in legacy.reasons
+
+
+def test_category_signal_matches_exactly_on_published_skills_json() -> None:
+    """契约回归：拿真实发布产物（skills.json）喂推荐器，分类加分必须命中。"""
+    entries = load_entries(PUBLISHED_CATALOG)
+    target = "design-creative"
+    profile = ProjectProfile.from_dict({"categories": [target]})
+
+    results = recommend(entries, profile, limit=len(entries))
+    matched = {r.id for r in results if "CATEGORY_MATCH:+3" in r.reasons}
+    expected = {
+        e["id"] for e in entries
+        if e.get("category_dir") == target
+        and e.get("scope", "main") == "main"
+        and e.get("tier") != "watch"
+        and e.get("verification_status") == "verified"
+    }
+
+    assert expected, "发布产物里应存在可推荐的 design-creative 条目"
+    assert matched == expected
+
+
+def test_published_skills_json_satisfies_recommender_contract() -> None:
+    """契约防漂移：gen_site 输出的每条 skill 必须带齐推荐器读取的字段。"""
+    entries = load_entries(PUBLISHED_CATALOG)
+    assert entries
+    for entry in entries:
+        missing = RECOMMENDER_INPUT_FIELDS - set(entry)
+        assert not missing, f"{entry.get('id')} 缺少推荐器字段：{sorted(missing)}"

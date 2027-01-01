@@ -108,7 +108,7 @@ frontmatter 关键字段：
 - **在线预览站**：搜索 + 分类 / 消费方式 / 标签 / 评级 / 协议筛选，点开即看上手命令
 - **机器契约**：`site/data/skills.json` 带 `schema_version`、`mode`、核验状态与上手命令，harness 无需克隆仓库
 - **中文导读与索引**：`INDEX.md` 七视图交叉索引，附英文摘要
-- **CI 保障**：`index-check` 校验条目完整性，`link-check` 定期扫死链，`upstream-refresh` 每周核验上游并自动回写指标向 `dev` 提刷新 PR
+- **CI 保障**：`index-check` 校验条目完整性，`link-check` 在 PR 与每周全量扫描死链（PR 上发现即阻断），`upstream-refresh` 每周核验上游并自动回写指标向 `dev` 提刷新 PR
 
 ## 收录内容
 
@@ -171,7 +171,7 @@ frontmatter 关键字段：
 如果你是某项内容的著作权人，希望本仓库移除相关收录：
 
 - 开 Issue：https://github.com/AvalonLee/AstraCraft-Program/issues
-- 或发邮件至：avalonli@qq.com
+- 或发邮件至：[avalonli@qq.com](mailto:avalonli@qq.com)
 
 **承诺 7 日内处理，无需提供任何法律文书**，一句话说明身份和诉求即可。
 我们会删除相关内容并在 docs/CHANGELOG.md 中记录。

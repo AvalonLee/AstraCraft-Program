@@ -121,7 +121,7 @@ python scripts/recommender.py --catalog skills.json --profile profile.json --lim
 
 | 信号 | 加分 | 说明 |
 | --- | --- | --- |
-| 分类命中 | +3 | 项目领域落在某条目的 `category` |
+| 分类命中 | +3 | 项目领域落在某条目的 `category_dir`（兼容旧字段 `category`） |
 | 标签命中 | 每个 +2 | 项目关键词命中条目 `tags` |
 | 消费方式匹配 | +1 | 命中 `desired_modes` |
 | 层级加权 | core +2 / standard +1；watch 直接排除 | 来自 `tier`，观察期条目不进推荐 |

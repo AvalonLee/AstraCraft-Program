@@ -13,7 +13,7 @@ doc_languages: [en, zh]
 license: Apache-2.0
 homepage: https://open-codereview.ai
 repo: https://github.com/alibaba/open-code-review
-docs_url: https://open-codereview.ai/docs
+docs_url: https://github.com/alibaba/open-code-review/blob/main/README.md
 tier: standard
 metrics:
   stars: 62432
@@ -49,7 +49,7 @@ ocr config provider
 ocr config model
 ```
 
-内置 OpenAI / Anthropic 兼容 provider，也支持自定义端点与环境变量配置；另有安装脚本、GitHub Release 二进制、源码编译等方式（见[官方安装文档](https://open-codereview.ai/docs/installation)）。不想配 LLM 可用 **delegation 模式**：OCR 只负责文件选取与规则解析，评审交给宿主编码 Agent 执行（`ocr delegate preview` 预览）。支持 Claude Code、Codex、Cursor、Kimi Code 等集成。
+内置 OpenAI / Anthropic 兼容 provider，也支持自定义端点与环境变量配置；另有安装脚本、GitHub Release 二进制、源码编译等方式（见[上游 README 的安装章节](https://github.com/alibaba/open-code-review/blob/main/README.md#install)）。不想配 LLM 可用 **delegation 模式**：OCR 只负责文件选取与规则解析，评审交给宿主编码 Agent 执行（`ocr delegate preview` 预览）。支持 Claude Code、Codex、Cursor、Kimi Code 等集成。
 
 ## 怎么用
 

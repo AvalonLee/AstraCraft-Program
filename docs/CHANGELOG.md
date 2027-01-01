@@ -28,6 +28,12 @@
 
 ### 更新
 
+- **推荐器分类加分修复 + 契约回归测试（2027-01-01，数据版本 `270101d`）**：`scripts/recommender.py` 原先读取 `entry["category"]`，而发布契约 `site/data/skills.json` 的分类字段是 `category_dir`，导致 `CATEGORY_MATCH:+3` 在真实产物上从未命中（用旧实现跑 140 条主库命中 0 次）。新增 `entry_category()` 优先读 `category_dir` 并兼容 `category`，修复后精确命中。`tests/test_recommender.py` 新增 3 项契约测试：`category_dir` 与旧键兼容、基于真实 `skills.json` 的分类命中精确等于可推荐目标分类条目集合、发布产物字段覆盖推荐器读取的全部字段防漂移。`SKILL.md` 计分表字段名同步更正。
+- **死链检查基线清理与 CI 收紧（2027-01-01，数据版本 `270101d`）**：`link-check.yml` 两个 job 由 `fail: false` 改为 `fail: true`，并移除每周全量 job 的 `continue-on-error`，使「PR Markdown 死链检查」这一必需检查真正能阻断 PR。收紧前对历史全量扫描（2647 链接）逐条审计并清理：
+  - 裸邮箱被 lychee 当成本地文件路径（5 处）：`docs/CONTRIBUTING.md`、`docs/license-policy.md`、`docs/THIRD_PARTY_NOTICES.md`、`README.md` 的 `avalonli@qq.com` 与 `background-removal-js` 条目里的 `support@img.ly` 改为 `mailto:` 链接。
+  - URL 紧贴全角标点被吞进 URL（1 处）：`gsap` 条目 `risk_notes` 里裸 URL 位于中文括号内，正文已有两处许可链接，移除该重复裸 URL。
+  - 上游站点迁移或失效（3 处）：`astryx` Storybook 迁移至 `https://astryx.atmeta.com/storybook/`；`huobao-canvas` 原主页 `marketing.chatfire.site/huobao-canvas/` 已不可达，改指上游 README 标注的 `https://firemux.cn/#opensource`；`open-code-review` 官方文档站 `/docs` 与 `/docs/installation` 返回 404（上游 README 仍指向该路径），条目 `docs_url` 与正文安装链接改指上游 GitHub README 及其 `#install` 章节。
+  - 对爬虫返回 403 但浏览器可访问（2 处）：`chat.deepseek.com`、`www.npmjs.com` 加入 `.lycheeignore` 的「爬虫 403」分组。`README.md` 与 `docs/HANDOVER.md` 的 CI 说明同步更新。
 - **清理 `toolknit-desktop` 孤儿复核记录（2027-01-01）**：该条目上游已改为 MIT，条目 `license` 早已同步为 `MIT`，`manual-review.json` 中残留的 `PolyForm-Noncommercial-1.0.0` 复核记录因 `license` 不匹配从未生效（无覆盖作用，也不影响核验快照：`verified` 状态来自上游实际 LICENSE 检测）。移除该记录（人工复核记录 24 → 23 条），`verify_upstreams.py --check` 无差异，数据版本 `270101c`。
 - **人工复核证据路径与哈希修复（2027-01-01）**：修正 `remotion-skills` 复核证据路径 `LICENSE` → 实际的 **`LICENSE.md`**（原路径在上游下次推送提交后因 404 会失效），哈希不变；`beeftv` 上游 `LICENSE`（路径正确）文本已更新，核对新 Part A 条款与条目 `risk_notes` 一致后更新 `evidence_sha` 与复核日期为 `2027-01-01`。两条目核验快照恢复 `verified`（保留原始 `issues` 供审计），`skills.json` 重新生成（主库 140 条不变），数据版本 `270101b`。
 - **25 条非 AI 核心条目转入周边副清单（`scope: ecosystem`）**：

@@ -11,7 +11,7 @@ tags: [canvas, image-generation, video-production, prompt-engineering, ai-agent]
 languages: [vue, typescript]
 doc_languages: [zh]
 license: CC-BY-NC-SA-4.0
-homepage: https://marketing.chatfire.site/huobao-canvas/
+homepage: https://firemux.cn/#opensource
 repo: https://github.com/chatfire-AI/huobao-canvas
 tier: standard
 metrics:
@@ -23,7 +23,7 @@ related: []
 aliases: ["AI Canvas"]
 risk_notes: "CC BY-NC-SA 4.0 仅限非商业用途，二次创作需署名并以相同协议共享；需要自备 OpenAI 兼容 API Base URL、Key 与模型；自动执行质量取决于模型能力；本地项目数据持久化在浏览器/本地存储中，生产使用请自行备份。"
 added_at: "2026-09-10"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # AI Canvas 可视化创作画布

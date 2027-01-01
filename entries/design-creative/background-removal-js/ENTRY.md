@@ -23,7 +23,7 @@ metrics:
 aliases: ["imgly/background-removal-js", "@imgly/background-removal", "@imgly/background-removal-node"]
 risk_notes: "AGPL-3.0：闭源商业产品集成需按协议开源或向 IMG.LY 购买商业授权；默认从 IMG.LY 静态 CDN（staticimgly.com）拉取模型与 WASM（约 40–80MB），隐私敏感场景应自托管资产并配置 publicPath；浏览器端推理在低端设备上较慢。"
 added_at: "2026-10-29"
-updated_at: "2026-12-31"
+updated_at: "2027-01-01"
 ---
 
 # Background Removal JS 浏览器端抠图库
@@ -78,7 +78,7 @@ const blob = await imglyRemoveBackground(imageSrc, {
 
 ## 注意事项
 
-- **协议**：AGPL-3.0——闭源商业产品集成需向 IMG.LY 购买商业授权（上游 README 注明联系 support@img.ly），或按协议履行开源义务。
+- **协议**：AGPL-3.0——闭源商业产品集成需向 IMG.LY 购买商业授权（上游 README 注明联系 [support@img.ly](mailto:support@img.ly)），或按协议履行开源义务。
 - **模型资产外链**：默认从 IMG.LY CDN（staticimgly.com）下载模型与 WASM，约 40–80MB；面向隐私敏感场景请自托管资产并通过 `publicPath` 指向自有地址。
 - **框架兼容**：Web 包上游 README 说明目前仅支持 NextJS 15；低端设备上纯浏览器推理速度有限，可改用量化小模型 `isnet_quint8`。
 - **维护节奏**：上游最后推送为 2025-07，更新放缓但未归档，API 已稳定。

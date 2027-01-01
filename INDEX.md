@@ -682,4 +682,4 @@ star 数不参与收录判断，仅作为排序维度。`—` 表示尚未采集
 
 ---
 
-由 `scripts/gen_index.py` 生成 · 最后更新 2026-12-31 · 主库共 140 个条目（另有周边副清单 25 个见 docs/ecosystem.md）
+由 `scripts/gen_index.py` 生成 · 最后更新 2027-01-01 · 主库共 140 个条目（另有周边副清单 25 个见 docs/ecosystem.md）

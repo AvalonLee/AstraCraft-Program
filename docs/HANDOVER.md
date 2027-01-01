@@ -92,4 +92,4 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 - [catalog-format.md](catalog-format.md)：ENTRY.md frontmatter 必填字段与 mode 判定
 - [writing-skill-md.md](writing-skill-md.md)：正文写作指南
 - [CHANGELOG.md](CHANGELOG.md)：所有条目增减与结构变更（变更前先读「结构」节能省很多考古）
-- `.github/workflows/`：index-check（PR 门禁）、deploy（发站）、upstream-refresh（每周快照）、link-check（死链）
+- `.github/workflows/`：index-check（PR 门禁）、deploy（发站）、upstream-refresh（每周快照）、link-check（死链：PR 上失败即阻断，每周全量同样失败告警）

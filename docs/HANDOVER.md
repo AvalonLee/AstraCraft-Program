@@ -84,8 +84,8 @@ python scripts/validate.py && python scripts/gen_index.py --check \
 | 事项 | 状态 | 下一步 |
 |---|---|---|
 | PR #51（dependabot：actions/setup-python 5→7） | ✅ 已合并（2026-10-29） | checkout 仍是 @v5，dependabot 之后会另开 PR，到时审一下 |
-| gh-pages / 线上站 | ✅ 已核对（2027-01-01 第四次发版 `270101d`：`gh-pages 5a6e357` / 主库 140 + 副清单 25 / 详情页 165；线上 `data/skills.json`、`data/ecosystem.json` 与修订条目详情页均 200） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
-| `main` / `dev` 分支关系 | ✅ 已归位（2026-12-31 回流 PR #130：`origin/main` fe9d3ba 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
+| gh-pages / 线上站 | ✅ 已核对（2027-01-01 第六次发版 `270101e`：`gh-pages df0dc2c` / 主库 140 + 副清单 25 / 详情页 165；线上 `data/skills.json` 为 `270101e` / 140 条） | 每次发版后等 `deploy.yml` success，再抽验 `gh-pages:data/skills.json` 与线上 URL（带 cache-buster） |
+| `main` / `dev` 分支关系 | ✅ 已归位（2027-01-01 270101e 回流后：`origin/main` `52e8fea` 是 `dev` 祖先） | 每次发版后仍按 §4.3 复查 `git merge-base --is-ancestor origin/main origin/dev` |
 
 当前无阻塞未了项；周一 `upstream-refresh.yml` 会自动向 `dev` 提交/更新上游刷新 PR（已配置 `UPSTREAM_REFRESH_TOKEN` 自动跑 5 项必需检查免审批；需合并进 `dev` 并按需发版到 `main` 后，线上指标才会更新）。注意主副分层后自动刷新只回写**主库** `metrics`，但快照覆盖全部 165 条（含副清单）；副清单星数由快照直接驱动。
 

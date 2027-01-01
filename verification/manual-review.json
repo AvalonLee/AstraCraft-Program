@@ -97,14 +97,6 @@
       "reviewed_at": "2026-10-28",
       "evidence": "https://github.com/tencentcloud/tencentdb-agent-memory/blob/42c6711c218b40d38d1d6b0ed4767bcc6069cbfd/LICENSE"
     },
-    "toolknit-desktop": {
-      "license": "PolyForm-Noncommercial-1.0.0",
-      "head_sha": "0f088b0ee25ac3a1d362c740fed7267ab4b36b36",
-      "evidence_path": "LICENSE",
-      "evidence_sha": "1a71cb64397535482ff19542d1093c0d4a6442d0",
-      "reviewed_at": "2026-10-28",
-      "evidence": "https://github.com/zihangdong/toolknit-desktop/blob/0f088b0ee25ac3a1d362c740fed7267ab4b36b36/LICENSE"
-    },
     "video-talkcraft": {
       "license": "PolyForm-Noncommercial-1.0.0",
       "head_sha": "a7c29edfb2404612dde6a5a1c8aa94232e85625b",

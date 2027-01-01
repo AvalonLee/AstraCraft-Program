@@ -22,18 +22,20 @@ jobs:
       - name: Lychee link checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --exclude-file .lycheeignore --timeout 20 './**/*.md'
+          args: --no-progress --exclude-file .lycheeignore --timeout 20 --max-retries 3 './**/*.md'
           fail: true
 
-  # 每周全量：独立调度补充监测（日常 PR 已在全量扫描），发现死链同样失败以便告警
+  # 每周全量：仅告警不阻断——单次网络抖动不会让工作流失败（--max-retries 3 兜底重试），
+  # 发现死链时该 job 标红并在日志/摘要中列出，但不影响必需检查与发布流程
   weekly-full:
     if: github.event_name == 'schedule'
     name: 每周全量死链扫描
     runs-on: ubuntu-latest
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v5
       - name: Lychee link checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --exclude-file .lycheeignore --timeout 20 './**/*.md'
+          args: --no-progress --exclude-file .lycheeignore --timeout 20 --max-retries 3 './**/*.md'
           fail: true
